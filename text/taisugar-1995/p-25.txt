@@ -1,0 +1,16 @@
+Sugar Technology
+
+1. An automatic control system for the entire crystallization procedure, including pan-boiling control was developed. It was quite feasible for use by sugar mill operators. The software for this system was registered for 30 years, providing copyright protection from 1991 to 2021.
+In this system, one industrial personal computer handles the complete cycles of the pans in the boiling station. The operator need only choose the working massecuite then the relative sequence and parameters are automatically set. The boiling curve can be moved upward or downward together just by setting one value.
+2. An automatic control system for multiple-effect evaporator set was developed. The system could adjust the set points of some critical loops adequately to handle the different situations appertaining to milling and evaporation stations. The system's software was registered for 50 years, providing copyright protection from 1993 to 2043.
+It proved that the system could have a tighter control than the original single-loop control system. The evaporator-set level could be maintained at set points $\pm$ 4% and the thick juice density of the last effect could be maintained at set point 62 $\pm$ 2 Bx, provided that the milling capacity did not exceed its 20% nominal value nor last for 2 hours.
+
+Exploration of New Products
+
+1. Using bagasse and wastepaper fiber to make gypsum fiber fireproof board was developed. Bending-strength test of the board required 96 kg/cm$^2$, higher than that of locally made (51 kg/cm$^2$) and imported products (52-59 kg/cm$^2$).
+2. Improved particle board of various density was developed. Using depithed bagasse and different synthetic resins, the products produced had superior quality and met national standards. It could be used for furniture manufacturing and as construction material.
+3. A planting medium made from bagasse to replace sphagnum moss and natural fern in the cultivation of *Phalaenopsis* was developed. It proved to be very effective and could be used in large-scale operations.
+4. Moulded eating utensils made from bagasse pulp and biodegradable waterproofing agents were developed. The wet-moulding process produced deeper-shaped utensils while dry-moulding was used to prepare the paper boards which could be moulded into shallow food trays. The products resisted water permeation up to seven days at room temperature or more than 10 minutes at 100$^{\circ}$C.
+5. Nonpolluting, biodegradable padding made from bagasse fiber was developed. This product could replace polystyrene foam used in (EPS) packing.
+
+24

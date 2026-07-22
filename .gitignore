@@ -14,6 +14,7 @@ __pycache__/
 
 # Images (too large for git)
 pages/
+source-pdfs/
 debug_onnx_intermediates.npz
 
 # OS

@@ -1,0 +1,124 @@
+Transcribing 20 pages from taisugar-1974 via qwen/qwen3.7-plus
+  [1/20] p-01 (7.0s, 6 lines)
+  [2/20] p-02 (19.5s, 11 lines)
+  [3/20] p-03 (20.1s, 12 lines)
+  [4/20] p-04 (29.2s, 34 lines)
+  [5/20] p-05 (13.4s, 14 lines)
+  [6/20] p-06 (42.2s, 18 lines)
+  [7/20] p-07 (59.0s, 15 lines)
+  [8/20] p-08 (75.5s, 24 lines)
+  [9/20] p-09 (14.9s, 10 lines)
+  [10/20] p-10 (30.5s, 21 lines)
+  [11/20] p-11 FAILED
+  [12/20] p-12 (46.3s, 22 lines)
+  [13/20] p-13 (67.1s, 18 lines)
+  [14/20] p-14 (16.0s, 20 lines)
+  [15/20] p-15 (21.6s, 21 lines)
+  [16/20] p-16 (25.0s, 20 lines)
+  [17/20] p-17 (21.7s, 18 lines)
+  [18/20] p-18 (10.5s, 13 lines)
+  [19/20] p-19 (9.8s, 8 lines)
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+  [20/20] p-20 FAILED
+Done!
+Transcribing 24 pages from taisugar-1979 via qwen/qwen3.7-plus
+  [1/24] p-01 (4.3s, 6 lines)
+  [2/24] p-02 (15.9s, 9 lines)
+  [3/24] p-03 FAILED
+  [4/24] p-04 FAILED
+  [5/24] p-05 (8.3s, 12 lines)
+  [6/24] p-06 (59.3s, 13 lines)
+  [7/24] p-07 (21.4s, 15 lines)
+  [8/24] p-08 (45.5s, 42 lines)
+  [9/24] p-09 (19.1s, 23 lines)
+  [10/24] p-10 (42.5s, 21 lines)
+  [11/24] p-11 (44.6s, 23 lines)
+  [12/24] p-12 (35.2s, 16 lines)
+  [13/24] p-13 (76.4s, 17 lines)
+  [14/24] p-14 (23.1s, 16 lines)
+  [15/24] p-15 (37.5s, 20 lines)
+  [16/24] p-16 (23.4s, 24 lines)
+  [17/24] p-17 (23.5s, 24 lines)
+  [18/24] p-18 (7.8s, 9 lines)
+  [19/24] p-19 (93.5s, 23 lines)
+  [20/24] p-20 (16.3s, 22 lines)
+  [21/24] p-21 (42.1s, 22 lines)
+  [22/24] p-22 (16.2s, 19 lines)
+  [23/24] p-23 (15.8s, 15 lines)
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+  [24/24] p-24 FAILED
+Done!
+Transcribing 28 pages from taisugar-1990 via qwen/qwen3.7-plus
+  [1/28] p-01 (9.5s, 3 lines)
+  [2/28] p-02 (24.9s, 20 lines)
+  [3/28] p-03 (38.4s, 19 lines)
+  [4/28] p-04 (67.0s, 27 lines)
+  [5/28] p-05 (19.0s, 17 lines)
+  [6/28] p-06 (22.0s, 13 lines)
+  [7/28] p-07 (6.6s, 9 lines)
+  [8/28] p-08 (47.1s, 30 lines)
+  [9/28] p-09 (18.9s, 23 lines)
+  [10/28] p-10 (31.4s, 16 lines)
+  [11/28] p-11 (37.6s, 20 lines)
+  [12/28] p-12 (32.7s, 19 lines)
+  [13/28] p-13 (35.3s, 16 lines)
+  [14/28] p-14 (41.7s, 18 lines)
+  [15/28] p-15 (52.0s, 21 lines)
+  [16/28] p-16 (41.7s, 24 lines)
+  [17/28] p-17 (43.7s, 22 lines)
+  [18/28] p-18 (29.4s, 31 lines)
+  [19/28] p-19 (41.5s, 21 lines)
+  [20/28] p-20 (44.0s, 20 lines)
+  [21/28] p-21 (50.5s, 16 lines)
+  [22/28] p-22 (32.1s, 21 lines)
+  [23/28] p-23 (57.3s, 23 lines)
+  [24/28] p-24 (14.2s, 23 lines)
+  [25/28] p-25 (21.0s, 17 lines)
+  [26/28] p-26 (15.5s, 17 lines)
+  [27/28] p-27 (3.9s, 3 lines)
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+  [28/28] p-28 FAILED
+Done!
+Transcribing 32 pages from taisugar-1995 via qwen/qwen3.7-plus
+  [1/32] p-01 (7.8s, 4 lines)
+  [2/32] p-02 (17.2s, 11 lines)
+  [3/32] p-03 FAILED
+  [4/32] p-04 (21.1s, 34 lines)
+  [5/32] p-05 (26.0s, 37 lines)
+  [6/32] p-06 (21.0s, 16 lines)
+  [7/32] p-07 (87.4s, 37 lines)
+  [8/32] p-08 (42.2s, 19 lines)
+  [9/32] p-09 FAILED
+  [10/32] p-10 (42.0s, 13 lines)
+  [11/32] p-11 (74.0s, 14 lines)
+  [12/32] p-12 (37.7s, 19 lines)
+  [13/32] p-13 (30.8s, 16 lines)
+  [14/32] p-14 (62.0s, 29 lines)
+  [15/32] p-15 (77.1s, 14 lines)
+  [16/32] p-16 (72.0s, 13 lines)
+  [17/32] p-17 (38.1s, 21 lines)
+  [18/32] p-18 (52.1s, 13 lines)
+  [19/32] p-19 FAILED
+  [20/32] p-20 (33.5s, 10 lines)
+  [21/32] p-21 (34.0s, 15 lines)
+  [22/32] p-22 (74.3s, 21 lines)
+  [23/32] p-23 (41.0s, 19 lines)
+  [24/32] p-24 (28.9s, 18 lines)
+  [25/32] p-25 (90.9s, 16 lines)
+  [26/32] p-26 (27.3s, 21 lines)
+  [27/32] p-27 (28.6s, 20 lines)
+  [28/32] p-28 (27.4s, 15 lines)
+  [29/32] p-29 (21.6s, 23 lines)
+  [30/32] p-30 (40.3s, 3 lines)
+  [31/32] p-31 (8.0s, 6 lines)
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+    Error 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"data: {\"error\":{\"code\":\"data_inspection_failed\",\"param\":null,\"message\":\"Input image data may contain inappropriat
+  [32/32] p-32 FAILED
+Done!

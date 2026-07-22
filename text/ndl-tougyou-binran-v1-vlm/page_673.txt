@@ -1,4 +1,0 @@
-```html
-<html><body>
-<div class="image"><img/></div></td></tr>\n<tr style=\"text-align:center;\">\t<th colspan=2 rowspan = 10>Meter</th>&lt;/p&gt;\r\n&lt;p data-bbox=&quot;365 487 926 510&quot;&gt;$\\frac{m}{cm}$&amp;amp;m$^{n}$$\t<th colspan=2 rowspan = \"\" style=\"text-align:center;\">
-```
