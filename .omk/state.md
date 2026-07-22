@@ -75,3 +75,20 @@ All from NDL PID range 848977-849188 (Meiji era food/recipe books, PDM)
 - `batch_ocr_all.py` — runs NDL OCR-Lite on all pages/
 - `download_ndl.py` — IIIF downloader (completed)
 - `.omk/parseq-mlx-notes.md` — detailed architecture notes
+
+## VLM 校對方案 (2026-07-22)
+
+- Model: `qwen/qwen3.7-plus` via OpenRouter
+- Endpoint: `https://openrouter.ai/api/v1`
+- 用途: 木版くずし字書籍的 AI 翻刻（交叉校對 PARSeq 結果）
+- 目標: 7 本木版書 ~340 頁
+- 本地 qwen3.5-9b 效果不夠強，改用 API
+
+### 待跑書目
+1. tofu-hyakuchin-zokuhen-real (67p)
+2. konnyaku-hyakuchin (40p)
+3. kaku-keiran (43p)
+4. tai-hyakuchin-real (39p)
+5. kansho-hyakuchin (16p)
+6. yowa-no-chazuke (35p)
+7. waka-shokumotsu-honzou (84p)
