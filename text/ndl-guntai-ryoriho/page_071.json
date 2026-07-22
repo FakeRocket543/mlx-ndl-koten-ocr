@@ -1,0 +1,712 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            866,
+            542
+          ],
+          [
+            866,
+            571
+          ],
+          [
+            877,
+            542
+          ],
+          [
+            877,
+            571
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一二〇",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            841,
+            152
+          ],
+          [
+            841,
+            595
+          ],
+          [
+            857,
+            152
+          ],
+          [
+            857,
+            595
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "ノ煮汁ニテ延ハシ赤茄子汁ヲ加ヘ鹽加減シテ煮込ミタルモノヲ掛クルナリ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            815,
+            157
+          ],
+          [
+            815,
+            668
+          ],
+          [
+            832,
+            157
+          ],
+          [
+            832,
+            668
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "又剣ニ挽キ潰シタル肉ヲ入レテ暫時空煎ニシ細ニ切リタル玉葱ヲ加ヘテ更ニ取リ次ニ潰シ",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            790,
+            158
+          ],
+          [
+            790,
+            667
+          ],
+          [
+            806,
+            158
+          ],
+          [
+            806,
+            667
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "タル豆腐ト鹽、胡椒トヲ加ヘ水ヲ入ンテ煮詰メ、之ヲ煤テタル玉菜ニテ包ミテ鹽加減シ",
+        "isTextline": "true",
+        "confidence": 0.913
+      },
+      {
+        "boundingBox": [
+          [
+            764,
+            154
+          ],
+          [
+            764,
+            668
+          ],
+          [
+            781,
+            154
+          ],
+          [
+            781,
+            668
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "タル玉菜ノ煮汁ニテ煮ルモ宜シ其残リ汁ハ水ニテ溶キタル片菜粉ヲ入レテドロ〳〵ニシ",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            739,
+            153
+          ],
+          [
+            739,
+            274
+          ],
+          [
+            753,
+            153
+          ],
+          [
+            753,
+            274
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "玉菜卷に掛くるなり",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            713,
+            244
+          ],
+          [
+            713,
+            394
+          ],
+          [
+            727,
+            244
+          ],
+          [
+            727,
+            394
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "其十四サラダ(酢ノ物)",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            155
+          ],
+          [
+            686,
+            666
+          ],
+          [
+            702,
+            155
+          ],
+          [
+            702,
+            666
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "サラダ菜(苣萵)ヲ能ク水ニテ洗ヒ適當ニ切リ鹽、胡椒ヲ振リ掛ケ好ク混セ之ニ酢トサ",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            153
+          ],
+          [
+            659,
+            665
+          ],
+          [
+            676,
+            153
+          ],
+          [
+            676,
+            665
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ラダ油オリーブ油)トヲ攪拌シタルモノヲ掛クルナリサリサツダ油ノ代リニ種々ノ食",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            634,
+            150
+          ],
+          [
+            634,
+            474
+          ],
+          [
+            649,
+            150
+          ],
+          [
+            649,
+            474
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "用油ヲ用ヰルモ可ナリ又油ヲ殊更用ヰサル場合モアリ",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            611,
+            153
+          ],
+          [
+            611,
+            365
+          ],
+          [
+            625,
+            153
+          ],
+          [
+            625,
+            365
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ビジテーブル、サラダ〔野菜酢ノ物}",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            584,
+            154
+          ],
+          [
+            584,
+            671
+          ],
+          [
+            600,
+            154
+          ],
+          [
+            600,
+            671
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "米利堅粉ノ中ニ酢ヲ少シ宛徐ロニ加ヘ滑カニ溶解セシメ僅ニ水ヲ加ヘ釜ニ移シ砂糖ト塩",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            558,
+            154
+          ],
+          [
+            558,
+            666
+          ],
+          [
+            574,
+            154
+          ],
+          [
+            574,
+            666
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "トヲ加ヘテ味加減シ攪拌シツツ粉ノ煮ユルヲ度トシテ他ニ移シ取リテ冷ヤシ之ニ燃テタ",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            533,
+            153
+          ],
+          [
+            533,
+            454
+          ],
+          [
+            549,
+            153
+          ],
+          [
+            549,
+            454
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ル人參ト馬鈴薯及生玉菜とを細に切りて和ユルナリ",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            456,
+            242
+          ],
+          [
+            456,
+            352
+          ],
+          [
+            470,
+            242
+          ],
+          [
+            470,
+            352
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "其十五附合七品",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            428,
+            148
+          ],
+          [
+            428,
+            511
+          ],
+          [
+            445,
+            148
+          ],
+          [
+            445,
+            511
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "附合セ品トハ調理品ヲ皿ニ盛ル障其側ニ盛り合スルモノナリ",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            400,
+            144
+          ],
+          [
+            400,
+            670
+          ],
+          [
+            420,
+            144
+          ],
+          [
+            420,
+            670
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "附合セ品ノ材料ハ通常野菜類及用粉製品ナリトス野菜類ニテ多ク用ヰラルルハ馬鈴薯、",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            374,
+            150
+          ],
+          [
+            374,
+            662
+          ],
+          [
+            394,
+            150
+          ],
+          [
+            394,
+            662
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "人参、豆類ナリ是等ハ丸ノ焼カ或ハ切リ或ハ潰シタルヲ焼テ或ハ油炒ニシ或ハ蒸シ又之",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            348,
+            147
+          ],
+          [
+            348,
+            664
+          ],
+          [
+            369,
+            147
+          ],
+          [
+            369,
+            664
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ニ粉ヲ塗リ或ハ彼此混セテ仕上クルモノナリ用粉製品(団子、特等ハ燃テ又油妙ニシ",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            149
+          ],
+          [
+            330,
+            230
+          ],
+          [
+            342,
+            149
+          ],
+          [
+            342,
+            230
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "テ用ヰルナリ",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            302,
+            146
+          ],
+          [
+            302,
+            411
+          ],
+          [
+            317,
+            146
+          ],
+          [
+            317,
+            411
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "今左ニ主要ナルモノノ仕方二、三ヲ示スヘシ",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            273,
+            158
+          ],
+          [
+            273,
+            660
+          ],
+          [
+            292,
+            158
+          ],
+          [
+            292,
+            660
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "皮ヲ剃キタトトトー(表馨ヲ",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            247,
+            158
+          ],
+          [
+            247,
+            660
+          ],
+          [
+            267,
+            158
+          ],
+          [
+            267,
+            660
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "塩ヲ振リ其ヲ揺ル時ハ馬鈴薯ノ表面ニ粉状ヲ呈スヘシ之レヲビーフ、ステツキ等ニ添",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            230,
+            162
+          ],
+          [
+            230,
+            212
+          ],
+          [
+            241,
+            162
+          ],
+          [
+            241,
+            212
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "フルナリ",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            159
+          ],
+          [
+            196,
+            660
+          ],
+          [
+            216,
+            159
+          ],
+          [
+            216,
+            660
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "マツシボテトー(着シ、前ノ如ク燃テタル馬鈴薯ヲ挽キ又ハ摺リ漬シタル後器ニ入",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            170,
+            158
+          ],
+          [
+            170,
+            660
+          ],
+          [
+            191,
+            158
+          ],
+          [
+            191,
+            660
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "テ砂糖ト鹽トヲ加ヘ好ク練リ合セタルモノナリ牛乳ヲ加フルヲ上等トス又牛酪ト釜汁",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            151,
+            159
+          ],
+          [
+            151,
+            289
+          ],
+          [
+            164,
+            159
+          ],
+          [
+            164,
+            289
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "レトヲ加フルモ可ナリ",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            122,
+            528
+          ],
+          [
+            122,
+            554
+          ],
+          [
+            133,
+            528
+          ],
+          [
+            133,
+            554
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一三",
+        "isTextline": "true",
+        "confidence": 0.396
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_071.jpg",
+    "img_name": "page_071.jpg"
+  }
+}

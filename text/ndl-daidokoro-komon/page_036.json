@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            815,
+            227
+          ],
+          [
+            815,
+            653
+          ],
+          [
+            836,
+            227
+          ],
+          [
+            836,
+            653
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一体今迄の流しは、殆んど木製の槽になつて居りま",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            779,
+            204
+          ],
+          [
+            779,
+            657
+          ],
+          [
+            802,
+            204
+          ],
+          [
+            802,
+            657
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "すが、これは余程注意して洗ひませんと、不潔なものが附",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            762,
+            155
+          ],
+          [
+            762,
+            246
+          ],
+          [
+            777,
+            155
+          ],
+          [
+            777,
+            246
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "室やす",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            745,
+            204
+          ],
+          [
+            745,
+            654
+          ],
+          [
+            768,
+            204
+          ],
+          [
+            768,
+            654
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "き易いものです。ですからその内部及び底一体を、水の",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            710,
+            157
+          ],
+          [
+            710,
+            173
+          ],
+          [
+            724,
+            157
+          ],
+          [
+            724,
+            173
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.339
+      },
+      {
+        "boundingBox": [
+          [
+            712,
+            204
+          ],
+          [
+            712,
+            658
+          ],
+          [
+            734,
+            204
+          ],
+          [
+            734,
+            658
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "漏らないやうに亜鉛張りにして、一寸でも使用した後は、",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            658,
+            155
+          ],
+          [
+            658,
+            172
+          ],
+          [
+            672,
+            155
+          ],
+          [
+            672,
+            172
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.392
+      },
+      {
+        "boundingBox": [
+          [
+            679,
+            212
+          ],
+          [
+            679,
+            649
+          ],
+          [
+            698,
+            212
+          ],
+          [
+            698,
+            649
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一々隅々まで房揚子のやうなもので洗つて置くやうにし",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            649,
+            204
+          ],
+          [
+            649,
+            322
+          ],
+          [
+            666,
+            204
+          ],
+          [
+            666,
+            322
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "たいものです。",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            607,
+            155
+          ],
+          [
+            607,
+            171
+          ],
+          [
+            619,
+            155
+          ],
+          [
+            619,
+            171
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.338
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            212
+          ],
+          [
+            612,
+            650
+          ],
+          [
+            631,
+            212
+          ],
+          [
+            631,
+            650
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "衛生上に注意すべきことは上述の通りですが、同時に",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            578,
+            198
+          ],
+          [
+            578,
+            652
+          ],
+          [
+            599,
+            198
+          ],
+          [
+            599,
+            652
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "その位置と云ふことに氣をつけなければなりません。即",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            544,
+            199
+          ],
+          [
+            544,
+            641
+          ],
+          [
+            565,
+            199
+          ],
+          [
+            565,
+            641
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ち働き好い流し元でなければならぬことです。これは、",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            470,
+            97
+          ],
+          [
+            470,
+            690
+          ],
+          [
+            484,
+            97
+          ],
+          [
+            484,
+            690
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "のものである。そのものである。それである。それである。それをもつている。それを",
+        "isTextline": "true",
+        "confidence": 0.302
+      },
+      {
+        "boundingBox": [
+          [
+            252,
+            147
+          ],
+          [
+            252,
+            164
+          ],
+          [
+            265,
+            147
+          ],
+          [
+            265,
+            164
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "願",
+        "isTextline": "true",
+        "confidence": 0.316
+      },
+      {
+        "boundingBox": [
+          [
+            203,
+            147
+          ],
+          [
+            203,
+            163
+          ],
+          [
+            215,
+            147
+          ],
+          [
+            215,
+            163
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            407,
+            198
+          ],
+          [
+            407,
+            645
+          ],
+          [
+            426,
+            198
+          ],
+          [
+            426,
+            645
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "立つて働くやうにすることは勿論ですが、成るべくは中",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            373,
+            194
+          ],
+          [
+            373,
+            648
+          ],
+          [
+            394,
+            194
+          ],
+          [
+            394,
+            648
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "央に置いて、四方から使へるやうにしたいものです。ま",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            338,
+            193
+          ],
+          [
+            338,
+            648
+          ],
+          [
+            359,
+            193
+          ],
+          [
+            359,
+            648
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "た洗ひ物をする時分には、その周圍のものに注意しませ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            304,
+            194
+          ],
+          [
+            304,
+            649
+          ],
+          [
+            325,
+            194
+          ],
+          [
+            325,
+            649
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "んと、洗流しの汚ない飛び沫が飲用水の甕や手桶や、其",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            270,
+            196
+          ],
+          [
+            270,
+            603
+          ],
+          [
+            288,
+            196
+          ],
+          [
+            288,
+            603
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "他の器物にかゝりますと、隨分不潔ないものです。",
+        "isTextline": "true",
+        "confidence": 0.693
+      },
+      {
+        "boundingBox": [
+          [
+            237,
+            203
+          ],
+          [
+            237,
+            641
+          ],
+          [
+            256,
+            203
+          ],
+          [
+            256,
+            641
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "また甚だしいのになりますと、流し元で顏を洗ふ人が",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            205,
+            193
+          ],
+          [
+            205,
+            643
+          ],
+          [
+            225,
+            193
+          ],
+          [
+            225,
+            643
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ありますが、これは是非別に洗面場を設けて、決して流",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            190
+          ],
+          [
+            171,
+            635
+          ],
+          [
+            192,
+            190
+          ],
+          [
+            192,
+            635
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "し元で顔を洗つたりする事のない様にしたいものです。",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            138,
+            191
+          ],
+          [
+            138,
+            641
+          ],
+          [
+            156,
+            191
+          ],
+          [
+            156,
+            641
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "そのほか塵容器や把藁のやうなものは、申すまでもな",
+        "isTextline": "true",
+        "confidence": 0.833
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_036.jpg",
+    "img_name": "page_036.jpg"
+  }
+}

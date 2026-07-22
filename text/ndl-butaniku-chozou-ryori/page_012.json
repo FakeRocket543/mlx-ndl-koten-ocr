@@ -1,0 +1,537 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            809,
+            189
+          ],
+          [
+            809,
+            637
+          ],
+          [
+            828,
+            189
+          ],
+          [
+            828,
+            637
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "美味を減ずるものなれば其の都度新規なるものと交換すべし之れを手入れと名",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            785,
+            195
+          ],
+          [
+            785,
+            642
+          ],
+          [
+            803,
+            195
+          ],
+          [
+            803,
+            642
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "づく而ふして此の手入れを屡々震したるものは二三年間貯藏するも変味無く修",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            201
+          ],
+          [
+            761,
+            565
+          ],
+          [
+            778,
+            201
+          ],
+          [
+            778,
+            565
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ほ巧者なる手入れを為せしものは七八年間も貯藏し得べしと云ふ。",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            738,
+            284
+          ],
+          [
+            738,
+            363
+          ],
+          [
+            749,
+            284
+          ],
+          [
+            749,
+            363
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "〔六〕鹽水の製法",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            714,
+            201
+          ],
+          [
+            714,
+            643
+          ],
+          [
+            732,
+            201
+          ],
+          [
+            732,
+            643
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "鹽水の製法は清水一斗に食鹽三舛五合乃至は四舛を入れて溶解せしめ馬齢薯を",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            690,
+            200
+          ],
+          [
+            690,
+            641
+          ],
+          [
+            709,
+            200
+          ],
+          [
+            709,
+            641
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "投じて水面に浮ぶを以つて溶解度合を検し(之れに硝石十匁胡椒十匁を混和す",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            666,
+            199
+          ],
+          [
+            666,
+            641
+          ],
+          [
+            685,
+            199
+          ],
+          [
+            685,
+            641
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "るも宜し之れを釜の中に入れて凡四五分間沸騰せしめ後ち又た之れを他の容",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            642,
+            205
+          ],
+          [
+            642,
+            638
+          ],
+          [
+            659,
+            205
+          ],
+          [
+            659,
+            638
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "器に落して冬期は三日夏は一週間乃至十日間位寒冷なる地上に置くときは漸次",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            198
+          ],
+          [
+            618,
+            636
+          ],
+          [
+            637,
+            198
+          ],
+          [
+            637,
+            636
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "透明となりて器底に灰色の沈澱物を見るに至たる是れ鹽酸苦度鬱豚加里の雨性",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            594,
+            202
+          ],
+          [
+            594,
+            625
+          ],
+          [
+            612,
+            202
+          ],
+          [
+            612,
+            625
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "物なり即ち此の上部の滴澄なる水こそ縁肉を漬け込むべき割水となるなり。",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            209
+          ],
+          [
+            568,
+            641
+          ],
+          [
+            588,
+            209
+          ],
+          [
+            588,
+            641
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "但し一旦使用したるものと云へとも再び釜に入れて沸騰せしめ淡赤色の有機",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            543,
+            215
+          ],
+          [
+            543,
+            636
+          ],
+          [
+            560,
+            215
+          ],
+          [
+            560,
+            636
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "物皆な発結して湯面に浮逃するを掬ひ取り一定の時間を冷却透明ならしむる",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            500,
+            212
+          ],
+          [
+            500,
+            752
+          ],
+          [
+            517,
+            212
+          ],
+          [
+            517,
+            752
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一、一、、、、〇〇、〇〇、、、、、、、〇〇、〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、、、、、、、、、〇",
+        "isTextline": "true",
+        "confidence": 0.389
+      },
+      {
+        "boundingBox": [
+          [
+            459,
+            223
+          ],
+          [
+            459,
+            397
+          ],
+          [
+            472,
+            223
+          ],
+          [
+            472,
+            397
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "れば再使用に堪ゆるものなり。",
+        "isTextline": "true",
+        "confidence": 0.778
+      },
+      {
+        "boundingBox": [
+          [
+            382,
+            288
+          ],
+          [
+            382,
+            395
+          ],
+          [
+            393,
+            288
+          ],
+          [
+            393,
+            395
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "絶大銘限の責任を負ふて",
+        "isTextline": "true",
+        "confidence": 0.758
+      },
+      {
+        "boundingBox": [
+          [
+            361,
+            304
+          ],
+          [
+            361,
+            413
+          ],
+          [
+            372,
+            304
+          ],
+          [
+            372,
+            413
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "純粹純瓦の最優密種豚を一",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            339,
+            324
+          ],
+          [
+            339,
+            480
+          ],
+          [
+            350,
+            324
+          ],
+          [
+            350,
+            480
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "録も硫頼に亦最も連痢に駈遣するは",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            316,
+            342
+          ],
+          [
+            316,
+            434
+          ],
+          [
+            328,
+            342
+          ],
+          [
+            328,
+            434
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "新宿農事は監協なり",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            295,
+            284
+          ],
+          [
+            295,
+            441
+          ],
+          [
+            306,
+            284
+          ],
+          [
+            306,
+            441
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "補額の正配を保証し且御婚入の便を",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            274,
+            284
+          ],
+          [
+            274,
+            444
+          ],
+          [
+            285,
+            284
+          ],
+          [
+            285,
+            444
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "計らんため月賦販賣法の設けらあり",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            252,
+            287
+          ],
+          [
+            252,
+            393
+          ],
+          [
+            264,
+            287
+          ],
+          [
+            264,
+            393
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "御希望の方は御映會あれ",
+        "isTextline": "true",
+        "confidence": 0.869
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_012.jpg",
+    "img_name": "page_012.jpg"
+  }
+}

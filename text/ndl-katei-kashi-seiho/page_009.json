@@ -1,0 +1,287 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            1715,
+            751
+          ],
+          [
+            1715,
+            1463
+          ],
+          [
+            1814,
+            751
+          ],
+          [
+            1814,
+            1463
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "家庭菓子製法",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            1561,
+            1588
+          ],
+          [
+            1561,
+            2397
+          ],
+          [
+            1628,
+            1588
+          ],
+          [
+            1628,
+            2397
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "未答庵梅田矯菓著",
+        "isTextline": "true",
+        "confidence": 0.758
+      },
+      {
+        "boundingBox": [
+          [
+            1390,
+            1033
+          ],
+          [
+            1390,
+            1588
+          ],
+          [
+            1472,
+            1033
+          ],
+          [
+            1472,
+            1588
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "第一章緒言",
+        "isTextline": "true",
+        "confidence": 0.742
+      },
+      {
+        "boundingBox": [
+          [
+            1368,
+            -37
+          ],
+          [
+            1368,
+            1562
+          ],
+          [
+            1462,
+            -37
+          ],
+          [
+            1462,
+            1562
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            1239,
+            1076
+          ],
+          [
+            1239,
+            1519
+          ],
+          [
+            1310,
+            1076
+          ],
+          [
+            1310,
+            1519
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一菓子の原料",
+        "isTextline": "true",
+        "confidence": 0.609
+      },
+      {
+        "boundingBox": [
+          [
+            1193,
+            1036
+          ],
+          [
+            1193,
+            1327
+          ],
+          [
+            1227,
+            1036
+          ],
+          [
+            1227,
+            1327
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.358
+      },
+      {
+        "boundingBox": [
+          [
+            1110,
+            716
+          ],
+          [
+            1110,
+            2561
+          ],
+          [
+            1183,
+            716
+          ],
+          [
+            1183,
+            2561
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "先づ白砂糖は内外国産何れを問はず、色白くして肌目細かく餘りサラ",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            1017,
+            724
+          ],
+          [
+            1017,
+            2555
+          ],
+          [
+            1089,
+            724
+          ],
+          [
+            1089,
+            2555
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "〳〵せぬを撰み、一分角編目程の金篩を以て振ひ分け、塊を去り用ゆべ",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            924,
+            720
+          ],
+          [
+            924,
+            2566
+          ],
+          [
+            996,
+            720
+          ],
+          [
+            996,
+            2566
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "く、粗目糖は成べく結晶體の大きくて黄色や青色なき透明的の品を良",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            713
+          ],
+          [
+            831,
+            2562
+          ],
+          [
+            904,
+            713
+          ],
+          [
+            904,
+            2562
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "しとす、小豆は赤小豆白小豆其他際元豆に至るも粒の整然たるを用ゐ",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            737,
+            669
+          ],
+          [
+            737,
+            2563
+          ],
+          [
+            808,
+            669
+          ],
+          [
+            808,
+            2563
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ぬと煑へ工合甚だ悪し、麺粉は日本粉、米利堅粉何れも塊のなきを求む",
+        "isTextline": "true",
+        "confidence": 0.831
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_009.jpg",
+    "img_name": "page_009.jpg"
+  }
+}

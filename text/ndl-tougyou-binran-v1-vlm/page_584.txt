@@ -1,0 +1,40 @@
+\begin{tabular}{|c|r|r||r|r|r||l}
+\hline \multicolumn{1}{|c|}{$n$ } & \multicolumn{2}{c|}{平方数 $m^{4}$ } & 立方根 $\sqrt[3]{n}$ & 四次幂 $\beta^{\frac{n+5}{6}} n_{i}^{-\infty}$ & 五次幂 $\pi m s i$ \\
+& \multicolumn{2}{c|}{$a b c d e f g h k l o p q r t u v w x y z a^{* * *} $ } & & & \\
+\hline
+
+530 & 279400.116868000 & .283035 & 8,4415 & 1323-43 & 2127:45 \\
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d e f g h k l o p q r t u v w x y z a$ & $\beta^{\frac{n+6}{8}} n_{i}$ & 1345-70 \\
+\hline
+
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d e f g h k l o p q r t u v w x y z a$ & $\beta^{\frac{n+6}{8}} n_{i}$ & 1357-94 \\
+\hline
+
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d e f g h k l o p q r t u v w x y z a$ & $\beta^{\frac{n+6}{8}} n_{i}$ & 1370-45 \\
+\hline
+
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d e f g h k l o p q r t u v w x y z a$ & $\beta^{\frac{n+6}{8}} n_{i}$ & 1395-40 \\
+\hline
+
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d e f g h k l o p q r t u v w x y z a$ & $\beta^{\frac{n+6}{8}} n_{i}$ & 1407-93 \\
+\hline
+
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d e f g h k l o p q r t u v w x y z a$ & $\beta^{\frac{n+6}{8}} n_{i}$ & 1430-95 \\
+\hline
+
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d e f g h k l o p q r t u v w x y z a$ & $\beta^{\frac{n+6}{8}} n_{i}$ & 1453-97 \\
+\hline
+
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d e f g h k l o p q r t u v w x y z a$ & $\beta^{\frac{n+6}{8}} n_{i}$ & 1475-90 \\
+\hline
+
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d e f g h k l o p q r t u v w x y z a$ & $\beta^{\frac{n+6}{8}} n_{i}$ & 1497-50 \\
+\hline
+
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d e f g h k l o p q r t u v w x y z a$ & $\beta^{\frac{n+6}{8}} n_{i}$ & 1509-43 \\
+\hline
+
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d e f g h k l o p q r t u v w x y z a$ & $\beta^{\frac{n+6}{8}} n_{i}$ & 1530-97 \\
+\hline
+
+& \multicolumn{2}{c|}{} & $a^{* * *} b c d

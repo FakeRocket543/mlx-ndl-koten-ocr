@@ -1,0 +1,23 @@
+866
+第 一 章 材 料 に關する事項 (I) 意角に対する水分の影響一次式は水分的多きにより如何に影響を受けず。
+\begin{tabular}{|l|c||r|r|r|r|} \hline & & 乾燥する場合 & 少しこぼり た場合 & 実しく湿 りた場合 & 水中で浮 \\ \cline {2-6} & (軽) & $34^{\circ}$ & $44^{0}$ & $58$ & $71$ \\
+\hline 土 & $\left(\right.$ ) & $39$ & $39$ & $30$ & $12$ \\ \cline {2-6} & (重) & $45^{\circ}$ & $45^{o}$ & $48$ & $71$ \\
+\hline 質土 & $\left(\right.$ ) & & & & \\
+\hline 要石又は三叉 & & & & & \\ \hline (3) 土的壓力(士壓) & & & & & \\
+& & & & & \\
+& & & & & \\
+& & & & & \\
+土塊を意角以上に盛り上げる時は、その側壁を得て支へる要する。かつも ののたおしくなる雨流物を除却し削り, この構型を厚い斜めとすると上の 土的壓力(主語 Earth pressure) と云ふ.土壤は其の種類構造及狀態表面の如何によつてもその値に異にするものである。(4)土壓的计算 & \\
+& & & & & \\
+\hline \multicolumn{6}{|c|}{} \\
+\end{tabular}
+
+第 五圖
+$P=\frac{\gamma_{2}}{W I P}$ W係数 $\left(\cos B-\sqrt[3]{\sin ^{-1}-\operatorname{cofB}_{-}\right.$ cosA) $+\left.\left(\cot \mathrm{s}^{+}{ }^{\prime} / 708^{-2} A_{i}\right)\right)$
+$P=$土圧の垂直分力 W=砂の重量(立方尺當り) $\Lambda=\alpha B C D E F G H I J K L M N O P Q R S T U V X Y Z a b c d e f g h i j k l m n o p q r s t u v w x y z A_{1} \sim 20^{\circ}$
+$B=$背壁との傾斜角 $C=90^{o}-\alpha B C D E F G H I J K L M N O P Q R S T U V X Y Z a b c d e f g h i j k l m n o p q r s t u v w x y z A_{1} \sim 25^{\circ}$
+$B=0^{o}-\alpha B C D E F G H I J K L M N O P Q R S T U V X Y Z a b c d e f g h i j k l m n o p q r s t u v w x y z A_{1} \sim 35^{\circ}$
+$P=\frac{W}{2 I W H}\left(1-\sin ^{-\alpha B C D E F G H I J K L M N O P Q R S T U V X Y Z a b c d e f g h i j k l m n o p q r s t u v w x y z A_{2} \sim 40^{\circ}\right)$
+$P=\frac{W}{I W H}(1-\sin ^{-\alpha B C D E F G H I J K L M N O P Q R S T U V X Y Z a b c d e f g h i j k l m n o p q r s t u v w x y z A_{3} \sim 45^{\circ})$
+土質 Wの値(度) $\Lambda B C D E F G H I J K L M N O P Q R S T U V X Y Z a b c d e f g h i j k l m n o p q r s t u v w x y z A_{4} \sim 50^{\circ}$
+砂 $80-100$ $27^{-35^{o}} B C D E F G H I J K L M N O P Q R S T U V X Y Z a b c d e f g h

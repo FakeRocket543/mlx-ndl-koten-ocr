@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3166,
+            744
+          ],
+          [
+            3166,
+            2547
+          ],
+          [
+            3238,
+            744
+          ],
+          [
+            3238,
+            2547
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "潰し粉を入れ絶へず充分煉交ぜ合し堅く煉詰め加減を見計り下ろし",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            3078,
+            745
+          ],
+          [
+            3078,
+            1952
+          ],
+          [
+            3145,
+            745
+          ],
+          [
+            3145,
+            1952
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "乾板上に掬ひ取列べ冷し鉢に詰入れ用ゆなり",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            2910,
+            646
+          ],
+          [
+            2910,
+            690
+          ],
+          [
+            2948,
+            646
+          ],
+          [
+            2948,
+            690
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "家",
+        "isTextline": "true",
+        "confidence": 0.456
+      },
+      {
+        "boundingBox": [
+          [
+            2943,
+            1128
+          ],
+          [
+            2943,
+            1363
+          ],
+          [
+            3013,
+            1128
+          ],
+          [
+            3013,
+            1363
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "蓬莱",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            2821,
+            647
+          ],
+          [
+            2821,
+            685
+          ],
+          [
+            2856,
+            647
+          ],
+          [
+            2856,
+            685
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "庭",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            2794,
+            711
+          ],
+          [
+            2794,
+            2559
+          ],
+          [
+            2867,
+            711
+          ],
+          [
+            2867,
+            2559
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "是は白煉切餡種を囲く摘み切り其上に本邦練紅て濃く着色した紅練",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            2703,
+            733
+          ],
+          [
+            2703,
+            2539
+          ],
+          [
+            2772,
+            733
+          ],
+          [
+            2772,
+            2539
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "切循種を少々載せ被せ濕掌で薄く押延ばし其中に小倉循を徐々と拒",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2610,
+            713
+          ],
+          [
+            2610,
+            2560
+          ],
+          [
+            2682,
+            713
+          ],
+          [
+            2682,
+            2560
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "頭で押詰入れ底を寄せ括り合し腰高く囲め其周囲に前記巣籠に用ゆ",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            2522,
+            725
+          ],
+          [
+            2522,
+            2545
+          ],
+          [
+            2590,
+            725
+          ],
+          [
+            2590,
+            2545
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "る白薯蕷飴を四ツ孔の紐多巻竹筒中に入れ突出し棒を差込み筒を雨",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            2428,
+            719
+          ],
+          [
+            2428,
+            2541
+          ],
+          [
+            2497,
+            719
+          ],
+          [
+            2497,
+            2541
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "手で確と握り棒先を下腹に当て力をこめ呼吸を計り搾出しつゝ二重",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            2345,
+            736
+          ],
+          [
+            2345,
+            1225
+          ],
+          [
+            2392,
+            736
+          ],
+          [
+            2392,
+            1225
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "に捲附け飾るべし",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            2244,
+            709
+          ],
+          [
+            2244,
+            2557
+          ],
+          [
+            2315,
+            709
+          ],
+          [
+            2315,
+            2557
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "但し小倉餡は御膳飴又は並餡中に蜜浸大納言赤豆を少々加へ鍋に入",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            2156,
+            727
+          ],
+          [
+            2156,
+            2139
+          ],
+          [
+            2217,
+            727
+          ],
+          [
+            2217,
+            2139
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "れ火に掛け杓子で交ぜ堅く煉返し揚げ冷し用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            1690,
+            1115
+          ],
+          [
+            1690,
+            1920
+          ],
+          [
+            1778,
+            1115
+          ],
+          [
+            1778,
+            1920
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "小倉用蜜漬大納言赤豆",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            1538,
+            755
+          ],
+          [
+            1538,
+            2586
+          ],
+          [
+            1646,
+            755
+          ],
+          [
+            1646,
+            2586
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一其調合分量一生大箱目糖百五拾匁三百五拾匁三清水壱",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            687,
+            666
+          ],
+          [
+            687,
+            725
+          ],
+          [
+            775,
+            666
+          ],
+          [
+            775,
+            725
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "(105)",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            1446,
+            816
+          ],
+          [
+            1446,
+            995
+          ],
+          [
+            1508,
+            816
+          ],
+          [
+            1508,
+            995
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "合五勺",
+        "isTextline": "true",
+        "confidence": 0.732
+      },
+      {
+        "boundingBox": [
+          [
+            1351,
+            731
+          ],
+          [
+            1351,
+            2570
+          ],
+          [
+            1453,
+            731
+          ],
+          [
+            1453,
+            2570
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "是は先づ大粒の赤小豆を清水で洗ひ土鍋に投じ清水をビシヤ〴〵と",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            1260,
+            742
+          ],
+          [
+            1260,
+            2562
+          ],
+          [
+            1362,
+            742
+          ],
+          [
+            1362,
+            2562
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "注ぎ七輪火に掛け煮沸し煮揚りたれば水を少々加へ沸騰したれば笊",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            1165,
+            725
+          ],
+          [
+            1165,
+            2585
+          ],
+          [
+            1266,
+            725
+          ],
+          [
+            1266,
+            2585
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "に汲揚げ煮汁を捨て更に滞水と共に鍋に入れ煮沸し今度吹上がりた",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            1075,
+            744
+          ],
+          [
+            1075,
+            2575
+          ],
+          [
+            1174,
+            744
+          ],
+          [
+            1174,
+            2575
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "れば火力を減し徐々と煮やし横腹の麁烈せぬ様に注意して柔かく煮",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            985,
+            748
+          ],
+          [
+            985,
+            2570
+          ],
+          [
+            1080,
+            748
+          ],
+          [
+            1080,
+            2570
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "て笊に揚げ冷水を掛け冷し水気を去り次に前記分量の砂糖と清水を",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            889,
+            748
+          ],
+          [
+            889,
+            2572
+          ],
+          [
+            988,
+            748
+          ],
+          [
+            988,
+            2572
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "琺瑯鍋に投じ烈火に掛け煮沸し擦蜜位に濃く煮詰め其中に前の煮豆",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            799,
+            760
+          ],
+          [
+            799,
+            2580
+          ],
+          [
+            894,
+            760
+          ],
+          [
+            894,
+            2580
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "を入れ静に杓子で掻廻しつゝ雜と煑沸し豆内に吸收せる水分を吐出",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            744
+          ],
+          [
+            703,
+            2591
+          ],
+          [
+            805,
+            744
+          ],
+          [
+            805,
+            2591
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "さしめ火を去り笊にあけ其蜜のみを取り再び鍋に戻し煮沸し前と同",
+        "isTextline": "true",
+        "confidence": 0.868
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_061.jpg",
+    "img_name": "page_061.jpg"
+  }
+}

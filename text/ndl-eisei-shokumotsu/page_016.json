@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            775,
+            100
+          ],
+          [
+            775,
+            135
+          ],
+          [
+            785,
+            100
+          ],
+          [
+            785,
+            135
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "諸生へて",
+        "isTextline": "true",
+        "confidence": 0.471
+      },
+      {
+        "boundingBox": [
+          [
+            767,
+            100
+          ],
+          [
+            767,
+            128
+          ],
+          [
+            777,
+            100
+          ],
+          [
+            777,
+            128
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "の馬理",
+        "isTextline": "true",
+        "confidence": 0.451
+      },
+      {
+        "boundingBox": [
+          [
+            827,
+            207
+          ],
+          [
+            827,
+            298
+          ],
+          [
+            836,
+            207
+          ],
+          [
+            836,
+            298
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "衛生食物調理法",
+        "isTextline": "true",
+        "confidence": 0.778
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            566
+          ],
+          [
+            831,
+            579
+          ],
+          [
+            841,
+            566
+          ],
+          [
+            841,
+            579
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "六",
+        "isTextline": "true",
+        "confidence": 0.348
+      },
+      {
+        "boundingBox": [
+          [
+            801,
+            151
+          ],
+          [
+            801,
+            658
+          ],
+          [
+            821,
+            151
+          ],
+          [
+            821,
+            658
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "是故に消化不消化は調理方法に據るものなり、さりながら衛生調",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            774,
+            150
+          ],
+          [
+            774,
+            658
+          ],
+          [
+            795,
+            150
+          ],
+          [
+            795,
+            658
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "理とし云へば滋養物とか柔かものとか又は消化不消化などゝ爾",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            746,
+            148
+          ],
+          [
+            746,
+            662
+          ],
+          [
+            767,
+            148
+          ],
+          [
+            767,
+            662
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "へ之れのみ衛生の調理なりと思ふ素人調理者も多からん健體と",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            719,
+            152
+          ],
+          [
+            719,
+            658
+          ],
+          [
+            739,
+            152
+          ],
+          [
+            739,
+            658
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "病體との食物を區別せずして勞働者に粥を與ひ貧者又は衰弱者",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            147
+          ],
+          [
+            691,
+            662
+          ],
+          [
+            712,
+            147
+          ],
+          [
+            712,
+            662
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "に遅かに動物食を多量に与ひたらんには却て胃の働を虚弱なら",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            665,
+            149
+          ],
+          [
+            665,
+            664
+          ],
+          [
+            686,
+            149
+          ],
+          [
+            686,
+            664
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "しめ又は傷ふなるべし又三食の外に飮酒の下物として滋養不滋",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            638,
+            152
+          ],
+          [
+            638,
+            660
+          ],
+          [
+            659,
+            152
+          ],
+          [
+            659,
+            660
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "養を間はず来客の嗜好物を調理するは馳走にとて進むるものな",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            153
+          ],
+          [
+            609,
+            661
+          ],
+          [
+            630,
+            153
+          ],
+          [
+            630,
+            661
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "れば張ちに非なるものには非ざるべし此書はなべて我邦の生産",
+        "isTextline": "true",
+        "confidence": 0.909
+      },
+      {
+        "boundingBox": [
+          [
+            581,
+            146
+          ],
+          [
+            581,
+            668
+          ],
+          [
+            602,
+            146
+          ],
+          [
+            602,
+            668
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "物を以て調理し我国人に適せしめん心なれども病者の滋養飮食",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            554,
+            152
+          ],
+          [
+            554,
+            462
+          ],
+          [
+            571,
+            152
+          ],
+          [
+            571,
+            462
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "物は西洋の料理を折衷するも妨げなし",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            527,
+            153
+          ],
+          [
+            527,
+            663
+          ],
+          [
+            547,
+            153
+          ],
+          [
+            547,
+            663
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "食物調理の監督を爲し又は手づから庖刀を握らるゝ一家の主婦",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            477,
+            148
+          ],
+          [
+            477,
+            412
+          ],
+          [
+            493,
+            148
+          ],
+          [
+            493,
+            412
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "達は左の要點を心得置かるべし",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            449,
+            173
+          ],
+          [
+            449,
+            667
+          ],
+          [
+            471,
+            173
+          ],
+          [
+            471,
+            667
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一飲料水の撰方、器具の清潔方、塩刀の切方、煮炙の方法、黴菌昆",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            421,
+            208
+          ],
+          [
+            421,
+            482
+          ],
+          [
+            440,
+            208
+          ],
+          [
+            440,
+            482
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "虫、伝染病に於ける食物關係の注意",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            395,
+            103
+          ],
+          [
+            395,
+            141
+          ],
+          [
+            406,
+            103
+          ],
+          [
+            406,
+            141
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "生活の治",
+        "isTextline": "true",
+        "confidence": 0.525
+      },
+      {
+        "boundingBox": [
+          [
+            395,
+            188
+          ],
+          [
+            395,
+            409
+          ],
+          [
+            412,
+            188
+          ],
+          [
+            412,
+            409
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一飲食物の変化に二種あり",
+        "isTextline": "true",
+        "confidence": 0.607
+      },
+      {
+        "boundingBox": [
+          [
+            389,
+            103
+          ],
+          [
+            389,
+            142
+          ],
+          [
+            407,
+            103
+          ],
+          [
+            407,
+            142
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "三才のめ",
+        "isTextline": "true",
+        "confidence": 0.432
+      },
+      {
+        "boundingBox": [
+          [
+            387,
+            102
+          ],
+          [
+            387,
+            141
+          ],
+          [
+            402,
+            102
+          ],
+          [
+            402,
+            141
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "同八十四日",
+        "isTextline": "true",
+        "confidence": 0.431
+      },
+      {
+        "boundingBox": [
+          [
+            367,
+            176
+          ],
+          [
+            367,
+            665
+          ],
+          [
+            388,
+            176
+          ],
+          [
+            388,
+            665
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "人工的にして食物の贋造、有害、有害、有害、有害、有害、有",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            340,
+            225
+          ],
+          [
+            340,
+            376
+          ],
+          [
+            355,
+            225
+          ],
+          [
+            355,
+            376
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "害なる色味の變化、",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            310,
+            196
+          ],
+          [
+            310,
+            664
+          ],
+          [
+            332,
+            196
+          ],
+          [
+            332,
+            664
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "乙)自然的にして即病畜の肉、腐敗の食物、寄生物等の有害物、",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            283,
+            219
+          ],
+          [
+            283,
+            626
+          ],
+          [
+            303,
+            219
+          ],
+          [
+            303,
+            626
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "に由る化學的の毒的の毒的の毒物の變化に注意すべし",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            256,
+            204
+          ],
+          [
+            256,
+            666
+          ],
+          [
+            277,
+            204
+          ],
+          [
+            277,
+            666
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "飲食配合の注意、及食物、器具類を洗滌する水は清水を用汚",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            229,
+            207
+          ],
+          [
+            229,
+            411
+          ],
+          [
+            244,
+            207
+          ],
+          [
+            244,
+            411
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "水を用ふべからざること",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            200,
+            173
+          ],
+          [
+            200,
+            666
+          ],
+          [
+            219,
+            173
+          ],
+          [
+            219,
+            666
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "四貧困者は価卑きものにて適當の滋養食物を調理すること",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            182,
+            214
+          ],
+          [
+            182,
+            226
+          ],
+          [
+            190,
+            214
+          ],
+          [
+            190,
+            226
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "麹",
+        "isTextline": "true",
+        "confidence": 0.369
+      },
+      {
+        "boundingBox": [
+          [
+            119,
+            20
+          ],
+          [
+            119,
+            718
+          ],
+          [
+            138,
+            20
+          ],
+          [
+            138,
+            718
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.575
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_016.jpg",
+    "img_name": "page_016.jpg"
+  }
+}

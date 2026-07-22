@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            898,
+            70
+          ],
+          [
+            898,
+            566
+          ],
+          [
+            909,
+            70
+          ],
+          [
+            909,
+            566
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(〇〇、〇〇、、、、、、、、、、、、〇、、、、、、、、、〇〇、〇〇、〇〇、〇〇、、、、、、、、、、、、、、、〇〇、〇〇、〇〇、、、、、、、、、、、、、、、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、、、〇",
+        "isTextline": "true",
+        "confidence": 0.409
+      },
+      {
+        "boundingBox": [
+          [
+            858,
+            542
+          ],
+          [
+            858,
+            572
+          ],
+          [
+            870,
+            542
+          ],
+          [
+            870,
+            572
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一四二",
+        "isTextline": "true",
+        "confidence": 0.513
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            172
+          ],
+          [
+            831,
+            471
+          ],
+          [
+            846,
+            172
+          ],
+          [
+            846,
+            471
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "2味、酸味又ハ苦味ナク固有ノ甘味アルヲ良トス",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            806,
+            172
+          ],
+          [
+            806,
+            672
+          ],
+          [
+            823,
+            172
+          ],
+          [
+            823,
+            672
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "2色澤、紅褐色ニシテ光澤アルヲ良トス黒褐色ヲ帯フルハ長ク氣中ニ涸ラサレタル",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            780,
+            178
+          ],
+          [
+            780,
+            341
+          ],
+          [
+            794,
+            178
+          ],
+          [
+            794,
+            341
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "證ニシテ其味ヒ亦不可ナリ",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            755,
+            167
+          ],
+          [
+            755,
+            474
+          ],
+          [
+            770,
+            167
+          ],
+          [
+            770,
+            474
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "A外状、味噌ハ液汁ニ富ミ必ス濕潤ナルヲ良トス",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            730,
+            173
+          ],
+          [
+            730,
+            636
+          ],
+          [
+            746,
+            173
+          ],
+          [
+            746,
+            636
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "乾燥シテボロ〳〵トナルモノハ香味悪シ又麹粒ハ完全ニ変化シアルヲ良トス",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            706,
+            246
+          ],
+          [
+            706,
+            329
+          ],
+          [
+            720,
+            246
+          ],
+          [
+            720,
+            329
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一、其二、醤油",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            680,
+            150
+          ],
+          [
+            680,
+            639
+          ],
+          [
+            697,
+            150
+          ],
+          [
+            697,
+            639
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "醤油モ亦味噌ト同シク原料ノ良否及製造期間ノ長短ニ依リ香味及耐久性質ヲ異ニス",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            655,
+            171
+          ],
+          [
+            655,
+            671
+          ],
+          [
+            672,
+            171
+          ],
+          [
+            672,
+            671
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "1色澤、色ノ濃淡ハ土地ノ習慣ニ由リテ異ナレトモ余リ黒キニ過キサルヲ要ス白色",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            631,
+            176
+          ],
+          [
+            631,
+            560
+          ],
+          [
+            646,
+            176
+          ],
+          [
+            646,
+            560
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ノ盛皿ニ薄ク流スニ紅褐色ニ見ユ極メテ清澄ナルモノヲ良トス",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            604,
+            169
+          ],
+          [
+            604,
+            668
+          ],
+          [
+            621,
+            169
+          ],
+          [
+            621,
+            668
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "2味、一滴ヲ舌上ニ置キテ香味ヲ檢シ次ニ之ヲ吐キ出スニ舌上苦味及酸味ヲ感スル",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            580,
+            182
+          ],
+          [
+            580,
+            498
+          ],
+          [
+            595,
+            182
+          ],
+          [
+            595,
+            498
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "コトナク又鹹味強キニ過キス稍甘味ヲ発ユルヲ良トス",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            552,
+            169
+          ],
+          [
+            552,
+            617
+          ],
+          [
+            569,
+            169
+          ],
+          [
+            569,
+            617
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "3香氣、爽快ナル芳香ヲ有スルヲ良トス焦臭微臭又ハ酸臭アルハ不可ナリ",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            527,
+            173
+          ],
+          [
+            527,
+            671
+          ],
+          [
+            543,
+            173
+          ],
+          [
+            543,
+            671
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "4‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥十八度乃至二十五度ナルヲ普通トス二十二度以",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            449,
+            173
+          ],
+          [
+            449,
+            662
+          ],
+          [
+            468,
+            173
+          ],
+          [
+            468,
+            662
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "下ノモノハ中位以下ニ屬シ二十三度以上ハ上位ノ品質トス但シ鹽分強キモノハ「エ",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            422,
+            173
+          ],
+          [
+            422,
+            662
+          ],
+          [
+            443,
+            173
+          ],
+          [
+            443,
+            662
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "キス」分少クトモ二十二度迄ハ上ルヘキヲ以テ單ニ比重ノミヲ以テ其品質ノ良否ヲ",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            404,
+            176
+          ],
+          [
+            404,
+            296
+          ],
+          [
+            417,
+            176
+          ],
+          [
+            417,
+            296
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "判斷スルハ不可ナリ",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            379,
+            239
+          ],
+          [
+            379,
+            322
+          ],
+          [
+            392,
+            239
+          ],
+          [
+            392,
+            322
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "其三、砂糖",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            350,
+            146
+          ],
+          [
+            350,
+            664
+          ],
+          [
+            368,
+            146
+          ],
+          [
+            368,
+            664
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "砂糖ノ品位如何ハ主トシテ色澤ト蜜分ヲ含有スル多寡トニ關スルモノニシテ其色愈白ク",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            324,
+            145
+          ],
+          [
+            324,
+            665
+          ],
+          [
+            344,
+            145
+          ],
+          [
+            344,
+            665
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "光澤蚕強ケレハ品位食優レリ又余リ乾燥セス室分及濕分其度ニ適シ水ニハ透明ニ溶解シ",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            301,
+            144
+          ],
+          [
+            301,
+            451
+          ],
+          [
+            319,
+            144
+          ],
+          [
+            319,
+            451
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "土砂、塵埃ノ如キ不溶解物ヲ殘ササルモノヲ良トス",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            275,
+            196
+          ],
+          [
+            275,
+            323
+          ],
+          [
+            292,
+            196
+          ],
+          [
+            292,
+            323
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "第六節燃料",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            252,
+            237
+          ],
+          [
+            252,
+            293
+          ],
+          [
+            265,
+            237
+          ],
+          [
+            265,
+            293
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "其一、薪",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            147
+          ],
+          [
+            221,
+            587
+          ],
+          [
+            241,
+            147
+          ],
+          [
+            241,
+            587
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "1堅サ、本質ハ堅實ノ度ヲ加フルニ從ヒ可燃成分ヲ含ムコト益々多シトス",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            197,
+            148
+          ],
+          [
+            197,
+            478
+          ],
+          [
+            216,
+            148
+          ],
+          [
+            216,
+            478
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "然れとも比較的廉價にして熱量の多きは熱鬆なりとす",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            146
+          ],
+          [
+            171,
+            492
+          ],
+          [
+            190,
+            146
+          ],
+          [
+            190,
+            492
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "2乾燥及重量、薪は乾燥充分にして其重量多きを良とす",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            146,
+            151
+          ],
+          [
+            146,
+            511
+          ],
+          [
+            164,
+            151
+          ],
+          [
+            164,
+            511
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "薪は秋冬の間に採伐し且ツ六箇月以上乾燥せるものを良とす",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            123,
+            529
+          ],
+          [
+            123,
+            558
+          ],
+          [
+            134,
+            529
+          ],
+          [
+            134,
+            558
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一四三",
+        "isTextline": "true",
+        "confidence": 0.467
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_082.jpg",
+    "img_name": "page_082.jpg"
+  }
+}

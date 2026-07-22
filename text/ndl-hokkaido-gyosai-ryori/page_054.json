@@ -1,0 +1,912 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            878,
+            96
+          ],
+          [
+            878,
+            674
+          ],
+          [
+            895,
+            96
+          ],
+          [
+            895,
+            674
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同一一一",
+        "isTextline": "true",
+        "confidence": 0.411
+      },
+      {
+        "boundingBox": [
+          [
+            869,
+            97
+          ],
+          [
+            869,
+            732
+          ],
+          [
+            890,
+            97
+          ],
+          [
+            890,
+            732
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "十五日より",
+        "isTextline": "true",
+        "confidence": 0.509
+      },
+      {
+        "boundingBox": [
+          [
+            837,
+            228
+          ],
+          [
+            837,
+            298
+          ],
+          [
+            847,
+            228
+          ],
+          [
+            847,
+            298
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "豚肉料理",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            827,
+            204
+          ],
+          [
+            827,
+            228
+          ],
+          [
+            833,
+            204
+          ],
+          [
+            833,
+            228
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "上上にイ",
+        "isTextline": "true",
+        "confidence": 0.412
+      },
+      {
+        "boundingBox": [
+          [
+            827,
+            528
+          ],
+          [
+            827,
+            548
+          ],
+          [
+            839,
+            528
+          ],
+          [
+            839,
+            548
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "七八",
+        "isTextline": "true",
+        "confidence": 0.418
+      },
+      {
+        "boundingBox": [
+          [
+            810,
+            202
+          ],
+          [
+            810,
+            451
+          ],
+          [
+            828,
+            202
+          ],
+          [
+            828,
+            451
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "豚肉百匁の脂肪の少ない所を引肉又は薄く切",
+        "isTextline": "true",
+        "confidence": 0.402
+      },
+      {
+        "boundingBox": [
+          [
+            804,
+            194
+          ],
+          [
+            804,
+            649
+          ],
+          [
+            826,
+            194
+          ],
+          [
+            826,
+            649
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "豚肉百匁の脂肪の少ない所を引山又は薄く切り、よくたゝいて摺鉢に入れ、メリ",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            782,
+            189
+          ],
+          [
+            782,
+            653
+          ],
+          [
+            805,
+            189
+          ],
+          [
+            805,
+            653
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ケン粉大定しかるく一杯を想しを加へてよく摺り、湯の中へ摘み入れにして茹でて",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            762,
+            188
+          ],
+          [
+            762,
+            653
+          ],
+          [
+            785,
+            188
+          ],
+          [
+            785,
+            653
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "笊に上げ置き、鍋に味醂と水とを入れて火に架け、煮えたつた所へ葱を五分切りし",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            740,
+            187
+          ],
+          [
+            740,
+            652
+          ],
+          [
+            764,
+            187
+          ],
+          [
+            764,
+            652
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "て入れ、よく煮込んで醤油を少しさし、前に茹でた豚の摘入れを入れ、汁のなくな",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            720,
+            185
+          ],
+          [
+            720,
+            653
+          ],
+          [
+            744,
+            185
+          ],
+          [
+            744,
+            653
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "る迄煮込んで鍋を下し、山椒又は胡をふつて皿に盛るのである。葱は多い方がよ",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            714,
+            191
+          ],
+          [
+            714,
+            210
+          ],
+          [
+            724,
+            191
+          ],
+          [
+            724,
+            210
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "い。",
+        "isTextline": "true",
+        "confidence": 0.479
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            265
+          ],
+          [
+            674,
+            402
+          ],
+          [
+            691,
+            265
+          ],
+          [
+            691,
+            402
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○五日揚",
+        "isTextline": "true",
+        "confidence": 0.78
+      },
+      {
+        "boundingBox": [
+          [
+            637,
+            189
+          ],
+          [
+            637,
+            646
+          ],
+          [
+            660,
+            189
+          ],
+          [
+            660,
+            646
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "豚肉の脂肪の少ない所を百目、引肉肉又は薄く切り、たゝきて攪鉢に入れてよく胃",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            616,
+            186
+          ],
+          [
+            616,
+            648
+          ],
+          [
+            638,
+            186
+          ],
+          [
+            638,
+            648
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "り、窯と胡椒とを少し入れ五葱を一個細かくたゝき、半本の人参を五分位に細くき",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            595,
+            184
+          ],
+          [
+            595,
+            648
+          ],
+          [
+            617,
+            184
+          ],
+          [
+            617,
+            648
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "さみ、椎茸の中位のものを四枚程、一時間水にひたし、石突をとつて五分位の細か",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            573,
+            182
+          ],
+          [
+            573,
+            648
+          ],
+          [
+            598,
+            182
+          ],
+          [
+            598,
+            648
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "さに切り、右三品を鍋に入れ、歯醤油でざつと味をつけ、笊に上げ、汁をきつて面",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            554,
+            185
+          ],
+          [
+            554,
+            647
+          ],
+          [
+            576,
+            185
+          ],
+          [
+            576,
+            647
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "の豚肉の中に入れ、鶏卵二側を割込み、メリケン粉小匙に一杯を加へて、よく混合",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            532,
+            184
+          ],
+          [
+            532,
+            647
+          ],
+          [
+            555,
+            184
+          ],
+          [
+            555,
+            647
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "せ、これを二銭銅貨大位に卒たく拵へ、フライ鍋にヘツト又はラードを入れて火に",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            493,
+            188
+          ],
+          [
+            493,
+            778
+          ],
+          [
+            512,
+            188
+          ],
+          [
+            512,
+            778
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "三十四日限リ然ル處分ヲシテ之ヲ以テ之ヲ以テ",
+        "isTextline": "true",
+        "confidence": 0.331
+      },
+      {
+        "boundingBox": [
+          [
+            460,
+            190
+          ],
+          [
+            460,
+            651
+          ],
+          [
+            477,
+            190
+          ],
+          [
+            477,
+            651
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "架け、煙の出るのを俟ち肉を西洋紙に上げ、油をきつて皿に盛り、醤油一合味淋五",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            440,
+            186
+          ],
+          [
+            440,
+            620
+          ],
+          [
+            457,
+            186
+          ],
+          [
+            457,
+            620
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "勺と出汁二合酢五勺を合せて、一旦煮て、附汁として添へて出すのである。",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            408,
+            270
+          ],
+          [
+            408,
+            500
+          ],
+          [
+            425,
+            270
+          ],
+          [
+            425,
+            500
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○フライホーク豚肉",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            376,
+            189
+          ],
+          [
+            376,
+            656
+          ],
+          [
+            393,
+            189
+          ],
+          [
+            393,
+            656
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "豚肉の少し脂肪気のある肉を大きさ二寸四方厚さ一寸位に切り、これを摺棒又は",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            187
+          ],
+          [
+            355,
+            652
+          ],
+          [
+            372,
+            187
+          ],
+          [
+            372,
+            652
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "サイダ瓶のはらで叩き、四寸四方位にのばし、鹽胡椒をふり、一時間もおいて、ヘ",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            333,
+            192
+          ],
+          [
+            333,
+            646
+          ],
+          [
+            351,
+            192
+          ],
+          [
+            351,
+            646
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "ツトで揚げ、熱い内に出すのである、又豚肉に鹽胡椒をふつて、メリケン粉をきぶ",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            312,
+            185
+          ],
+          [
+            312,
+            652
+          ],
+          [
+            329,
+            185
+          ],
+          [
+            329,
+            652
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "し、鶏卵の蛋黄を附けてパン粉にきぶしてヘツトで揚げるのをポークカツレツと云",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            192
+          ],
+          [
+            297,
+            210
+          ],
+          [
+            308,
+            192
+          ],
+          [
+            308,
+            210
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ふ。",
+        "isTextline": "true",
+        "confidence": 0.647
+      },
+      {
+        "boundingBox": [
+          [
+            260,
+            266
+          ],
+          [
+            260,
+            543
+          ],
+          [
+            276,
+            266
+          ],
+          [
+            276,
+            543
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "○フライソールドポーグ鹽豚)",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            227,
+            186
+          ],
+          [
+            227,
+            649
+          ],
+          [
+            245,
+            186
+          ],
+          [
+            245,
+            649
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "鹽豚肉を適宜に薄く切り、二時間程水に浸置き、塩出をして、メリケン粉にまぶ",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            206,
+            189
+          ],
+          [
+            206,
+            647
+          ],
+          [
+            224,
+            189
+          ],
+          [
+            224,
+            647
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "し、ヘツトで狐色になるまで揚げて、皿に登り、揚げたヘツトをフライ鍋に少し残",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            185,
+            189
+          ],
+          [
+            185,
+            645
+          ],
+          [
+            203,
+            189
+          ],
+          [
+            203,
+            645
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "して、其中へ牛乳を入れ、鹽と胡椒とで味をして、メリケン粉を水でとき、その中",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            168,
+            223
+          ],
+          [
+            168,
+            294
+          ],
+          [
+            178,
+            223
+          ],
+          [
+            178,
+            294
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "豚肉料理",
+        "isTextline": "true",
+        "confidence": 0.787
+      },
+      {
+        "boundingBox": [
+          [
+            164,
+            522
+          ],
+          [
+            164,
+            544
+          ],
+          [
+            175,
+            522
+          ],
+          [
+            175,
+            544
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "七九",
+        "isTextline": "true",
+        "confidence": 0.535
+      },
+      {
+        "boundingBox": [
+          [
+            130,
+            92
+          ],
+          [
+            130,
+            612
+          ],
+          [
+            142,
+            92
+          ],
+          [
+            142,
+            612
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "同三十六錢",
+        "isTextline": "true",
+        "confidence": 0.411
+      },
+      {
+        "boundingBox": [
+          [
+            129,
+            171
+          ],
+          [
+            129,
+            718
+          ],
+          [
+            140,
+            171
+          ],
+          [
+            140,
+            718
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "出火十六九、一九、、、、一、一一一一、二二四、、四四、一六二、一六二、四六、六六",
+        "isTextline": "true",
+        "confidence": 0.319
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_054.jpg",
+    "img_name": "page_054.jpg"
+  }
+}

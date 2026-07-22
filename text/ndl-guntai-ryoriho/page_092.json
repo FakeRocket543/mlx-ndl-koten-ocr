@@ -1,0 +1,337 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            747,
+            9
+          ],
+          [
+            747,
+            552
+          ],
+          [
+            763,
+            9
+          ],
+          [
+            763,
+            552
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "〇34",
+        "isTextline": "true",
+        "confidence": 0.371
+      },
+      {
+        "boundingBox": [
+          [
+            730,
+            7
+          ],
+          [
+            730,
+            562
+          ],
+          [
+            746,
+            7
+          ],
+          [
+            746,
+            562
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一〇",
+        "isTextline": "true",
+        "confidence": 0.371
+      },
+      {
+        "boundingBox": [
+          [
+            725,
+            8
+          ],
+          [
+            725,
+            539
+          ],
+          [
+            743,
+            8
+          ],
+          [
+            743,
+            539
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "○40円",
+        "isTextline": "true",
+        "confidence": 0.4
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            225
+          ],
+          [
+            722,
+            519
+          ],
+          [
+            737,
+            225
+          ],
+          [
+            737,
+            519
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "同4七",
+        "isTextline": "true",
+        "confidence": 0.389
+      },
+      {
+        "boundingBox": [
+          [
+            713,
+            6
+          ],
+          [
+            713,
+            562
+          ],
+          [
+            729,
+            6
+          ],
+          [
+            729,
+            562
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "〇圓",
+        "isTextline": "true",
+        "confidence": 0.349
+      },
+      {
+        "boundingBox": [
+          [
+            693,
+            3
+          ],
+          [
+            693,
+            540
+          ],
+          [
+            710,
+            3
+          ],
+          [
+            710,
+            540
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "||",
+        "isTextline": "true",
+        "confidence": 0.365
+      },
+      {
+        "boundingBox": [
+          [
+            684,
+            328
+          ],
+          [
+            684,
+            356
+          ],
+          [
+            706,
+            328
+          ],
+          [
+            706,
+            356
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            661,
+            -4
+          ],
+          [
+            661,
+            542
+          ],
+          [
+            678,
+            -4
+          ],
+          [
+            678,
+            542
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.362
+      },
+      {
+        "boundingBox": [
+          [
+            641,
+            -8
+          ],
+          [
+            641,
+            571
+          ],
+          [
+            662,
+            -8
+          ],
+          [
+            662,
+            571
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            576,
+            287
+          ],
+          [
+            576,
+            307
+          ],
+          [
+            586,
+            287
+          ],
+          [
+            586,
+            307
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "2",
+        "isTextline": "true",
+        "confidence": 0.368
+      },
+      {
+        "boundingBox": [
+          [
+            536,
+            164
+          ],
+          [
+            536,
+            608
+          ],
+          [
+            554,
+            164
+          ],
+          [
+            554,
+            608
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.491
+      },
+      {
+        "boundingBox": [
+          [
+            533,
+            391
+          ],
+          [
+            533,
+            441
+          ],
+          [
+            540,
+            391
+          ],
+          [
+            540,
+            441
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "さらず",
+        "isTextline": "true",
+        "confidence": 0.401
+      },
+      {
+        "boundingBox": [
+          [
+            65,
+            100
+          ],
+          [
+            65,
+            732
+          ],
+          [
+            78,
+            100
+          ],
+          [
+            78,
+            732
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "に注意することは、それでは、この義務を認めることである。それである。この方がある。この方がある。そのものである。このものである。",
+        "isTextline": "true",
+        "confidence": 0.47
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_092.jpg",
+    "img_name": "page_092.jpg"
+  }
+}

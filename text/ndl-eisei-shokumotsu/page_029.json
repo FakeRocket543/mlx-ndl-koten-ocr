@@ -1,0 +1,712 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            486,
+            0
+          ],
+          [
+            486,
+            36
+          ],
+          [
+            499,
+            0
+          ],
+          [
+            499,
+            36
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            225
+          ],
+          [
+            809,
+            315
+          ],
+          [
+            818,
+            225
+          ],
+          [
+            818,
+            315
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "・番・上倉物調理法",
+        "isTextline": "true",
+        "confidence": 0.671
+      },
+      {
+        "boundingBox": [
+          [
+            784,
+            169
+          ],
+          [
+            784,
+            680
+          ],
+          [
+            804,
+            169
+          ],
+          [
+            804,
+            680
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "甘味を生ず温度高ければ甘味を減ず果資類も青く美麗にして水",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            729,
+            117
+          ],
+          [
+            729,
+            155
+          ],
+          [
+            747,
+            117
+          ],
+          [
+            747,
+            155
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "飯米の貝",
+        "isTextline": "true",
+        "confidence": 0.443
+      },
+      {
+        "boundingBox": [
+          [
+            757,
+            165
+          ],
+          [
+            757,
+            405
+          ],
+          [
+            773,
+            165
+          ],
+          [
+            773,
+            405
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "分充ちて香氣芬々をよしとす",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            728,
+            164
+          ],
+          [
+            728,
+            681
+          ],
+          [
+            749,
+            164
+          ],
+          [
+            749,
+            681
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "米は粒痩せて長く又は青く扁平なるもの之を壓せば碎け之を噛",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            700,
+            168
+          ],
+          [
+            700,
+            675
+          ],
+          [
+            720,
+            168
+          ],
+          [
+            720,
+            675
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "めば柔かなるものは悪し粒、豐圓にして光澤ありて半透明なるは",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            672,
+            169
+          ],
+          [
+            672,
+            676
+          ],
+          [
+            693,
+            169
+          ],
+          [
+            693,
+            676
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "良し又米の中に砂の混りたるもの多し此は米を搗くに金閏砂、早",
+        "isTextline": "true",
+        "confidence": 0.912
+      },
+      {
+        "boundingBox": [
+          [
+            645,
+            166
+          ],
+          [
+            645,
+            681
+          ],
+          [
+            665,
+            166
+          ],
+          [
+            665,
+            681
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "搗粉と稱るものを用ゆるが故なり明治十七八年には米四升に付",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            617,
+            170
+          ],
+          [
+            617,
+            675
+          ],
+          [
+            637,
+            170
+          ],
+          [
+            637,
+            675
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "早搗粉一二合なりしと然るに近年に至て一石に付三升より四升",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            591,
+            169
+          ],
+          [
+            591,
+            676
+          ],
+          [
+            611,
+            169
+          ],
+          [
+            611,
+            676
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "の多量を加ふと云ふ有害なるべしと思はる又米層を増んが爲に",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            563,
+            169
+          ],
+          [
+            563,
+            678
+          ],
+          [
+            584,
+            169
+          ],
+          [
+            584,
+            678
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "水を加へたるものあり之れは柔かにして粒少く膨脹す又奸商は",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            535,
+            166
+          ],
+          [
+            535,
+            681
+          ],
+          [
+            556,
+            166
+          ],
+          [
+            556,
+            681
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "未熟の米(しいな)の青色を帶たるもの灰色のものなど、見て知られ",
+        "isTextline": "true",
+        "confidence": 0.906
+      },
+      {
+        "boundingBox": [
+          [
+            507,
+            167
+          ],
+          [
+            507,
+            680
+          ],
+          [
+            527,
+            167
+          ],
+          [
+            527,
+            680
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ざる様石灰などを混ずるものあり之れは米に手を入れば白粉の",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            466,
+            167
+          ],
+          [
+            466,
+            296
+          ],
+          [
+            480,
+            167
+          ],
+          [
+            480,
+            296
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "付くにて知らる",
+        "isTextline": "true",
+        "confidence": 0.693
+      },
+      {
+        "boundingBox": [
+          [
+            437,
+            165
+          ],
+          [
+            437,
+            518
+          ],
+          [
+            454,
+            165
+          ],
+          [
+            454,
+            518
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "獸肉乳汁、鶏卵、等の鑑別は滋養品の部に記す",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            394,
+            256
+          ],
+          [
+            394,
+            402
+          ],
+          [
+            412,
+            256
+          ],
+          [
+            412,
+            402
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "八調理の方法",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            245,
+            115
+          ],
+          [
+            245,
+            151
+          ],
+          [
+            257,
+            115
+          ],
+          [
+            257,
+            151
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "刻落築校",
+        "isTextline": "true",
+        "confidence": 0.58
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            161
+          ],
+          [
+            355,
+            677
+          ],
+          [
+            375,
+            161
+          ],
+          [
+            375,
+            677
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "我邦の料理家は中古以来何流彼流と称へて一家の師を為し来り",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            162
+          ],
+          [
+            326,
+            678
+          ],
+          [
+            347,
+            162
+          ],
+          [
+            347,
+            678
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "しとか然れども別に料理學と云ふ六ケ數學文もなく遂には庖刀",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            299,
+            164
+          ],
+          [
+            299,
+            674
+          ],
+          [
+            319,
+            164
+          ],
+          [
+            319,
+            674
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "細工寄せものなど赤く青く佳麗に作ることのみ巧となり一の技",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            167
+          ],
+          [
+            271,
+            671
+          ],
+          [
+            291,
+            167
+          ],
+          [
+            291,
+            671
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "衛家となりて味とか滋養とか云ふ點に至ては更に省みざるが如",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            242,
+            163
+          ],
+          [
+            242,
+            676
+          ],
+          [
+            263,
+            163
+          ],
+          [
+            263,
+            676
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "し西洋には各國其國風の割烹學校ありて其國人に適するの調理",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            168
+          ],
+          [
+            216,
+            671
+          ],
+          [
+            235,
+            168
+          ],
+          [
+            235,
+            671
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "を學び或は一人にして二三ケ國の調理法を卒業するものありと",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            188,
+            166
+          ],
+          [
+            188,
+            669
+          ],
+          [
+            207,
+            166
+          ],
+          [
+            207,
+            669
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "か我邦にても薩摩風の調理は奥州の人に適せざるものあり是れ",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            170,
+            224
+          ],
+          [
+            170,
+            286
+          ],
+          [
+            180,
+            224
+          ],
+          [
+            180,
+            286
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "調理の方法",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            583
+          ],
+          [
+            171,
+            608
+          ],
+          [
+            181,
+            583
+          ],
+          [
+            181,
+            608
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "三十三",
+        "isTextline": "true",
+        "confidence": 0.429
+      },
+      {
+        "boundingBox": [
+          [
+            104,
+            19
+          ],
+          [
+            104,
+            724
+          ],
+          [
+            121,
+            19
+          ],
+          [
+            121,
+            724
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.48
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_029.jpg",
+    "img_name": "page_029.jpg"
+  }
+}

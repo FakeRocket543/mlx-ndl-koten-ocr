@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            930,
+            154
+          ],
+          [
+            930,
+            790
+          ],
+          [
+            943,
+            154
+          ],
+          [
+            943,
+            790
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一十一年には高塔は其の方法についてはあるものである。然るものである。それでは、それである。それである。それである。",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            928,
+            38
+          ],
+          [
+            928,
+            580
+          ],
+          [
+            942,
+            38
+          ],
+          [
+            942,
+            580
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一〇〇、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇、〇〇、、、、、〇、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇、、〇、〇〇、",
+        "isTextline": "true",
+        "confidence": 0.344
+      },
+      {
+        "boundingBox": [
+          [
+            886,
+            594
+          ],
+          [
+            886,
+            641
+          ],
+          [
+            902,
+            594
+          ],
+          [
+            902,
+            641
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "三十八",
+        "isTextline": "true",
+        "confidence": 0.541
+      },
+      {
+        "boundingBox": [
+          [
+            855,
+            202
+          ],
+          [
+            855,
+            496
+          ],
+          [
+            870,
+            202
+          ],
+          [
+            870,
+            496
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○五隅くじらさゝがき牛房",
+        "isTextline": "true",
+        "confidence": 0.554
+      },
+      {
+        "boundingBox": [
+          [
+            824,
+            157
+          ],
+          [
+            824,
+            222
+          ],
+          [
+            840,
+            157
+          ],
+          [
+            840,
+            222
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "同案物",
+        "isTextline": "true",
+        "confidence": 0.715
+      },
+      {
+        "boundingBox": [
+          [
+            796,
+            199
+          ],
+          [
+            796,
+            547
+          ],
+          [
+            812,
+            199
+          ],
+          [
+            812,
+            547
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○なまりぶしいんげんなすび",
+        "isTextline": "true",
+        "confidence": 0.681
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            201
+          ],
+          [
+            765,
+            518
+          ],
+          [
+            783,
+            201
+          ],
+          [
+            783,
+            518
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○赤鎖山椒しやうゆいりつけ",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            735,
+            202
+          ],
+          [
+            735,
+            586
+          ],
+          [
+            753,
+            202
+          ],
+          [
+            753,
+            586
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○茄子のさしみはすいも酢味噌",
+        "isTextline": "true",
+        "confidence": 0.677
+      },
+      {
+        "boundingBox": [
+          [
+            706,
+            203
+          ],
+          [
+            706,
+            562
+          ],
+          [
+            723,
+            203
+          ],
+          [
+            723,
+            562
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○生貝わたとも)やきどうふうまに",
+        "isTextline": "true",
+        "confidence": 0.758
+      },
+      {
+        "boundingBox": [
+          [
+            677,
+            204
+          ],
+          [
+            677,
+            557
+          ],
+          [
+            695,
+            204
+          ],
+          [
+            695,
+            557
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○夕がし生いわし塩やき又は酢いり",
+        "isTextline": "true",
+        "confidence": 0.725
+      },
+      {
+        "boundingBox": [
+          [
+            647,
+            201
+          ],
+          [
+            647,
+            449
+          ],
+          [
+            663,
+            201
+          ],
+          [
+            663,
+            449
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○夕あぢしほやきたでず",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            619,
+            159
+          ],
+          [
+            619,
+            224
+          ],
+          [
+            633,
+            159
+          ],
+          [
+            633,
+            224
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "秋の汁",
+        "isTextline": "true",
+        "confidence": 0.691
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            201
+          ],
+          [
+            589,
+            523
+          ],
+          [
+            606,
+            201
+          ],
+          [
+            606,
+            523
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○はつだけそぎどうふ青柚",
+        "isTextline": "true",
+        "confidence": 0.648
+      },
+      {
+        "boundingBox": [
+          [
+            560,
+            202
+          ],
+          [
+            560,
+            520
+          ],
+          [
+            576,
+            202
+          ],
+          [
+            576,
+            520
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○さといもの子なましいたけ",
+        "isTextline": "true",
+        "confidence": 0.78
+      },
+      {
+        "boundingBox": [
+          [
+            530,
+            205
+          ],
+          [
+            530,
+            473
+          ],
+          [
+            546,
+            205
+          ],
+          [
+            546,
+            473
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "○皮むきむかごはらヽ子",
+        "isTextline": "true",
+        "confidence": 0.659
+      },
+      {
+        "boundingBox": [
+          [
+            474,
+            204
+          ],
+          [
+            474,
+            496
+          ],
+          [
+            490,
+            204
+          ],
+          [
+            490,
+            496
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "○かいづ小鯛うちわ茄子",
+        "isTextline": "true",
+        "confidence": 0.662
+      },
+      {
+        "boundingBox": [
+          [
+            443,
+            197
+          ],
+          [
+            443,
+            635
+          ],
+          [
+            459,
+            197
+          ],
+          [
+            459,
+            635
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "○長なりぼらつゝ切とうふめうがたけ",
+        "isTextline": "true",
+        "confidence": 0.548
+      },
+      {
+        "boundingBox": [
+          [
+            412,
+            197
+          ],
+          [
+            412,
+            453
+          ],
+          [
+            428,
+            197
+          ],
+          [
+            428,
+            453
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○やきはぜいてう大根",
+        "isTextline": "true",
+        "confidence": 0.56
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            0
+          ],
+          [
+            388,
+            489
+          ],
+          [
+            406,
+            0
+          ],
+          [
+            406,
+            489
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "○○松茸、さきて)はす切あぢ",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            383,
+            202
+          ],
+          [
+            383,
+            471
+          ],
+          [
+            400,
+            202
+          ],
+          [
+            400,
+            471
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "○松茸(さきて)はす切あぢ",
+        "isTextline": "true",
+        "confidence": 0.544
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            201
+          ],
+          [
+            355,
+            470
+          ],
+          [
+            369,
+            201
+          ],
+          [
+            369,
+            470
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "○くし形なすしめじたけ",
+        "isTextline": "true",
+        "confidence": 0.696
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            204
+          ],
+          [
+            325,
+            426
+          ],
+          [
+            340,
+            204
+          ],
+          [
+            340,
+            426
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○冬瓜皮むき芝ゑび",
+        "isTextline": "true",
+        "confidence": 0.739
+      },
+      {
+        "boundingBox": [
+          [
+            294,
+            156
+          ],
+          [
+            294,
+            221
+          ],
+          [
+            310,
+            156
+          ],
+          [
+            310,
+            221
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "同奏物",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            279,
+            222
+          ],
+          [
+            279,
+            249
+          ],
+          [
+            288,
+            222
+          ],
+          [
+            288,
+            249
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "につき",
+        "isTextline": "true",
+        "confidence": 0.372
+      },
+      {
+        "boundingBox": [
+          [
+            264,
+            201
+          ],
+          [
+            264,
+            448
+          ],
+          [
+            281,
+            201
+          ],
+          [
+            281,
+            448
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "○鯉きりみ茄子てり煮",
+        "isTextline": "true",
+        "confidence": 0.586
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            198
+          ],
+          [
+            235,
+            517
+          ],
+          [
+            251,
+            198
+          ],
+          [
+            251,
+            517
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "○よつで川はせ大こんうまに",
+        "isTextline": "true",
+        "confidence": 0.696
+      },
+      {
+        "boundingBox": [
+          [
+            205,
+            201
+          ],
+          [
+            205,
+            453
+          ],
+          [
+            221,
+            201
+          ],
+          [
+            221,
+            453
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "○糸瓜でんがくすり柚",
+        "isTextline": "true",
+        "confidence": 0.6
+      },
+      {
+        "boundingBox": [
+          [
+            175,
+            199
+          ],
+          [
+            175,
+            736
+          ],
+          [
+            193,
+            199
+          ],
+          [
+            193,
+            736
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "○いわしほねぬきすびて)せうがあ",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            228
+          ],
+          [
+            149,
+            292
+          ],
+          [
+            163,
+            228
+          ],
+          [
+            163,
+            292
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "さのみ",
+        "isTextline": "true",
+        "confidence": 0.535
+      },
+      {
+        "boundingBox": [
+          [
+            118,
+            590
+          ],
+          [
+            118,
+            641
+          ],
+          [
+            135,
+            590
+          ],
+          [
+            135,
+            641
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "三十九",
+        "isTextline": "true",
+        "confidence": 0.523
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 855,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/fuji-chinkyaku-hocho/page_022.jpg",
+    "img_name": "page_022.jpg"
+  }
+}

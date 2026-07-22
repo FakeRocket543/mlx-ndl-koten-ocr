@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            882,
+            592
+          ],
+          [
+            882,
+            638
+          ],
+          [
+            897,
+            592
+          ],
+          [
+            897,
+            638
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "三十二",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            849,
+            183
+          ],
+          [
+            849,
+            715
+          ],
+          [
+            869,
+            183
+          ],
+          [
+            869,
+            715
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "〳〵に入て大釜にてとくとよく煮なりにへたる時すの",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            185
+          ],
+          [
+            819,
+            716
+          ],
+          [
+            839,
+            185
+          ],
+          [
+            839,
+            716
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "まゝかめにおきて一夜さまし又あくる日火をたきてや",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            790,
+            184
+          ],
+          [
+            790,
+            716
+          ],
+          [
+            810,
+            184
+          ],
+          [
+            810,
+            716
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "のまめをすくひあげてあたヽかなるうち臼にて搗なり",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            760,
+            184
+          ],
+          [
+            760,
+            717
+          ],
+          [
+            780,
+            184
+          ],
+          [
+            780,
+            717
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "豆よくこなれたる時押つけて物につゝみて一日一夜ほ",
+        "isTextline": "true",
+        "confidence": 0.896
+      },
+      {
+        "boundingBox": [
+          [
+            730,
+            181
+          ],
+          [
+            730,
+            721
+          ],
+          [
+            750,
+            181
+          ],
+          [
+            750,
+            721
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "どおきさて麹五舛塩五合を合せてとくともみまぜて右",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            181
+          ],
+          [
+            699,
+            721
+          ],
+          [
+            720,
+            181
+          ],
+          [
+            720,
+            721
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "の豆につきこみまんべんなくゆきわたりたるとき桶に",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            185
+          ],
+          [
+            670,
+            718
+          ],
+          [
+            691,
+            185
+          ],
+          [
+            691,
+            718
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "かたくおしつけて上に紙を覆て蓋をして十日ばかりに",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            641,
+            186
+          ],
+          [
+            641,
+            720
+          ],
+          [
+            661,
+            186
+          ],
+          [
+            661,
+            720
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "てなるゝなりあまりかたくして搗にくき節は豆の煮汁",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            614,
+            187
+          ],
+          [
+            614,
+            321
+          ],
+          [
+            628,
+            187
+          ],
+          [
+            628,
+            321
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "を入るもよし",
+        "isTextline": "true",
+        "confidence": 0.596
+      },
+      {
+        "boundingBox": [
+          [
+            583,
+            162
+          ],
+          [
+            583,
+            274
+          ],
+          [
+            600,
+            162
+          ],
+          [
+            600,
+            274
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "濱納豆の法",
+        "isTextline": "true",
+        "confidence": 0.73
+      },
+      {
+        "boundingBox": [
+          [
+            551,
+            187
+          ],
+          [
+            551,
+            716
+          ],
+          [
+            572,
+            187
+          ],
+          [
+            572,
+            716
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "白豆壹斗味噌まめのごとくよく洗ひ釜にてよくたき一",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            522,
+            186
+          ],
+          [
+            522,
+            718
+          ],
+          [
+            542,
+            186
+          ],
+          [
+            542,
+            718
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "夜おきあくる日むしろにひろげて温飩の粉六升を右の",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            472,
+            186
+          ],
+          [
+            472,
+            722
+          ],
+          [
+            490,
+            186
+          ],
+          [
+            490,
+            722
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "豆へふるひかけまぜて日にほすなりほしかげんはさら",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            441,
+            188
+          ],
+          [
+            441,
+            717
+          ],
+          [
+            459,
+            188
+          ],
+          [
+            459,
+            717
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "〳〵とするやうにかわかして麹ふたに入れてぬるぞの",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            411,
+            181
+          ],
+          [
+            411,
+            723
+          ],
+          [
+            431,
+            181
+          ],
+          [
+            431,
+            723
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "葉をかぶせてねさするなり醤油かうじのごとくよくね",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            381,
+            186
+          ],
+          [
+            381,
+            718
+          ],
+          [
+            399,
+            186
+          ],
+          [
+            399,
+            718
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "させ又とり出して手にてもみくだき三日ほど日にほす",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            351,
+            187
+          ],
+          [
+            351,
+            717
+          ],
+          [
+            371,
+            187
+          ],
+          [
+            371,
+            717
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "なり十二三日ほど半切にひろげおきて扨水一斗に拂三",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            323,
+            186
+          ],
+          [
+            323,
+            718
+          ],
+          [
+            342,
+            186
+          ],
+          [
+            342,
+            718
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "升を入水二升も煮つめて一夜さましおきこして合する",
+        "isTextline": "true",
+        "confidence": 0.905
+      },
+      {
+        "boundingBox": [
+          [
+            293,
+            186
+          ],
+          [
+            293,
+            718
+          ],
+          [
+            313,
+            186
+          ],
+          [
+            313,
+            718
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "なりからかわ二升こまかにきざみ喰かげんの塩水にて",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            264,
+            184
+          ],
+          [
+            264,
+            720
+          ],
+          [
+            283,
+            184
+          ],
+          [
+            283,
+            720
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "煮かへし是もさまして一所につきまぜ壼にても桶にて",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            184
+          ],
+          [
+            235,
+            718
+          ],
+          [
+            253,
+            184
+          ],
+          [
+            253,
+            718
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "もおしつけおきめぱりをしてあたゝかなる所へとりま",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            206,
+            185
+          ],
+          [
+            206,
+            547
+          ],
+          [
+            222,
+            185
+          ],
+          [
+            222,
+            547
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "りしおくべし三十日にてなるゝなり",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            177,
+            167
+          ],
+          [
+            177,
+            275
+          ],
+          [
+            193,
+            167
+          ],
+          [
+            193,
+            275
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ひし樽の法",
+        "isTextline": "true",
+        "confidence": 0.583
+      },
+      {
+        "boundingBox": [
+          [
+            162,
+            188
+          ],
+          [
+            162,
+            268
+          ],
+          [
+            170,
+            188
+          ],
+          [
+            170,
+            268
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "こおきいつと",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            145,
+            184
+          ],
+          [
+            145,
+            723
+          ],
+          [
+            164,
+            184
+          ],
+          [
+            164,
+            723
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "小麥一斗いかにもよくつきて一日一夜水に漬をき蒸籠",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            120,
+            595
+          ],
+          [
+            120,
+            644
+          ],
+          [
+            136,
+            595
+          ],
+          [
+            136,
+            644
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "三十三",
+        "isTextline": "true",
+        "confidence": 0.686
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 855,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/fuji-chinkyaku-hocho/page_019.jpg",
+    "img_name": "page_019.jpg"
+  }
+}

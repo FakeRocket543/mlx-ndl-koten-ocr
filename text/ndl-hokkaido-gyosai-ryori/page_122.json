@@ -1,0 +1,862 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            813,
+            223
+          ],
+          [
+            813,
+            294
+          ],
+          [
+            824,
+            223
+          ],
+          [
+            824,
+            294
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.575
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            525
+          ],
+          [
+            809,
+            556
+          ],
+          [
+            822,
+            525
+          ],
+          [
+            822,
+            556
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "二六",
+        "isTextline": "true",
+        "confidence": 0.445
+      },
+      {
+        "boundingBox": [
+          [
+            789,
+            185
+          ],
+          [
+            789,
+            425
+          ],
+          [
+            803,
+            185
+          ],
+          [
+            803,
+            425
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "の上に出し、紙をとり、庖丁をして用ふ。",
+        "isTextline": "true",
+        "confidence": 0.733
+      },
+      {
+        "boundingBox": [
+          [
+            755,
+            269
+          ],
+          [
+            755,
+            399
+          ],
+          [
+            772,
+            269
+          ],
+          [
+            772,
+            399
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○鶴の煮羹",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            182
+          ],
+          [
+            722,
+            648
+          ],
+          [
+            740,
+            182
+          ],
+          [
+            740,
+            648
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "分量、白寒天一本、粗目糖百二拾匁、水一合五勺、黄粉八拾匁、上水飴三十匁、",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            700,
+            183
+          ],
+          [
+            700,
+            646
+          ],
+          [
+            719,
+            183
+          ],
+          [
+            719,
+            646
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "先づ寒天を前の通り水に浸し、柔かくして水を搾り、鍋に入れて水を加へ、强火に",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            679,
+            180
+          ],
+          [
+            679,
+            652
+          ],
+          [
+            698,
+            180
+          ],
+          [
+            698,
+            652
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "架け、よく煮溶かして砂糖、水飴を入れ、杓子で変ぜながら溶かしこれを裏漉にし",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            658,
+            185
+          ],
+          [
+            658,
+            648
+          ],
+          [
+            676,
+            185
+          ],
+          [
+            676,
+            648
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "て塵芥を取り、前の鍋に戻し再び火に架けて煮沸し、次に黄粉を入れ、杓子で底に",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            637,
+            184
+          ],
+          [
+            637,
+            646
+          ],
+          [
+            655,
+            184
+          ],
+          [
+            655,
+            646
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "厳着かぬ様注意して煉り合せながら、煮詰め詰まりたれば、重箱桜のものへ流し込",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            621,
+            186
+          ],
+          [
+            621,
+            281
+          ],
+          [
+            633,
+            186
+          ],
+          [
+            633,
+            281
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "み、冷して用ふ。",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            587,
+            -8
+          ],
+          [
+            587,
+            409
+          ],
+          [
+            605,
+            -8
+          ],
+          [
+            605,
+            409
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.314
+      },
+      {
+        "boundingBox": [
+          [
+            585,
+            266
+          ],
+          [
+            585,
+            399
+          ],
+          [
+            602,
+            266
+          ],
+          [
+            602,
+            399
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "○林檎羊羹",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            553,
+            182
+          ],
+          [
+            553,
+            637
+          ],
+          [
+            570,
+            182
+          ],
+          [
+            570,
+            637
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "分量、白寒天半木、白砂糖八拾匁、水一合、上水飴三拾匁、林檎雛肉八拾匁。",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            531,
+            180
+          ],
+          [
+            531,
+            644
+          ],
+          [
+            549,
+            180
+          ],
+          [
+            549,
+            644
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "先づ是も前の如く寒火を水に浸して、後ち水を擦り、鍋に入れて水を加へ、烈火に",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            510,
+            182
+          ],
+          [
+            510,
+            643
+          ],
+          [
+            527,
+            182
+          ],
+          [
+            527,
+            643
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "架け、よく煮溶かして砂糖水飴を入れ、沸騰したなれば、裏漉にして塵芥を取り、",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            424,
+            179
+          ],
+          [
+            424,
+            650
+          ],
+          [
+            442,
+            179
+          ],
+          [
+            442,
+            650
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "又前の鍋に戻し、再び強火でざつと煮詰め、その中に林檎漢肉を入れ、杓子で徐々",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            403,
+            186
+          ],
+          [
+            403,
+            644
+          ],
+          [
+            420,
+            186
+          ],
+          [
+            420,
+            644
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "と絶えず攪廻しながら煉込み、よく煮詰まりたれば、鍋を下し、少して冷して重箱",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            382,
+            185
+          ],
+          [
+            382,
+            645
+          ],
+          [
+            399,
+            185
+          ],
+          [
+            399,
+            645
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "核の物へ流し込み、よく冷まして適宜に切り用ふ。但し林檎の濃肉は、生林檎の",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            361,
+            184
+          ],
+          [
+            361,
+            645
+          ],
+          [
+            378,
+            184
+          ],
+          [
+            378,
+            645
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "皮を剥き、四ツ割にして芯を切り取り、鍋に入れて水を加へ、柔かく茹で、裏漉に",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            344,
+            186
+          ],
+          [
+            344,
+            230
+          ],
+          [
+            356,
+            186
+          ],
+          [
+            356,
+            230
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "した物。",
+        "isTextline": "true",
+        "confidence": 0.742
+      },
+      {
+        "boundingBox": [
+          [
+            308,
+            262
+          ],
+          [
+            308,
+            399
+          ],
+          [
+            327,
+            262
+          ],
+          [
+            327,
+            399
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "○苺羊羊",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            275,
+            185
+          ],
+          [
+            275,
+            647
+          ],
+          [
+            293,
+            185
+          ],
+          [
+            293,
+            647
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "分量、白寒天一本、白砂糖八十匁、水一合、苺浜肉七十匁、上水飴十五匁、吉野",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            259,
+            196
+          ],
+          [
+            259,
+            242
+          ],
+          [
+            272,
+            196
+          ],
+          [
+            272,
+            242
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "葛五勺。",
+        "isTextline": "true",
+        "confidence": 0.745
+      },
+      {
+        "boundingBox": [
+          [
+            233,
+            184
+          ],
+          [
+            233,
+            644
+          ],
+          [
+            251,
+            184
+          ],
+          [
+            251,
+            644
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "先づ前の如く寒天を水に浸して後ち水を探り、鍋に入れて一合の火を加へ、強水に",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            184
+          ],
+          [
+            212,
+            646
+          ],
+          [
+            230,
+            184
+          ],
+          [
+            230,
+            646
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "架けて煮溶かし、砂糖水飴を入れ、沸騰したれば、寒漉にして塵芥を取り、再び鋭",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            190,
+            184
+          ],
+          [
+            190,
+            648
+          ],
+          [
+            209,
+            184
+          ],
+          [
+            209,
+            648
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "に戻し、甚濃肉を入れ、吉野葛を五勺の水でよく解き、その斜に加へ、又火に架け",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            170,
+            183
+          ],
+          [
+            170,
+            644
+          ],
+          [
+            187,
+            183
+          ],
+          [
+            187,
+            644
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "暫時く發廻しながら煉込み、よく煮詰まりたならば、鍋を下し、少し冷して、重篇",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            183
+          ],
+          [
+            149,
+            645
+          ],
+          [
+            167,
+            183
+          ],
+          [
+            167,
+            645
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "樣の物へ流し込み、平の所に置き冷して、濡庖丁を以て秤よく切りて用ふ。但し苺",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            132,
+            221
+          ],
+          [
+            132,
+            232
+          ],
+          [
+            141,
+            221
+          ],
+          [
+            141,
+            232
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "北",
+        "isTextline": "true",
+        "confidence": 0.5
+      },
+      {
+        "boundingBox": [
+          [
+            132,
+            225
+          ],
+          [
+            132,
+            290
+          ],
+          [
+            144,
+            225
+          ],
+          [
+            144,
+            290
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "長干",
+        "isTextline": "true",
+        "confidence": 0.594
+      },
+      {
+        "boundingBox": [
+          [
+            131,
+            278
+          ],
+          [
+            131,
+            288
+          ],
+          [
+            141,
+            278
+          ],
+          [
+            141,
+            288
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "千",
+        "isTextline": "true",
+        "confidence": 0.378
+      },
+      {
+        "boundingBox": [
+          [
+            128,
+            523
+          ],
+          [
+            128,
+            553
+          ],
+          [
+            138,
+            523
+          ],
+          [
+            138,
+            553
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "二二七",
+        "isTextline": "true",
+        "confidence": 0.403
+      },
+      {
+        "boundingBox": [
+          [
+            94,
+            73
+          ],
+          [
+            94,
+            674
+          ],
+          [
+            109,
+            73
+          ],
+          [
+            109,
+            674
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.341
+      },
+      {
+        "boundingBox": [
+          [
+            88,
+            69
+          ],
+          [
+            88,
+            708
+          ],
+          [
+            105,
+            69
+          ],
+          [
+            105,
+            708
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "同一一一、、、、、、、、、、、一、二",
+        "isTextline": "true",
+        "confidence": 0.486
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_122.jpg",
+    "img_name": "page_122.jpg"
+  }
+}

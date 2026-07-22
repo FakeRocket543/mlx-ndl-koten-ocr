@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            899,
+            29
+          ],
+          [
+            899,
+            575
+          ],
+          [
+            908,
+            29
+          ],
+          [
+            908,
+            575
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            837,
+            223
+          ],
+          [
+            837,
+            312
+          ],
+          [
+            847,
+            223
+          ],
+          [
+            847,
+            312
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一同同年同同",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            840,
+            583
+          ],
+          [
+            840,
+            603
+          ],
+          [
+            849,
+            583
+          ],
+          [
+            849,
+            603
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "十八",
+        "isTextline": "true",
+        "confidence": 0.42
+      },
+      {
+        "boundingBox": [
+          [
+            811,
+            164
+          ],
+          [
+            811,
+            673
+          ],
+          [
+            831,
+            164
+          ],
+          [
+            831,
+            673
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "が為に普通の錫を布くなり之を(シロミ）と云ふ又往昔より用ひ來",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            784,
+            164
+          ],
+          [
+            784,
+            680
+          ],
+          [
+            803,
+            164
+          ],
+          [
+            803,
+            680
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "りたる土鍋井類にも鉛を含むものあることは今より十年前に東",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            757,
+            162
+          ],
+          [
+            757,
+            514
+          ],
+          [
+            774,
+            162
+          ],
+          [
+            774,
+            514
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "京衛生試驗所にて試験したるもの左の如し",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            729,
+            177
+          ],
+          [
+            729,
+            674
+          ],
+          [
+            747,
+            177
+          ],
+          [
+            747,
+            674
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "土鍋水島つる鍋東京本所水島製鉛分、多量手が圓形鍋",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            236
+          ],
+          [
+            703,
+            670
+          ],
+          [
+            720,
+            236
+          ],
+          [
+            720,
+            670
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "東京淺草今戸町尾張屋民助鉛多量手が扁鍋東京",
+        "isTextline": "true",
+        "confidence": 0.644
+      },
+      {
+        "boundingBox": [
+          [
+            675,
+            236
+          ],
+          [
+            675,
+            669
+          ],
+          [
+            692,
+            236
+          ],
+          [
+            692,
+            669
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "飯田町六丁目天城力藏鉛多量三平土鍋東京本所",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            236
+          ],
+          [
+            646,
+            420
+          ],
+          [
+            662,
+            236
+          ],
+          [
+            662,
+            420
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "原庭町三平鉛、最多量",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            190
+          ],
+          [
+            618,
+            662
+          ],
+          [
+            637,
+            190
+          ],
+          [
+            637,
+            662
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "陶器淡路形、丸形、丼、径四寸鉛、多量同丸形丼、徑三寸五分",
+        "isTextline": "true",
+        "confidence": 0.704
+      },
+      {
+        "boundingBox": [
+          [
+            592,
+            233
+          ],
+          [
+            592,
+            549
+          ],
+          [
+            609,
+            233
+          ],
+          [
+            609,
+            549
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "鉛、少量同大皷形壺、二寸五分鉛、少量、少量、少量、二寸五分鉛、少量、",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            591,
+            236
+          ],
+          [
+            591,
+            408
+          ],
+          [
+            610,
+            236
+          ],
+          [
+            610,
+            408
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "鉛、少量同大皷形台、二",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            563,
+            164
+          ],
+          [
+            563,
+            683
+          ],
+          [
+            581,
+            164
+          ],
+          [
+            581,
+            683
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "鍋、土鍋、などの布き薬の原料に鉛分なきものにも往々鉛分を混ず",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            162
+          ],
+          [
+            537,
+            675
+          ],
+          [
+            555,
+            162
+          ],
+          [
+            555,
+            675
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "るものあれば銅器又は鍋の金屬類にて醋のものは煮るべからず",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            491,
+            163
+          ],
+          [
+            491,
+            667
+          ],
+          [
+            508,
+            163
+          ],
+          [
+            508,
+            667
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "錫の合金を付たる鑞に百分中四分の醋又は醤油を以て炙るも尚",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            467,
+            161
+          ],
+          [
+            467,
+            328
+          ],
+          [
+            482,
+            161
+          ],
+          [
+            482,
+            328
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "鉛を折出すると云ふ",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            422,
+            12
+          ],
+          [
+            422,
+            390
+          ],
+          [
+            439,
+            12
+          ],
+          [
+            439,
+            390
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "四色素類の重",
+        "isTextline": "true",
+        "confidence": 0.316
+      },
+      {
+        "boundingBox": [
+          [
+            421,
+            251
+          ],
+          [
+            421,
+            397
+          ],
+          [
+            440,
+            251
+          ],
+          [
+            440,
+            397
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "四色素類の事",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            302,
+            113
+          ],
+          [
+            302,
+            148
+          ],
+          [
+            312,
+            113
+          ],
+          [
+            312,
+            148
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "無害の色",
+        "isTextline": "true",
+        "confidence": 0.503
+      },
+      {
+        "boundingBox": [
+          [
+            377,
+            165
+          ],
+          [
+            377,
+            667
+          ],
+          [
+            396,
+            165
+          ],
+          [
+            396,
+            667
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "食物の取合せには着色ものを用ふるも宜し去りながら餘りしつ",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            349,
+            165
+          ],
+          [
+            349,
+            667
+          ],
+          [
+            369,
+            165
+          ],
+          [
+            369,
+            667
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "こきは惡し可成淡白なるをよしとす又祝儀の料理などには梅花",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            322,
+            164
+          ],
+          [
+            322,
+            667
+          ],
+          [
+            342,
+            164
+          ],
+          [
+            342,
+            667
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "菊花松竹など食物にて作り又は一二輪の天然梅花の枝など刺身",
+        "isTextline": "true",
+        "confidence": 0.907
+      },
+      {
+        "boundingBox": [
+          [
+            294,
+            160
+          ],
+          [
+            294,
+            672
+          ],
+          [
+            314,
+            160
+          ],
+          [
+            314,
+            672
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "の皿に挾むも雅興あり着色素には有害のもの多ければ殊に注意",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            269,
+            164
+          ],
+          [
+            269,
+            667
+          ],
+          [
+            288,
+            164
+          ],
+          [
+            288,
+            667
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "を要するなり左の色素は無害のものなれば施用して差支なかる",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            245,
+            165
+          ],
+          [
+            245,
+            196
+          ],
+          [
+            258,
+            165
+          ],
+          [
+            258,
+            196
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "べし",
+        "isTextline": "true",
+        "confidence": 0.65
+      },
+      {
+        "boundingBox": [
+          [
+            217,
+            180
+          ],
+          [
+            217,
+            676
+          ],
+          [
+            232,
+            180
+          ],
+          [
+            232,
+            676
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "「食用紅」「フロキシン」釜兒「色素」「アツオ」盛「スカレツト」又之に、又之に澱粉を混じたるもあり",
+        "isTextline": "true",
+        "confidence": 0.749
+      },
+      {
+        "boundingBox": [
+          [
+            199,
+            220
+          ],
+          [
+            199,
+            281
+          ],
+          [
+            209,
+            220
+          ],
+          [
+            209,
+            281
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "色素新の事",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            579
+          ],
+          [
+            196,
+            598
+          ],
+          [
+            207,
+            579
+          ],
+          [
+            207,
+            598
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "十九",
+        "isTextline": "true",
+        "confidence": 0.39
+      },
+      {
+        "boundingBox": [
+          [
+            128,
+            10
+          ],
+          [
+            128,
+            743
+          ],
+          [
+            146,
+            10
+          ],
+          [
+            146,
+            743
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.386
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_022.jpg",
+    "img_name": "page_022.jpg"
+  }
+}

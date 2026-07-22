@@ -1,0 +1,862 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            501,
+            12
+          ],
+          [
+            501,
+            82
+          ],
+          [
+            509,
+            12
+          ],
+          [
+            509,
+            82
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一九一一一一",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            165
+          ],
+          [
+            819,
+            603
+          ],
+          [
+            835,
+            165
+          ],
+          [
+            835,
+            603
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "ぎ落し、それより内臓を取除き、而して後に肉を切り落さゞる可らず。",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            797,
+            283
+          ],
+          [
+            797,
+            423
+          ],
+          [
+            808,
+            283
+          ],
+          [
+            808,
+            423
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "上皮及毛の剥き器とし方",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            192
+          ],
+          [
+            771,
+            646
+          ],
+          [
+            789,
+            192
+          ],
+          [
+            789,
+            646
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "釣したる豚を下ろしてその縄を解き攝氏八十度位の熱湯を盥に入れ湯を豚の全",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            735,
+            172
+          ],
+          [
+            735,
+            184
+          ],
+          [
+            745,
+            172
+          ],
+          [
+            745,
+            184
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "内",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            753,
+            172
+          ],
+          [
+            753,
+            182
+          ],
+          [
+            763,
+            172
+          ],
+          [
+            763,
+            182
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "果",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            698,
+            172
+          ],
+          [
+            698,
+            184
+          ],
+          [
+            708,
+            172
+          ],
+          [
+            708,
+            184
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "金",
+        "isTextline": "true",
+        "confidence": 0.312
+      },
+      {
+        "boundingBox": [
+          [
+            679,
+            173
+          ],
+          [
+            679,
+            184
+          ],
+          [
+            689,
+            173
+          ],
+          [
+            689,
+            184
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "及",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            661,
+            172
+          ],
+          [
+            661,
+            184
+          ],
+          [
+            671,
+            172
+          ],
+          [
+            671,
+            184
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "料",
+        "isTextline": "true",
+        "confidence": 0.454
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            172
+          ],
+          [
+            643,
+            183
+          ],
+          [
+            652,
+            172
+          ],
+          [
+            652,
+            183
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一致",
+        "isTextline": "true",
+        "confidence": 0.466
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            173
+          ],
+          [
+            625,
+            185
+          ],
+          [
+            634,
+            173
+          ],
+          [
+            634,
+            185
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.43
+      },
+      {
+        "boundingBox": [
+          [
+            746,
+            196
+          ],
+          [
+            746,
+            643
+          ],
+          [
+            765,
+            196
+          ],
+          [
+            765,
+            643
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "體に浸み込ませ後ち穂先きを切りたる竹箒を以つて能く之れを擦すれば上皮は",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            198
+          ],
+          [
+            722,
+            644
+          ],
+          [
+            740,
+            198
+          ],
+          [
+            740,
+            644
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "皆な剥け去りて真白となる、夫より冷水を以つて之れを洗ひ更らに庖丁にて毛",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            697,
+            198
+          ],
+          [
+            697,
+            645
+          ],
+          [
+            716,
+            198
+          ],
+          [
+            716,
+            645
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "を剃り落とす全體奇麗になりたる時後肢の踵の筋の上にある皮を立て目に切り",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            202
+          ],
+          [
+            674,
+            642
+          ],
+          [
+            691,
+            202
+          ],
+          [
+            691,
+            642
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "て其の筋を順はし織鈎又たは兩端の尖りたる本に懸けて釣し置くべし(第二図",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            651,
+            204
+          ],
+          [
+            651,
+            235
+          ],
+          [
+            663,
+            204
+          ],
+          [
+            663,
+            235
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "參照)",
+        "isTextline": "true",
+        "confidence": 0.767
+      },
+      {
+        "boundingBox": [
+          [
+            627,
+            284
+          ],
+          [
+            627,
+            375
+          ],
+          [
+            638,
+            284
+          ],
+          [
+            638,
+            375
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "内藤取勲",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            603,
+            202
+          ],
+          [
+            603,
+            644
+          ],
+          [
+            620,
+            202
+          ],
+          [
+            620,
+            644
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "鈎又たは爾端の尖りたる木に釣り懸けたる屠豚の肛門の廻りを輪に残り之れを",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            579,
+            200
+          ],
+          [
+            579,
+            644
+          ],
+          [
+            597,
+            200
+          ],
+          [
+            597,
+            644
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "一寸許かり引き出し糸にて其の口を緊く縊り膓を取り出し時温糞を防せぎ置く",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            553,
+            200
+          ],
+          [
+            553,
+            644
+          ],
+          [
+            571,
+            200
+          ],
+          [
+            571,
+            644
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "べし、内医を除き取るには壮騒なれば肛門の口より陰茎頭まで眞直に裁ち割り",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            427,
+            205
+          ],
+          [
+            427,
+            646
+          ],
+          [
+            445,
+            205
+          ],
+          [
+            445,
+            646
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "て陰茎を除去し、牝豚なれば陰部と肛門と共に溢りおき面ふして牝牡共に腹部",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            402,
+            201
+          ],
+          [
+            402,
+            650
+          ],
+          [
+            421,
+            201
+          ],
+          [
+            421,
+            650
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "雨乳の眞ん中より胸部は肋骨の中央を目掛け咽喉の下までまづ直に截ち下げ腹",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            378,
+            200
+          ],
+          [
+            378,
+            648
+          ],
+          [
+            397,
+            200
+          ],
+          [
+            397,
+            648
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "部を左右にひらきて内臓を其の儘取り出たし下に用意しある桶の中に攫み入れ",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            354,
+            205
+          ],
+          [
+            354,
+            643
+          ],
+          [
+            372,
+            205
+          ],
+          [
+            372,
+            643
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "るべし、此の内臓を包殺する網の如き歯肋を納脂と云ふ、然かる後ち首の廻り",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            200
+          ],
+          [
+            330,
+            647
+          ],
+          [
+            348,
+            200
+          ],
+          [
+            348,
+            647
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "に切れ目を加はへ頭の頭膝の間を切りて之れを落とし夏は七八時間冬は一晝夜",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            200
+          ],
+          [
+            306,
+            649
+          ],
+          [
+            324,
+            200
+          ],
+          [
+            324,
+            649
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "を経過せしめ而ふして始めて切り方に着手すべし然からざれば筋肉の神経生動",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            283,
+            206
+          ],
+          [
+            283,
+            590
+          ],
+          [
+            299,
+            206
+          ],
+          [
+            299,
+            590
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "して応丁思ふ侭ならず且つ衛生上胃膓を害なふ憂なきにしもあらず。",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            260,
+            290
+          ],
+          [
+            260,
+            372
+          ],
+          [
+            272,
+            290
+          ],
+          [
+            272,
+            372
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "肉の切り方",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            233,
+            175
+          ],
+          [
+            233,
+            190
+          ],
+          [
+            245,
+            175
+          ],
+          [
+            245,
+            190
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "十一",
+        "isTextline": "true",
+        "confidence": 0.303
+      },
+      {
+        "boundingBox": [
+          [
+            238,
+            159
+          ],
+          [
+            238,
+            642
+          ],
+          [
+            256,
+            159
+          ],
+          [
+            256,
+            642
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "は釣したる豚を其の儘背面肛門の切り口より首の切れ目即ち南耳の間と思ふ所迄",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            201
+          ],
+          [
+            235,
+            643
+          ],
+          [
+            252,
+            201
+          ],
+          [
+            252,
+            643
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "釣したる豚を其の儘背面肛門の切り口より首の切れ目即ち南耳の間と思ふ所迄",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            211,
+            198
+          ],
+          [
+            211,
+            646
+          ],
+          [
+            230,
+            198
+          ],
+          [
+            230,
+            646
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "脊髄に達する程深かくまつ真に一線の切れ目を入れ又た膝骨のまん中を鋸にて",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            185,
+            196
+          ],
+          [
+            185,
+            647
+          ],
+          [
+            204,
+            196
+          ],
+          [
+            204,
+            647
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "まつ直に引き割り体を左右の二つに分つぺし而ふして其の腹部の裏面即ち内臓",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            160,
+            187
+          ],
+          [
+            160,
+            645
+          ],
+          [
+            178,
+            187
+          ],
+          [
+            178,
+            645
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "を包被する網脂及内臓と胸腔との間にある菊詣を取り除ぞき腰部と胴部とを上",
+        "isTextline": "true",
+        "confidence": 0.789
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_009.jpg",
+    "img_name": "page_009.jpg"
+  }
+}

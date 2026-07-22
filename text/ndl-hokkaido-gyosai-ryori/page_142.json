@@ -1,0 +1,937 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            868,
+            65
+          ],
+          [
+            868,
+            652
+          ],
+          [
+            881,
+            65
+          ],
+          [
+            881,
+            652
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一、〇〇、〇〇、〇〇、〇〇〇、〇〇〇、〇〇、〇〇、〇〇、",
+        "isTextline": "true",
+        "confidence": 0.334
+      },
+      {
+        "boundingBox": [
+          [
+            865,
+            167
+          ],
+          [
+            865,
+            727
+          ],
+          [
+            880,
+            167
+          ],
+          [
+            880,
+            727
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一一一九六、一九、一九、一九、一九、一九、一九一、一九一、一九一、一九、一一、一九、一",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            832,
+            224
+          ],
+          [
+            832,
+            236
+          ],
+          [
+            842,
+            224
+          ],
+          [
+            842,
+            236
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "附",
+        "isTextline": "true",
+        "confidence": 0.409
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            223
+          ],
+          [
+            831,
+            292
+          ],
+          [
+            841,
+            223
+          ],
+          [
+            841,
+            292
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "内訳",
+        "isTextline": "true",
+        "confidence": 0.485
+      },
+      {
+        "boundingBox": [
+          [
+            826,
+            522
+          ],
+          [
+            826,
+            552
+          ],
+          [
+            837,
+            522
+          ],
+          [
+            837,
+            552
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "二六六",
+        "isTextline": "true",
+        "confidence": 0.473
+      },
+      {
+        "boundingBox": [
+          [
+            802,
+            179
+          ],
+          [
+            802,
+            646
+          ],
+          [
+            820,
+            179
+          ],
+          [
+            820,
+            646
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "をいぢるのは、體裁がごくわるいから、これは給仕まかせにすればよい、医場な属",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            180
+          ],
+          [
+            781,
+            629
+          ],
+          [
+            799,
+            180
+          ],
+          [
+            799,
+            629
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "度をとらないと物笑ひになる事がある、これ等が西洋食事のあらましである。",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            764,
+            222
+          ],
+          [
+            764,
+            374
+          ],
+          [
+            778,
+            222
+          ],
+          [
+            778,
+            374
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○西洋料理を出す時の心得",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            738,
+            184
+          ],
+          [
+            738,
+            647
+          ],
+          [
+            757,
+            184
+          ],
+          [
+            757,
+            647
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "これは自分等が調理したのを人に出す時のことで、先づ最初に食卓飾をしなけれ",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            717,
+            183
+          ],
+          [
+            717,
+            648
+          ],
+          [
+            737,
+            183
+          ],
+          [
+            737,
+            648
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ばならぬ。それは両洋籠を入れる器具、ソースと辛子と胡椒と西洋酢とを入れた臺",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            697,
+            181
+          ],
+          [
+            697,
+            647
+          ],
+          [
+            716,
+            181
+          ],
+          [
+            716,
+            647
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "をかざり、草花をかぎり、白巾を人数だけ、かざり菓子果物なども皿に盛つてかざ",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            675,
+            178
+          ],
+          [
+            675,
+            649
+          ],
+          [
+            694,
+            178
+          ],
+          [
+            694,
+            649
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "り、ウジにナイフ、ホークを人数だけかざつてから、客を食堂に案内するのである",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            655,
+            177
+          ],
+          [
+            655,
+            649
+          ],
+          [
+            674,
+            177
+          ],
+          [
+            674,
+            649
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "出し方は、最初にパン、次にスープ一回食つたならスープ、眼を引く、他の品も同",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            633,
+            183
+          ],
+          [
+            633,
+            646
+          ],
+          [
+            651,
+            183
+          ],
+          [
+            651,
+            646
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "じである、次に魚類、次に鳥肉、次に豚肉、野菜と牛肉といふ順序である、生菓子",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            178
+          ],
+          [
+            612,
+            653
+          ],
+          [
+            631,
+            178
+          ],
+          [
+            631,
+            653
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "は夏季ならば、アイスクリームとか、ゼリーなどを出す、冬季ならばブチングの類",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            591,
+            178
+          ],
+          [
+            591,
+            650
+          ],
+          [
+            611,
+            178
+          ],
+          [
+            611,
+            650
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "を出して、終りに水の鉢を出し、果物、各々へ出す時もある、それから昨年と云ふ",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            570,
+            182
+          ],
+          [
+            570,
+            648
+          ],
+          [
+            589,
+            182
+          ],
+          [
+            589,
+            648
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "順で、総てあたゝかいものを出すやうにする、器具も冬季ならば、あたため、夏季",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            549,
+            176
+          ],
+          [
+            549,
+            651
+          ],
+          [
+            569,
+            176
+          ],
+          [
+            569,
+            651
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ならば冷して出すといふやうにすることが礼である、又上等な品をこしらへるには",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            526,
+            180
+          ],
+          [
+            526,
+            646
+          ],
+          [
+            546,
+            180
+          ],
+          [
+            546,
+            646
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "すべてやはらかくして、餘り歯を用ひないで食ふやうな調理にするのが肝要である",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            433,
+            171
+          ],
+          [
+            433,
+            406
+          ],
+          [
+            447,
+            171
+          ],
+          [
+            447,
+            406
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "これが出す時の心得のあらましである。",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            411,
+            210
+          ],
+          [
+            411,
+            342
+          ],
+          [
+            426,
+            210
+          ],
+          [
+            426,
+            342
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "西洋料理に使用器具",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            391,
+            171
+          ],
+          [
+            391,
+            617
+          ],
+          [
+            406,
+            171
+          ],
+          [
+            406,
+            617
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "天火ストーツならばなほよし。天火は七較の上に架けて蒸燒をするもの。",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            370,
+            173
+          ],
+          [
+            370,
+            461
+          ],
+          [
+            385,
+            173
+          ],
+          [
+            385,
+            461
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○天皿これは天火の中へ入れるプリキ製のもの。",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            349,
+            171
+          ],
+          [
+            349,
+            448
+          ],
+          [
+            363,
+            171
+          ],
+          [
+            363,
+            448
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "パイ皿これはパイをごしらへる時用ゐる皿。",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            328,
+            172
+          ],
+          [
+            328,
+            412
+          ],
+          [
+            342,
+            172
+          ],
+          [
+            342,
+            412
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "スチウ錆スチウをこしらへる時の鉛。",
+        "isTextline": "true",
+        "confidence": 0.901
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            174
+          ],
+          [
+            306,
+            448
+          ],
+          [
+            319,
+            174
+          ],
+          [
+            319,
+            448
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "●フライ鍋あげる時いためる時に用ゐる道具。",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            284,
+            173
+          ],
+          [
+            284,
+            413
+          ],
+          [
+            298,
+            173
+          ],
+          [
+            298,
+            413
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "●泡立器玉子を泡立る時に用ゐる道具。",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            174
+          ],
+          [
+            263,
+            437
+          ],
+          [
+            277,
+            174
+          ],
+          [
+            277,
+            437
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "●蒸器魚を蒸しパイを蒸す等に用ゐる道具",
+        "isTextline": "true",
+        "confidence": 0.912
+      },
+      {
+        "boundingBox": [
+          [
+            254,
+            187
+          ],
+          [
+            254,
+            259
+          ],
+          [
+            262,
+            187
+          ],
+          [
+            262,
+            259
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "あぶらなしきないあぶら",
+        "isTextline": "true",
+        "confidence": 0.376
+      },
+      {
+        "boundingBox": [
+          [
+            243,
+            176
+          ],
+          [
+            243,
+            371
+          ],
+          [
+            255,
+            176
+          ],
+          [
+            255,
+            371
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "●油湛器械油をこす時用ゐる道具、",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            172
+          ],
+          [
+            221,
+            448
+          ],
+          [
+            235,
+            172
+          ],
+          [
+            235,
+            448
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "●ゼリー型ゼリーをこしらへる時用ゐる道具、",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            200,
+            175
+          ],
+          [
+            200,
+            375
+          ],
+          [
+            213,
+            175
+          ],
+          [
+            213,
+            375
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "●粉篩ひメリリン粉を篩ふ道具、",
+        "isTextline": "true",
+        "confidence": 0.905
+      },
+      {
+        "boundingBox": [
+          [
+            178,
+            177
+          ],
+          [
+            178,
+            533
+          ],
+          [
+            192,
+            177
+          ],
+          [
+            192,
+            533
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "此外に澤山にいるけれ共普通一寸した料理位はこれで間に合ふ。",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            157,
+            216
+          ],
+          [
+            157,
+            307
+          ],
+          [
+            169,
+            216
+          ],
+          [
+            169,
+            307
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "お食品の階擦劑",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            137,
+            218
+          ],
+          [
+            137,
+            229
+          ],
+          [
+            145,
+            218
+          ],
+          [
+            145,
+            229
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "譜一",
+        "isTextline": "true",
+        "confidence": 0.517
+      },
+      {
+        "boundingBox": [
+          [
+            136,
+            276
+          ],
+          [
+            136,
+            285
+          ],
+          [
+            145,
+            276
+          ],
+          [
+            145,
+            285
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "哉",
+        "isTextline": "true",
+        "confidence": 0.456
+      },
+      {
+        "boundingBox": [
+          [
+            137,
+            520
+          ],
+          [
+            137,
+            550
+          ],
+          [
+            147,
+            520
+          ],
+          [
+            147,
+            550
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "二六七",
+        "isTextline": "true",
+        "confidence": 0.439
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_142.jpg",
+    "img_name": "page_142.jpg"
+  }
+}

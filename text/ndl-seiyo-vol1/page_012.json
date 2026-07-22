@@ -1,0 +1,437 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2718,
+            924
+          ],
+          [
+            2718,
+            2348
+          ],
+          [
+            2823,
+            924
+          ],
+          [
+            2823,
+            2348
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "ヒテ可ナルハ特○ニシテ圏中文字ヲ書セス",
+        "isTextline": "true",
+        "confidence": 0.759
+      },
+      {
+        "boundingBox": [
+          [
+            2566,
+            885
+          ],
+          [
+            2566,
+            2389
+          ],
+          [
+            2671,
+            885
+          ],
+          [
+            2671,
+            2389
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "汁ト書セルモノハ我俗語ニ「アンカケドウヱ」",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            2439,
+            897
+          ],
+          [
+            2439,
+            2319
+          ],
+          [
+            2533,
+            897
+          ],
+          [
+            2533,
+            2319
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ト云モノヽ「アン」ト齊シキモノト知ルヘシ」",
+        "isTextline": "true",
+        "confidence": 0.742
+      },
+      {
+        "boundingBox": [
+          [
+            2288,
+            882
+          ],
+          [
+            2288,
+            2381
+          ],
+          [
+            2393,
+            882
+          ],
+          [
+            2393,
+            2381
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "書中焙クノ字ヲ用ユルモノハ「スタフ」ニ収メ",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            2139,
+            902
+          ],
+          [
+            2139,
+            2391
+          ],
+          [
+            2252,
+            902
+          ],
+          [
+            2252,
+            2391
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "テ焙クモノニシテ我俚語ニ「ムシヤキ」ト云モ",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            1994,
+            913
+          ],
+          [
+            1994,
+            2393
+          ],
+          [
+            2114,
+            913
+          ],
+          [
+            2114,
+            2393
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ノナリ煎ノ字ヲ書スルモノハ俚語ニ「イル」ト",
+        "isTextline": "true",
+        "confidence": 0.709
+      },
+      {
+        "boundingBox": [
+          [
+            1854,
+            903
+          ],
+          [
+            1854,
+            2382
+          ],
+          [
+            1968,
+            903
+          ],
+          [
+            1968,
+            2382
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "云モノナリ烹或ハ煮ノ字ヲ書スルモノハ狸",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            1369,
+            914
+          ],
+          [
+            1369,
+            1003
+          ],
+          [
+            1477,
+            914
+          ],
+          [
+            1477,
+            1003
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "物",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            1389,
+            891
+          ],
+          [
+            1389,
+            2407
+          ],
+          [
+            1487,
+            891
+          ],
+          [
+            1487,
+            2407
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "語ニ「ニル」ト云モノナリ「油或脂ヲ以テ烹ル」ト",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            1250,
+            898
+          ],
+          [
+            1250,
+            2417
+          ],
+          [
+            1346,
+            898
+          ],
+          [
+            1346,
+            2417
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "書セシモノハ俚語ニ「アブラケ」即チ「テンプラ」",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            1110,
+            903
+          ],
+          [
+            1110,
+            2412
+          ],
+          [
+            1204,
+            903
+          ],
+          [
+            1204,
+            2412
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ト云モノナリ焼ノ字ヲ書セシモノハ俚語ニ",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            967,
+            908
+          ],
+          [
+            967,
+            2405
+          ],
+          [
+            1054,
+            908
+          ],
+          [
+            1054,
+            2405
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "「ヤクト」云モノニテ即チ「テツキウ」又ハ「テツア",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            823,
+            943
+          ],
+          [
+            823,
+            1556
+          ],
+          [
+            902,
+            943
+          ],
+          [
+            902,
+            1556
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ミ」ヲ以テ焼クナリ",
+        "isTextline": "true",
+        "confidence": 0.743
+      },
+      {
+        "boundingBox": [
+          [
+            678,
+            908
+          ],
+          [
+            678,
+            2425
+          ],
+          [
+            787,
+            908
+          ],
+          [
+            787,
+            2425
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "余輩絶テ久シク漢籍ヲ讀マス縁ヲ大ヒニ漢",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            666,
+            1480
+          ],
+          [
+            666,
+            1614
+          ],
+          [
+            710,
+            1480
+          ],
+          [
+            710,
+            1614
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "カラフホ",
+        "isTextline": "true",
+        "confidence": 0.331
+      },
+      {
+        "boundingBox": [
+          [
+            536,
+            927
+          ],
+          [
+            536,
+            2396
+          ],
+          [
+            637,
+            927
+          ],
+          [
+            637,
+            2396
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "字ヲ忘却セリ故ニ屡シハ帝虎ノ訛謬アルヲ",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            404,
+            1158
+          ],
+          [
+            404,
+            1376
+          ],
+          [
+            458,
+            1158
+          ],
+          [
+            458,
+            1376
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "春之上",
+        "isTextline": "true",
+        "confidence": 0.476
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_012.jpg",
+    "img_name": "page_012.jpg"
+  }
+}

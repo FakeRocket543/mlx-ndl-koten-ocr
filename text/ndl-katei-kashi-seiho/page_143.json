@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3157,
+            724
+          ],
+          [
+            3157,
+            2564
+          ],
+          [
+            3243,
+            724
+          ],
+          [
+            3243,
+            2564
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "を押附けて鳥渡紙上に列べ乾かし固めて其儘食用に供するのです",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            3062,
+            773
+          ],
+          [
+            3062,
+            2585
+          ],
+          [
+            3146,
+            773
+          ],
+          [
+            3146,
+            2585
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "但し柔化練蜜に香料加味の方法は前の柔化練蜜製法中に記しあり",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            2979,
+            776
+          ],
+          [
+            2979,
+            2161
+          ],
+          [
+            3054,
+            776
+          ],
+          [
+            3054,
+            2161
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "○又各着色糖蜜は食料色を濃く溶いて混ぜ合すべし",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            2827,
+            665
+          ],
+          [
+            2827,
+            708
+          ],
+          [
+            2868,
+            665
+          ],
+          [
+            2868,
+            708
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "庭",
+        "isTextline": "true",
+        "confidence": 0.448
+      },
+      {
+        "boundingBox": [
+          [
+            2916,
+            665
+          ],
+          [
+            2916,
+            711
+          ],
+          [
+            2957,
+            665
+          ],
+          [
+            2957,
+            711
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "家",
+        "isTextline": "true",
+        "confidence": 0.499
+      },
+      {
+        "boundingBox": [
+          [
+            2843,
+            1142
+          ],
+          [
+            2843,
+            1455
+          ],
+          [
+            2918,
+            1142
+          ],
+          [
+            2918,
+            1455
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "貯酒房菓",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            2636,
+            661
+          ],
+          [
+            2636,
+            705
+          ],
+          [
+            2671,
+            661
+          ],
+          [
+            2671,
+            705
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "子",
+        "isTextline": "true",
+        "confidence": 0.347
+      },
+      {
+        "boundingBox": [
+          [
+            2731,
+            664
+          ],
+          [
+            2731,
+            707
+          ],
+          [
+            2773,
+            664
+          ],
+          [
+            2773,
+            707
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.407
+      },
+      {
+        "boundingBox": [
+          [
+            2683,
+            756
+          ],
+          [
+            2683,
+            2573
+          ],
+          [
+            2771,
+            756
+          ],
+          [
+            2771,
+            2573
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一其原料調合分量清水四勺二上粗目糖六拾匁三シヤンペン",
+        "isTextline": "true",
+        "confidence": 0.767
+      },
+      {
+        "boundingBox": [
+          [
+            2607,
+            769
+          ],
+          [
+            2607,
+            1730
+          ],
+          [
+            2677,
+            769
+          ],
+          [
+            2677,
+            1730
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "甘酒又は葡萄酒類の如き洋酒貳勺程",
+        "isTextline": "true",
+        "confidence": 0.639
+      },
+      {
+        "boundingBox": [
+          [
+            2501,
+            741
+          ],
+          [
+            2501,
+            2557
+          ],
+          [
+            2586,
+            741
+          ],
+          [
+            2586,
+            2557
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "是は前記護謨糖菓之様に最初米利堅麺粉二百匁程に浮粉を同じく二",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            2404,
+            724
+          ],
+          [
+            2404,
+            2569
+          ],
+          [
+            2498,
+            724
+          ],
+          [
+            2498,
+            2569
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "百匁位混ぜ合じ新聞紙上にても毛飾て流出して暖かき火室か徐丹の",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            2315,
+            742
+          ],
+          [
+            2315,
+            2559
+          ],
+          [
+            2400,
+            742
+          ],
+          [
+            2400,
+            2559
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "引出箱に入れ二三日暖め乾かすか又は絶へず火を貯け込む火鉢の下",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            2217,
+            726
+          ],
+          [
+            2217,
+            2571
+          ],
+          [
+            2306,
+            726
+          ],
+          [
+            2306,
+            2571
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "引出箱中に移しあけ三四日間粉を熱して水分を充分発散せしめて毫",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            2126,
+            743
+          ],
+          [
+            2126,
+            2558
+          ],
+          [
+            2210,
+            743
+          ],
+          [
+            2210,
+            2558
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "も湿気なき様に乾燥せしめ其粉を板片て平に掻き均し其粉面に何に",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            1744,
+            744
+          ],
+          [
+            1744,
+            2556
+          ],
+          [
+            1824,
+            744
+          ],
+          [
+            1824,
+            2556
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ても随意の形状の型を押抜きて凹形を拵へ置き後琺瑯塗鍋に前に書",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            1652,
+            733
+          ],
+          [
+            1652,
+            2569
+          ],
+          [
+            1740,
+            733
+          ],
+          [
+            1740,
+            2569
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "いてある分量の消水と粗目糖を投じ七輪烈火に掛け杓子で掻交ぜつ",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            1560,
+            750
+          ],
+          [
+            1560,
+            2556
+          ],
+          [
+            1647,
+            750
+          ],
+          [
+            1647,
+            2556
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ゝ糖塊を溶きて。四五分間沸騰せしめ稍煮汁が濃くなりし頃試みに杓",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            1080,
+            663
+          ],
+          [
+            1080,
+            711
+          ],
+          [
+            1123,
+            663
+          ],
+          [
+            1123,
+            711
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.397
+      },
+      {
+        "boundingBox": [
+          [
+            1155,
+            664
+          ],
+          [
+            1155,
+            710
+          ],
+          [
+            1198,
+            664
+          ],
+          [
+            1198,
+            710
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "類",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            1004,
+            660
+          ],
+          [
+            1004,
+            712
+          ],
+          [
+            1045,
+            660
+          ],
+          [
+            1045,
+            712
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.309
+      },
+      {
+        "boundingBox": [
+          [
+            1466,
+            741
+          ],
+          [
+            1466,
+            2561
+          ],
+          [
+            1550,
+            741
+          ],
+          [
+            1550,
+            2561
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "子先に煮汁を掬ひ取り更に指頭に附け指と指を合しては引離しつゝ",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            1377,
+            742
+          ],
+          [
+            1377,
+            2560
+          ],
+          [
+            1463,
+            742
+          ],
+          [
+            1463,
+            2560
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "注意して見計り煮汁が粘々と糸状の如く引連なる加減を程度とし其",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            1283,
+            749
+          ],
+          [
+            1283,
+            2557
+          ],
+          [
+            1368,
+            749
+          ],
+          [
+            1368,
+            2557
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "儘又は各種の食料色の溶汁を加へて着色して火を去り直ちに随意の",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            1189,
+            752
+          ],
+          [
+            1189,
+            2560
+          ],
+          [
+            1279,
+            752
+          ],
+          [
+            1279,
+            2560
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "西洋酒を貮勺注ぎ入れ混ぜ合し湯沸瓶内に移しあけ前記ある乾粉の",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            1103,
+            744
+          ],
+          [
+            1103,
+            2570
+          ],
+          [
+            1182,
+            744
+          ],
+          [
+            1182,
+            2570
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "回形内に程良く順次に注ぎ込み手早く其上面にも同一の乾粉を篩ひ",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            1008,
+            730
+          ],
+          [
+            1008,
+            2578
+          ],
+          [
+            1101,
+            730
+          ],
+          [
+            1101,
+            2578
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "掛け其儘静に半日程列べ置き充分冷め固まりなば粉内より取出し一",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            913,
+            723
+          ],
+          [
+            913,
+            2586
+          ],
+          [
+            1002,
+            723
+          ],
+          [
+            1002,
+            2586
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "個宛毛足長き柔かな劇毛で周囲の附着粉を拂落して直に食用に供す",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            734
+          ],
+          [
+            821,
+            2570
+          ],
+          [
+            910,
+            734
+          ],
+          [
+            910,
+            2570
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "るも宜しいが更に其者を前に書いてある薄蜜の冷めたき中に十時間",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            705
+          ],
+          [
+            722,
+            2590
+          ],
+          [
+            813,
+            705
+          ],
+          [
+            813,
+            2590
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "程漬け置き菓子の周囲に蜜が結晶してザラ〳〵と凝着し初めなば金",
+        "isTextline": "true",
+        "confidence": 0.839
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_143.jpg",
+    "img_name": "page_143.jpg"
+  }
+}

@@ -1,0 +1,9 @@
+蒸気水の単位重量に対する凝縮用水の重さ
+第三三“ウオーター・ラップ”の場合。
+
+
+
+|  | Temp. °C of Injection Water: Temperature of water coming out or Condenser in C° | 
+---  
+30   |    52     |      48       |        61         |          ...           |
+...

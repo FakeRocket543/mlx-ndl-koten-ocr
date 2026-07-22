@@ -1,0 +1,412 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2828,
+            998
+          ],
+          [
+            2828,
+            2490
+          ],
+          [
+            2935,
+            998
+          ],
+          [
+            2935,
+            2490
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一骨ノ部分ヲ除ヒテ肉ノ部分ヲ撃キ小菱粉ヲ",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            2688,
+            1001
+          ],
+          [
+            2688,
+            2497
+          ],
+          [
+            2785,
+            1001
+          ],
+          [
+            2785,
+            2497
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "第一衣トシ鶏卵黄ヲ第二衣トシ焙菱餅粉ヲ",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            2556,
+            974
+          ],
+          [
+            2556,
+            2513
+          ],
+          [
+            2643,
+            974
+          ],
+          [
+            2643,
+            2513
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "第三衣トシ溶解セル牛脂中ヘ浸シテ煮ルベ",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            2507,
+            1732
+          ],
+          [
+            2507,
+            1942
+          ],
+          [
+            2545,
+            1732
+          ],
+          [
+            2545,
+            1942
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ウンノアブヲ",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            2434,
+            1027
+          ],
+          [
+            2434,
+            1074
+          ],
+          [
+            2487,
+            1027
+          ],
+          [
+            2487,
+            1074
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "シ",
+        "isTextline": "true",
+        "confidence": 0.595
+      },
+      {
+        "boundingBox": [
+          [
+            2266,
+            968
+          ],
+          [
+            2266,
+            2272
+          ],
+          [
+            2352,
+            968
+          ],
+          [
+            2352,
+            2272
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○又羊并ニ豕モ前一条ノ法ト同法ナリ",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            2119,
+            956
+          ],
+          [
+            2119,
+            2522
+          ],
+          [
+            2215,
+            956
+          ],
+          [
+            2215,
+            2522
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○又前法ノ如クシテ小萎粉等ヲ用ヒズ塩又胡",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            1978,
+            986
+          ],
+          [
+            1978,
+            2501
+          ],
+          [
+            2074,
+            986
+          ],
+          [
+            2074,
+            2501
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一椒ヲ點シ牛脂大一匙ヲ灌ヒデ焼クヿアリニ",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            1502,
+            936
+          ],
+          [
+            1502,
+            2526
+          ],
+          [
+            1598,
+            936
+          ],
+          [
+            1598,
+            2526
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "⑦○冷牛肉・冷羊肉・ト云モノアリ牛肉或羊肉ヲ前",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            1361,
+            1031
+          ],
+          [
+            1361,
+            2532
+          ],
+          [
+            1459,
+            1031
+          ],
+          [
+            1459,
+            2532
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "条ノ如ク焙キ冷ユルヲ待テ皿ニ盛リ凡肉",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            1220,
+            1036
+          ],
+          [
+            1220,
+            2524
+          ],
+          [
+            1317,
+            1036
+          ],
+          [
+            1317,
+            2524
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一斤ニ付羹汁一合ヲ以テ干藻四分一ヲ解シ",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            1069,
+            1045
+          ],
+          [
+            1069,
+            2518
+          ],
+          [
+            1168,
+            1045
+          ],
+          [
+            1168,
+            2518
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "砂糖大匙ニ三ツヲ加ヘ少シク甘味ヲ帶バシ",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            936,
+            1040
+          ],
+          [
+            936,
+            2554
+          ],
+          [
+            1035,
+            1040
+          ],
+          [
+            1035,
+            2554
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "メ冷ユルヲ待テ之ヲ細末ニシ肉上ニ点ス又",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            794,
+            1038
+          ],
+          [
+            794,
+            2384
+          ],
+          [
+            892,
+            1038
+          ],
+          [
+            892,
+            2384
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "前日ニ焙置タル冷肉ニ用ユルヿモアリ",
+        "isTextline": "true",
+        "confidence": 0.721
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            971
+          ],
+          [
+            646,
+            2529
+          ],
+          [
+            740,
+            971
+          ],
+          [
+            740,
+            2529
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "○○牛舌ハ烹ルヿ西洋四字間ニシテ湯中ヨリ出",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            518,
+            1271
+          ],
+          [
+            518,
+            1485
+          ],
+          [
+            574,
+            1271
+          ],
+          [
+            574,
+            1485
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.611
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_014.jpg",
+    "img_name": "page_014.jpg"
+  }
+}

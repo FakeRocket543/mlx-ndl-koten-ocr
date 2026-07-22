@@ -1,0 +1,612 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3045,
+            820
+          ],
+          [
+            3045,
+            2679
+          ],
+          [
+            3080,
+            820
+          ],
+          [
+            3080,
+            2679
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            2958,
+            114
+          ],
+          [
+            2958,
+            2234
+          ],
+          [
+            2994,
+            114
+          ],
+          [
+            2994,
+            2234
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            2738,
+            1758
+          ],
+          [
+            2738,
+            2066
+          ],
+          [
+            2821,
+            1758
+          ],
+          [
+            2821,
+            2066
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "金三十一丁",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            2463,
+            1160
+          ],
+          [
+            2463,
+            1477
+          ],
+          [
+            2538,
+            1160
+          ],
+          [
+            2538,
+            1477
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "鐵葉ヲ以",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            2462,
+            1147
+          ],
+          [
+            2462,
+            1695
+          ],
+          [
+            2526,
+            1147
+          ],
+          [
+            2526,
+            1695
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "鐵葉ヲ以",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            2323,
+            1170
+          ],
+          [
+            2323,
+            1471
+          ],
+          [
+            2407,
+            1170
+          ],
+          [
+            2407,
+            1471
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "テ造ルヘ",
+        "isTextline": "true",
+        "confidence": 0.622
+      },
+      {
+        "boundingBox": [
+          [
+            2188,
+            1175
+          ],
+          [
+            2188,
+            1228
+          ],
+          [
+            2261,
+            1175
+          ],
+          [
+            2261,
+            1228
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "シ",
+        "isTextline": "true",
+        "confidence": 0.437
+      },
+      {
+        "boundingBox": [
+          [
+            2412,
+            1954
+          ],
+          [
+            2412,
+            2116
+          ],
+          [
+            2462,
+            1954
+          ],
+          [
+            2462,
+            2116
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "信吉",
+        "isTextline": "true",
+        "confidence": 0.349
+      },
+      {
+        "boundingBox": [
+          [
+            2311,
+            1964
+          ],
+          [
+            2311,
+            2134
+          ],
+          [
+            2364,
+            1964
+          ],
+          [
+            2364,
+            2134
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "三日",
+        "isTextline": "true",
+        "confidence": 0.435
+      },
+      {
+        "boundingBox": [
+          [
+            2256,
+            1968
+          ],
+          [
+            2256,
+            2030
+          ],
+          [
+            2296,
+            1968
+          ],
+          [
+            2296,
+            2030
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一二",
+        "isTextline": "true",
+        "confidence": 0.34
+      },
+      {
+        "boundingBox": [
+          [
+            2190,
+            1945
+          ],
+          [
+            2190,
+            2142
+          ],
+          [
+            2251,
+            1945
+          ],
+          [
+            2251,
+            2142
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "加盟",
+        "isTextline": "true",
+        "confidence": 0.425
+      },
+      {
+        "boundingBox": [
+          [
+            2091,
+            1917
+          ],
+          [
+            2091,
+            2192
+          ],
+          [
+            2165,
+            1917
+          ],
+          [
+            2165,
+            2192
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一一一",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            2030,
+            1948
+          ],
+          [
+            2030,
+            2179
+          ],
+          [
+            2083,
+            1948
+          ],
+          [
+            2083,
+            2179
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "□□□□□□□□□",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            1425,
+            911
+          ],
+          [
+            1425,
+            2450
+          ],
+          [
+            1522,
+            911
+          ],
+          [
+            1522,
+            2450
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "此圖ノ如キ器中ヘ牛酪ヲ塗抹シ少シク温ヲ",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            1286,
+            912
+          ],
+          [
+            1286,
+            2439
+          ],
+          [
+            1378,
+            912
+          ],
+          [
+            1378,
+            2439
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "加ヘテ之エ盛リ「スタフ」ヘ入テ焼キ此噐ヨリ",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            1157,
+            934
+          ],
+          [
+            1157,
+            2359
+          ],
+          [
+            1243,
+            934
+          ],
+          [
+            1243,
+            2359
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "抜キ出スベシ汁ヲ澆ヒテ食フヿモアリ",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            1136,
+            926
+          ],
+          [
+            1136,
+            1397
+          ],
+          [
+            1220,
+            926
+          ],
+          [
+            1220,
+            1397
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "抜キ出スベシ",
+        "isTextline": "true",
+        "confidence": 0.385
+      },
+      {
+        "boundingBox": [
+          [
+            991,
+            815
+          ],
+          [
+            991,
+            2418
+          ],
+          [
+            1088,
+            815
+          ],
+          [
+            1088,
+            2418
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○②薯蕷ノ粉又ハ葛粉一合水少許ヲ以テ溶解セ",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            849,
+            947
+          ],
+          [
+            849,
+            2422
+          ],
+          [
+            950,
+            947
+          ],
+          [
+            950,
+            2422
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "シメ砂糖大ニ匙ヲ加ヘ能ク烹テ前圖ノ器ニ",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            927
+          ],
+          [
+            703,
+            2433
+          ],
+          [
+            808,
+            927
+          ],
+          [
+            808,
+            2433
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "入レ凝固セシノ冷ルヲ待テ噐ヨリ出シ恰モ",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            556,
+            919
+          ],
+          [
+            556,
+            2430
+          ],
+          [
+            653,
+            919
+          ],
+          [
+            653,
+            2430
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "葛煉ト云モノヽ如クシテ用ユヘシ食スルト",
+        "isTextline": "true",
+        "confidence": 0.787
+      },
+      {
+        "boundingBox": [
+          [
+            433,
+            1143
+          ],
+          [
+            433,
+            1350
+          ],
+          [
+            488,
+            1143
+          ],
+          [
+            488,
+            1350
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.323
+      },
+      {
+        "boundingBox": [
+          [
+            360,
+            828
+          ],
+          [
+            360,
+            2911
+          ],
+          [
+            429,
+            828
+          ],
+          [
+            429,
+            2911
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.405
+      },
+      {
+        "boundingBox": [
+          [
+            354,
+            306
+          ],
+          [
+            354,
+            2468
+          ],
+          [
+            417,
+            306
+          ],
+          [
+            417,
+            2468
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "十二月十一日",
+        "isTextline": "true",
+        "confidence": 0.338
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_036.jpg",
+    "img_name": "page_036.jpg"
+  }
+}

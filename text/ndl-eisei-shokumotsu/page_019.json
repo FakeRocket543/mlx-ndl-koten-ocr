@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            884,
+            156
+          ],
+          [
+            884,
+            737
+          ],
+          [
+            898,
+            156
+          ],
+          [
+            898,
+            737
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一六六",
+        "isTextline": "true",
+        "confidence": 0.467
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            111
+          ],
+          [
+            747,
+            150
+          ],
+          [
+            763,
+            111
+          ],
+          [
+            763,
+            150
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "唐上亞俗",
+        "isTextline": "true",
+        "confidence": 0.506
+      },
+      {
+        "boundingBox": [
+          [
+            743,
+            110
+          ],
+          [
+            743,
+            147
+          ],
+          [
+            761,
+            110
+          ],
+          [
+            761,
+            147
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "の城城",
+        "isTextline": "true",
+        "confidence": 0.382
+      },
+      {
+        "boundingBox": [
+          [
+            823,
+            220
+          ],
+          [
+            823,
+            293
+          ],
+          [
+            833,
+            220
+          ],
+          [
+            833,
+            293
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "衛生公教調式",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            799,
+            165
+          ],
+          [
+            799,
+            663
+          ],
+          [
+            818,
+            165
+          ],
+          [
+            818,
+            663
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "とて松、竹、鶴、龜、人形、紋ぢらし、抔は四季共に用ひらるべし偖其次は",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            770,
+            160
+          ],
+          [
+            770,
+            667
+          ],
+          [
+            791,
+            160
+          ],
+          [
+            791,
+            667
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "形なり前にも述たる如く椀、茶碗、は致し方なけれど皿類、炎物茶碗。",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            743,
+            159
+          ],
+          [
+            743,
+            669
+          ],
+          [
+            763,
+            159
+          ],
+          [
+            763,
+            669
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "なと丸きものゝみ取揃ひては雅味のなきものなり角の膳には丸",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            716,
+            160
+          ],
+          [
+            716,
+            668
+          ],
+          [
+            735,
+            160
+          ],
+          [
+            735,
+            668
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "長、菱形□、など置合すれば妙なり料理の品も之に準ひて種々の",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            689,
+            161
+          ],
+          [
+            689,
+            669
+          ],
+          [
+            709,
+            161
+          ],
+          [
+            709,
+            669
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "形を取合すべし例之ば三品五品七品など組合せんには竿もの、牛",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            662,
+            158
+          ],
+          [
+            662,
+            506
+          ],
+          [
+            679,
+            158
+          ],
+          [
+            679,
+            506
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "月蒲鉾丸き蜜柑、など色は黒く白く赤きなど",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            242
+          ],
+          [
+            618,
+            539
+          ],
+          [
+            639,
+            242
+          ],
+          [
+            639,
+            539
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "二調理に就て金と時間の経濟",
+        "isTextline": "true",
+        "confidence": 0.761
+      },
+      {
+        "boundingBox": [
+          [
+            576,
+            167
+          ],
+          [
+            576,
+            669
+          ],
+          [
+            595,
+            167
+          ],
+          [
+            595,
+            669
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一家を治むる主婦達は日々の調理に經濟と云ふことを忘れ給ふ",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            549,
+            162
+          ],
+          [
+            549,
+            667
+          ],
+          [
+            569,
+            162
+          ],
+          [
+            569,
+            667
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "な去りながら徒に物を惜みて却て不經濟と爲ることの儘多けれ",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            522,
+            161
+          ],
+          [
+            522,
+            666
+          ],
+          [
+            541,
+            161
+          ],
+          [
+            541,
+            666
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ば篇と利害得失を考へねばならぬなり例之ば腐敗に近き食物を",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            481,
+            163
+          ],
+          [
+            481,
+            668
+          ],
+          [
+            499,
+            163
+          ],
+          [
+            499,
+            668
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "惜みて用ひ價廉なる砂糖など用ひて食味を損ひ又は中毒を發し",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            452,
+            112
+          ],
+          [
+            452,
+            149
+          ],
+          [
+            467,
+            112
+          ],
+          [
+            467,
+            149
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "怪所と背",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            447,
+            112
+          ],
+          [
+            447,
+            150
+          ],
+          [
+            463,
+            112
+          ],
+          [
+            463,
+            150
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "□□□□□□□",
+        "isTextline": "true",
+        "confidence": 0.308
+      },
+      {
+        "boundingBox": [
+          [
+            453,
+            158
+          ],
+          [
+            453,
+            674
+          ],
+          [
+            474,
+            158
+          ],
+          [
+            474,
+            674
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "たらんには病の爲に不経済を起すべし之れ経済と吝嗇との差別",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            426,
+            165
+          ],
+          [
+            426,
+            668
+          ],
+          [
+            445,
+            165
+          ],
+          [
+            445,
+            668
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "を知ずとやいわん經濟とは食物の一片たりとも不用ならしめざ",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            399,
+            164
+          ],
+          [
+            399,
+            669
+          ],
+          [
+            419,
+            164
+          ],
+          [
+            419,
+            669
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "る様注意を加へ喩へば大根の葉、茄子の切屑たりとも徒に放棄せ",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            260,
+            114
+          ],
+          [
+            260,
+            151
+          ],
+          [
+            272,
+            114
+          ],
+          [
+            272,
+            151
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "金の姫売",
+        "isTextline": "true",
+        "confidence": 0.429
+      },
+      {
+        "boundingBox": [
+          [
+            370,
+            164
+          ],
+          [
+            370,
+            669
+          ],
+          [
+            390,
+            164
+          ],
+          [
+            390,
+            669
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ず之を惣菜の汁に入れ又は何蔬菜にても餘れるときは鹽に治込",
+        "isTextline": "true",
+        "confidence": 0.907
+      },
+      {
+        "boundingBox": [
+          [
+            343,
+            160
+          ],
+          [
+            343,
+            674
+          ],
+          [
+            363,
+            160
+          ],
+          [
+            363,
+            674
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "み置きて入用のとき種々の物に取合すべし珍客又は急ぎの塲合",
+        "isTextline": "true",
+        "confidence": 0.911
+      },
+      {
+        "boundingBox": [
+          [
+            316,
+            165
+          ],
+          [
+            316,
+            668
+          ],
+          [
+            335,
+            165
+          ],
+          [
+            335,
+            668
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "は此限にあらねど平生珍しきもの初物などとて價の貴ときもの",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            288,
+            164
+          ],
+          [
+            288,
+            668
+          ],
+          [
+            308,
+            164
+          ],
+          [
+            308,
+            668
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "は聴ずとも時の相塲の安き時に買求めて己の腕前にて美味の調",
+        "isTextline": "true",
+        "confidence": 0.91
+      },
+      {
+        "boundingBox": [
+          [
+            261,
+            162
+          ],
+          [
+            261,
+            668
+          ],
+          [
+            280,
+            162
+          ],
+          [
+            280,
+            668
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "理を整ひ人に賞せらるゝことこそよけれ又平生食物に心を注て",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            233,
+            164
+          ],
+          [
+            233,
+            668
+          ],
+          [
+            252,
+            164
+          ],
+          [
+            252,
+            668
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "何れより産する大根は昧美にして柔なり何の国産は価廉に味よ",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            207,
+            168
+          ],
+          [
+            207,
+            664
+          ],
+          [
+            226,
+            168
+          ],
+          [
+            226,
+            664
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "し何れの魚は淡白にして何れの魚は脂肪多しなど自然視もし聽",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            187,
+            219
+          ],
+          [
+            187,
+            371
+          ],
+          [
+            198,
+            219
+          ],
+          [
+            198,
+            371
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "閣理に就て金と時列の經濟",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            120,
+            30
+          ],
+          [
+            120,
+            737
+          ],
+          [
+            140,
+            30
+          ],
+          [
+            140,
+            737
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.629
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_019.jpg",
+    "img_name": "page_019.jpg"
+  }
+}

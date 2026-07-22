@@ -1,0 +1,862 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            875,
+            38
+          ],
+          [
+            875,
+            724
+          ],
+          [
+            897,
+            38
+          ],
+          [
+            897,
+            724
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同一一一一一一一一一一一一一、一、一一一、、一一、一、一一、一、一、、、一一一一",
+        "isTextline": "true",
+        "confidence": 0.586
+      },
+      {
+        "boundingBox": [
+          [
+            816,
+            234
+          ],
+          [
+            816,
+            322
+          ],
+          [
+            825,
+            234
+          ],
+          [
+            825,
+            322
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "・衛生食物調理法",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            790,
+            169
+          ],
+          [
+            790,
+            678
+          ],
+          [
+            809,
+            169
+          ],
+          [
+            809,
+            678
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "取りたるものに浸し置きて之を絹篩にて漉し後煮沸して密栓し",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            763,
+            173
+          ],
+          [
+            763,
+            675
+          ],
+          [
+            783,
+            173
+          ],
+          [
+            783,
+            675
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "置くべし用に臨んで好き程に汁の中に注ぐなり又食物の品類に",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            736,
+            173
+          ],
+          [
+            736,
+            677
+          ],
+          [
+            756,
+            173
+          ],
+          [
+            756,
+            677
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "由りて昆布の適するものあり椎茸の適するものあるべし外に炙",
+        "isTextline": "true",
+        "confidence": 0.901
+      },
+      {
+        "boundingBox": [
+          [
+            708,
+            168
+          ],
+          [
+            708,
+            682
+          ],
+          [
+            728,
+            168
+          ],
+          [
+            728,
+            682
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "切汁と云ふものあり酒又は味淋を發詰めて置き物を黄るとき適",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            681,
+            169
+          ],
+          [
+            681,
+            681
+          ],
+          [
+            701,
+            169
+          ],
+          [
+            701,
+            681
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "宜に入るなり以上の法は少く手数を要するものなれば急ぎの塲",
+        "isTextline": "true",
+        "confidence": 0.906
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            174
+          ],
+          [
+            652,
+            675
+          ],
+          [
+            673,
+            174
+          ],
+          [
+            673,
+            675
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "合は先づ冷水なり湯なり鍋に入れ直に出しを入れて二三回沸騰",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            174
+          ],
+          [
+            625,
+            676
+          ],
+          [
+            645,
+            174
+          ],
+          [
+            645,
+            676
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "せしめて其滓を去りて物を煮るべし朝々の味噌汁も最初より出",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            599,
+            174
+          ],
+          [
+            599,
+            676
+          ],
+          [
+            619,
+            174
+          ],
+          [
+            619,
+            676
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "しを入れて烹る方よろし之れは濾すに及ばず従来の出し汁製法",
+        "isTextline": "true",
+        "confidence": 0.896
+      },
+      {
+        "boundingBox": [
+          [
+            571,
+            173
+          ],
+          [
+            571,
+            677
+          ],
+          [
+            590,
+            173
+          ],
+          [
+            590,
+            677
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "は鰹節を削り沸湯の中に入れ四五回沸騰させ昆布は水に漬け置",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            545,
+            174
+          ],
+          [
+            545,
+            676
+          ],
+          [
+            564,
+            174
+          ],
+          [
+            564,
+            676
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "きて沸湯にて煮出しいづれも絹篩にて漉して別器に貯ひ置くな",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            492,
+            277
+          ],
+          [
+            492,
+            772
+          ],
+          [
+            511,
+            277
+          ],
+          [
+            511,
+            772
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "そのほどものは、そのようなります。その人の人をしてある。そのことをしてある。そのものである。そのものである。",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            469,
+            310
+          ],
+          [
+            469,
+            579
+          ],
+          [
+            488,
+            310
+          ],
+          [
+            488,
+            579
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "注け酢、注け醤油、注け酒、附味噌、",
+        "isTextline": "true",
+        "confidence": 0.691
+      },
+      {
+        "boundingBox": [
+          [
+            444,
+            310
+          ],
+          [
+            444,
+            435
+          ],
+          [
+            464,
+            310
+          ],
+          [
+            464,
+            435
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "混味噌の製法",
+        "isTextline": "true",
+        "confidence": 0.764
+      },
+      {
+        "boundingBox": [
+          [
+            418,
+            110
+          ],
+          [
+            418,
+            151
+          ],
+          [
+            428,
+            110
+          ],
+          [
+            428,
+            151
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "なけ酢酸",
+        "isTextline": "true",
+        "confidence": 0.478
+      },
+      {
+        "boundingBox": [
+          [
+            416,
+            199
+          ],
+          [
+            416,
+            273
+          ],
+          [
+            432,
+            199
+          ],
+          [
+            432,
+            273
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "注け酢類",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            385,
+            164
+          ],
+          [
+            385,
+            216
+          ],
+          [
+            401,
+            164
+          ],
+          [
+            401,
+            216
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○橙酢",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            390,
+            220
+          ],
+          [
+            390,
+            677
+          ],
+          [
+            408,
+            220
+          ],
+          [
+            408,
+            677
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "一桃酢、蜜柑酢、何れも其実を二つに割り塗り汁を用ゆ又擦り汁に暖砂糖を少し",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            371,
+            227
+          ],
+          [
+            371,
+            489
+          ],
+          [
+            386,
+            227
+          ],
+          [
+            386,
+            489
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "し入れて一回沸騰させて篩にて漉して用ゆ",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            349,
+            157
+          ],
+          [
+            349,
+            519
+          ],
+          [
+            366,
+            157
+          ],
+          [
+            366,
+            519
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "○蓼酢麦の葉を取り酢を以てよく揉みて擦りたるなり",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            298
+          ],
+          [
+            325,
+            667
+          ],
+          [
+            342,
+            298
+          ],
+          [
+            342,
+            667
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "は煮て漉したるなり急に製せんとするときは茶碗に酢を入れ",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            161
+          ],
+          [
+            321,
+            290
+          ],
+          [
+            336,
+            161
+          ],
+          [
+            336,
+            290
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○いり酢又焼酢",
+        "isTextline": "true",
+        "confidence": 0.693
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            292
+          ],
+          [
+            306,
+            598
+          ],
+          [
+            321,
+            292
+          ],
+          [
+            321,
+            598
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "活したる紙を覆ひ其上に炭火を二三度入れて製す",
+        "isTextline": "true",
+        "confidence": 0.707
+      },
+      {
+        "boundingBox": [
+          [
+            286,
+            156
+          ],
+          [
+            286,
+            525
+          ],
+          [
+            303,
+            156
+          ],
+          [
+            303,
+            525
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "○煮返し酢は西洋医又は焼塩を入れ沸騰させたるなり",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            266,
+            158
+          ],
+          [
+            266,
+            438
+          ],
+          [
+            281,
+            158
+          ],
+          [
+            281,
+            438
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "○砂糖酢は砂糖を入れ煑て注したるなり",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            242,
+            148
+          ],
+          [
+            242,
+            547
+          ],
+          [
+            258,
+            148
+          ],
+          [
+            258,
+            547
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "一〇二杯酢又は合せ酢は酢と發油とを合せ煮たるなり",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            218,
+            154
+          ],
+          [
+            218,
+            673
+          ],
+          [
+            236,
+            154
+          ],
+          [
+            236,
+            673
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "●三杯巾は酢一分醤油一分酒一分に合せ煮たるなり然れども一分と限るに非ず",
+        "isTextline": "true",
+        "confidence": 0.706
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            159
+          ],
+          [
+            212,
+            232
+          ],
+          [
+            230,
+            159
+          ],
+          [
+            230,
+            232
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "○三杯酢",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            202,
+            237
+          ],
+          [
+            202,
+            378
+          ],
+          [
+            214,
+            237
+          ],
+          [
+            214,
+            378
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "・物に由り加茂してよし。",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            181,
+            222
+          ],
+          [
+            181,
+            455
+          ],
+          [
+            193,
+            222
+          ],
+          [
+            193,
+            455
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "注け、酢、注け醤油、漬け酒、附球盒、琉味噌の製法",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            178,
+            571
+          ],
+          [
+            178,
+            597
+          ],
+          [
+            187,
+            571
+          ],
+          [
+            187,
+            597
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "五十三",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            114,
+            39
+          ],
+          [
+            114,
+            629
+          ],
+          [
+            128,
+            39
+          ],
+          [
+            128,
+            629
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.41
+      },
+      {
+        "boundingBox": [
+          [
+            111,
+            128
+          ],
+          [
+            111,
+            760
+          ],
+          [
+            127,
+            128
+          ],
+          [
+            127,
+            760
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "}}",
+        "isTextline": "true",
+        "confidence": 0.387
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_039.jpg",
+    "img_name": "page_039.jpg"
+  }
+}

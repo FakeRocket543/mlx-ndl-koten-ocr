@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            846,
+            250
+          ],
+          [
+            846,
+            320
+          ],
+          [
+            858,
+            250
+          ],
+          [
+            858,
+            320
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "豆腐料理",
+        "isTextline": "true",
+        "confidence": 0.787
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            290
+          ],
+          [
+            809,
+            424
+          ],
+          [
+            826,
+            290
+          ],
+          [
+            826,
+            424
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "○トマトシチユー",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            839,
+            546
+          ],
+          [
+            839,
+            566
+          ],
+          [
+            850,
+            546
+          ],
+          [
+            850,
+            566
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "Lo",
+        "isTextline": "true",
+        "confidence": 0.438
+      },
+      {
+        "boundingBox": [
+          [
+            770,
+            210
+          ],
+          [
+            770,
+            669
+          ],
+          [
+            795,
+            210
+          ],
+          [
+            795,
+            669
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "トマト二斤を混発して皮を剥き、其漉にして際の素を小匙に八分日に、塩、砂糖",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            749,
+            210
+          ],
+          [
+            749,
+            665
+          ],
+          [
+            774,
+            210
+          ],
+          [
+            774,
+            665
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "を各小匙に一杯、胡県少量、バタを小匙に一杯を入れ、能く味をして此中へ豆腐半",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            730,
+            209
+          ],
+          [
+            730,
+            661
+          ],
+          [
+            753,
+            209
+          ],
+          [
+            753,
+            661
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "丁を一寸角位に截り入れて、弱火に懸け、二十分許り煮て皿に盛り、パセリを微蔓",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            709,
+            210
+          ],
+          [
+            709,
+            663
+          ],
+          [
+            731,
+            210
+          ],
+          [
+            731,
+            663
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "に切つて上に振り掛け出すがよい、是も安懐に上り、部地で味も中々美い、一寸六",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            209
+          ],
+          [
+            699,
+            277
+          ],
+          [
+            712,
+            209
+          ],
+          [
+            712,
+            277
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "人前の料理。",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            663,
+            286
+          ],
+          [
+            663,
+            418
+          ],
+          [
+            679,
+            286
+          ],
+          [
+            679,
+            418
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○サラダ",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            204
+          ],
+          [
+            625,
+            664
+          ],
+          [
+            650,
+            204
+          ],
+          [
+            650,
+            664
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "豆腐を薄く広く切つて、布巾に包み、水気を取り去り続き、ラードを煮立てゝ煙",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            603,
+            201
+          ],
+          [
+            603,
+            659
+          ],
+          [
+            629,
+            201
+          ],
+          [
+            629,
+            659
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "の出るやうになつたなら、右の豆腐を入れ、浮き上つたなら直に新聞紙の上にあげ",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            585,
+            201
+          ],
+          [
+            585,
+            656
+          ],
+          [
+            607,
+            201
+          ],
+          [
+            607,
+            656
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "て少間して皿に三切れづゝ盛るのである、付合せには西洋チサキヤベウなどを細く",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            564,
+            200
+          ],
+          [
+            564,
+            656
+          ],
+          [
+            588,
+            200
+          ],
+          [
+            588,
+            656
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "切り、又胡瓜白瓜トマトなどを薄く切り、之を盛り合して芥子酢をかけて出すがよ",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            539,
+            196
+          ],
+          [
+            539,
+            656
+          ],
+          [
+            567,
+            196
+          ],
+          [
+            567,
+            656
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "む、芥子齢の壮力は、西洋芥子を発明の責身でよく溶き、珠の素を少し、甕少し、",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            497,
+            87
+          ],
+          [
+            497,
+            770
+          ],
+          [
+            518,
+            87
+          ],
+          [
+            518,
+            770
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一一二四十四月九日廿四日未満過ニ至ルニ",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            452,
+            199
+          ],
+          [
+            452,
+            664
+          ],
+          [
+            470,
+            199
+          ],
+          [
+            470,
+            664
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "砂糖少しとを並でトロ〳〵に解き、恩盤の上から掛ければ善いのである、是も軽便",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            436,
+            207
+          ],
+          [
+            436,
+            376
+          ],
+          [
+            449,
+            207
+          ],
+          [
+            449,
+            376
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "で酒の肴には持てこいである。",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            404,
+            283
+          ],
+          [
+            404,
+            401
+          ],
+          [
+            418,
+            283
+          ],
+          [
+            418,
+            401
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○ライスカレー",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            371,
+            204
+          ],
+          [
+            371,
+            655
+          ],
+          [
+            389,
+            204
+          ],
+          [
+            389,
+            655
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "豆腐半丁を其儘湯煮をして笊に上げて小さく碎き置き、一升の昆布の出し汁に、",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            349,
+            203
+          ],
+          [
+            349,
+            653
+          ],
+          [
+            368,
+            203
+          ],
+          [
+            368,
+            653
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "玉葱、胡萄粟、馬鈴薯、椎茸などを小さく角の目に切り入れて、二十分間程煮立て",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            328,
+            202
+          ],
+          [
+            328,
+            652
+          ],
+          [
+            347,
+            202
+          ],
+          [
+            347,
+            652
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "た時先きの豆腐を入れ、醤油を大匙に一杯、獣を小匙に一杯弱、砂糖小匙に一杯、",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            307,
+            198
+          ],
+          [
+            307,
+            659
+          ],
+          [
+            326,
+            198
+          ],
+          [
+            326,
+            659
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "リースを小匙に一杯、パタを小匙に一杯入れて味をつけ、味の加減を見、別にカレ",
+        "isTextline": "true",
+        "confidence": 0.903
+      },
+      {
+        "boundingBox": [
+          [
+            287,
+            202
+          ],
+          [
+            287,
+            657
+          ],
+          [
+            305,
+            202
+          ],
+          [
+            305,
+            657
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "―粉を小匙に二杯、米利堅粉を大匙に二杯を水で能く解き、之を右の中へ入れて能",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            266,
+            202
+          ],
+          [
+            266,
+            654
+          ],
+          [
+            284,
+            202
+          ],
+          [
+            284,
+            654
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "く掻き退ぜながら、トロ〳〵にして、飯を釜から取つて適當に皿に盛り、之に上か",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            245,
+            203
+          ],
+          [
+            245,
+            653
+          ],
+          [
+            264,
+            203
+          ],
+          [
+            264,
+            653
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ら掛けるのである、是で凡そ十人前は出来る、是を更に軽便に仕様としたならば、",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            224,
+            202
+          ],
+          [
+            224,
+            653
+          ],
+          [
+            242,
+            202
+          ],
+          [
+            242,
+            653
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "右の野菜雄倉等を水に入れ、之に出し昆布を細く引きさき入れて、三十分間許り煮",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            203,
+            198
+          ],
+          [
+            203,
+            651
+          ],
+          [
+            221,
+            198
+          ],
+          [
+            221,
+            651
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "出したならば昆布丈けを引上げ、味の素少量を入れてしても、味は上等に出来る、",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            184,
+            197
+          ],
+          [
+            184,
+            570
+          ],
+          [
+            201,
+            197
+          ],
+          [
+            201,
+            570
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "家庭の集みとなるものであるから、試めして見るも一興であらう。",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            166,
+            238
+          ],
+          [
+            166,
+            309
+          ],
+          [
+            176,
+            238
+          ],
+          [
+            176,
+            309
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "豆腐料程",
+        "isTextline": "true",
+        "confidence": 0.803
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_020.jpg",
+    "img_name": "page_020.jpg"
+  }
+}

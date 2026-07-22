@@ -1,0 +1,812 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            872,
+            53
+          ],
+          [
+            872,
+            740
+          ],
+          [
+            888,
+            53
+          ],
+          [
+            888,
+            740
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同一",
+        "isTextline": "true",
+        "confidence": 0.453
+      },
+      {
+        "boundingBox": [
+          [
+            757,
+            123
+          ],
+          [
+            757,
+            160
+          ],
+          [
+            776,
+            123
+          ],
+          [
+            776,
+            160
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "取合せし",
+        "isTextline": "true",
+        "confidence": 0.414
+      },
+      {
+        "boundingBox": [
+          [
+            808,
+            231
+          ],
+          [
+            808,
+            318
+          ],
+          [
+            818,
+            231
+          ],
+          [
+            818,
+            318
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "徹主食物四編輯",
+        "isTextline": "true",
+        "confidence": 0.727
+      },
+      {
+        "boundingBox": [
+          [
+            812,
+            584
+          ],
+          [
+            812,
+            611
+          ],
+          [
+            822,
+            584
+          ],
+          [
+            822,
+            611
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "四十二",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            782,
+            173
+          ],
+          [
+            782,
+            672
+          ],
+          [
+            804,
+            173
+          ],
+          [
+            804,
+            672
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "蓴菜、防風、萵苣、嫁菜、鶯菜、芽紫蘇、芽蓼、獨活、白髪獨活。岩茸、香茸、椎茸蓮",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            755,
+            171
+          ],
+          [
+            755,
+            675
+          ],
+          [
+            776,
+            171
+          ],
+          [
+            776,
+            675
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "芋、蓮稷、茗荷タケ、剉みて、茗荷の子、おろし大根、白髪大根、胡瓜、白瓜の",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            727,
+            166
+          ],
+          [
+            727,
+            681
+          ],
+          [
+            749,
+            166
+          ],
+          [
+            749,
+            681
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "桂むき、芹、三つ葉、萱沖、菊花、紫蘇ノ資木の芽、山椒の實、豆もやし、木く",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            700,
+            163
+          ],
+          [
+            700,
+            463
+          ],
+          [
+            718,
+            163
+          ],
+          [
+            718,
+            463
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "らげ、金柑、生姜、紅生姜、山葵、蕗の臺の類、",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            171
+          ],
+          [
+            674,
+            496
+          ],
+          [
+            691,
+            171
+          ],
+          [
+            691,
+            496
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "海藻類は海苔、鶏冠苔、猩生藻、藻屑の類なり",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            632,
+            262
+          ],
+          [
+            632,
+            471
+          ],
+          [
+            650,
+            262
+          ],
+          [
+            650,
+            471
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一〇庖刀切り方の事",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            590,
+            171
+          ],
+          [
+            590,
+            674
+          ],
+          [
+            611,
+            171
+          ],
+          [
+            611,
+            674
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "從來我邦の料理法は幾百種類もあるべけれども其中何れの料理",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            562,
+            172
+          ],
+          [
+            562,
+            671
+          ],
+          [
+            583,
+            172
+          ],
+          [
+            583,
+            671
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "書にも何れの料理人も書もし調理もしつゝある普通の料理法を",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            535,
+            172
+          ],
+          [
+            535,
+            670
+          ],
+          [
+            555,
+            172
+          ],
+          [
+            555,
+            670
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "知る可きことは初學の人には肝要の事なれば衛生法に適ひたる",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            507,
+            170
+          ],
+          [
+            507,
+            680
+          ],
+          [
+            527,
+            170
+          ],
+          [
+            527,
+            680
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ものは何人の法たるを問はず一わたり輯録して示すことゝなし",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            466,
+            170
+          ],
+          [
+            466,
+            183
+          ],
+          [
+            477,
+            170
+          ],
+          [
+            477,
+            183
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ぬ",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            431,
+            115
+          ],
+          [
+            431,
+            149
+          ],
+          [
+            451,
+            115
+          ],
+          [
+            451,
+            149
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "男の男",
+        "isTextline": "true",
+        "confidence": 0.38
+      },
+      {
+        "boundingBox": [
+          [
+            434,
+            152
+          ],
+          [
+            434,
+            678
+          ],
+          [
+            454,
+            152
+          ],
+          [
+            454,
+            678
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "凡そ割烹を爲すには庖刀の切り方をば充分に心得ねばならぬ事",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            406,
+            164
+          ],
+          [
+            406,
+            672
+          ],
+          [
+            426,
+            164
+          ],
+          [
+            426,
+            672
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "なり切り方は種々百様にて如何様にも自己の考ひにて面白く切",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            379,
+            165
+          ],
+          [
+            379,
+            671
+          ],
+          [
+            398,
+            165
+          ],
+          [
+            398,
+            671
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "らるゝものなれども注意すべきは厚く爲すより薄く扁たきは良",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            352,
+            168
+          ],
+          [
+            352,
+            667
+          ],
+          [
+            371,
+            168
+          ],
+          [
+            371,
+            667
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "し喩ひ大なりとも薄きものは食物を消化さする胃液と云ふもの",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            324,
+            163
+          ],
+          [
+            324,
+            580
+          ],
+          [
+            342,
+            163
+          ],
+          [
+            342,
+            580
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "に胃袋の中にて能く觸れ合ひて消化宜しければなり",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            303,
+            113
+          ],
+          [
+            303,
+            135
+          ],
+          [
+            314,
+            113
+          ],
+          [
+            314,
+            135
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一鳩類",
+        "isTextline": "true",
+        "confidence": 0.36
+      },
+      {
+        "boundingBox": [
+          [
+            298,
+            202
+          ],
+          [
+            298,
+            309
+          ],
+          [
+            314,
+            202
+          ],
+          [
+            314,
+            309
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "鳥類の切り方",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            163
+          ],
+          [
+            263,
+            311
+          ],
+          [
+            278,
+            163
+          ],
+          [
+            278,
+            311
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "○雉子の八つざき",
+        "isTextline": "true",
+        "confidence": 0.712
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            314
+          ],
+          [
+            271,
+            671
+          ],
+          [
+            286,
+            314
+          ],
+          [
+            286,
+            671
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "腹皮を少し切りて」之より皮を左右に引き劈きむき取りて雨",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            251,
+            309
+          ],
+          [
+            251,
+            674
+          ],
+          [
+            266,
+            309
+          ],
+          [
+            266,
+            674
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "の肩のつがいに庖刀を入れ羽節を持つて左右に二つに引き",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            229,
+            165
+          ],
+          [
+            229,
+            670
+          ],
+          [
+            246,
+            165
+          ],
+          [
+            246,
+            670
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "劈き又喉の所へ左右の指を入れて胴を二つに引きさき口を二つにさくなり焼烏の",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            164
+          ],
+          [
+            212,
+            248
+          ],
+          [
+            224,
+            164
+          ],
+          [
+            224,
+            248
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "時に爲すなり",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            187,
+            159
+          ],
+          [
+            187,
+            668
+          ],
+          [
+            203,
+            159
+          ],
+          [
+            203,
+            668
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "○ひぼねがへし鳥の脊を立割りて内を爬しひろげ腹肘の骨を返して取るなり",
+        "isTextline": "true",
+        "confidence": 0.761
+      },
+      {
+        "boundingBox": [
+          [
+            170,
+            219
+          ],
+          [
+            170,
+            308
+          ],
+          [
+            180,
+            219
+          ],
+          [
+            180,
+            308
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "・庖丁切り方の事",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            169,
+            577
+          ],
+          [
+            169,
+            604
+          ],
+          [
+            180,
+            577
+          ],
+          [
+            180,
+            604
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "四十三",
+        "isTextline": "true",
+        "confidence": 0.352
+      },
+      {
+        "boundingBox": [
+          [
+            107,
+            39
+          ],
+          [
+            107,
+            736
+          ],
+          [
+            124,
+            39
+          ],
+          [
+            124,
+            736
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.561
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_034.jpg",
+    "img_name": "page_034.jpg"
+  }
+}

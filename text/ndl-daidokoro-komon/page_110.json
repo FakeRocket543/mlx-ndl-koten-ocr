@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            765,
+            150
+          ],
+          [
+            765,
+            166
+          ],
+          [
+            779,
+            150
+          ],
+          [
+            779,
+            166
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "室",
+        "isTextline": "true",
+        "confidence": 0.426
+      },
+      {
+        "boundingBox": [
+          [
+            811,
+            150
+          ],
+          [
+            811,
+            165
+          ],
+          [
+            830,
+            150
+          ],
+          [
+            830,
+            165
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "210",
+        "isTextline": "true",
+        "confidence": 0.329
+      },
+      {
+        "boundingBox": [
+          [
+            711,
+            149
+          ],
+          [
+            711,
+            165
+          ],
+          [
+            726,
+            149
+          ],
+          [
+            726,
+            165
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.335
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            149
+          ],
+          [
+            659,
+            165
+          ],
+          [
+            674,
+            149
+          ],
+          [
+            674,
+            165
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            149
+          ],
+          [
+            609,
+            165
+          ],
+          [
+            622,
+            149
+          ],
+          [
+            622,
+            165
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "間",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            818,
+            198
+          ],
+          [
+            818,
+            389
+          ],
+          [
+            835,
+            198
+          ],
+          [
+            835,
+            389
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "するか知れないのです。",
+        "isTextline": "true",
+        "confidence": 0.738
+      },
+      {
+        "boundingBox": [
+          [
+            782,
+            202
+          ],
+          [
+            782,
+            643
+          ],
+          [
+            803,
+            202
+          ],
+          [
+            803,
+            643
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "第五〔薬〕現今の家庭では、大概重炭酸曹達とかりスリ",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            198
+          ],
+          [
+            747,
+            633
+          ],
+          [
+            769,
+            198
+          ],
+          [
+            769,
+            633
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ンとか揮發油とか云ふものゝない家はない位でせうが、",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            733,
+            270
+          ],
+          [
+            733,
+            369
+          ],
+          [
+            743,
+            270
+          ],
+          [
+            743,
+            369
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "このほかだいごころな",
+        "isTextline": "true",
+        "confidence": 0.458
+      },
+      {
+        "boundingBox": [
+          [
+            713,
+            195
+          ],
+          [
+            713,
+            642
+          ],
+          [
+            734,
+            195
+          ],
+          [
+            734,
+            642
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "まだ〳〵此外臺所に無くてならない藥が、澤山あります",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            680,
+            197
+          ],
+          [
+            680,
+            640
+          ],
+          [
+            700,
+            197
+          ],
+          [
+            700,
+            640
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "から、いまその重なる藥名とその用途を適記しませう。",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            648,
+            208
+          ],
+          [
+            648,
+            633
+          ],
+          [
+            666,
+            208
+          ],
+          [
+            666,
+            633
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "第一アンモニア位臺所に重寳なものはないのです。",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            614,
+            193
+          ],
+          [
+            614,
+            637
+          ],
+          [
+            634,
+            193
+          ],
+          [
+            634,
+            637
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "この液を少し湯に滴らして皿や鍋を洗へば綺麗になり、",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            579,
+            190
+          ],
+          [
+            579,
+            644
+          ],
+          [
+            600,
+            190
+          ],
+          [
+            600,
+            644
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "石鹸を使ふよりも手が荒れないところから、冬になると",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            546,
+            192
+          ],
+          [
+            546,
+            641
+          ],
+          [
+            567,
+            192
+          ],
+          [
+            567,
+            641
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "霜燒や輝赤切などにつける位です。其他布巾やタオルな",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            489,
+            186
+          ],
+          [
+            489,
+            777
+          ],
+          [
+            504,
+            186
+          ],
+          [
+            504,
+            777
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ものであることがある。それではない。そのことはない。それである。そのことは、そのことにあることは、それである。",
+        "isTextline": "true",
+        "confidence": 0.436
+      },
+      {
+        "boundingBox": [
+          [
+            424,
+            185
+          ],
+          [
+            424,
+            628
+          ],
+          [
+            444,
+            185
+          ],
+          [
+            444,
+            628
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "どにシミのついた時は、アンモニアを混ぜた水へ二三時",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            390,
+            181
+          ],
+          [
+            390,
+            633
+          ],
+          [
+            411,
+            181
+          ],
+          [
+            411,
+            633
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "間漬けて置いて洗へば綺麗になります。その外何を洗つ",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            373,
+            136
+          ],
+          [
+            373,
+            155
+          ],
+          [
+            388,
+            136
+          ],
+          [
+            388,
+            155
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "圖",
+        "isTextline": "true",
+        "confidence": 0.378
+      },
+      {
+        "boundingBox": [
+          [
+            358,
+            189
+          ],
+          [
+            358,
+            286
+          ],
+          [
+            373,
+            189
+          ],
+          [
+            373,
+            286
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ても宜しい。",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            322,
+            137
+          ],
+          [
+            322,
+            154
+          ],
+          [
+            336,
+            137
+          ],
+          [
+            336,
+            154
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            322,
+            198
+          ],
+          [
+            322,
+            628
+          ],
+          [
+            341,
+            198
+          ],
+          [
+            341,
+            628
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "次には硼砂、これは物を清めるに用ひ、ヨヂユームチ",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            287,
+            186
+          ],
+          [
+            287,
+            630
+          ],
+          [
+            307,
+            186
+          ],
+          [
+            307,
+            630
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ンキは牛乳の試験、齒の痛み、肩の凝りに用ひ、過格漏",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            270,
+            136
+          ],
+          [
+            270,
+            154
+          ],
+          [
+            284,
+            136
+          ],
+          [
+            284,
+            154
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "額",
+        "isTextline": "true",
+        "confidence": 0.348
+      },
+      {
+        "boundingBox": [
+          [
+            254,
+            185
+          ],
+          [
+            254,
+            627
+          ],
+          [
+            275,
+            185
+          ],
+          [
+            275,
+            627
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "兒化鐵液は酒や味淋の檢査に用ひ、クヱン酸や醋酸はお",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            134
+          ],
+          [
+            221,
+            509
+          ],
+          [
+            241,
+            134
+          ],
+          [
+            241,
+            509
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "同料理に用ひ、紅殼、砥の粉、舶來の赤粉、",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            220,
+            180
+          ],
+          [
+            220,
+            632
+          ],
+          [
+            242,
+            180
+          ],
+          [
+            242,
+            632
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "料理に用ひ、紅殻、砥の粉、舶來の赤粉、アモアなどは",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            218,
+            -11
+          ],
+          [
+            218,
+            532
+          ],
+          [
+            237,
+            -11
+          ],
+          [
+            237,
+            532
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.368
+      },
+      {
+        "boundingBox": [
+          [
+            191,
+            -17
+          ],
+          [
+            191,
+            596
+          ],
+          [
+            209,
+            -17
+          ],
+          [
+            209,
+            596
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            188,
+            180
+          ],
+          [
+            188,
+            630
+          ],
+          [
+            208,
+            180
+          ],
+          [
+            208,
+            630
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "磨物に用ひ、ベンヂンヂンヂン、揮發油、テレピン油などはシミ",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            154,
+            179
+          ],
+          [
+            154,
+            634
+          ],
+          [
+            174,
+            179
+          ],
+          [
+            174,
+            634
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "拔きに使ふと便利です。その他ナフタリンは蟲除けに使",
+        "isTextline": "true",
+        "confidence": 0.833
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_110.jpg",
+    "img_name": "page_110.jpg"
+  }
+}

@@ -1,0 +1,887 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            810,
+            231
+          ],
+          [
+            810,
+            243
+          ],
+          [
+            820,
+            231
+          ],
+          [
+            820,
+            243
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "温泉",
+        "isTextline": "true",
+        "confidence": 0.489
+      },
+      {
+        "boundingBox": [
+          [
+            807,
+            229
+          ],
+          [
+            807,
+            299
+          ],
+          [
+            819,
+            229
+          ],
+          [
+            819,
+            299
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "法物",
+        "isTextline": "true",
+        "confidence": 0.563
+      },
+      {
+        "boundingBox": [
+          [
+            803,
+            529
+          ],
+          [
+            803,
+            558
+          ],
+          [
+            814,
+            529
+          ],
+          [
+            814,
+            558
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一七八",
+        "isTextline": "true",
+        "confidence": 0.348
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            186
+          ],
+          [
+            771,
+            652
+          ],
+          [
+            791,
+            186
+          ],
+          [
+            791,
+            652
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "味噌粕練などにも漬け、或は芥子蕃椒などを加へ、酢醤油など加味するものもある",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            750,
+            190
+          ],
+          [
+            750,
+            651
+          ],
+          [
+            770,
+            190
+          ],
+          [
+            770,
+            651
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "漬物は貴賤上下を問はず、いづれの家にも日常なくてはならないもので、潰方の所",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            729,
+            191
+          ],
+          [
+            729,
+            649
+          ],
+          [
+            748,
+            191
+          ],
+          [
+            748,
+            649
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "拙種類の選び方などは、大に一家の経済に関するものであるから女の常に注意すべ",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            715,
+            192
+          ],
+          [
+            715,
+            260
+          ],
+          [
+            727,
+            192
+          ],
+          [
+            727,
+            260
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "き事である。",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            678,
+            269
+          ],
+          [
+            678,
+            406
+          ],
+          [
+            697,
+            269
+          ],
+          [
+            697,
+            406
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○澤庵漬",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            645,
+            187
+          ],
+          [
+            645,
+            652
+          ],
+          [
+            665,
+            187
+          ],
+          [
+            665,
+            652
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "大根の糠漬である、深庵の名は、付落庵が渋け始めたから起つたとも又蓄へ灌の",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            624,
+            189
+          ],
+          [
+            624,
+            649
+          ],
+          [
+            643,
+            189
+          ],
+          [
+            643,
+            649
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "轉化ともいふ、一般の濃方は、大根の性よきものを洗つて、日に乾す、乾燥は十四",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            603,
+            187
+          ],
+          [
+            603,
+            647
+          ],
+          [
+            622,
+            187
+          ],
+          [
+            622,
+            647
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "五から二十位まで縄で編んで乘し、夜分は霜げぬ楼十分に手当をして、生乾きて小",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            582,
+            182
+          ],
+          [
+            582,
+            650
+          ],
+          [
+            601,
+            182
+          ],
+          [
+            601,
+            650
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "鉄の出來た位を見て漬ける、桶は四斗樽の酒の明けたては殊に宜しい、又占き檄を",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            561,
+            183
+          ],
+          [
+            561,
+            647
+          ],
+          [
+            580,
+            183
+          ],
+          [
+            580,
+            647
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "用ひる時は米など入れて底の間に粒の挟まりでもあると、酸味などが出來るから、",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            540,
+            186
+          ],
+          [
+            540,
+            644
+          ],
+          [
+            559,
+            186
+          ],
+          [
+            559,
+            644
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "よく注意せねばならぬ、練も粉米の交らぬ様よく筋はねばならぬ、関水が漏りたが",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            518,
+            184
+          ],
+          [
+            518,
+            645
+          ],
+          [
+            539,
+            184
+          ],
+          [
+            539,
+            645
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "るから。用心するがよい、一樽の分量は塩と糠と合せて、一斗大根の数は大少によ",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            498,
+            181
+          ],
+          [
+            498,
+            645
+          ],
+          [
+            517,
+            181
+          ],
+          [
+            517,
+            645
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "つて一様でないが、凡七八十本又は百二十本、或は百五六十本騒葬共によく総合す",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            445,
+            181
+          ],
+          [
+            445,
+            640
+          ],
+          [
+            465,
+            181
+          ],
+          [
+            465,
+            640
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "桶の底の方には太き大根を廻し、一段々々に挑襲を振つて漬けるのである、壓石は",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            422,
+            180
+          ],
+          [
+            422,
+            640
+          ],
+          [
+            443,
+            180
+          ],
+          [
+            443,
+            640
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "隨分強くするかよい、水の一杯にあがる位が丁度よい、水があがつたら姫石を少し",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            401,
+            179
+          ],
+          [
+            401,
+            641
+          ],
+          [
+            421,
+            179
+          ],
+          [
+            421,
+            641
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "づゝ輟め鹽水の溢れぬ様にして貯へ置く、桶の置き塲は日光の少しも當らぬ場所を",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            179
+          ],
+          [
+            380,
+            641
+          ],
+          [
+            401,
+            179
+          ],
+          [
+            401,
+            641
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "運ぶが肝腎、深庵は年中食用に充て、且つ多く漬けるものであるから、よく注意し",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            364,
+            181
+          ],
+          [
+            364,
+            383
+          ],
+          [
+            382,
+            181
+          ],
+          [
+            382,
+            383
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "て、大根の干加減鹽加減糠の分量なり",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            360,
+            180
+          ],
+          [
+            360,
+            640
+          ],
+          [
+            379,
+            180
+          ],
+          [
+            379,
+            640
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "て、大根の干加減猶加減泄の分常などを誤つてはならぬ、また食べるにも遅速が",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            338,
+            180
+          ],
+          [
+            338,
+            638
+          ],
+          [
+            358,
+            180
+          ],
+          [
+            358,
+            638
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "あるから、其潰方にも遍連を分けて順序を立て、此在は何片に食ふものかの桶は何",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            317,
+            179
+          ],
+          [
+            317,
+            639
+          ],
+          [
+            338,
+            179
+          ],
+          [
+            338,
+            639
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "月に食ふものと區別をしておく、若し既に遅加減をしても大根が十分に干ないと長",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            180
+          ],
+          [
+            297,
+            638
+          ],
+          [
+            317,
+            180
+          ],
+          [
+            317,
+            638
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "く採たない、又鹽加減と大根の干加減とには不足がなくとも、糠が多いと早く軽く",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            276,
+            180
+          ],
+          [
+            276,
+            638
+          ],
+          [
+            296,
+            180
+          ],
+          [
+            296,
+            638
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "なつて、長く果たぬから、生干の大根には腰を少なく、糠を多くして早く食ふ様に",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            254,
+            178
+          ],
+          [
+            254,
+            640
+          ],
+          [
+            276,
+            178
+          ],
+          [
+            276,
+            640
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "し、十分干したる大根には瓶を多く糠を少なくして遅く食ふ様にするがよい、今こ",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            234,
+            182
+          ],
+          [
+            234,
+            637
+          ],
+          [
+            254,
+            182
+          ],
+          [
+            254,
+            637
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ヽに二月から七月まで食ふものゝ漬方を別けてあらまし話さう、(二月食用」四斗樽",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            213,
+            179
+          ],
+          [
+            213,
+            637
+          ],
+          [
+            234,
+            179
+          ],
+          [
+            234,
+            637
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "に鹽一升五合糠六升の割合で、大根は生干にて皮に鍍のにつたまでのものを用ゐる",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            192,
+            176
+          ],
+          [
+            192,
+            641
+          ],
+          [
+            214,
+            176
+          ],
+          [
+            214,
+            641
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "三月金庫)四斗樽に鐚二升繰五升五合の割合で大根は二月食用の分より一時よく干",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            179
+          ],
+          [
+            171,
+            638
+          ],
+          [
+            192,
+            179
+          ],
+          [
+            192,
+            638
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "たものを用ひる、四月食用」四斗総に二升五合株五合の割合で大根は干て弓の形",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            158,
+            215
+          ],
+          [
+            158,
+            226
+          ],
+          [
+            169,
+            215
+          ],
+          [
+            169,
+            226
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "一〇",
+        "isTextline": "true",
+        "confidence": 0.453
+      },
+      {
+        "boundingBox": [
+          [
+            157,
+            270
+          ],
+          [
+            157,
+            282
+          ],
+          [
+            167,
+            270
+          ],
+          [
+            167,
+            282
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "*",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            515
+          ],
+          [
+            149,
+            543
+          ],
+          [
+            161,
+            515
+          ],
+          [
+            161,
+            543
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "一七九",
+        "isTextline": "true",
+        "confidence": 0.545
+      },
+      {
+        "boundingBox": [
+          [
+            100,
+            86
+          ],
+          [
+            100,
+            718
+          ],
+          [
+            120,
+            86
+          ],
+          [
+            120,
+            718
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "一一一一一一一一一一、一一、一一、一一一一一、一一一、一一",
+        "isTextline": "true",
+        "confidence": 0.48
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_104.jpg",
+    "img_name": "page_104.jpg"
+  }
+}

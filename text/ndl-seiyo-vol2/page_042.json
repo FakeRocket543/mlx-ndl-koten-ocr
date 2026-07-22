@@ -1,0 +1,487 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2948,
+            139
+          ],
+          [
+            2948,
+            2361
+          ],
+          [
+            3007,
+            139
+          ],
+          [
+            3007,
+            2361
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一、、、、、、〇〇〇〇〇〇〇、〇〇〇、、、〇、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.303
+      },
+      {
+        "boundingBox": [
+          [
+            2855,
+            1096
+          ],
+          [
+            2855,
+            1298
+          ],
+          [
+            2914,
+            1096
+          ],
+          [
+            2914,
+            1298
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "十一丁",
+        "isTextline": "true",
+        "confidence": 0.321
+      },
+      {
+        "boundingBox": [
+          [
+            2690,
+            904
+          ],
+          [
+            2690,
+            1676
+          ],
+          [
+            2763,
+            904
+          ],
+          [
+            2763,
+            1676
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ニ牛酪ヲ闕ク者モアリ",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            2536,
+            1059
+          ],
+          [
+            2536,
+            1460
+          ],
+          [
+            2624,
+            1059
+          ],
+          [
+            2624,
+            1460
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "食餌ノ雑説",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2390,
+            813
+          ],
+          [
+            2390,
+            2404
+          ],
+          [
+            2489,
+            813
+          ],
+          [
+            2489,
+            2404
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一純良血液ヲ造ル所ノ牛鶏ノ類ハ我國内ニ於",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            2261,
+            922
+          ],
+          [
+            2261,
+            2384
+          ],
+          [
+            2352,
+            922
+          ],
+          [
+            2352,
+            2384
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "テ之ヲ飼ヘハ亡日必ス食餌ノ用ヲ欠クベカ",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            2104,
+            894
+          ],
+          [
+            2104,
+            2397
+          ],
+          [
+            2201,
+            894
+          ],
+          [
+            2201,
+            2397
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ラズ野菜ノ如キハ外國ヨリ来ルモノヲノヱ",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            1966,
+            887
+          ],
+          [
+            1966,
+            2402
+          ],
+          [
+            2068,
+            887
+          ],
+          [
+            2068,
+            2402
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "用ヒテ豆ルベカラス且ツ我カ土地ニ種ヘテ",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            1821,
+            896
+          ],
+          [
+            1821,
+            2396
+          ],
+          [
+            1928,
+            896
+          ],
+          [
+            1928,
+            2396
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "生シ難キモノアリ野菜ハ彼此小シク形ナヲ",
+        "isTextline": "true",
+        "confidence": 0.772
+      },
+      {
+        "boundingBox": [
+          [
+            1342,
+            885
+          ],
+          [
+            1342,
+            2404
+          ],
+          [
+            1438,
+            885
+          ],
+          [
+            1438,
+            2404
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "異ニスレ大ヒニ同シ抑造物者ノ人ヲ置ク",
+        "isTextline": "true",
+        "confidence": 0.808
+      },
+      {
+        "boundingBox": [
+          [
+            1349,
+            907
+          ],
+          [
+            1349,
+            986
+          ],
+          [
+            1450,
+            907
+          ],
+          [
+            1450,
+            986
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "異一",
+        "isTextline": "true",
+        "confidence": 0.34
+      },
+      {
+        "boundingBox": [
+          [
+            1200,
+            890
+          ],
+          [
+            1200,
+            2413
+          ],
+          [
+            1297,
+            890
+          ],
+          [
+            1297,
+            2413
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ヤ其置クベキ地ニシテ其食スベキ動殖ヲ具",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            1055,
+            896
+          ],
+          [
+            1055,
+            2417
+          ],
+          [
+            1155,
+            896
+          ],
+          [
+            1155,
+            2417
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ス寒國ニ於テハ衣トナシテ寒ヲ防クベキ皮",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            901,
+            899
+          ],
+          [
+            901,
+            2411
+          ],
+          [
+            1006,
+            899
+          ],
+          [
+            1006,
+            2411
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ヲ固有セル獣類多クシテ寒ヲ防グベク熱國",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            762,
+            899
+          ],
+          [
+            762,
+            2402
+          ],
+          [
+            862,
+            899
+          ],
+          [
+            862,
+            2402
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ニハ自ラ清涼ノ為ニ食フベキ酸味ヲ帯タル",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            623,
+            899
+          ],
+          [
+            623,
+            2396
+          ],
+          [
+            718,
+            899
+          ],
+          [
+            718,
+            2396
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "果実ヲ産スルヲ以テ觀ルベシ此ヲ以テ之ヲ",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            477,
+            895
+          ],
+          [
+            477,
+            2366
+          ],
+          [
+            576,
+            895
+          ],
+          [
+            576,
+            2366
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "觀レバ我國曽テ用ヒ来ル所ノ野菜有毒ノモ",
+        "isTextline": "true",
+        "confidence": 0.752
+      },
+      {
+        "boundingBox": [
+          [
+            352,
+            1132
+          ],
+          [
+            352,
+            1335
+          ],
+          [
+            410,
+            1132
+          ],
+          [
+            410,
+            1335
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.607
+      },
+      {
+        "boundingBox": [
+          [
+            312,
+            965
+          ],
+          [
+            312,
+            2194
+          ],
+          [
+            377,
+            965
+          ],
+          [
+            377,
+            2194
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.302
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_042.jpg",
+    "img_name": "page_042.jpg"
+  }
+}

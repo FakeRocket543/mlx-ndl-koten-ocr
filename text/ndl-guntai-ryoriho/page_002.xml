@@ -1,0 +1,11 @@
+<OCRDATASET>
+<PAGE IMAGENAME="page_002.jpg" WIDTH="1024" HEIGHT="787">
+  <LINE TYPE="本文" X="403" Y="160" WIDTH="25" HEIGHT="164" CONF="0.590" ORDER="0" STRING="陸普第三一三四號" />
+  <LINE TYPE="本文" X="369" Y="207" WIDTH="24" HEIGHT="286" CONF="0.658" ORDER="1" STRING="軍隊料理法配職ノ件陸軍一般ヘ通牒" />
+  <LINE TYPE="本文" X="339" Y="187" WIDTH="16" HEIGHT="159" CONF="0.351" ORDER="3" STRING="一明治四十三年七月二十一日" />
+  <LINE TYPE="本文" X="336" Y="190" WIDTH="21" HEIGHT="434" CONF="0.591" ORDER="5" STRING="明治四十三年七月二十一日陸軍省副官山田隆" />
+  <LINE TYPE="本文" X="273" Y="169" WIDTH="24" HEIGHT="175" CONF="0.623" ORDER="7" STRING="一軍隊料理法" />
+  <LINE TYPE="本文" X="240" Y="160" WIDTH="22" HEIGHT="447" CONF="0.652" ORDER="8" STRING="右陸軍部隊ニ於ケル炊爨調理法教育資料トシテ及配賦候也" />
+  </PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3145,
+            641
+          ],
+          [
+            3145,
+            703
+          ],
+          [
+            3232,
+            641
+          ],
+          [
+            3232,
+            703
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(204)",
+        "isTextline": "true",
+        "confidence": 0.338
+      },
+      {
+        "boundingBox": [
+          [
+            3167,
+            731
+          ],
+          [
+            3167,
+            2558
+          ],
+          [
+            3238,
+            731
+          ],
+          [
+            3238,
+            2558
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一其膜皮調合分量一白砂糖四拾匁二玉子蛋黄二個三上水飴拾",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            3075,
+            764
+          ],
+          [
+            3075,
+            2561
+          ],
+          [
+            3144,
+            764
+          ],
+          [
+            3144,
+            2561
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一匁四黄金粉五分五分五分五百五分七米粉五分七米利",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            2992,
+            811
+          ],
+          [
+            2992,
+            1114
+          ],
+          [
+            3042,
+            811
+          ],
+          [
+            3042,
+            1114
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "堅粉六拾匁",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            2889,
+            727
+          ],
+          [
+            2889,
+            2543
+          ],
+          [
+            2959,
+            727
+          ],
+          [
+            2959,
+            2543
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "是は先づ鉢内に前記分量の魁なき白糖を投し次に鶏卵蛋黄と水飴を",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            2798,
+            719
+          ],
+          [
+            2798,
+            2561
+          ],
+          [
+            2868,
+            719
+          ],
+          [
+            2868,
+            2561
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "入れ手頭を以て能く擦り交ぜ解し尚黄金粉と清水を加へて溶き合し",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            2706,
+            740
+          ],
+          [
+            2706,
+            2547
+          ],
+          [
+            2778,
+            740
+          ],
+          [
+            2778,
+            2547
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "て其中に小麦粉とイスパタ薬粉を毛篩で漉込み杓子で徐々と揉練混",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            2614,
+            719
+          ],
+          [
+            2614,
+            2560
+          ],
+          [
+            2684,
+            719
+          ],
+          [
+            2684,
+            2560
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ぜ捏ね固め麺粉内に掬ひ揚げ雑と折返して周囲に粉を附け小さく切",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            2519,
+            728
+          ],
+          [
+            2519,
+            2545
+          ],
+          [
+            2591,
+            728
+          ],
+          [
+            2591,
+            2545
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "分け(此生種は全體量の三分一程宛に)其切口に粉を移し左掌上に揚げ",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            2424,
+            718
+          ],
+          [
+            2424,
+            2560
+          ],
+          [
+            2496,
+            718
+          ],
+          [
+            2496,
+            2560
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "兩指先で椽を摘み展べ擴げ其中に小倉餡を箆先で掬ひ取り徐々と押",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            2333,
+            734
+          ],
+          [
+            2333,
+            2539
+          ],
+          [
+            2405,
+            734
+          ],
+          [
+            2405,
+            2539
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "詰入れ底皮は極薄手に寄せ括り附けて小判形と為し格好良く整へ例",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            2240,
+            735
+          ],
+          [
+            2240,
+            2537
+          ],
+          [
+            2313,
+            735
+          ],
+          [
+            2313,
+            2537
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "の濡布を敷し輪蒸籠内に間を離しつゝ列べ込み直に充分煮立ち居る",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            2146,
+            737
+          ],
+          [
+            2146,
+            2540
+          ],
+          [
+            2214,
+            737
+          ],
+          [
+            2214,
+            2540
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "熱湯氣の飯焚釜椽に蒸籠底を掛け拾分時内外注意して蒸膨脹して加",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            1682,
+            724
+          ],
+          [
+            1682,
+            2553
+          ],
+          [
+            1767,
+            724
+          ],
+          [
+            1767,
+            2553
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "減を見計り釜を去り万手で軽く摘み布より離し胡麻油を稍塗つた葭",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            1583,
+            728
+          ],
+          [
+            1583,
+            1473
+          ],
+          [
+            1652,
+            728
+          ],
+          [
+            1652,
+            1473
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "実上に列べ冷して用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            1492,
+            768
+          ],
+          [
+            1492,
+            2441
+          ],
+          [
+            1576,
+            768
+          ],
+          [
+            1576,
+            2441
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "但し小倉餡は普通赤豆餡に蜜漬大納言赤豆を少々混ぜるなり",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            1345,
+            1129
+          ],
+          [
+            1345,
+            1356
+          ],
+          [
+            1411,
+            1129
+          ],
+          [
+            1411,
+            1356
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "浪松風",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            1208,
+            740
+          ],
+          [
+            1208,
+            2561
+          ],
+          [
+            1296,
+            740
+          ],
+          [
+            1296,
+            2561
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白砂糖九十匁清水一合六勺位三食鹽壱",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            948,
+            656
+          ],
+          [
+            948,
+            705
+          ],
+          [
+            991,
+            656
+          ],
+          [
+            991,
+            705
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            1116,
+            773
+          ],
+          [
+            1116,
+            2093
+          ],
+          [
+            1190,
+            773
+          ],
+          [
+            1190,
+            2093
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一匁四イスパタ薬粉壹匁五十五匁",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            1027,
+            753
+          ],
+          [
+            1027,
+            2560
+          ],
+          [
+            1113,
+            753
+          ],
+          [
+            1113,
+            2560
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "是は先づ前記分量の塊なき白糖と清水を錻力の金盥類の中に投し針",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            935,
+            743
+          ],
+          [
+            935,
+            2554
+          ],
+          [
+            1020,
+            743
+          ],
+          [
+            1020,
+            2554
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "金を折曲げ五六本括り附けた泡殖器で能く攪廻し溶き次に食鹽とイ",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            845,
+            743
+          ],
+          [
+            845,
+            2558
+          ],
+          [
+            926,
+            743
+          ],
+          [
+            926,
+            2558
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "スパタ薬粉を加へ交ぜ後其中にふわりと毛篩で振漉したる小麥粉を",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            755,
+            742
+          ],
+          [
+            755,
+            2561
+          ],
+          [
+            839,
+            742
+          ],
+          [
+            839,
+            2561
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "壹時にどつと移しあけ、手早く泡殖器で泡立つ様に攪廻し雑と混ぜ合",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            657,
+            699
+          ],
+          [
+            657,
+            2580
+          ],
+          [
+            750,
+            699
+          ],
+          [
+            750,
+            2580
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "して泡状の種液を拵へ前記蒸羊羮と同じく角枠を輪蒸籠中に入れ其",
+        "isTextline": "true",
+        "confidence": 0.863
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_111.jpg",
+    "img_name": "page_111.jpg"
+  }
+}

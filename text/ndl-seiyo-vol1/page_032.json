@@ -1,0 +1,462 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2867,
+            872
+          ],
+          [
+            2867,
+            2028
+          ],
+          [
+            2929,
+            872
+          ],
+          [
+            2929,
+            2028
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一〇",
+        "isTextline": "true",
+        "confidence": 0.345
+      },
+      {
+        "boundingBox": [
+          [
+            2793,
+            889
+          ],
+          [
+            2793,
+            2003
+          ],
+          [
+            2853,
+            889
+          ],
+          [
+            2853,
+            2003
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "1〇",
+        "isTextline": "true",
+        "confidence": 0.421
+      },
+      {
+        "boundingBox": [
+          [
+            2732,
+            884
+          ],
+          [
+            2732,
+            2010
+          ],
+          [
+            2787,
+            884
+          ],
+          [
+            2787,
+            2010
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "〇〇五",
+        "isTextline": "true",
+        "confidence": 0.343
+      },
+      {
+        "boundingBox": [
+          [
+            2688,
+            906
+          ],
+          [
+            2688,
+            1997
+          ],
+          [
+            2744,
+            906
+          ],
+          [
+            2744,
+            1997
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○司5丁",
+        "isTextline": "true",
+        "confidence": 0.43
+      },
+      {
+        "boundingBox": [
+          [
+            2639,
+            930
+          ],
+          [
+            2639,
+            1975
+          ],
+          [
+            2706,
+            930
+          ],
+          [
+            2706,
+            1975
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "}南10",
+        "isTextline": "true",
+        "confidence": 0.369
+      },
+      {
+        "boundingBox": [
+          [
+            2620,
+            892
+          ],
+          [
+            2620,
+            2023
+          ],
+          [
+            2689,
+            892
+          ],
+          [
+            2689,
+            2023
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "同一",
+        "isTextline": "true",
+        "confidence": 0.449
+      },
+      {
+        "boundingBox": [
+          [
+            2583,
+            922
+          ],
+          [
+            2583,
+            1979
+          ],
+          [
+            2641,
+            922
+          ],
+          [
+            2641,
+            1979
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "旨NI",
+        "isTextline": "true",
+        "confidence": 0.432
+      },
+      {
+        "boundingBox": [
+          [
+            2538,
+            892
+          ],
+          [
+            2538,
+            2025
+          ],
+          [
+            2606,
+            892
+          ],
+          [
+            2606,
+            2025
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇",
+        "isTextline": "true",
+        "confidence": 0.426
+      },
+      {
+        "boundingBox": [
+          [
+            2500,
+            917
+          ],
+          [
+            2500,
+            1995
+          ],
+          [
+            2566,
+            917
+          ],
+          [
+            2566,
+            1995
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "65里著",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            2446,
+            906
+          ],
+          [
+            2446,
+            2025
+          ],
+          [
+            2524,
+            906
+          ],
+          [
+            2524,
+            2025
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "GISECP",
+        "isTextline": "true",
+        "confidence": 0.566
+      },
+      {
+        "boundingBox": [
+          [
+            2426,
+            896
+          ],
+          [
+            2426,
+            2022
+          ],
+          [
+            2497,
+            896
+          ],
+          [
+            2497,
+            2022
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "814",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            2367,
+            907
+          ],
+          [
+            2367,
+            2030
+          ],
+          [
+            2448,
+            907
+          ],
+          [
+            2448,
+            2030
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "米人D",
+        "isTextline": "true",
+        "confidence": 0.555
+      },
+      {
+        "boundingBox": [
+          [
+            2285,
+            905
+          ],
+          [
+            2285,
+            2029
+          ],
+          [
+            2378,
+            905
+          ],
+          [
+            2378,
+            2029
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "64洋主",
+        "isTextline": "true",
+        "confidence": 0.589
+      },
+      {
+        "boundingBox": [
+          [
+            2212,
+            907
+          ],
+          [
+            2212,
+            1742
+          ],
+          [
+            2290,
+            907
+          ],
+          [
+            2290,
+            1742
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "O5西堂上",
+        "isTextline": "true",
+        "confidence": 0.434
+      },
+      {
+        "boundingBox": [
+          [
+            2146,
+            1136
+          ],
+          [
+            2146,
+            1217
+          ],
+          [
+            2215,
+            1136
+          ],
+          [
+            2215,
+            1217
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "特",
+        "isTextline": "true",
+        "confidence": 0.562
+      },
+      {
+        "boundingBox": [
+          [
+            2114,
+            1469
+          ],
+          [
+            2114,
+            1546
+          ],
+          [
+            2187,
+            1469
+          ],
+          [
+            2187,
+            1546
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "敬",
+        "isTextline": "true",
+        "confidence": 0.552
+      },
+      {
+        "boundingBox": [
+          [
+            1372,
+            482
+          ],
+          [
+            1372,
+            809
+          ],
+          [
+            1514,
+            482
+          ],
+          [
+            1514,
+            809
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "二十一",
+        "isTextline": "true",
+        "confidence": 0.397
+      },
+      {
+        "boundingBox": [
+          [
+            254,
+            349
+          ],
+          [
+            254,
+            2738
+          ],
+          [
+            313,
+            349
+          ],
+          [
+            313,
+            2738
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "同断同右同右同右同右同断同断",
+        "isTextline": "true",
+        "confidence": 0.376
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_032.jpg",
+    "img_name": "page_032.jpg"
+  }
+}

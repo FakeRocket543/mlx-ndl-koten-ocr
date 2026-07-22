@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            826,
+            205
+          ],
+          [
+            826,
+            457
+          ],
+          [
+            841,
+            205
+          ],
+          [
+            841,
+            457
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "味を付けから〳〵に煮詰めて盛り出すなり",
+        "isTextline": "true",
+        "confidence": 0.733
+      },
+      {
+        "boundingBox": [
+          [
+            802,
+            213
+          ],
+          [
+            802,
+            639
+          ],
+          [
+            819,
+            213
+          ],
+          [
+            819,
+            639
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一、玉子とじ、赤肉を刺し身形に切り最初水煮して肉の軟かになりたるところ",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            210
+          ],
+          [
+            778,
+            642
+          ],
+          [
+            796,
+            210
+          ],
+          [
+            796,
+            642
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "にて豆腐、焼豆腐、白瀧、湯葉、葱、玉盞、三ツ菜、芹、玉菜等好みのもの",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            754,
+            213
+          ],
+          [
+            754,
+            641
+          ],
+          [
+            771,
+            213
+          ],
+          [
+            771,
+            641
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "を入れ酒醤油砂糖にて味を付けて煮立て之れに王子を適宜に別の容器に割り",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            730,
+            215
+          ],
+          [
+            730,
+            638
+          ],
+          [
+            747,
+            215
+          ],
+          [
+            747,
+            638
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "よく攪き廻わしたるものを此の上よりかけてちよツと蓋をなしてとじにし、",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            707,
+            218
+          ],
+          [
+            707,
+            430
+          ],
+          [
+            721,
+            218
+          ],
+          [
+            721,
+            430
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "柚の皮山椒の葉を添ゑて盛り出すなり",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            682,
+            210
+          ],
+          [
+            682,
+            643
+          ],
+          [
+            700,
+            210
+          ],
+          [
+            700,
+            643
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "一、木の子炎赤肉を刺し身形又は養の目に切り充分水煮をして酒醤油にて味",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            658,
+            212
+          ],
+          [
+            658,
+            643
+          ],
+          [
+            676,
+            212
+          ],
+          [
+            676,
+            643
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "を付け之れに鹽水に漬け出したる松茸、椎茸、椎茸、しめじ等好みの木の子",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            634,
+            213
+          ],
+          [
+            634,
+            641
+          ],
+          [
+            652,
+            213
+          ],
+          [
+            652,
+            641
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "を入れて又よく煮沸せしめ、別に小麦粉或は片栗粉を溶かし火を引く前にあ",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            610,
+            215
+          ],
+          [
+            610,
+            612
+          ],
+          [
+            627,
+            215
+          ],
+          [
+            627,
+            612
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "んかけの如く上よりかける時は一層美味なる木の子シテウが出來るなり",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            585,
+            210
+          ],
+          [
+            585,
+            641
+          ],
+          [
+            603,
+            210
+          ],
+          [
+            603,
+            641
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一、骨炎豚の肉付き筋骨を鈍又は庖丁の峯にて一寸位宛に切りさざみ之れに",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            561,
+            215
+          ],
+          [
+            561,
+            640
+          ],
+          [
+            580,
+            215
+          ],
+          [
+            580,
+            640
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "じやがいも、かぶら、にんじん、大根、王慈、魂、王楽等好みのものを成る",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            510,
+            19
+          ],
+          [
+            510,
+            81
+          ],
+          [
+            520,
+            19
+          ],
+          [
+            520,
+            81
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.34
+      },
+      {
+        "boundingBox": [
+          [
+            458,
+            219
+          ],
+          [
+            458,
+            638
+          ],
+          [
+            475,
+            219
+          ],
+          [
+            475,
+            638
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "べく多敷混入して一時間位煮れば骨と肉とは悉皆分離し即ち此の骨のみを翔",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            433,
+            217
+          ],
+          [
+            433,
+            635
+          ],
+          [
+            451,
+            217
+          ],
+          [
+            451,
+            635
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ひ取り酒醤油又は食鹽胡椒粉にて味を付け又煮立てゝ盛り出し食するなり",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            221
+          ],
+          [
+            409,
+            643
+          ],
+          [
+            427,
+            221
+          ],
+          [
+            427,
+            643
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "凡べて豚肉に限らず煮肉物は煮れば煮る程薬味を加はゆるもの故此の加減",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            391,
+            232
+          ],
+          [
+            391,
+            320
+          ],
+          [
+            402,
+            232
+          ],
+          [
+            402,
+            320
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "を忘るべからず",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            198,
+            177
+          ],
+          [
+            198,
+            190
+          ],
+          [
+            215,
+            177
+          ],
+          [
+            215,
+            190
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "(25)",
+        "isTextline": "true",
+        "confidence": 0.33
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            253
+          ],
+          [
+            347,
+            382
+          ],
+          [
+            363,
+            253
+          ],
+          [
+            363,
+            382
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "(二)焼き肉",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            314,
+            210
+          ],
+          [
+            314,
+            645
+          ],
+          [
+            331,
+            210
+          ],
+          [
+            331,
+            645
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一、塩蒸し焼豚の赤肉二斤乃至三斤を煉瓦形に切り之れに食鹽少許を擦り込",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            289,
+            217
+          ],
+          [
+            289,
+            640
+          ],
+          [
+            307,
+            217
+          ],
+          [
+            307,
+            640
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "みて五六時間位重石をかひて充分肉中の血水を絞ぼり出したる後ち清水にて",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            265,
+            212
+          ],
+          [
+            265,
+            645
+          ],
+          [
+            283,
+            212
+          ],
+          [
+            283,
+            645
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一ざツと洗ひ水を切り更らにバタ或はヘツト乃至は豚油を塗り(豚油のこと後",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            241,
+            212
+          ],
+          [
+            241,
+            643
+          ],
+          [
+            259,
+            212
+          ],
+          [
+            259,
+            643
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "に出す)に入れて焼くこと一時間泣南面泣南面薄狐色になるを",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            211
+          ],
+          [
+            216,
+            647
+          ],
+          [
+            234,
+            211
+          ],
+          [
+            234,
+            647
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "度合として取り出し適宜に切りて附合に生揚げの片、三ツ葉、林檎の二三片",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            210
+          ],
+          [
+            195,
+            345
+          ],
+          [
+            210,
+            210
+          ],
+          [
+            210,
+            345
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "を添えれば味一層美し",
+        "isTextline": "true",
+        "confidence": 0.68
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_017.jpg",
+    "img_name": "page_017.jpg"
+  }
+}

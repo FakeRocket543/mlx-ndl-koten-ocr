@@ -1,0 +1,712 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            887,
+            540
+          ],
+          [
+            887,
+            562
+          ],
+          [
+            898,
+            540
+          ],
+          [
+            898,
+            562
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "九八",
+        "isTextline": "true",
+        "confidence": 0.457
+      },
+      {
+        "boundingBox": [
+          [
+            854,
+            172
+          ],
+          [
+            854,
+            209
+          ],
+          [
+            864,
+            172
+          ],
+          [
+            864,
+            209
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "ノナリ",
+        "isTextline": "true",
+        "confidence": 0.602
+      },
+      {
+        "boundingBox": [
+          [
+            828,
+            164
+          ],
+          [
+            828,
+            666
+          ],
+          [
+            852,
+            164
+          ],
+          [
+            852,
+            666
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "蔵方可戒太キ大根五十木ニ花鉄約一升鹽一升若シ永ク保タシメントセハ塩一升二",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            801,
+            164
+          ],
+          [
+            801,
+            668
+          ],
+          [
+            825,
+            164
+          ],
+          [
+            825,
+            668
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "三合乃至一升五合位ノ割合ニ漬クルナリ先ツ塩ト麹トヲ好ク揉ミ合セ大根ヲ漬ケ込",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            171
+          ],
+          [
+            778,
+            665
+          ],
+          [
+            799,
+            171
+          ],
+          [
+            799,
+            665
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ム時一段毎ニ之ヲ振リ掛ケ又猫毫ヲ十五六本位ツツ敷クナリ此粟ハ仕切リトモナリ",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            752,
+            166
+          ],
+          [
+            752,
+            666
+          ],
+          [
+            775,
+            166
+          ],
+          [
+            775,
+            666
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "又之ヨリ多少甘味ヲ出シテ大根ノ味ヲ美ナラシメ且色ヲ美ナラシムル利益アリ麹ハ",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            726,
+            168
+          ],
+          [
+            726,
+            481
+          ],
+          [
+            746,
+            168
+          ],
+          [
+            746,
+            481
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "甘味ヲ助クルト大根ヲ献ニスルトノ効アルモノナリ",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            701,
+            170
+          ],
+          [
+            701,
+            666
+          ],
+          [
+            724,
+            170
+          ],
+          [
+            724,
+            666
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "最後ニ鹽二環程ヲ撒布シテ壓蓋ヲ強ク掛クヘシ水ノ充分ニ上リテヨリ二十日位ヲ縄",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            675,
+            171
+          ],
+          [
+            675,
+            331
+          ],
+          [
+            690,
+            171
+          ],
+          [
+            690,
+            331
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ルトキハ之ヲ食スルニ宜シ",
+        "isTextline": "true",
+        "confidence": 0.896
+      },
+      {
+        "boundingBox": [
+          [
+            649,
+            166
+          ],
+          [
+            649,
+            667
+          ],
+          [
+            672,
+            166
+          ],
+          [
+            672,
+            667
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "別ニ越ヲ用ヰサル淺漬アリ此方法ハ細目ナル大根ヲ葉莖共ニ漬クルナリ鹽ノ分量ハ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            168
+          ],
+          [
+            625,
+            440
+          ],
+          [
+            641,
+            168
+          ],
+          [
+            641,
+            440
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "四斗樽ニ鹽二升位トス其他ハ前ノモノニ準ス",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            598,
+            159
+          ],
+          [
+            598,
+            267
+          ],
+          [
+            613,
+            159
+          ],
+          [
+            613,
+            267
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "四、刻漬(切漬)",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            574,
+            172
+          ],
+          [
+            574,
+            665
+          ],
+          [
+            596,
+            172
+          ],
+          [
+            596,
+            665
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "大根又ハ糞菁ヲ葉莖共ニ刻ミテ漬クル極メテ簡單ナル方法ナリ即座用ノ渋物トシテ",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            548,
+            171
+          ],
+          [
+            548,
+            237
+          ],
+          [
+            561,
+            171
+          ],
+          [
+            561,
+            237
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "經濟的ナリ",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            480,
+            183
+          ],
+          [
+            480,
+            680
+          ],
+          [
+            498,
+            183
+          ],
+          [
+            498,
+            680
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "治方大根ノ莖ノ軟カナル處ヲ六七分位ニ刻ミ又根ハ短冊ニ卸シ莖ト葉ト等分ニ混",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            455,
+            185
+          ],
+          [
+            455,
+            678
+          ],
+          [
+            473,
+            185
+          ],
+          [
+            473,
+            678
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "セ四斗樽ニ駆約二升五合位ヲ入レ好ク揉ミ合セ適宜ノ重石ヲ掛ケテ漬クルナリ約五",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            431,
+            182
+          ],
+          [
+            431,
+            657
+          ],
+          [
+            446,
+            182
+          ],
+          [
+            446,
+            657
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "日ヲ經ルトキハ食シテ宜シ之ヲ用弁ルニハ僅ニ洗ヒテ生醤油ヲ注クルモノトス",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            406,
+            183
+          ],
+          [
+            406,
+            346
+          ],
+          [
+            420,
+            183
+          ],
+          [
+            420,
+            346
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "劍潰には種類あり左の如し",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            192
+          ],
+          [
+            380,
+            677
+          ],
+          [
+            395,
+            192
+          ],
+          [
+            395,
+            677
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "大坂切漬大根ト蕪菁トヲ等分ニ葉ト莖トヲ刻ミ四斗樽ニ鹽約二升位ノ分量ニテ",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            196
+          ],
+          [
+            355,
+            398
+          ],
+          [
+            369,
+            196
+          ],
+          [
+            369,
+            398
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "好ク揉ミ合セ五日間程重石ヲ置ク",
+        "isTextline": "true",
+        "confidence": 0.903
+      },
+      {
+        "boundingBox": [
+          [
+            328,
+            196
+          ],
+          [
+            328,
+            676
+          ],
+          [
+            344,
+            196
+          ],
+          [
+            344,
+            676
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一夜刻漬根ハ幾ニ切リ僅カニ鹽ヲ掛ケテ揉ミ、葉ハ可成細カニ切リ青キ汁ヲ絞",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            303,
+            195
+          ],
+          [
+            303,
+            677
+          ],
+          [
+            319,
+            195
+          ],
+          [
+            319,
+            677
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "リ然ル後輕キ壓ニテ一夜漬ケテ置クナリ之ヲ用ヰルニハ生醤油ヲ掛クヘシ尚生姜",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            278,
+            192
+          ],
+          [
+            278,
+            504
+          ],
+          [
+            293,
+            192
+          ],
+          [
+            293,
+            504
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ヲ細カニ刻ミテ混セルトキハ風味ヲ美ナラシムヘシ",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            252,
+            192
+          ],
+          [
+            252,
+            674
+          ],
+          [
+            268,
+            192
+          ],
+          [
+            268,
+            674
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "即席刻漬大坂活ノ細カニ刻ミタルモノナリ酢醤油又ハ生姜ヲ細カニ刻ミ込ミラ",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            229,
+            195
+          ],
+          [
+            229,
+            262
+          ],
+          [
+            241,
+            195
+          ],
+          [
+            241,
+            262
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "用ヰルナリ",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            201,
+            192
+          ],
+          [
+            201,
+            673
+          ],
+          [
+            218,
+            192
+          ],
+          [
+            218,
+            673
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "大根ノソヤ漬浅漬ニ似タルモノナリ其法大根ヲソギ其儘鹽漬ニス軟カキ葉莖ハ",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            176,
+            192
+          ],
+          [
+            176,
+            675
+          ],
+          [
+            193,
+            192
+          ],
+          [
+            193,
+            675
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "刻ミテ宜シ又少量ノ麹ヲ入ルル時ハ大根ヲ軟カニスルト同時ニ甘味ヲ助クルモノ",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            154,
+            553
+          ],
+          [
+            154,
+            575
+          ],
+          [
+            165,
+            553
+          ],
+          [
+            165,
+            575
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "九九",
+        "isTextline": "true",
+        "confidence": 0.451
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_060.jpg",
+    "img_name": "page_060.jpg"
+  }
+}

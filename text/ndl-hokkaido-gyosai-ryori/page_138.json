@@ -1,0 +1,1287 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            867,
+            85
+          ],
+          [
+            867,
+            635
+          ],
+          [
+            879,
+            85
+          ],
+          [
+            879,
+            635
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.466
+      },
+      {
+        "boundingBox": [
+          [
+            824,
+            210
+          ],
+          [
+            824,
+            278
+          ],
+          [
+            835,
+            210
+          ],
+          [
+            835,
+            278
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "洋菓子",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            516
+          ],
+          [
+            821,
+            545
+          ],
+          [
+            831,
+            516
+          ],
+          [
+            831,
+            545
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "二五八",
+        "isTextline": "true",
+        "confidence": 0.527
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            182
+          ],
+          [
+            798,
+            639
+          ],
+          [
+            814,
+            182
+          ],
+          [
+            814,
+            639
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "油を三四滴落せばよい、これをレモンアイスクヲームと云ふ、又、桃子を入れる時",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            776,
+            177
+          ],
+          [
+            776,
+            645
+          ],
+          [
+            794,
+            177
+          ],
+          [
+            794,
+            645
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "には牛乳鶏卵砂糖は、右の分量にして、姥子のよく熟したのを皮を剥き、核をとり",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            755,
+            182
+          ],
+          [
+            755,
+            637
+          ],
+          [
+            771,
+            182
+          ],
+          [
+            771,
+            637
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "木匙でよく消し、裏漉にして混ぜ合せ、前の通りにすればよい、之をピアーアイス",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            738,
+            181
+          ],
+          [
+            738,
+            275
+          ],
+          [
+            750,
+            181
+          ],
+          [
+            750,
+            275
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "クリームと云ふ。",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            254
+          ],
+          [
+            703,
+            360
+          ],
+          [
+            721,
+            254
+          ],
+          [
+            721,
+            360
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○蜘蛛",
+        "isTextline": "true",
+        "confidence": 0.725
+      },
+      {
+        "boundingBox": [
+          [
+            672,
+            190
+          ],
+          [
+            672,
+            636
+          ],
+          [
+            689,
+            190
+          ],
+          [
+            689,
+            636
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "珈琲を二重の珈琲渡に入れ、上から熱湯を注き、下部に落し入れる、若蒲群を農",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            651,
+            179
+          ],
+          [
+            651,
+            638
+          ],
+          [
+            667,
+            179
+          ],
+          [
+            667,
+            638
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "くしやうと思はゞ、下部の湯を出し、再び上部から注ぎ込む、これに牛乳と砂糖を",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            633,
+            178
+          ],
+          [
+            633,
+            285
+          ],
+          [
+            647,
+            178
+          ],
+          [
+            647,
+            285
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "入れて出せばよい。",
+        "isTextline": "true",
+        "confidence": 0.735
+      },
+      {
+        "boundingBox": [
+          [
+            600,
+            257
+          ],
+          [
+            600,
+            372
+          ],
+          [
+            616,
+            257
+          ],
+          [
+            616,
+            372
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "○チヨコレード",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            567,
+            178
+          ],
+          [
+            567,
+            640
+          ],
+          [
+            582,
+            178
+          ],
+          [
+            582,
+            640
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "チヨコレードを粉にして、大匙に四杯もあらば、水でチヨコレードを解き、これ",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            545,
+            177
+          ],
+          [
+            545,
+            637
+          ],
+          [
+            562,
+            177
+          ],
+          [
+            562,
+            637
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "に湯を一合五勺計り入れ、牛乳一合に、砂糖を大匙に二杯も加へて火に架け、滝か",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            529,
+            178
+          ],
+          [
+            529,
+            295
+          ],
+          [
+            540,
+            178
+          ],
+          [
+            540,
+            295
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "して用ゐるのである。",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            484,
+            157
+          ],
+          [
+            484,
+            802
+          ],
+          [
+            499,
+            157
+          ],
+          [
+            499,
+            802
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一一〇、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.472
+      },
+      {
+        "boundingBox": [
+          [
+            437,
+            184
+          ],
+          [
+            437,
+            252
+          ],
+          [
+            455,
+            184
+          ],
+          [
+            455,
+            252
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "附録",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            412,
+            221
+          ],
+          [
+            412,
+            351
+          ],
+          [
+            425,
+            221
+          ],
+          [
+            425,
+            351
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "本料理膳部のこと",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            386,
+            186
+          ],
+          [
+            386,
+            627
+          ],
+          [
+            402,
+            186
+          ],
+          [
+            402,
+            627
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "普通家屋に於て心得置くべき本膳及會席膳のことにつき二三記述しおくべし、",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            367,
+            194
+          ],
+          [
+            367,
+            381
+          ],
+          [
+            381,
+            194
+          ],
+          [
+            381,
+            381
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "…家庭料理は經濟を忘るべからず。",
+        "isTextline": "true",
+        "confidence": 0.752
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            183
+          ],
+          [
+            345,
+            527
+          ],
+          [
+            360,
+            183
+          ],
+          [
+            360,
+            527
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "◎夜倉膳部の仕類(普通本膳部の最も簡単なる一汁三菜料理)",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            266,
+            205
+          ],
+          [
+            266,
+            289
+          ],
+          [
+            279,
+            205
+          ],
+          [
+            279,
+            289
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "向汁",
+        "isTextline": "true",
+        "confidence": 0.36
+      },
+      {
+        "boundingBox": [
+          [
+            243,
+            236
+          ],
+          [
+            243,
+            260
+          ],
+          [
+            254,
+            236
+          ],
+          [
+            254,
+            260
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "猪口",
+        "isTextline": "true",
+        "confidence": 0.55
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            209
+          ],
+          [
+            212,
+            221
+          ],
+          [
+            224,
+            209
+          ],
+          [
+            224,
+            221
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "平",
+        "isTextline": "true",
+        "confidence": 0.329
+      },
+      {
+        "boundingBox": [
+          [
+            202,
+            236
+          ],
+          [
+            202,
+            262
+          ],
+          [
+            215,
+            236
+          ],
+          [
+            215,
+            262
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "香物",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            272
+          ],
+          [
+            212,
+            286
+          ],
+          [
+            224,
+            272
+          ],
+          [
+            224,
+            286
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "飯",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            214
+          ],
+          [
+            149,
+            286
+          ],
+          [
+            159,
+            214
+          ],
+          [
+            159,
+            286
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "同条",
+        "isTextline": "true",
+        "confidence": 0.508
+      },
+      {
+        "boundingBox": [
+          [
+            315,
+            315
+          ],
+          [
+            315,
+            391
+          ],
+          [
+            331,
+            315
+          ],
+          [
+            331,
+            391
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "献立向",
+        "isTextline": "true",
+        "confidence": 0.548
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            404
+          ],
+          [
+            325,
+            453
+          ],
+          [
+            334,
+            404
+          ],
+          [
+            334,
+            453
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "平目細作リ",
+        "isTextline": "true",
+        "confidence": 0.675
+      },
+      {
+        "boundingBox": [
+          [
+            315,
+            403
+          ],
+          [
+            315,
+            463
+          ],
+          [
+            324,
+            403
+          ],
+          [
+            324,
+            463
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "一刻大切削の物",
+        "isTextline": "true",
+        "confidence": 0.699
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            421
+          ],
+          [
+            306,
+            483
+          ],
+          [
+            314,
+            421
+          ],
+          [
+            314,
+            483
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "こよく青日",
+        "isTextline": "true",
+        "confidence": 0.418
+      },
+      {
+        "boundingBox": [
+          [
+            305,
+            423
+          ],
+          [
+            305,
+            488
+          ],
+          [
+            313,
+            423
+          ],
+          [
+            313,
+            488
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "二十五日目",
+        "isTextline": "true",
+        "confidence": 0.556
+      },
+      {
+        "boundingBox": [
+          [
+            295,
+            421
+          ],
+          [
+            295,
+            487
+          ],
+          [
+            305,
+            421
+          ],
+          [
+            305,
+            487
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "発口漫し粉",
+        "isTextline": "true",
+        "confidence": 0.704
+      },
+      {
+        "boundingBox": [
+          [
+            275,
+            365
+          ],
+          [
+            275,
+            377
+          ],
+          [
+            287,
+            365
+          ],
+          [
+            287,
+            377
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "平",
+        "isTextline": "true",
+        "confidence": 0.376
+      },
+      {
+        "boundingBox": [
+          [
+            283,
+            365
+          ],
+          [
+            283,
+            436
+          ],
+          [
+            293,
+            365
+          ],
+          [
+            293,
+            436
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "金、煮肴(平目)",
+        "isTextline": "true",
+        "confidence": 0.688
+      },
+      {
+        "boundingBox": [
+          [
+            274,
+            387
+          ],
+          [
+            274,
+            427
+          ],
+          [
+            284,
+            387
+          ],
+          [
+            284,
+            427
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "富士長芋",
+        "isTextline": "true",
+        "confidence": 0.593
+      },
+      {
+        "boundingBox": [
+          [
+            260,
+            413
+          ],
+          [
+            260,
+            471
+          ],
+          [
+            272,
+            413
+          ],
+          [
+            272,
+            471
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "香物澤庵",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            278,
+            490
+          ],
+          [
+            278,
+            502
+          ],
+          [
+            289,
+            490
+          ],
+          [
+            289,
+            502
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "飯",
+        "isTextline": "true",
+        "confidence": 0.466
+      },
+      {
+        "boundingBox": [
+          [
+            323,
+            524
+          ],
+          [
+            323,
+            628
+          ],
+          [
+            334,
+            524
+          ],
+          [
+            334,
+            628
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "合味噌平目のくす！身",
+        "isTextline": "true",
+        "confidence": 0.503
+      },
+      {
+        "boundingBox": [
+          [
+            315,
+            559
+          ],
+          [
+            315,
+            579
+          ],
+          [
+            323,
+            559
+          ],
+          [
+            323,
+            579
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "一十四頁",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            240,
+            396
+          ],
+          [
+            240,
+            619
+          ],
+          [
+            252,
+            396
+          ],
+          [
+            252,
+            619
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "平目壹俵金貳拾錢大根壹本金壹錢",
+        "isTextline": "true",
+        "confidence": 0.541
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            396
+          ],
+          [
+            221,
+            620
+          ],
+          [
+            234,
+            396
+          ],
+          [
+            234,
+            620
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "味噌五十匁金四錢胡麻金壹俵",
+        "isTextline": "true",
+        "confidence": 0.486
+      },
+      {
+        "boundingBox": [
+          [
+            204,
+            395
+          ],
+          [
+            204,
+            492
+          ],
+          [
+            215,
+            395
+          ],
+          [
+            215,
+            492
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "同同同同同同長芋一本金五俵",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            204,
+            515
+          ],
+          [
+            204,
+            618
+          ],
+          [
+            214,
+            515
+          ],
+          [
+            214,
+            618
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "自身金貳錢",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            203,
+            335
+          ],
+          [
+            203,
+            502
+          ],
+          [
+            217,
+            335
+          ],
+          [
+            217,
+            502
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "原料長芋一本金五俵",
+        "isTextline": "true",
+        "confidence": 0.357
+      },
+      {
+        "boundingBox": [
+          [
+            203,
+            365
+          ],
+          [
+            203,
+            631
+          ],
+          [
+            216,
+            365
+          ],
+          [
+            216,
+            631
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "料長芋一本金五錢青身金貳錢",
+        "isTextline": "true",
+        "confidence": 0.367
+      },
+      {
+        "boundingBox": [
+          [
+            202,
+            338
+          ],
+          [
+            202,
+            380
+          ],
+          [
+            218,
+            338
+          ],
+          [
+            218,
+            380
+          ]
+        ],
+        "id": 46,
+        "isVertical": "true",
+        "text": "原料",
+        "isTextline": "true",
+        "confidence": 0.408
+      },
+      {
+        "boundingBox": [
+          [
+            185,
+            398
+          ],
+          [
+            185,
+            622
+          ],
+          [
+            196,
+            398
+          ],
+          [
+            196,
+            622
+          ]
+        ],
+        "id": 47,
+        "isVertical": "true",
+        "text": "醤油油油油醤醤油油醤醤油油油油醤醤油油油醤油を作る",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            168,
+            402
+          ],
+          [
+            168,
+            519
+          ],
+          [
+            178,
+            402
+          ],
+          [
+            178,
+            519
+          ]
+        ],
+        "id": 48,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            147,
+            516
+          ],
+          [
+            147,
+            548
+          ],
+          [
+            156,
+            516
+          ],
+          [
+            156,
+            548
+          ]
+        ],
+        "id": 49,
+        "isVertical": "true",
+        "text": "二五九",
+        "isTextline": "true",
+        "confidence": 0.406
+      },
+      {
+        "boundingBox": [
+          [
+            102,
+            91
+          ],
+          [
+            102,
+            703
+          ],
+          [
+            114,
+            91
+          ],
+          [
+            114,
+            703
+          ]
+        ],
+        "id": 50,
+        "isVertical": "true",
+        "text": "一一〇〇、〇〇、〇〇〇、〇〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇〇〇、〇〇、〇〇",
+        "isTextline": "true",
+        "confidence": 0.356
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_138.jpg",
+    "img_name": "page_138.jpg"
+  }
+}

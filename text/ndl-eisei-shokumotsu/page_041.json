@@ -1,0 +1,1037 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            876,
+            72
+          ],
+          [
+            876,
+            748
+          ],
+          [
+            895,
+            72
+          ],
+          [
+            895,
+            748
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同一一一、一",
+        "isTextline": "true",
+        "confidence": 0.496
+      },
+      {
+        "boundingBox": [
+          [
+            823,
+            239
+          ],
+          [
+            823,
+            326
+          ],
+          [
+            833,
+            239
+          ],
+          [
+            833,
+            326
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一衛生食物調理法",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            818,
+            591
+          ],
+          [
+            818,
+            619
+          ],
+          [
+            828,
+            591
+          ],
+          [
+            828,
+            619
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "五十六",
+        "isTextline": "true",
+        "confidence": 0.423
+      },
+      {
+        "boundingBox": [
+          [
+            795,
+            175
+          ],
+          [
+            795,
+            681
+          ],
+          [
+            815,
+            175
+          ],
+          [
+            815,
+            681
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "は何れも刻みて味噌にすりまぜ酒砂糖味醂などを入れて延ばす",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            773,
+            173
+          ],
+          [
+            773,
+            556
+          ],
+          [
+            792,
+            173
+          ],
+          [
+            792,
+            556
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "三つ葉芹、などはざつと湯煮して搾りて刻むなり",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            177
+          ],
+          [
+            747,
+            249
+          ],
+          [
+            765,
+            177
+          ],
+          [
+            765,
+            249
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○柚味噌",
+        "isTextline": "true",
+        "confidence": 0.683
+      },
+      {
+        "boundingBox": [
+          [
+            754,
+            260
+          ],
+          [
+            754,
+            678
+          ],
+          [
+            769,
+            260
+          ],
+          [
+            769,
+            678
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "箱實の塔つきを横に切りて中の宝をくり取り別に柚の皮をおろしにて",
+        "isTextline": "true",
+        "confidence": 0.752
+      },
+      {
+        "boundingBox": [
+          [
+            732,
+            257
+          ],
+          [
+            732,
+            683
+          ],
+          [
+            749,
+            257
+          ],
+          [
+            749,
+            683
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "する、真の汁を搾りまぜて裏達にしたる糯味噌又は胡味噌に混ぜ前に",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            712,
+            186
+          ],
+          [
+            712,
+            565
+          ],
+          [
+            728,
+            186
+          ],
+          [
+            728,
+            565
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "くり取りたる中につめ込み帯を蓬と爲して燒き又は蒸すなり",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            689,
+            307
+          ],
+          [
+            689,
+            683
+          ],
+          [
+            705,
+            307
+          ],
+          [
+            705,
+            683
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "糸類の骨肉、共にたゝきて味噌にすりまぜ酒にて延ばし二三時",
+        "isTextline": "true",
+        "confidence": 0.653
+      },
+      {
+        "boundingBox": [
+          [
+            683,
+            173
+          ],
+          [
+            683,
+            301
+          ],
+          [
+            699,
+            173
+          ],
+          [
+            699,
+            301
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○鳩のほろ味噌",
+        "isTextline": "true",
+        "confidence": 0.743
+      },
+      {
+        "boundingBox": [
+          [
+            671,
+            311
+          ],
+          [
+            671,
+            378
+          ],
+          [
+            682,
+            311
+          ],
+          [
+            682,
+            378
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "間煮るなり",
+        "isTextline": "true",
+        "confidence": 0.752
+      },
+      {
+        "boundingBox": [
+          [
+            651,
+            176
+          ],
+          [
+            651,
+            607
+          ],
+          [
+            666,
+            176
+          ],
+          [
+            666,
+            607
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○鴨味噌楊の肉を咳嗽にて能く煮て後味噌を裏漉にして煮上るなり",
+        "isTextline": "true",
+        "confidence": 0.758
+      },
+      {
+        "boundingBox": [
+          [
+            622,
+            175
+          ],
+          [
+            622,
+            265
+          ],
+          [
+            638,
+            175
+          ],
+          [
+            638,
+            265
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○卵子味噌",
+        "isTextline": "true",
+        "confidence": 0.705
+      },
+      {
+        "boundingBox": [
+          [
+            628,
+            266
+          ],
+          [
+            628,
+            679
+          ],
+          [
+            644,
+            266
+          ],
+          [
+            644,
+            679
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "卵子の黄味を五個、白味噌一合古酒半合を入れ能くすりて煮返しつゝ",
+        "isTextline": "true",
+        "confidence": 0.746
+      },
+      {
+        "boundingBox": [
+          [
+            606,
+            270
+          ],
+          [
+            606,
+            678
+          ],
+          [
+            622,
+            270
+          ],
+          [
+            622,
+            678
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "此中に入れてそろ〳〵かきまぜて白砂糖五十匁黒胡麻一合をすり混",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            183
+          ],
+          [
+            589,
+            367
+          ],
+          [
+            602,
+            183
+          ],
+          [
+            602,
+            367
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ぜるなり魚など和えるに用ふ",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            564,
+            171
+          ],
+          [
+            564,
+            617
+          ],
+          [
+            581,
+            171
+          ],
+          [
+            581,
+            617
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○時雨味噌飴の身を味淋と醤油にて煎り付け赤味噌にて煮詰るなり",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            536,
+            171
+          ],
+          [
+            536,
+            263
+          ],
+          [
+            552,
+            171
+          ],
+          [
+            552,
+            263
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "○魚田味噌",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            541,
+            267
+          ],
+          [
+            541,
+            674
+          ],
+          [
+            558,
+            267
+          ],
+          [
+            558,
+            674
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "魚の田楽に用ふ味噌は能くすりて鶏卵少しと味琳酒、砂糖など入れて",
+        "isTextline": "true",
+        "confidence": 0.714
+      },
+      {
+        "boundingBox": [
+          [
+            526,
+            269
+          ],
+          [
+            526,
+            350
+          ],
+          [
+            536,
+            269
+          ],
+          [
+            536,
+            350
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "能くするなり",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            471,
+            181
+          ],
+          [
+            471,
+            690
+          ],
+          [
+            486,
+            181
+          ],
+          [
+            486,
+            690
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ノ下辺には大抵赤味噌に砂糖味味又は酒などを入れてする海の裏浪しにした",
+        "isTextline": "true",
+        "confidence": 0.615
+      },
+      {
+        "boundingBox": [
+          [
+            462,
+            170
+          ],
+          [
+            462,
+            260
+          ],
+          [
+            481,
+            170
+          ],
+          [
+            481,
+            260
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○田樂味噌",
+        "isTextline": "true",
+        "confidence": 0.702
+      },
+      {
+        "boundingBox": [
+          [
+            453,
+            267
+          ],
+          [
+            453,
+            307
+          ],
+          [
+            463,
+            267
+          ],
+          [
+            463,
+            307
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "るなり",
+        "isTextline": "true",
+        "confidence": 0.724
+      },
+      {
+        "boundingBox": [
+          [
+            440,
+            316
+          ],
+          [
+            440,
+            391
+          ],
+          [
+            449,
+            316
+          ],
+          [
+            449,
+            391
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "あるあをなは",
+        "isTextline": "true",
+        "confidence": 0.42
+      },
+      {
+        "boundingBox": [
+          [
+            429,
+            304
+          ],
+          [
+            429,
+            674
+          ],
+          [
+            444,
+            304
+          ],
+          [
+            444,
+            674
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一は青菜は毒のの乳をざつと湯煮し搾りて刻み味噌にすりまぜ",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            421,
+            170
+          ],
+          [
+            421,
+            297
+          ],
+          [
+            437,
+            170
+          ],
+          [
+            437,
+            297
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "○木芽田樂味噌",
+        "isTextline": "true",
+        "confidence": 0.648
+      },
+      {
+        "boundingBox": [
+          [
+            407,
+            301
+          ],
+          [
+            407,
+            681
+          ],
+          [
+            423,
+            301
+          ],
+          [
+            423,
+            681
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "山椒の實の殻を撚りてすりまぜ流して用ゆ木の芽あるときは",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            392,
+            182
+          ],
+          [
+            392,
+            310
+          ],
+          [
+            405,
+            182
+          ],
+          [
+            405,
+            310
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "木芽を用ひてもよし",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            366,
+            259
+          ],
+          [
+            366,
+            674
+          ],
+          [
+            381,
+            259
+          ],
+          [
+            381,
+            674
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "味噌に鹽砂糖、胡椒など入て卵の黄味をまぜすりて味淋又は砂糖にて",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            358,
+            169
+          ],
+          [
+            358,
+            262
+          ],
+          [
+            375,
+            169
+          ],
+          [
+            375,
+            262
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "○蚕黄味噌",
+        "isTextline": "true",
+        "confidence": 0.766
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            263
+          ],
+          [
+            347,
+            406
+          ],
+          [
+            359,
+            263
+          ],
+          [
+            359,
+            406
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "延ばす魚田などに用ふ",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            262
+          ],
+          [
+            309,
+            426
+          ],
+          [
+            329,
+            262
+          ],
+          [
+            329,
+            426
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "一四刺肉及膾類",
+        "isTextline": "true",
+        "confidence": 0.698
+      },
+      {
+        "boundingBox": [
+          [
+            205,
+            117
+          ],
+          [
+            205,
+            152
+          ],
+          [
+            217,
+            117
+          ],
+          [
+            217,
+            152
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "恋のさし",
+        "isTextline": "true",
+        "confidence": 0.425
+      },
+      {
+        "boundingBox": [
+          [
+            274,
+            160
+          ],
+          [
+            274,
+            678
+          ],
+          [
+            294,
+            160
+          ],
+          [
+            294,
+            678
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "魚類の刺肉は消化の宜しきものなれども生肉には寄生虫又は伝",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            246,
+            160
+          ],
+          [
+            246,
+            680
+          ],
+          [
+            267,
+            160
+          ],
+          [
+            267,
+            680
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "染病の黴菌など附着すること鮮からざれば危険の虞あり強き酢",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            220,
+            163
+          ],
+          [
+            220,
+            616
+          ],
+          [
+            239,
+            163
+          ],
+          [
+            239,
+            616
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "は穀菌の効あるものなれば刺身には酢を用ふるを良とす",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            192,
+            161
+          ],
+          [
+            192,
+            673
+          ],
+          [
+            212,
+            161
+          ],
+          [
+            212,
+            673
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "魚の刺身は肉の柔にして作り難きときは皮を去りて裏に返し皮",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            177,
+            224
+          ],
+          [
+            177,
+            287
+          ],
+          [
+            187,
+            224
+          ],
+          [
+            187,
+            287
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "別内及雑話",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            173,
+            581
+          ],
+          [
+            173,
+            608
+          ],
+          [
+            182,
+            581
+          ],
+          [
+            182,
+            608
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "五十七",
+        "isTextline": "true",
+        "confidence": 0.462
+      },
+      {
+        "boundingBox": [
+          [
+            113,
+            135
+          ],
+          [
+            113,
+            763
+          ],
+          [
+            126,
+            135
+          ],
+          [
+            126,
+            763
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.329
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_041.jpg",
+    "img_name": "page_041.jpg"
+  }
+}

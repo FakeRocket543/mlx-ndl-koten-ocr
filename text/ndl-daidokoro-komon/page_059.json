@@ -1,0 +1,837 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            763,
+            138
+          ],
+          [
+            763,
+            156
+          ],
+          [
+            779,
+            138
+          ],
+          [
+            779,
+            156
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "塩",
+        "isTextline": "true",
+        "confidence": 0.388
+      },
+      {
+        "boundingBox": [
+          [
+            811,
+            138
+          ],
+          [
+            811,
+            154
+          ],
+          [
+            830,
+            138
+          ],
+          [
+            830,
+            154
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "108",
+        "isTextline": "true",
+        "confidence": 0.377
+      },
+      {
+        "boundingBox": [
+          [
+            712,
+            139
+          ],
+          [
+            712,
+            155
+          ],
+          [
+            726,
+            139
+          ],
+          [
+            726,
+            155
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.395
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            139
+          ],
+          [
+            660,
+            156
+          ],
+          [
+            674,
+            139
+          ],
+          [
+            674,
+            156
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顆",
+        "isTextline": "true",
+        "confidence": 0.369
+      },
+      {
+        "boundingBox": [
+          [
+            608,
+            139
+          ],
+          [
+            608,
+            156
+          ],
+          [
+            621,
+            139
+          ],
+          [
+            621,
+            156
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.494
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            182
+          ],
+          [
+            822,
+            635
+          ],
+          [
+            842,
+            182
+          ],
+          [
+            842,
+            635
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "す。例令水道の水を使ふにいたしましても、暫らく桶へ",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            789,
+            179
+          ],
+          [
+            789,
+            554
+          ],
+          [
+            807,
+            179
+          ],
+          [
+            807,
+            554
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "置いて、上澄を使う方が宜しいのであります。",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            754,
+            194
+          ],
+          [
+            754,
+            630
+          ],
+          [
+            776,
+            194
+          ],
+          [
+            776,
+            630
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "又釜の蓋の重い程御飯がよく出來るのですから、何か",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            721,
+            186
+          ],
+          [
+            721,
+            630
+          ],
+          [
+            741,
+            186
+          ],
+          [
+            741,
+            630
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "少し重い物を蓋の上へ載せますと、御飯が吹き出しても",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            688,
+            188
+          ],
+          [
+            688,
+            629
+          ],
+          [
+            707,
+            188
+          ],
+          [
+            707,
+            629
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "蓋がずれる憂がなく、却つて釜の中がよく蒸れますか",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            654,
+            196
+          ],
+          [
+            654,
+            534
+          ],
+          [
+            673,
+            196
+          ],
+          [
+            673,
+            534
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ら、自然美味い御飯が出來る譯であります。",
+        "isTextline": "true",
+        "confidence": 0.718
+      },
+      {
+        "boundingBox": [
+          [
+            637,
+            203
+          ],
+          [
+            637,
+            313
+          ],
+          [
+            647,
+            203
+          ],
+          [
+            647,
+            313
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "だいすみだ。",
+        "isTextline": "true",
+        "confidence": 0.401
+      },
+      {
+        "boundingBox": [
+          [
+            620,
+            196
+          ],
+          [
+            620,
+            632
+          ],
+          [
+            640,
+            196
+          ],
+          [
+            640,
+            632
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "第二には炭炊きのことですが、この場合には湯炊きに",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            585,
+            184
+          ],
+          [
+            585,
+            635
+          ],
+          [
+            604,
+            184
+          ],
+          [
+            604,
+            635
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "いたしませんでは善い御飯が出來ません。最初先づ一升",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            552,
+            188
+          ],
+          [
+            552,
+            628
+          ],
+          [
+            571,
+            188
+          ],
+          [
+            571,
+            628
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "のお米ならば、一升二合位の水を釜へ張つて、グラ〳〵",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            488,
+            86
+          ],
+          [
+            488,
+            678
+          ],
+          [
+            501,
+            86
+          ],
+          [
+            501,
+            678
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "については、それは、そのものである。その他のものである。それである。それである。それである。それである。それである。それである。",
+        "isTextline": "true",
+        "confidence": 0.434
+      },
+      {
+        "boundingBox": [
+          [
+            374,
+            139
+          ],
+          [
+            374,
+            156
+          ],
+          [
+            387,
+            139
+          ],
+          [
+            387,
+            156
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "関",
+        "isTextline": "true",
+        "confidence": 0.323
+      },
+      {
+        "boundingBox": [
+          [
+            322,
+            137
+          ],
+          [
+            322,
+            153
+          ],
+          [
+            337,
+            137
+          ],
+          [
+            337,
+            153
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.444
+      },
+      {
+        "boundingBox": [
+          [
+            270,
+            135
+          ],
+          [
+            270,
+            154
+          ],
+          [
+            285,
+            135
+          ],
+          [
+            285,
+            154
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "頭",
+        "isTextline": "true",
+        "confidence": 0.402
+      },
+      {
+        "boundingBox": [
+          [
+            423,
+            190
+          ],
+          [
+            423,
+            633
+          ],
+          [
+            444,
+            190
+          ],
+          [
+            444,
+            633
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "と沸立つた時にお米を入れるのです。さうしますと、約",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            410,
+            204
+          ],
+          [
+            410,
+            272
+          ],
+          [
+            419,
+            204
+          ],
+          [
+            419,
+            272
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ぶんかんぐらゐ",
+        "isTextline": "true",
+        "confidence": 0.316
+      },
+      {
+        "boundingBox": [
+          [
+            387,
+            190
+          ],
+          [
+            387,
+            629
+          ],
+          [
+            409,
+            190
+          ],
+          [
+            409,
+            629
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "十分間位でブー〳〵と吹き出しますから、その時には直",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            183
+          ],
+          [
+            355,
+            633
+          ],
+          [
+            377,
+            183
+          ],
+          [
+            377,
+            633
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ぐに火の口を閉ぢて釜の口を閉ぢて釜の口を卸さないと、底の方が焦げ",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            327,
+            186
+          ],
+          [
+            327,
+            304
+          ],
+          [
+            343,
+            186
+          ],
+          [
+            343,
+            304
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "てしまひます。",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            310
+          ],
+          [
+            309,
+            355
+          ],
+          [
+            318,
+            310
+          ],
+          [
+            318,
+            355
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ねんよなし",
+        "isTextline": "true",
+        "confidence": 0.48
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            178
+          ],
+          [
+            290,
+            548
+          ],
+          [
+            314,
+            178
+          ],
+          [
+            314,
+            548
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一〇・・・・・・・・・・〇・・・・・〇〇",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            288,
+            193
+          ],
+          [
+            288,
+            635
+          ],
+          [
+            308,
+            193
+          ],
+          [
+            308,
+            635
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "炭は土釜が一番宜いやうです。堅炭で炊きますと、ど",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            256,
+            184
+          ],
+          [
+            256,
+            550
+          ],
+          [
+            274,
+            184
+          ],
+          [
+            274,
+            550
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "うしても火が強いから焦げる憂ひがあります。",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            195
+          ],
+          [
+            221,
+            626
+          ],
+          [
+            243,
+            195
+          ],
+          [
+            243,
+            626
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "第三には瓦斯炊きのことですが、この瓦斯は眞面目に",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            186,
+            178
+          ],
+          [
+            186,
+            627
+          ],
+          [
+            210,
+            178
+          ],
+          [
+            210,
+            627
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "使用いたしますと、薪と殆んど同様で、而も時間の上か",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            168,
+            132
+          ],
+          [
+            168,
+            149
+          ],
+          [
+            187,
+            132
+          ],
+          [
+            187,
+            149
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "109",
+        "isTextline": "true",
+        "confidence": 0.341
+      },
+      {
+        "boundingBox": [
+          [
+            158,
+            -15
+          ],
+          [
+            158,
+            623
+          ],
+          [
+            181,
+            -15
+          ],
+          [
+            181,
+            623
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            153,
+            180
+          ],
+          [
+            153,
+            627
+          ],
+          [
+            174,
+            180
+          ],
+          [
+            174,
+            627
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "ら申せば薪よりも餘程早いのです。その上鍋炭と云ふも",
+        "isTextline": "true",
+        "confidence": 0.801
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_059.jpg",
+    "img_name": "page_059.jpg"
+  }
+}

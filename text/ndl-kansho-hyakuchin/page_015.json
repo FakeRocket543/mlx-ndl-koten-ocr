@@ -1,0 +1,162 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            537,
+            16
+          ],
+          [
+            537,
+            46
+          ],
+          [
+            545,
+            16
+          ],
+          [
+            545,
+            46
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同断同同同",
+        "isTextline": "true",
+        "confidence": 0.411
+      },
+      {
+        "boundingBox": [
+          [
+            484,
+            35
+          ],
+          [
+            484,
+            432
+          ],
+          [
+            498,
+            35
+          ],
+          [
+            498,
+            432
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "にさしる。それである。それである。それはない。それはない。それはない。",
+        "isTextline": "true",
+        "confidence": 0.402
+      },
+      {
+        "boundingBox": [
+          [
+            485,
+            351
+          ],
+          [
+            485,
+            496
+          ],
+          [
+            493,
+            351
+          ],
+          [
+            493,
+            496
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "私の一人の",
+        "isTextline": "true",
+        "confidence": 0.408
+      },
+      {
+        "boundingBox": [
+          [
+            536,
+            675
+          ],
+          [
+            536,
+            715
+          ],
+          [
+            551,
+            675
+          ],
+          [
+            551,
+            715
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            493,
+            636
+          ],
+          [
+            493,
+            670
+          ],
+          [
+            499,
+            636
+          ],
+          [
+            499,
+            670
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "……………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.349
+      },
+      {
+        "boundingBox": [
+          [
+            486,
+            598
+          ],
+          [
+            486,
+            669
+          ],
+          [
+            493,
+            598
+          ],
+          [
+            493,
+            669
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.33
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 731,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/kansho-hyakuchin/page_015.jpg",
+    "img_name": "page_015.jpg"
+  }
+}

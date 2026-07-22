@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            900,
+            68
+          ],
+          [
+            900,
+            609
+          ],
+          [
+            911,
+            68
+          ],
+          [
+            911,
+            609
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "第一部)四、一九、、九六、九九、九九、九九、九九六、五九、六六、六六、六六、七六、一六、七六、七六、七六、一六、七六、七六、七六、",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            900,
+            160
+          ],
+          [
+            900,
+            715
+          ],
+          [
+            911,
+            160
+          ],
+          [
+            911,
+            715
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "を見込む事ある。それば、それではない。その後にしてそのものと考えられるものである。それを考えてゐる。それである。それである。それである。",
+        "isTextline": "true",
+        "confidence": 0.352
+      },
+      {
+        "boundingBox": [
+          [
+            863,
+            538
+          ],
+          [
+            863,
+            568
+          ],
+          [
+            875,
+            538
+          ],
+          [
+            875,
+            568
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一三八",
+        "isTextline": "true",
+        "confidence": 0.388
+      },
+      {
+        "boundingBox": [
+          [
+            837,
+            159
+          ],
+          [
+            837,
+            613
+          ],
+          [
+            853,
+            159
+          ],
+          [
+            853,
+            613
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "呼吸ハ平穩ニシテ毫モ蒼迫困難ノ状ナク且ツ呼吸ノ都度胸腹部ノ縮張ヲ現ハス",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            813,
+            262
+          ],
+          [
+            813,
+            354
+          ],
+          [
+            826,
+            262
+          ],
+          [
+            826,
+            354
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ロ、屠肉ノ檢査",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            786,
+            155
+          ],
+          [
+            786,
+            659
+          ],
+          [
+            802,
+            155
+          ],
+          [
+            802,
+            659
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "脂肪ハ多ク且ツ硬クシテ白キ丈ケ健全ナルモノトス其甚シク黄色ニ過クルハ不可ナリ",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            156
+          ],
+          [
+            761,
+            663
+          ],
+          [
+            777,
+            156
+          ],
+          [
+            777,
+            663
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "肉ハ硬クシテ彈力アリ其色赤錫色ナルヲ可トス強靱ニシテ噛ミ難キハ劣等ナリ又其色淡",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            735,
+            156
+          ],
+          [
+            735,
+            666
+          ],
+          [
+            752,
+            156
+          ],
+          [
+            752,
+            666
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "クシテ湿リ気アルハ幼牛ノ肉ナリ之ニ反シテ濃キハ老牛ノ肉ナリ深キ素色ナルハ斃牛ノ",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            714,
+            155
+          ],
+          [
+            714,
+            194
+          ],
+          [
+            726,
+            155
+          ],
+          [
+            726,
+            194
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "肉ナリ",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            155
+          ],
+          [
+            686,
+            668
+          ],
+          [
+            701,
+            155
+          ],
+          [
+            701,
+            668
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "肉ノ色ハ腐敗スルニ従ヒ淡クナリ且ツ一種ノ臭気ヲ放チ弾力及硬固ノ性ヲ失ヒ漸次濕潤",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            664,
+            155
+          ],
+          [
+            664,
+            167
+          ],
+          [
+            674,
+            155
+          ],
+          [
+            674,
+            167
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ス",
+        "isTextline": "true",
+        "confidence": 0.565
+      },
+      {
+        "boundingBox": [
+          [
+            635,
+            148
+          ],
+          [
+            635,
+            666
+          ],
+          [
+            652,
+            148
+          ],
+          [
+            652,
+            666
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "良好ナル肉ハ指頭ヲ以テ圧スルトキハ凹ミ之ヲ放ツトキハ舊ニ復ス又小刀ヲ以テ肉片ヲ",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            610,
+            153
+          ],
+          [
+            610,
+            600
+          ],
+          [
+            626,
+            153
+          ],
+          [
+            626,
+            600
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "切断スルトキハ小刀ニ対スル抗抵力均齊ナリ腐敗肉ハ所々其抗抵力ヲ異ニス",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            585,
+            244
+          ],
+          [
+            585,
+            299
+          ],
+          [
+            599,
+            244
+          ],
+          [
+            599,
+            299
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "其二、豚",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            561,
+            258
+          ],
+          [
+            561,
+            366
+          ],
+          [
+            575,
+            258
+          ],
+          [
+            575,
+            366
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "イ、生體健康ノ徴",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            534,
+            155
+          ],
+          [
+            534,
+            667
+          ],
+          [
+            551,
+            155
+          ],
+          [
+            551,
+            667
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "擧動活激ニシテ之ヲ捕フレハ快音ヲ発シテ鳴キ鼻端ハ濕潤ニシテ口腔及舌ハ淡赤色ヲ帯",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            451,
+            151
+          ],
+          [
+            451,
+            665
+          ],
+          [
+            468,
+            151
+          ],
+          [
+            468,
+            665
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ヒ毛ヲ抜ケトモ出血セス尾ハ適度ニ捲キ囘サレ且ツ頻ニ振リ搖カサル右ノ外牛ニ就キ説",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            428,
+            152
+          ],
+          [
+            428,
+            350
+          ],
+          [
+            442,
+            152
+          ],
+          [
+            442,
+            350
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "キタル要件ニ準シテ檢スルヲ要ス",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            403,
+            258
+          ],
+          [
+            403,
+            351
+          ],
+          [
+            416,
+            258
+          ],
+          [
+            416,
+            351
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ロ、屠肉ノ檢査",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            376,
+            150
+          ],
+          [
+            376,
+            667
+          ],
+          [
+            393,
+            150
+          ],
+          [
+            393,
+            667
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "豚肉ハ一般ニ脂肪ニ富ミ肉色ハ淡赤色ヲ呈シ脂肪ハ白色ニシテ軟カナルヲ可トス右ノ外",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            150
+          ],
+          [
+            355,
+            336
+          ],
+          [
+            368,
+            150
+          ],
+          [
+            368,
+            336
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "牛肉の檢査法に準するものとす",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            329,
+            242
+          ],
+          [
+            329,
+            323
+          ],
+          [
+            343,
+            242
+          ],
+          [
+            343,
+            323
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "其三馬肉",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            301,
+            143
+          ],
+          [
+            301,
+            666
+          ],
+          [
+            316,
+            143
+          ],
+          [
+            316,
+            666
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "暗赤色ヲ帯ヒ繊維密ニシテ煮沸スルトキハ一種ノ臭気アリ又泡ヲ生ス脂肪ハ黄色又ハ黄",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            279,
+            147
+          ],
+          [
+            279,
+            268
+          ],
+          [
+            291,
+            147
+          ],
+          [
+            291,
+            268
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "褐色にして軟カナリ",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            250,
+            215
+          ],
+          [
+            250,
+            345
+          ],
+          [
+            266,
+            215
+          ],
+          [
+            266,
+            345
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "第三節鳥肉",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            224,
+            146
+          ],
+          [
+            224,
+            568
+          ],
+          [
+            240,
+            146
+          ],
+          [
+            240,
+            568
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "鳥肉ハ其鳥島ノ健否ヲ檢シテ大抵其肉ノ良否ヲ判断シ得ラルルモノトス",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            202,
+            144
+          ],
+          [
+            202,
+            290
+          ],
+          [
+            216,
+            144
+          ],
+          [
+            216,
+            290
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "生鳥健康ノ徴ハ次ノ如シ",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            173,
+            156
+          ],
+          [
+            173,
+            567
+          ],
+          [
+            189,
+            156
+          ],
+          [
+            189,
+            567
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "1眼、眼光快活ニシテ輝キ常ニ身邊ノ事物ニ注意シ其奉動活液ナリ",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            156
+          ],
+          [
+            149,
+            370
+          ],
+          [
+            164,
+            156
+          ],
+          [
+            164,
+            370
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "2肉冠鮮紅色ヲ帶ヒ且ツ光澤アリ",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            124,
+            530
+          ],
+          [
+            124,
+            561
+          ],
+          [
+            136,
+            530
+          ],
+          [
+            136,
+            561
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "一三九",
+        "isTextline": "true",
+        "confidence": 0.319
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_080.jpg",
+    "img_name": "page_080.jpg"
+  }
+}

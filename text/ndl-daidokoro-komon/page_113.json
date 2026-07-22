@@ -1,0 +1,87 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            914,
+            77
+          ],
+          [
+            914,
+            694
+          ],
+          [
+            932,
+            77
+          ],
+          [
+            932,
+            694
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.485
+      },
+      {
+        "boundingBox": [
+          [
+            489,
+            12
+          ],
+          [
+            489,
+            63
+          ],
+          [
+            497,
+            12
+          ],
+          [
+            497,
+            63
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.302
+      },
+      {
+        "boundingBox": [
+          [
+            500,
+            80
+          ],
+          [
+            500,
+            698
+          ],
+          [
+            531,
+            80
+          ],
+          [
+            531,
+            698
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一同二十一日",
+        "isTextline": "true",
+        "confidence": 0.363
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_113.jpg",
+    "img_name": "page_113.jpg"
+  }
+}

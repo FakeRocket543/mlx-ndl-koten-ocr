@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            754,
+            160
+          ],
+          [
+            754,
+            177
+          ],
+          [
+            769,
+            160
+          ],
+          [
+            769,
+            177
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "側",
+        "isTextline": "true",
+        "confidence": 0.321
+      },
+      {
+        "boundingBox": [
+          [
+            702,
+            160
+          ],
+          [
+            702,
+            176
+          ],
+          [
+            716,
+            160
+          ],
+          [
+            716,
+            176
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.324
+      },
+      {
+        "boundingBox": [
+          [
+            650,
+            159
+          ],
+          [
+            650,
+            176
+          ],
+          [
+            665,
+            159
+          ],
+          [
+            665,
+            176
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.415
+      },
+      {
+        "boundingBox": [
+          [
+            597,
+            158
+          ],
+          [
+            597,
+            176
+          ],
+          [
+            613,
+            158
+          ],
+          [
+            613,
+            176
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            812,
+            207
+          ],
+          [
+            812,
+            655
+          ],
+          [
+            834,
+            207
+          ],
+          [
+            834,
+            655
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "拔けてしまひます。ですから塩燒きでも味噌漬でも、何",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            204
+          ],
+          [
+            778,
+            659
+          ],
+          [
+            800,
+            204
+          ],
+          [
+            800,
+            659
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "によらずすべて焼着は、強い遠火で焼けば、早く火が通",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            202
+          ],
+          [
+            744,
+            657
+          ],
+          [
+            767,
+            202
+          ],
+          [
+            767,
+            657
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ります。一番好い方法は、七輪に堅炭を入れ、火気を盛",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            711,
+            202
+          ],
+          [
+            711,
+            656
+          ],
+          [
+            732,
+            202
+          ],
+          [
+            732,
+            656
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "んにし、煉瓦を兩側へ横に並べ、その上に鐵串でも網で",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            677,
+            209
+          ],
+          [
+            677,
+            652
+          ],
+          [
+            698,
+            209
+          ],
+          [
+            698,
+            652
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "も載せて燒けば、味も抜けず、眞まで火が通つて美味し",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            644,
+            209
+          ],
+          [
+            644,
+            343
+          ],
+          [
+            661,
+            209
+          ],
+          [
+            661,
+            343
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "く喰べられます。",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            628,
+            227
+          ],
+          [
+            628,
+            263
+          ],
+          [
+            636,
+            227
+          ],
+          [
+            636,
+            263
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "にぎかな",
+        "isTextline": "true",
+        "confidence": 0.324
+      },
+      {
+        "boundingBox": [
+          [
+            610,
+            216
+          ],
+          [
+            610,
+            653
+          ],
+          [
+            631,
+            216
+          ],
+          [
+            631,
+            653
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "煮肴は、鯛のやうな身の白い魚は、一度油で揚げてか",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            575,
+            207
+          ],
+          [
+            575,
+            649
+          ],
+          [
+            596,
+            207
+          ],
+          [
+            596,
+            649
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ら煮ると美味しくなります。また煮る時に魚の汁の中へ",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            540,
+            207
+          ],
+          [
+            540,
+            652
+          ],
+          [
+            563,
+            207
+          ],
+          [
+            563,
+            652
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "葛を少し溶かし込んで魚の上にかけて食べるのも中々美",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            484,
+            1
+          ],
+          [
+            484,
+            547
+          ],
+          [
+            496,
+            1
+          ],
+          [
+            496,
+            547
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            484,
+            219
+          ],
+          [
+            484,
+            792
+          ],
+          [
+            496,
+            219
+          ],
+          [
+            496,
+            792
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "いる。それである。それである。それである。これである。それである。それである。それである。それである。それである。それである。それである。",
+        "isTextline": "true",
+        "confidence": 0.347
+      },
+      {
+        "boundingBox": [
+          [
+            367,
+            159
+          ],
+          [
+            367,
+            176
+          ],
+          [
+            380,
+            159
+          ],
+          [
+            380,
+            176
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "控",
+        "isTextline": "true",
+        "confidence": 0.436
+      },
+      {
+        "boundingBox": [
+          [
+            315,
+            160
+          ],
+          [
+            315,
+            176
+          ],
+          [
+            329,
+            160
+          ],
+          [
+            329,
+            176
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.442
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            160
+          ],
+          [
+            263,
+            175
+          ],
+          [
+            278,
+            160
+          ],
+          [
+            278,
+            175
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.372
+      },
+      {
+        "boundingBox": [
+          [
+            161,
+            159
+          ],
+          [
+            161,
+            175
+          ],
+          [
+            182,
+            159
+          ],
+          [
+            182,
+            175
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "121",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            160
+          ],
+          [
+            212,
+            177
+          ],
+          [
+            225,
+            160
+          ],
+          [
+            225,
+            177
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.35
+      },
+      {
+        "boundingBox": [
+          [
+            422,
+            206
+          ],
+          [
+            422,
+            653
+          ],
+          [
+            442,
+            206
+          ],
+          [
+            442,
+            653
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "味しいものです。すべて魚を煮るのには、まづ第一に醤",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            203
+          ],
+          [
+            388,
+            657
+          ],
+          [
+            409,
+            203
+          ],
+          [
+            409,
+            657
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "油と水とを入れて煮立て、その上に味淋をさしてから煮",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            356,
+            205
+          ],
+          [
+            356,
+            655
+          ],
+          [
+            377,
+            205
+          ],
+          [
+            377,
+            655
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "るのが好いのです、お砂糖を用ひますと味が悪くなりま",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            322,
+            204
+          ],
+          [
+            322,
+            561
+          ],
+          [
+            341,
+            204
+          ],
+          [
+            341,
+            561
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "すからなるべく使はない方が好いやうです。",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            288,
+            219
+          ],
+          [
+            288,
+            655
+          ],
+          [
+            309,
+            219
+          ],
+          [
+            309,
+            655
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "章魚のやうな肉の堅いものを煮る時には、塩で洗はず",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            256,
+            211
+          ],
+          [
+            256,
+            651
+          ],
+          [
+            275,
+            211
+          ],
+          [
+            275,
+            651
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "にすぐ大根でよく叩き、その大根を刻んで一緒にゆでる",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            237,
+            228
+          ],
+          [
+            237,
+            246
+          ],
+          [
+            247,
+            228
+          ],
+          [
+            247,
+            246
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "やは",
+        "isTextline": "true",
+        "confidence": 0.656
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            209
+          ],
+          [
+            221,
+            379
+          ],
+          [
+            237,
+            209
+          ],
+          [
+            237,
+            379
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "と柔らかになります。",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            186,
+            217
+          ],
+          [
+            186,
+            655
+          ],
+          [
+            208,
+            217
+          ],
+          [
+            208,
+            655
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "一鮑も章魚と同じやうに、大根で雨面を叩いて、糠でく",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            153,
+            207
+          ],
+          [
+            153,
+            656
+          ],
+          [
+            174,
+            207
+          ],
+          [
+            174,
+            656
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "るんでゆでると柔らかになります。一體糠は物を柔らか",
+        "isTextline": "true",
+        "confidence": 0.78
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_065.jpg",
+    "img_name": "page_065.jpg"
+  }
+}

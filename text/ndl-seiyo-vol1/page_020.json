@@ -1,0 +1,462 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2970,
+            284
+          ],
+          [
+            2970,
+            2378
+          ],
+          [
+            3026,
+            284
+          ],
+          [
+            3026,
+            2378
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            2782,
+            864
+          ],
+          [
+            2782,
+            2435
+          ],
+          [
+            2865,
+            864
+          ],
+          [
+            2865,
+            2435
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "○牛乳ヲ成ル器ハ玻璃又ハ○砂糖ヲ入ル器ハ銀又玻璃又磁",
+        "isTextline": "true",
+        "confidence": 0.611
+      },
+      {
+        "boundingBox": [
+          [
+            2698,
+            894
+          ],
+          [
+            2698,
+            1497
+          ],
+          [
+            2764,
+            894
+          ],
+          [
+            2764,
+            1497
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "磁噐アリ茶又ハ「カスル」ニ加",
+        "isTextline": "true",
+        "confidence": 0.585
+      },
+      {
+        "boundingBox": [
+          [
+            2693,
+            867
+          ],
+          [
+            2693,
+            2442
+          ],
+          [
+            2767,
+            867
+          ],
+          [
+            2767,
+            2442
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "磁噐アリ茶又ハ「カフ」」ニ加器等ヲ以テ製シタルアリ俗ニ云",
+        "isTextline": "true",
+        "confidence": 0.578
+      },
+      {
+        "boundingBox": [
+          [
+            2608,
+            896
+          ],
+          [
+            2608,
+            1501
+          ],
+          [
+            2668,
+            896
+          ],
+          [
+            2668,
+            1501
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ヘン為メナリ若シ牛乳ナキト",
+        "isTextline": "true",
+        "confidence": 0.565
+      },
+      {
+        "boundingBox": [
+          [
+            2605,
+            888
+          ],
+          [
+            2605,
+            2437
+          ],
+          [
+            2674,
+            888
+          ],
+          [
+            2674,
+            2437
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ヘン為メナリ若シ牛乳ナキト棒砂糖ト云モノヲ用ユルトキハ五",
+        "isTextline": "true",
+        "confidence": 0.614
+      },
+      {
+        "boundingBox": [
+          [
+            2510,
+            881
+          ],
+          [
+            2510,
+            2445
+          ],
+          [
+            2587,
+            881
+          ],
+          [
+            2587,
+            2445
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "キハ乾牛乳ヲ水ヲ以テ溶分四方ノ霰ノ如クニ切リ図ノ如",
+        "isTextline": "true",
+        "confidence": 0.67
+      },
+      {
+        "boundingBox": [
+          [
+            2428,
+            1722
+          ],
+          [
+            2428,
+            2445
+          ],
+          [
+            2497,
+            1722
+          ],
+          [
+            2497,
+            2445
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "キ鋏ミ状ノモノヲ以テ狭ムヘシ砂糖",
+        "isTextline": "true",
+        "confidence": 0.588
+      },
+      {
+        "boundingBox": [
+          [
+            2422,
+            900
+          ],
+          [
+            2422,
+            1315
+          ],
+          [
+            2489,
+            900
+          ],
+          [
+            2489,
+            1315
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "解セシメテ用ユベシ",
+        "isTextline": "true",
+        "confidence": 0.552
+      },
+      {
+        "boundingBox": [
+          [
+            2337,
+            1720
+          ],
+          [
+            2337,
+            2174
+          ],
+          [
+            2414,
+            1720
+          ],
+          [
+            2414,
+            2174
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ナレハ小匙ヲ用ユベシ。",
+        "isTextline": "true",
+        "confidence": 0.624
+      },
+      {
+        "boundingBox": [
+          [
+            1429,
+            911
+          ],
+          [
+            1429,
+            2434
+          ],
+          [
+            1517,
+            911
+          ],
+          [
+            1517,
+            2434
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○茶又ハ「カーヒー」ハ菓子ヲ食フトキニ出スベケレトモ若好ム又",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            1293,
+            932
+          ],
+          [
+            1293,
+            2439
+          ],
+          [
+            1369,
+            932
+          ],
+          [
+            1369,
+            2439
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "アリテ始ヨリ之ヲ望メバ與フベシ茶ハ我國ノ茶ヲ用ユベシ「カフル",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            1140,
+            953
+          ],
+          [
+            1140,
+            2433
+          ],
+          [
+            1233,
+            953
+          ],
+          [
+            1233,
+            2433
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ー」ハ舶来ノ品ナリ「茶ニ非ス「カフヒー」ニ非ス別ニ一種ノ",
+        "isTextline": "true",
+        "confidence": 0.733
+      },
+      {
+        "boundingBox": [
+          [
+            1001,
+            948
+          ],
+          [
+            1001,
+            1633
+          ],
+          [
+            1075,
+            948
+          ],
+          [
+            1075,
+            1633
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "「チヨクレス」ト云モノアリ是",
+        "isTextline": "true",
+        "confidence": 0.74
+      },
+      {
+        "boundingBox": [
+          [
+            859,
+            943
+          ],
+          [
+            859,
+            1619
+          ],
+          [
+            938,
+            943
+          ],
+          [
+            938,
+            1619
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "レモ亦用ユベシ茶碗皿共ニ",
+        "isTextline": "true",
+        "confidence": 0.74
+      },
+      {
+        "boundingBox": [
+          [
+            705,
+            936
+          ],
+          [
+            705,
+            1610
+          ],
+          [
+            792,
+            936
+          ],
+          [
+            792,
+            1610
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "磁噐ヲ佳トス我國ノ九一",
+        "isTextline": "true",
+        "confidence": 0.684
+      },
+      {
+        "boundingBox": [
+          [
+            567,
+            944
+          ],
+          [
+            567,
+            1360
+          ],
+          [
+            652,
+            944
+          ],
+          [
+            652,
+            1360
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "谷焼家モ可ナリ",
+        "isTextline": "true",
+        "confidence": 0.758
+      },
+      {
+        "boundingBox": [
+          [
+            438,
+            1177
+          ],
+          [
+            438,
+            1407
+          ],
+          [
+            491,
+            1177
+          ],
+          [
+            491,
+            1407
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.516
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_020.jpg",
+    "img_name": "page_020.jpg"
+  }
+}

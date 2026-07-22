@@ -1,0 +1,487 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3377,
+            332
+          ],
+          [
+            3377,
+            2729
+          ],
+          [
+            3434,
+            332
+          ],
+          [
+            3434,
+            2729
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.362
+      },
+      {
+        "boundingBox": [
+          [
+            3138,
+            715
+          ],
+          [
+            3138,
+            2525
+          ],
+          [
+            3213,
+            715
+          ],
+          [
+            3213,
+            2525
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "し薄く掌で押平め更に中央邊に箆腹て筋を押回ませ桃形と為し胡麻",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            3044,
+            716
+          ],
+          [
+            3044,
+            2539
+          ],
+          [
+            3119,
+            716
+          ],
+          [
+            3119,
+            2539
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "油敷の鐡板鍋面に間を離し列べ入れ上面に黄身汁を刷毛に浸し塗り",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            2955,
+            732
+          ],
+          [
+            2955,
+            2515
+          ],
+          [
+            3025,
+            732
+          ],
+          [
+            3025,
+            2515
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "直に上火下火等の強熱の火蓋竈に差込み蓋を閉ぢ注意して程良く薄",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            2863,
+            722
+          ],
+          [
+            2863,
+            1829
+          ],
+          [
+            2928,
+            722
+          ],
+          [
+            2928,
+            1829
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一焼色を附け焼揚げ稍冷し取離し用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            2782,
+            644
+          ],
+          [
+            2782,
+            688
+          ],
+          [
+            2818,
+            644
+          ],
+          [
+            2818,
+            688
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "庭",
+        "isTextline": "true",
+        "confidence": 0.309
+      },
+      {
+        "boundingBox": [
+          [
+            1634,
+            1012
+          ],
+          [
+            1634,
+            1927
+          ],
+          [
+            1716,
+            1012
+          ],
+          [
+            1716,
+            1927
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "第七章餅菓子類製法",
+        "isTextline": "true",
+        "confidence": 0.749
+      },
+      {
+        "boundingBox": [
+          [
+            1451,
+            1130
+          ],
+          [
+            1451,
+            1182
+          ],
+          [
+            1503,
+            1130
+          ],
+          [
+            1503,
+            1182
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.604
+      },
+      {
+        "boundingBox": [
+          [
+            1485,
+            1132
+          ],
+          [
+            1485,
+            1183
+          ],
+          [
+            1545,
+            1132
+          ],
+          [
+            1545,
+            1183
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "速",
+        "isTextline": "true",
+        "confidence": 0.523
+      },
+      {
+        "boundingBox": [
+          [
+            1460,
+            1184
+          ],
+          [
+            1460,
+            1425
+          ],
+          [
+            1544,
+            1184
+          ],
+          [
+            1544,
+            1425
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "今阪餅",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            1330,
+            702
+          ],
+          [
+            1330,
+            2548
+          ],
+          [
+            1409,
+            702
+          ],
+          [
+            1409,
+            2548
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "是は寒酒白玉粉を五拾匁程鉢内に投じ其中に清水を少許宛注ぎ入れ",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            1237,
+            713
+          ],
+          [
+            1237,
+            2540
+          ],
+          [
+            1317,
+            713
+          ],
+          [
+            1317,
+            2540
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "平手て塊を押潰し集結し堅く捏ね固めて濡布に包み布端を糸て括り",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            1146,
+            712
+          ],
+          [
+            1146,
+            2544
+          ],
+          [
+            1227,
+            712
+          ],
+          [
+            1227,
+            2544
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "薄く押擴げて沸騰せる熱湯中に入れ充分煮沸し上面に浮揚がる様な",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            1053,
+            714
+          ],
+          [
+            1053,
+            2540
+          ],
+          [
+            1133,
+            714
+          ],
+          [
+            1133,
+            2540
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "るを程度とし箸で摘み取り布を去り濡鉢中に移し擂棒で擦交ぜ柔や",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            959,
+            711
+          ],
+          [
+            959,
+            2544
+          ],
+          [
+            1040,
+            711
+          ],
+          [
+            1040,
+            2544
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "かに、為し浮粉上に揚げ周囲に粉を附け五匁位宛に切分けて左掌に載",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            868,
+            723
+          ],
+          [
+            868,
+            2523
+          ],
+          [
+            945,
+            723
+          ],
+          [
+            945,
+            2523
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "せ、右手に箆を持ちて赤豆並餡を八匁程掬ひ取り種中に徐々と押詰入",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            776,
+            723
+          ],
+          [
+            776,
+            2537
+          ],
+          [
+            852,
+            723
+          ],
+          [
+            852,
+            2537
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "れ底を確と寄せ括り附合して小判状に転ばし延べ粳粉を少々塗敷し",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            646
+          ],
+          [
+            686,
+            1639
+          ],
+          [
+            752,
+            646
+          ],
+          [
+            752,
+            1639
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "板上に列べ稍冷し固めて用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            487,
+            433
+          ],
+          [
+            487,
+            2204
+          ],
+          [
+            534,
+            433
+          ],
+          [
+            534,
+            2204
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.339
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_099.jpg",
+    "img_name": "page_099.jpg"
+  }
+}

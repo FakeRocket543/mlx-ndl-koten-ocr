@@ -1,0 +1,1012 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            878,
+            152
+          ],
+          [
+            878,
+            747
+          ],
+          [
+            894,
+            152
+          ],
+          [
+            894,
+            747
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.555
+      },
+      {
+        "boundingBox": [
+          [
+            815,
+            232
+          ],
+          [
+            815,
+            320
+          ],
+          [
+            825,
+            232
+          ],
+          [
+            825,
+            320
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "衛生食物調理法",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            793,
+            160
+          ],
+          [
+            793,
+            660
+          ],
+          [
+            809,
+            160
+          ],
+          [
+            809,
+            660
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "○古蕎麥を着くするには熱湯にて捏ぬるとき蕎麦の粟の搾り汁を入れべし",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            790,
+            170
+          ],
+          [
+            790,
+            244
+          ],
+          [
+            806,
+            170
+          ],
+          [
+            806,
+            244
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○古蕎麦",
+        "isTextline": "true",
+        "confidence": 0.562
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            172
+          ],
+          [
+            761,
+            228
+          ],
+          [
+            777,
+            172
+          ],
+          [
+            777,
+            228
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○菌類",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            772,
+            233
+          ],
+          [
+            772,
+            679
+          ],
+          [
+            787,
+            233
+          ],
+          [
+            787,
+            679
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "の盗の中の砂を去るには莖の方を箸にて挟み持ち蓋の上を肝の箸にてた",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            751,
+            240
+          ],
+          [
+            751,
+            293
+          ],
+          [
+            762,
+            240
+          ],
+          [
+            762,
+            293
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "たくべし",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            728,
+            161
+          ],
+          [
+            728,
+            657
+          ],
+          [
+            744,
+            161
+          ],
+          [
+            744,
+            657
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○乾椎茸を生の如く爲すには茸の中にて白きを選み砂糖水に漬け置くべし",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            724,
+            170
+          ],
+          [
+            724,
+            241
+          ],
+          [
+            741,
+            170
+          ],
+          [
+            741,
+            241
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○乾椎茸",
+        "isTextline": "true",
+        "confidence": 0.399
+      },
+      {
+        "boundingBox": [
+          [
+            695,
+            172
+          ],
+          [
+            695,
+            225
+          ],
+          [
+            714,
+            172
+          ],
+          [
+            714,
+            225
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○梅干",
+        "isTextline": "true",
+        "confidence": 0.76
+      },
+      {
+        "boundingBox": [
+          [
+            707,
+            230
+          ],
+          [
+            707,
+            684
+          ],
+          [
+            723,
+            230
+          ],
+          [
+            723,
+            684
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "を遂に切るには海肉を揺りて宴麗にして薄く般に延し付け助炭にて乾か",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            685,
+            235
+          ],
+          [
+            685,
+            686
+          ],
+          [
+            700,
+            235
+          ],
+          [
+            700,
+            686
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "し酢にてしめして取り、せんに打つなり夏漉しとは篩子の裏よりすり付",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            663,
+            184
+          ],
+          [
+            663,
+            297
+          ],
+          [
+            675,
+            184
+          ],
+          [
+            675,
+            297
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "けて漉すことなり",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            641,
+            168
+          ],
+          [
+            641,
+            641
+          ],
+          [
+            657,
+            168
+          ],
+          [
+            657,
+            641
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○蓮根を白く湯煮するには米汁に入れ浮かぬ様に爲し置きて湯煮すべし",
+        "isTextline": "true",
+        "confidence": 0.733
+      },
+      {
+        "boundingBox": [
+          [
+            636,
+            170
+          ],
+          [
+            636,
+            227
+          ],
+          [
+            654,
+            170
+          ],
+          [
+            654,
+            227
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "○蓮根",
+        "isTextline": "true",
+        "confidence": 0.334
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            172
+          ],
+          [
+            609,
+            244
+          ],
+          [
+            625,
+            172
+          ],
+          [
+            625,
+            244
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "○烏の骨",
+        "isTextline": "true",
+        "confidence": 0.684
+      },
+      {
+        "boundingBox": [
+          [
+            601,
+            259
+          ],
+          [
+            601,
+            268
+          ],
+          [
+            611,
+            259
+          ],
+          [
+            611,
+            268
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "七",
+        "isTextline": "true",
+        "confidence": 0.43
+      },
+      {
+        "boundingBox": [
+          [
+            619,
+            245
+          ],
+          [
+            619,
+            680
+          ],
+          [
+            635,
+            245
+          ],
+          [
+            635,
+            680
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "を敲くとき能く飛び散るなり之れを防ぐには葛の粉少し入れて酸くべ",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            577,
+            170
+          ],
+          [
+            577,
+            592
+          ],
+          [
+            592,
+            170
+          ],
+          [
+            592,
+            592
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "○小鮒の錠を去るには擂鉢に入れ筋の葉と共にかきまはすべし",
+        "isTextline": "true",
+        "confidence": 0.725
+      },
+      {
+        "boundingBox": [
+          [
+            556,
+            189
+          ],
+          [
+            556,
+            683
+          ],
+          [
+            572,
+            189
+          ],
+          [
+            572,
+            683
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "の流味を去るには湯煮するとき炭酸曹達を入れ又は鑵の焼火箸を五六本入れ",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            547,
+            173
+          ],
+          [
+            547,
+            208
+          ],
+          [
+            562,
+            173
+          ],
+          [
+            562,
+            208
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "○緋",
+        "isTextline": "true",
+        "confidence": 0.602
+      },
+      {
+        "boundingBox": [
+          [
+            538,
+            214
+          ],
+          [
+            538,
+            268
+          ],
+          [
+            548,
+            214
+          ],
+          [
+            548,
+            268
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "置くべし",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            514,
+            168
+          ],
+          [
+            514,
+            504
+          ],
+          [
+            529,
+            168
+          ],
+          [
+            529,
+            504
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○荒布を柔に煮るには酢を少し入れて湯煮すべし",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            492,
+            183
+          ],
+          [
+            492,
+            762
+          ],
+          [
+            506,
+            183
+          ],
+          [
+            506,
+            762
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ればしいものである。その間には、その中では、そのようとして、その他の人のものである。その後の",
+        "isTextline": "true",
+        "confidence": 0.381
+      },
+      {
+        "boundingBox": [
+          [
+            471,
+            172
+          ],
+          [
+            471,
+            692
+          ],
+          [
+            486,
+            172
+          ],
+          [
+            486,
+            692
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "うだは又は奥もづくにても灰を揉み付けてぬる湯にて洗ひばぬるは取るゝな",
+        "isTextline": "true",
+        "confidence": 0.617
+      },
+      {
+        "boundingBox": [
+          [
+            463,
+            173
+          ],
+          [
+            463,
+            247
+          ],
+          [
+            480,
+            173
+          ],
+          [
+            480,
+            247
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "○生藻屑",
+        "isTextline": "true",
+        "confidence": 0.725
+      },
+      {
+        "boundingBox": [
+          [
+            457,
+            258
+          ],
+          [
+            457,
+            269
+          ],
+          [
+            464,
+            258
+          ],
+          [
+            464,
+            269
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "り",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            267
+          ],
+          [
+            409,
+            430
+          ],
+          [
+            426,
+            267
+          ],
+          [
+            426,
+            430
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一二出し汁の事",
+        "isTextline": "true",
+        "confidence": 0.736
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            120
+          ],
+          [
+            309,
+            157
+          ],
+          [
+            328,
+            120
+          ],
+          [
+            328,
+            157
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "及見布代",
+        "isTextline": "true",
+        "confidence": 0.481
+      },
+      {
+        "boundingBox": [
+          [
+            366,
+            173
+          ],
+          [
+            366,
+            672
+          ],
+          [
+            386,
+            173
+          ],
+          [
+            386,
+            672
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "出し汁は即香味料にして食物を佳味ならしめ消化力を鼓舞する",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            337,
+            171
+          ],
+          [
+            337,
+            676
+          ],
+          [
+            358,
+            171
+          ],
+          [
+            358,
+            676
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "には必要のものなり料理家は之を製するに出しを直に沸騰中に",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            166
+          ],
+          [
+            309,
+            681
+          ],
+          [
+            329,
+            166
+          ],
+          [
+            329,
+            681
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "入れて製す田舎流義は食物の煮んとするとき急ぎ鰹節を削りて",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            279,
+            165
+          ],
+          [
+            279,
+            683
+          ],
+          [
+            300,
+            165
+          ],
+          [
+            300,
+            683
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "投げ込むなり、さるもよけれど餘りに出しを澤山入るゝときは食",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            250,
+            164
+          ],
+          [
+            250,
+            683
+          ],
+          [
+            272,
+            164
+          ],
+          [
+            272,
+            683
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "物本來の味を隠し昆布だしは昆布臭く鰹節だしは鰹節臭し本来",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            230,
+            120
+          ],
+          [
+            230,
+            156
+          ],
+          [
+            242,
+            120
+          ],
+          [
+            242,
+            156
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "桃井だし",
+        "isTextline": "true",
+        "confidence": 0.455
+      },
+      {
+        "boundingBox": [
+          [
+            222,
+            170
+          ],
+          [
+            222,
+            677
+          ],
+          [
+            242,
+            170
+          ],
+          [
+            242,
+            677
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "高尚なる味を得んとするには鰹節は薄く削り昆布椎茸は能く洗",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            193,
+            165
+          ],
+          [
+            193,
+            680
+          ],
+          [
+            213,
+            165
+          ],
+          [
+            213,
+            680
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "ひ清めて十二時間程軟水又は一旦煮沸して冷したる水の上澄を",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            178,
+            227
+          ],
+          [
+            178,
+            291
+          ],
+          [
+            187,
+            227
+          ],
+          [
+            187,
+            291
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "出し汁の事",
+        "isTextline": "true",
+        "confidence": 0.644
+      },
+      {
+        "boundingBox": [
+          [
+            173,
+            590
+          ],
+          [
+            173,
+            615
+          ],
+          [
+            184,
+            590
+          ],
+          [
+            184,
+            615
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "五十一",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            108,
+            39
+          ],
+          [
+            108,
+            731
+          ],
+          [
+            124,
+            39
+          ],
+          [
+            124,
+            731
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.426
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_038.jpg",
+    "img_name": "page_038.jpg"
+  }
+}

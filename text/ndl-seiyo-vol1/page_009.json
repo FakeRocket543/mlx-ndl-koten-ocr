@@ -1,0 +1,412 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2514,
+            2085
+          ],
+          [
+            2514,
+            2126
+          ],
+          [
+            2563,
+            2085
+          ],
+          [
+            2563,
+            2126
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "□□□□□□□□",
+        "isTextline": "true",
+        "confidence": 0.352
+      },
+      {
+        "boundingBox": [
+          [
+            1380,
+            855
+          ],
+          [
+            1380,
+            1387
+          ],
+          [
+            1478,
+            855
+          ],
+          [
+            1478,
+            1387
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "西洋料洋料洋料洋料洋料洋料洋料",
+        "isTextline": "true",
+        "confidence": 0.464
+      },
+      {
+        "boundingBox": [
+          [
+            1318,
+            899
+          ],
+          [
+            1318,
+            1266
+          ],
+          [
+            1385,
+            899
+          ],
+          [
+            1385,
+            1266
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "十二日",
+        "isTextline": "true",
+        "confidence": 0.518
+      },
+      {
+        "boundingBox": [
+          [
+            1228,
+            922
+          ],
+          [
+            1228,
+            1261
+          ],
+          [
+            1307,
+            922
+          ],
+          [
+            1307,
+            1261
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "十九月十九日",
+        "isTextline": "true",
+        "confidence": 0.524
+      },
+      {
+        "boundingBox": [
+          [
+            1094,
+            839
+          ],
+          [
+            1094,
+            2416
+          ],
+          [
+            1203,
+            839
+          ],
+          [
+            1203,
+            2416
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "七一七十四晶ノ為ニス然レ水或午乳等ノヿ",
+        "isTextline": "true",
+        "confidence": 0.728
+      },
+      {
+        "boundingBox": [
+          [
+            943,
+            911
+          ],
+          [
+            943,
+            2418
+          ],
+          [
+            1044,
+            911
+          ],
+          [
+            1044,
+            2418
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ニ書シ及ベルハ食膳ニ大関係ノモノナレハ",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            815,
+            1565
+          ],
+          [
+            815,
+            2431
+          ],
+          [
+            924,
+            1565
+          ],
+          [
+            924,
+            2431
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ツ略食業ニ上スヘキ次序",
+        "isTextline": "true",
+        "confidence": 0.309
+      },
+      {
+        "boundingBox": [
+          [
+            800,
+            905
+          ],
+          [
+            800,
+            2450
+          ],
+          [
+            906,
+            905
+          ],
+          [
+            906,
+            2450
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "擧ケザルヲ得ス且ツ略食案ニ上スヘキ次序",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            662,
+            927
+          ],
+          [
+            662,
+            1647
+          ],
+          [
+            747,
+            927
+          ],
+          [
+            747,
+            1647
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ヲ書シ及シモ亦然リ",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            515,
+            891
+          ],
+          [
+            515,
+            2441
+          ],
+          [
+            623,
+            891
+          ],
+          [
+            623,
+            2441
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "書中原名ヲ存シテ飜譯セザルハ強テ字ヲ施",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            481,
+            352
+          ],
+          [
+            481,
+            444
+          ],
+          [
+            500,
+            352
+          ],
+          [
+            500,
+            444
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "十一月十一日",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            460,
+            347
+          ],
+          [
+            460,
+            444
+          ],
+          [
+            479,
+            347
+          ],
+          [
+            479,
+            444
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "安政五月一日",
+        "isTextline": "true",
+        "confidence": 0.405
+      },
+      {
+        "boundingBox": [
+          [
+            438,
+            343
+          ],
+          [
+            438,
+            441
+          ],
+          [
+            457,
+            343
+          ],
+          [
+            457,
+            441
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "同二十二日",
+        "isTextline": "true",
+        "confidence": 0.48
+      },
+      {
+        "boundingBox": [
+          [
+            414,
+            358
+          ],
+          [
+            414,
+            438
+          ],
+          [
+            433,
+            358
+          ],
+          [
+            433,
+            438
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "供給人",
+        "isTextline": "true",
+        "confidence": 0.475
+      },
+      {
+        "boundingBox": [
+          [
+            389,
+            1168
+          ],
+          [
+            389,
+            1386
+          ],
+          [
+            446,
+            1168
+          ],
+          [
+            446,
+            1386
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.563
+      },
+      {
+        "boundingBox": [
+          [
+            389,
+            355
+          ],
+          [
+            389,
+            442
+          ],
+          [
+            411,
+            355
+          ],
+          [
+            411,
+            442
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "同所",
+        "isTextline": "true",
+        "confidence": 0.472
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_009.jpg",
+    "img_name": "page_009.jpg"
+  }
+}

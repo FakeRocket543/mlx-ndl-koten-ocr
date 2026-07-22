@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3045,
+            701
+          ],
+          [
+            3045,
+            2585
+          ],
+          [
+            3118,
+            701
+          ],
+          [
+            3118,
+            2585
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "き交ぜ濃き流動體に煉詰て煮加減を掬ひ垂して見計り火を去り其",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            2953,
+            827
+          ],
+          [
+            2953,
+            2544
+          ],
+          [
+            3023,
+            827
+          ],
+          [
+            3023,
+            2544
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "中に青柚皮を大根擦金で擦下し香附く程加へ交ぜて壺類に移し入",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            2861,
+            825
+          ],
+          [
+            2861,
+            2549
+          ],
+          [
+            2931,
+            825
+          ],
+          [
+            2931,
+            2549
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "れ充分熱気を抜き冷し蓋を被せ貯へつゝ用ゆるもよろし尚蒸し戻",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            2769,
+            818
+          ],
+          [
+            2769,
+            2548
+          ],
+          [
+            2837,
+            818
+          ],
+          [
+            2837,
+            2548
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "した種皮は最も敏速に餡を入れて折曲る様又蒸し過すと種皮は縮",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            2682,
+            821
+          ],
+          [
+            2682,
+            1365
+          ],
+          [
+            2731,
+            821
+          ],
+          [
+            2731,
+            1365
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "み見苦しくなるべし",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            2599,
+            667
+          ],
+          [
+            2599,
+            719
+          ],
+          [
+            2644,
+            667
+          ],
+          [
+            2644,
+            719
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.332
+      },
+      {
+        "boundingBox": [
+          [
+            2541,
+            1143
+          ],
+          [
+            2541,
+            1370
+          ],
+          [
+            2614,
+            1143
+          ],
+          [
+            2614,
+            1370
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "浪の華",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            2399,
+            736
+          ],
+          [
+            2399,
+            2546
+          ],
+          [
+            2467,
+            736
+          ],
+          [
+            2467,
+            2546
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "是は厚さ二分圓身直径二寸内外で鹽味を附け白色に焼膨脹した生地",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            2305,
+            705
+          ],
+          [
+            2305,
+            2560
+          ],
+          [
+            2376,
+            705
+          ],
+          [
+            2376,
+            2560
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "種を焼種屋より求め葭上に列べ弱熱の遠火にかざし能く乾燥し置き",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            2214,
+            719
+          ],
+          [
+            2214,
+            2563
+          ],
+          [
+            2286,
+            719
+          ],
+          [
+            2286,
+            2563
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一次に小鍋内に白擦蜜を少々投じ弱火に当て箆先で突き交ぜ解し清水",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            2122,
+            748
+          ],
+          [
+            2122,
+            2544
+          ],
+          [
+            2194,
+            748
+          ],
+          [
+            2194,
+            2544
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "数滴加へ混ぜ溶き展ばして一寸暖め其溶蜜を毛足長き刷毛先に浸し",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            2030,
+            755
+          ],
+          [
+            2030,
+            2546
+          ],
+          [
+            2098,
+            755
+          ],
+          [
+            2098,
+            2546
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "取りて前の種皮の片面に撫引き塗り直に上に浅草海苔粉又は青海苔",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            1770,
+            731
+          ],
+          [
+            1770,
+            2565
+          ],
+          [
+            1853,
+            731
+          ],
+          [
+            1853,
+            2565
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "粉を振掛けて板上に列べ乾かし、更に片面にも前同様蜜を塗ると、とも",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            1676,
+            759
+          ],
+          [
+            1676,
+            2184
+          ],
+          [
+            1758,
+            759
+          ],
+          [
+            1758,
+            2184
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "に海苔粉を摘み落し附着して固める様為し拵へるなり",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            1585,
+            793
+          ],
+          [
+            1585,
+            2557
+          ],
+          [
+            1677,
+            793
+          ],
+          [
+            1677,
+            2557
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "但し海苔粉の拵へ法は海苔を遺火上にかざし雑と焙り乾かして細",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            1428,
+            672
+          ],
+          [
+            1428,
+            715
+          ],
+          [
+            1469,
+            672
+          ],
+          [
+            1469,
+            715
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "種",
+        "isTextline": "true",
+        "confidence": 0.365
+      },
+      {
+        "boundingBox": [
+          [
+            1486,
+            674
+          ],
+          [
+            1486,
+            717
+          ],
+          [
+            1523,
+            674
+          ],
+          [
+            1523,
+            717
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "焼",
+        "isTextline": "true",
+        "confidence": 0.338
+      },
+      {
+        "boundingBox": [
+          [
+            1373,
+            672
+          ],
+          [
+            1373,
+            714
+          ],
+          [
+            1410,
+            672
+          ],
+          [
+            1410,
+            714
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.329
+      },
+      {
+        "boundingBox": [
+          [
+            1494,
+            828
+          ],
+          [
+            1494,
+            1426
+          ],
+          [
+            1552,
+            828
+          ],
+          [
+            1552,
+            1426
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "かく揉崩して作るなり",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            1364,
+            1145
+          ],
+          [
+            1364,
+            1455
+          ],
+          [
+            1438,
+            1145
+          ],
+          [
+            1438,
+            1455
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "相生最中",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            1255,
+            675
+          ],
+          [
+            1255,
+            717
+          ],
+          [
+            1291,
+            675
+          ],
+          [
+            1291,
+            717
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "蜜",
+        "isTextline": "true",
+        "confidence": 0.335
+      },
+      {
+        "boundingBox": [
+          [
+            1204,
+            677
+          ],
+          [
+            1204,
+            718
+          ],
+          [
+            1238,
+            677
+          ],
+          [
+            1238,
+            718
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "物",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            1145,
+            674
+          ],
+          [
+            1145,
+            717
+          ],
+          [
+            1183,
+            674
+          ],
+          [
+            1183,
+            717
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "類",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            1089,
+            675
+          ],
+          [
+            1089,
+            719
+          ],
+          [
+            1126,
+            675
+          ],
+          [
+            1126,
+            719
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.418
+      },
+      {
+        "boundingBox": [
+          [
+            1033,
+            677
+          ],
+          [
+            1033,
+            719
+          ],
+          [
+            1067,
+            677
+          ],
+          [
+            1067,
+            719
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.362
+      },
+      {
+        "boundingBox": [
+          [
+            1217,
+            755
+          ],
+          [
+            1217,
+            2564
+          ],
+          [
+            1303,
+            755
+          ],
+          [
+            1303,
+            2564
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "是は青色の小判形て唐松模様の最中種を求め其種皮内に小倉最中飴",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            1124,
+            771
+          ],
+          [
+            1124,
+            2567
+          ],
+          [
+            1210,
+            771
+          ],
+          [
+            1210,
+            2567
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "を箆先で掬ひ取り詰入れ尚壹個の種皮を上に被せ附け合して拵へ用",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            1039,
+            779
+          ],
+          [
+            1039,
+            950
+          ],
+          [
+            1077,
+            779
+          ],
+          [
+            1077,
+            950
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ゆなり",
+        "isTextline": "true",
+        "confidence": 0.769
+      },
+      {
+        "boundingBox": [
+          [
+            946,
+            821
+          ],
+          [
+            946,
+            2557
+          ],
+          [
+            1032,
+            821
+          ],
+          [
+            1032,
+            2557
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "但し小倉最中価の製法は菓子屋より赤豆並餡を五拾匁求め鍋に投",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            852,
+            829
+          ],
+          [
+            852,
+            2561
+          ],
+          [
+            938,
+            829
+          ],
+          [
+            938,
+            2561
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "じ其中に粗目糖二拾匁と清水少々垂し入れ七輪火上に掛け杓子で",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            762,
+            811
+          ],
+          [
+            762,
+            2563
+          ],
+          [
+            849,
+            811
+          ],
+          [
+            849,
+            2563
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "絶へず撤廻しつゝ煑沸し更に別頂煉切循物類製法中に述べある蜜",
+        "isTextline": "true",
+        "confidence": 0.805
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_031.jpg",
+    "img_name": "page_031.jpg"
+  }
+}

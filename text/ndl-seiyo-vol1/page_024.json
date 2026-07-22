@@ -1,0 +1,312 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2786,
+            757
+          ],
+          [
+            2786,
+            2358
+          ],
+          [
+            2890,
+            757
+          ],
+          [
+            2890,
+            2358
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "○此図ハ銅ヲ以テ作リ鍍金シタル器ニシテ焙メ菱餌ヲ切リ焼",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            2674,
+            828
+          ],
+          [
+            2674,
+            1758
+          ],
+          [
+            2760,
+            828
+          ],
+          [
+            2760,
+            1758
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "タルモノヲ横ニ差シ籠テ案ニ上スベシ",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            1311,
+            797
+          ],
+          [
+            1311,
+            1256
+          ],
+          [
+            1394,
+            797
+          ],
+          [
+            1394,
+            1256
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "○汁類ヲ盛リ大",
+        "isTextline": "true",
+        "confidence": 0.729
+      },
+      {
+        "boundingBox": [
+          [
+            1198,
+            836
+          ],
+          [
+            1198,
+            1252
+          ],
+          [
+            1291,
+            836
+          ],
+          [
+            1291,
+            1252
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "匙ヲ副テ別噐",
+        "isTextline": "true",
+        "confidence": 0.67
+      },
+      {
+        "boundingBox": [
+          [
+            1200,
+            854
+          ],
+          [
+            1200,
+            2189
+          ],
+          [
+            1284,
+            854
+          ],
+          [
+            1284,
+            2189
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "匙ヲ副テ別器",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            1099,
+            846
+          ],
+          [
+            1099,
+            1243
+          ],
+          [
+            1174,
+            846
+          ],
+          [
+            1174,
+            1243
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ノ物ヘ澆グヘシ",
+        "isTextline": "true",
+        "confidence": 0.593
+      },
+      {
+        "boundingBox": [
+          [
+            992,
+            845
+          ],
+          [
+            992,
+            1252
+          ],
+          [
+            1073,
+            845
+          ],
+          [
+            1073,
+            1252
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "上等ハ銀アリ中",
+        "isTextline": "true",
+        "confidence": 0.675
+      },
+      {
+        "boundingBox": [
+          [
+            874,
+            849
+          ],
+          [
+            874,
+            1240
+          ],
+          [
+            969,
+            849
+          ],
+          [
+            969,
+            1240
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "下等ハ銅ニ鍍",
+        "isTextline": "true",
+        "confidence": 0.711
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            848
+          ],
+          [
+            761,
+            1215
+          ],
+          [
+            855,
+            848
+          ],
+          [
+            855,
+            1215
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "金シタルアリ或ハ",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            657,
+            847
+          ],
+          [
+            657,
+            1013
+          ],
+          [
+            729,
+            847
+          ],
+          [
+            729,
+            1013
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "磁ナリ",
+        "isTextline": "true",
+        "confidence": 0.695
+      },
+      {
+        "boundingBox": [
+          [
+            428,
+            1126
+          ],
+          [
+            428,
+            1351
+          ],
+          [
+            477,
+            1126
+          ],
+          [
+            477,
+            1351
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.493
+      },
+      {
+        "boundingBox": [
+          [
+            381,
+            287
+          ],
+          [
+            381,
+            2719
+          ],
+          [
+            443,
+            287
+          ],
+          [
+            443,
+            2719
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "十二月十一日",
+        "isTextline": "true",
+        "confidence": 0.338
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_024.jpg",
+    "img_name": "page_024.jpg"
+  }
+}

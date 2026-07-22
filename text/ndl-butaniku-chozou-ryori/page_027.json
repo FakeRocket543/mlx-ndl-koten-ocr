@@ -1,0 +1,2987 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            505,
+            180
+          ],
+          [
+            505,
+            303
+          ],
+          [
+            516,
+            180
+          ],
+          [
+            516,
+            303
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "「サート」「耳」ト",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            501,
+            179
+          ],
+          [
+            501,
+            299
+          ],
+          [
+            512,
+            179
+          ],
+          [
+            512,
+            299
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一貫一五十一貫七十四貫",
+        "isTextline": "true",
+        "confidence": 0.546
+      },
+      {
+        "boundingBox": [
+          [
+            496,
+            182
+          ],
+          [
+            496,
+            206
+          ],
+          [
+            504,
+            182
+          ],
+          [
+            504,
+            206
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "撮影",
+        "isTextline": "true",
+        "confidence": 0.427
+      },
+      {
+        "boundingBox": [
+          [
+            473,
+            156
+          ],
+          [
+            473,
+            207
+          ],
+          [
+            486,
+            156
+          ],
+          [
+            486,
+            207
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "池(付属」",
+        "isTextline": "true",
+        "confidence": 0.39
+      },
+      {
+        "boundingBox": [
+          [
+            472,
+            156
+          ],
+          [
+            472,
+            175
+          ],
+          [
+            488,
+            156
+          ],
+          [
+            488,
+            175
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "池",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            485,
+            182
+          ],
+          [
+            485,
+            206
+          ],
+          [
+            495,
+            182
+          ],
+          [
+            495,
+            206
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "代演",
+        "isTextline": "true",
+        "confidence": 0.566
+      },
+      {
+        "boundingBox": [
+          [
+            475,
+            181
+          ],
+          [
+            475,
+            203
+          ],
+          [
+            485,
+            181
+          ],
+          [
+            485,
+            203
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "付屋",
+        "isTextline": "true",
+        "confidence": 0.473
+      },
+      {
+        "boundingBox": [
+          [
+            466,
+            181
+          ],
+          [
+            466,
+            215
+          ],
+          [
+            475,
+            181
+          ],
+          [
+            475,
+            215
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "……………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.449
+      },
+      {
+        "boundingBox": [
+          [
+            468,
+            205
+          ],
+          [
+            468,
+            219
+          ],
+          [
+            478,
+            205
+          ],
+          [
+            478,
+            219
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.399
+      },
+      {
+        "boundingBox": [
+          [
+            452,
+            156
+          ],
+          [
+            452,
+            174
+          ],
+          [
+            470,
+            156
+          ],
+          [
+            470,
+            174
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "式",
+        "isTextline": "true",
+        "confidence": 0.376
+      },
+      {
+        "boundingBox": [
+          [
+            433,
+            155
+          ],
+          [
+            433,
+            178
+          ],
+          [
+            446,
+            155
+          ],
+          [
+            446,
+            178
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "卵",
+        "isTextline": "true",
+        "confidence": 0.323
+      },
+      {
+        "boundingBox": [
+          [
+            415,
+            155
+          ],
+          [
+            415,
+            192
+          ],
+          [
+            431,
+            155
+          ],
+          [
+            431,
+            192
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "明治",
+        "isTextline": "true",
+        "confidence": 0.482
+      },
+      {
+        "boundingBox": [
+          [
+            399,
+            155
+          ],
+          [
+            399,
+            194
+          ],
+          [
+            413,
+            155
+          ],
+          [
+            413,
+            194
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "器良",
+        "isTextline": "true",
+        "confidence": 0.58
+      },
+      {
+        "boundingBox": [
+          [
+            387,
+            178
+          ],
+          [
+            387,
+            195
+          ],
+          [
+            398,
+            178
+          ],
+          [
+            398,
+            195
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "池田",
+        "isTextline": "true",
+        "confidence": 0.314
+      },
+      {
+        "boundingBox": [
+          [
+            382,
+            153
+          ],
+          [
+            382,
+            194
+          ],
+          [
+            397,
+            153
+          ],
+          [
+            397,
+            194
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "育池",
+        "isTextline": "true",
+        "confidence": 0.456
+      },
+      {
+        "boundingBox": [
+          [
+            371,
+            169
+          ],
+          [
+            371,
+            193
+          ],
+          [
+            385,
+            169
+          ],
+          [
+            385,
+            193
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一式",
+        "isTextline": "true",
+        "confidence": 0.399
+      },
+      {
+        "boundingBox": [
+          [
+            364,
+            153
+          ],
+          [
+            364,
+            193
+          ],
+          [
+            382,
+            153
+          ],
+          [
+            382,
+            193
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "雄式",
+        "isTextline": "true",
+        "confidence": 0.309
+      },
+      {
+        "boundingBox": [
+          [
+            357,
+            177
+          ],
+          [
+            357,
+            193
+          ],
+          [
+            367,
+            177
+          ],
+          [
+            367,
+            193
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "射",
+        "isTextline": "true",
+        "confidence": 0.415
+      },
+      {
+        "boundingBox": [
+          [
+            343,
+            153
+          ],
+          [
+            343,
+            193
+          ],
+          [
+            356,
+            153
+          ],
+          [
+            356,
+            193
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "著罪",
+        "isTextline": "true",
+        "confidence": 0.421
+      },
+      {
+        "boundingBox": [
+          [
+            509,
+            178
+          ],
+          [
+            509,
+            302
+          ],
+          [
+            522,
+            178
+          ],
+          [
+            522,
+            302
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一卵を改三十間人金十八間",
+        "isTextline": "true",
+        "confidence": 0.611
+      },
+      {
+        "boundingBox": [
+          [
+            502,
+            212
+          ],
+          [
+            502,
+            301
+          ],
+          [
+            511,
+            212
+          ],
+          [
+            511,
+            301
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "長七十円入合計二百",
+        "isTextline": "true",
+        "confidence": 0.532
+      },
+      {
+        "boundingBox": [
+          [
+            491,
+            213
+          ],
+          [
+            491,
+            302
+          ],
+          [
+            502,
+            213
+          ],
+          [
+            502,
+            302
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一貫二百廿個人金廿七間",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            478,
+            222
+          ],
+          [
+            478,
+            299
+          ],
+          [
+            488,
+            222
+          ],
+          [
+            488,
+            299
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "同三十個入宛計五回",
+        "isTextline": "true",
+        "confidence": 0.661
+      },
+      {
+        "boundingBox": [
+          [
+            469,
+            222
+          ],
+          [
+            469,
+            301
+          ],
+          [
+            478,
+            222
+          ],
+          [
+            478,
+            301
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "六十個人金三十把",
+        "isTextline": "true",
+        "confidence": 0.67
+      },
+      {
+        "boundingBox": [
+          [
+            459,
+            223
+          ],
+          [
+            459,
+            301
+          ],
+          [
+            469,
+            223
+          ],
+          [
+            469,
+            301
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "斤計調入合併五回",
+        "isTextline": "true",
+        "confidence": 0.746
+      },
+      {
+        "boundingBox": [
+          [
+            509,
+            321
+          ],
+          [
+            509,
+            380
+          ],
+          [
+            518,
+            321
+          ],
+          [
+            518,
+            380
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "金一圓廿五錢",
+        "isTextline": "true",
+        "confidence": 0.779
+      },
+      {
+        "boundingBox": [
+          [
+            500,
+            318
+          ],
+          [
+            500,
+            382
+          ],
+          [
+            509,
+            318
+          ],
+          [
+            509,
+            382
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "・金一圓五十錢",
+        "isTextline": "true",
+        "confidence": 0.628
+      },
+      {
+        "boundingBox": [
+          [
+            490,
+            320
+          ],
+          [
+            490,
+            379
+          ],
+          [
+            499,
+            320
+          ],
+          [
+            499,
+            379
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "金一圓七十貳錢",
+        "isTextline": "true",
+        "confidence": 0.688
+      },
+      {
+        "boundingBox": [
+          [
+            483,
+            308
+          ],
+          [
+            483,
+            320
+          ],
+          [
+            491,
+            308
+          ],
+          [
+            491,
+            320
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一段",
+        "isTextline": "true",
+        "confidence": 0.365
+      },
+      {
+        "boundingBox": [
+          [
+            477,
+            312
+          ],
+          [
+            477,
+            395
+          ],
+          [
+            486,
+            312
+          ],
+          [
+            486,
+            395
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "三金一足廿五錢出張出張出張出張出張出",
+        "isTextline": "true",
+        "confidence": 0.642
+      },
+      {
+        "boundingBox": [
+          [
+            467,
+            310
+          ],
+          [
+            467,
+            391
+          ],
+          [
+            476,
+            310
+          ],
+          [
+            476,
+            391
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "費金一圓五十錢共",
+        "isTextline": "true",
+        "confidence": 0.661
+      },
+      {
+        "boundingBox": [
+          [
+            457,
+            320
+          ],
+          [
+            457,
+            379
+          ],
+          [
+            467,
+            320
+          ],
+          [
+            467,
+            379
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "金一銭七七錢",
+        "isTextline": "true",
+        "confidence": 0.71
+      },
+      {
+        "boundingBox": [
+          [
+            495,
+            380
+          ],
+          [
+            495,
+            399
+          ],
+          [
+            502,
+            380
+          ],
+          [
+            502,
+            399
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "旭市",
+        "isTextline": "true",
+        "confidence": 0.497
+      },
+      {
+        "boundingBox": [
+          [
+            486,
+            380
+          ],
+          [
+            486,
+            400
+          ],
+          [
+            494,
+            380
+          ],
+          [
+            494,
+            400
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "大井",
+        "isTextline": "true",
+        "confidence": 0.578
+      },
+      {
+        "boundingBox": [
+          [
+            476,
+            377
+          ],
+          [
+            476,
+            400
+          ],
+          [
+            484,
+            377
+          ],
+          [
+            484,
+            400
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "出雲",
+        "isTextline": "true",
+        "confidence": 0.394
+      },
+      {
+        "boundingBox": [
+          [
+            502,
+            518
+          ],
+          [
+            502,
+            593
+          ],
+          [
+            514,
+            518
+          ],
+          [
+            514,
+            593
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "一軒もてる乞へ",
+        "isTextline": "true",
+        "confidence": 0.525
+      },
+      {
+        "boundingBox": [
+          [
+            498,
+            482
+          ],
+          [
+            498,
+            516
+          ],
+          [
+            513,
+            482
+          ],
+          [
+            513,
+            516
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "今賦",
+        "isTextline": "true",
+        "confidence": 0.427
+      },
+      {
+        "boundingBox": [
+          [
+            492,
+            402
+          ],
+          [
+            492,
+            478
+          ],
+          [
+            504,
+            402
+          ],
+          [
+            504,
+            478
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "漣式孵卵器は",
+        "isTextline": "true",
+        "confidence": 0.599
+      },
+      {
+        "boundingBox": [
+          [
+            490,
+            524
+          ],
+          [
+            490,
+            590
+          ],
+          [
+            503,
+            524
+          ],
+          [
+            503,
+            590
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "卵雛春のふ",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            483,
+            482
+          ],
+          [
+            483,
+            516
+          ],
+          [
+            497,
+            482
+          ],
+          [
+            497,
+            516
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "や販",
+        "isTextline": "true",
+        "confidence": 0.512
+      },
+      {
+        "boundingBox": [
+          [
+            479,
+            403
+          ],
+          [
+            479,
+            479
+          ],
+          [
+            492,
+            403
+          ],
+          [
+            492,
+            479
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "最早改良すべ",
+        "isTextline": "true",
+        "confidence": 0.561
+      },
+      {
+        "boundingBox": [
+          [
+            478,
+            524
+          ],
+          [
+            478,
+            587
+          ],
+          [
+            489,
+            524
+          ],
+          [
+            489,
+            587
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "都の秋時速",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            468,
+            403
+          ],
+          [
+            468,
+            476
+          ],
+          [
+            480,
+            403
+          ],
+          [
+            480,
+            476
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "き餘地なし",
+        "isTextline": "true",
+        "confidence": 0.549
+      },
+      {
+        "boundingBox": [
+          [
+            467,
+            477
+          ],
+          [
+            467,
+            518
+          ],
+          [
+            482,
+            477
+          ],
+          [
+            482,
+            518
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "此資",
+        "isTextline": "true",
+        "confidence": 0.436
+      },
+      {
+        "boundingBox": [
+          [
+            466,
+            525
+          ],
+          [
+            466,
+            585
+          ],
+          [
+            478,
+            525
+          ],
+          [
+            478,
+            585
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "を完のにに",
+        "isTextline": "true",
+        "confidence": 0.669
+      },
+      {
+        "boundingBox": [
+          [
+            453,
+            525
+          ],
+          [
+            453,
+            587
+          ],
+          [
+            466,
+            525
+          ],
+          [
+            466,
+            587
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "利令二當伸",
+        "isTextline": "true",
+        "confidence": 0.649
+      },
+      {
+        "boundingBox": [
+          [
+            452,
+            481
+          ],
+          [
+            452,
+            517
+          ],
+          [
+            466,
+            481
+          ],
+          [
+            466,
+            517
+          ]
+        ],
+        "id": 46,
+        "isVertical": "true",
+        "text": "好規",
+        "isTextline": "true",
+        "confidence": 0.47
+      },
+      {
+        "boundingBox": [
+          [
+            475,
+            596
+          ],
+          [
+            475,
+            619
+          ],
+          [
+            497,
+            596
+          ],
+          [
+            497,
+            619
+          ]
+        ],
+        "id": 47,
+        "isVertical": "true",
+        "text": "東",
+        "isTextline": "true",
+        "confidence": 0.379
+      },
+      {
+        "boundingBox": [
+          [
+            442,
+            524
+          ],
+          [
+            442,
+            586
+          ],
+          [
+            454,
+            524
+          ],
+          [
+            454,
+            586
+          ]
+        ],
+        "id": 48,
+        "isVertical": "true",
+        "text": "用に期り中",
+        "isTextline": "true",
+        "confidence": 0.728
+      },
+      {
+        "boundingBox": [
+          [
+            439,
+            402
+          ],
+          [
+            439,
+            481
+          ],
+          [
+            462,
+            402
+          ],
+          [
+            462,
+            481
+          ]
+        ],
+        "id": 49,
+        "isVertical": "true",
+        "text": "池本賦",
+        "isTextline": "true",
+        "confidence": 0.733
+      },
+      {
+        "boundingBox": [
+          [
+            435,
+            480
+          ],
+          [
+            435,
+            518
+          ],
+          [
+            451,
+            480
+          ],
+          [
+            451,
+            518
+          ]
+        ],
+        "id": 50,
+        "isVertical": "true",
+        "text": "機定",
+        "isTextline": "true",
+        "confidence": 0.667
+      },
+      {
+        "boundingBox": [
+          [
+            414,
+            398
+          ],
+          [
+            414,
+            611
+          ],
+          [
+            439,
+            398
+          ],
+          [
+            439,
+            611
+          ]
+        ],
+        "id": 51,
+        "isVertical": "true",
+        "text": "式月を會及」て育す所の",
+        "isTextline": "true",
+        "confidence": 0.422
+      },
+      {
+        "boundingBox": [
+          [
+            401,
+            401
+          ],
+          [
+            401,
+            480
+          ],
+          [
+            414,
+            401
+          ],
+          [
+            414,
+            480
+          ]
+        ],
+        "id": 52,
+        "isVertical": "true",
+        "text": "腰より引。",
+        "isTextline": "true",
+        "confidence": 0.452
+      },
+      {
+        "boundingBox": [
+          [
+            390,
+            400
+          ],
+          [
+            390,
+            482
+          ],
+          [
+            411,
+            400
+          ],
+          [
+            411,
+            482
+          ]
+        ],
+        "id": 53,
+        "isVertical": "true",
+        "text": "別ある",
+        "isTextline": "true",
+        "confidence": 0.486
+      },
+      {
+        "boundingBox": [
+          [
+            376,
+            465
+          ],
+          [
+            376,
+            603
+          ],
+          [
+            392,
+            465
+          ],
+          [
+            392,
+            603
+          ]
+        ],
+        "id": 54,
+        "isVertical": "true",
+        "text": "した使に期限正君に",
+        "isTextline": "true",
+        "confidence": 0.302
+      },
+      {
+        "boundingBox": [
+          [
+            373,
+            387
+          ],
+          [
+            373,
+            629
+          ],
+          [
+            400,
+            387
+          ],
+          [
+            400,
+            629
+          ]
+        ],
+        "id": 55,
+        "isVertical": "true",
+        "text": "一冊臺て五世一册",
+        "isTextline": "true",
+        "confidence": 0.346
+      },
+      {
+        "boundingBox": [
+          [
+            368,
+            400
+          ],
+          [
+            368,
+            501
+          ],
+          [
+            389,
+            400
+          ],
+          [
+            389,
+            501
+          ]
+        ],
+        "id": 56,
+        "isVertical": "true",
+        "text": "卵臺て逸",
+        "isTextline": "true",
+        "confidence": 0.455
+      },
+      {
+        "boundingBox": [
+          [
+            430,
+            523
+          ],
+          [
+            430,
+            586
+          ],
+          [
+            441,
+            523
+          ],
+          [
+            441,
+            586
+          ]
+        ],
+        "id": 57,
+        "isVertical": "true",
+        "text": "し發も當込",
+        "isTextline": "true",
+        "confidence": 0.706
+      },
+      {
+        "boundingBox": [
+          [
+            417,
+            521
+          ],
+          [
+            417,
+            587
+          ],
+          [
+            429,
+            521
+          ],
+          [
+            429,
+            587
+          ]
+        ],
+        "id": 58,
+        "isVertical": "true",
+        "text": "して育す塲あ",
+        "isTextline": "true",
+        "confidence": 0.695
+      },
+      {
+        "boundingBox": [
+          [
+            403,
+            520
+          ],
+          [
+            403,
+            586
+          ],
+          [
+            416,
+            520
+          ],
+          [
+            416,
+            586
+          ]
+        ],
+        "id": 59,
+        "isVertical": "true",
+        "text": "一卵し今はら",
+        "isTextline": "true",
+        "confidence": 0.512
+      },
+      {
+        "boundingBox": [
+          [
+            391,
+            523
+          ],
+          [
+            391,
+            585
+          ],
+          [
+            403,
+            523
+          ],
+          [
+            403,
+            585
+          ]
+        ],
+        "id": 60,
+        "isVertical": "true",
+        "text": "を尚や諸ん",
+        "isTextline": "true",
+        "confidence": 0.593
+      },
+      {
+        "boundingBox": [
+          [
+            387,
+            521
+          ],
+          [
+            387,
+            582
+          ],
+          [
+            400,
+            521
+          ],
+          [
+            400,
+            582
+          ]
+        ],
+        "id": 61,
+        "isVertical": "true",
+        "text": "を請や語",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            379,
+            510
+          ],
+          [
+            379,
+            583
+          ],
+          [
+            391,
+            510
+          ],
+          [
+            391,
+            583
+          ]
+        ],
+        "id": 62,
+        "isVertical": "true",
+        "text": "二朝良正君二",
+        "isTextline": "true",
+        "confidence": 0.599
+      },
+      {
+        "boundingBox": [
+          [
+            370,
+            400
+          ],
+          [
+            370,
+            470
+          ],
+          [
+            389,
+            400
+          ],
+          [
+            389,
+            470
+          ]
+        ],
+        "id": 63,
+        "isVertical": "true",
+        "text": "卵臺て",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            367,
+            517
+          ],
+          [
+            367,
+            584
+          ],
+          [
+            378,
+            517
+          ],
+          [
+            378,
+            584
+          ]
+        ],
+        "id": 64,
+        "isVertical": "true",
+        "text": "”化利にの上",
+        "isTextline": "true",
+        "confidence": 0.525
+      },
+      {
+        "boundingBox": [
+          [
+            357,
+            399
+          ],
+          [
+            357,
+            480
+          ],
+          [
+            367,
+            399
+          ],
+          [
+            367,
+            480
+          ]
+        ],
+        "id": 65,
+        "isVertical": "true",
+        "text": "一貫一尺一尺",
+        "isTextline": "true",
+        "confidence": 0.423
+      },
+      {
+        "boundingBox": [
+          [
+            356,
+            517
+          ],
+          [
+            356,
+            579
+          ],
+          [
+            367,
+            517
+          ],
+          [
+            367,
+            579
+          ]
+        ],
+        "id": 66,
+        "isVertical": "true",
+        "text": "すを火たた",
+        "isTextline": "true",
+        "confidence": 0.548
+      },
+      {
+        "boundingBox": [
+          [
+            343,
+            398
+          ],
+          [
+            343,
+            477
+          ],
+          [
+            359,
+            398
+          ],
+          [
+            359,
+            477
+          ]
+        ],
+        "id": 67,
+        "isVertical": "true",
+        "text": "器裏助",
+        "isTextline": "true",
+        "confidence": 0.445
+      },
+      {
+        "boundingBox": [
+          [
+            344,
+            523
+          ],
+          [
+            344,
+            571
+          ],
+          [
+            354,
+            523
+          ],
+          [
+            354,
+            571
+          ]
+        ],
+        "id": 68,
+        "isVertical": "true",
+        "text": "る貨計め",
+        "isTextline": "true",
+        "confidence": 0.605
+      },
+      {
+        "boundingBox": [
+          [
+            327,
+            152
+          ],
+          [
+            327,
+            192
+          ],
+          [
+            340,
+            152
+          ],
+          [
+            340,
+            192
+          ]
+        ],
+        "id": 69,
+        "isVertical": "true",
+        "text": "月薔",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            322,
+            398
+          ],
+          [
+            322,
+            485
+          ],
+          [
+            341,
+            398
+          ],
+          [
+            341,
+            485
+          ]
+        ],
+        "id": 70,
+        "isVertical": "true",
+        "text": "育を賣",
+        "isTextline": "true",
+        "confidence": 0.401
+      },
+      {
+        "boundingBox": [
+          [
+            333,
+            520
+          ],
+          [
+            333,
+            571
+          ],
+          [
+            342,
+            520
+          ],
+          [
+            342,
+            571
+          ]
+        ],
+        "id": 71,
+        "isVertical": "true",
+        "text": "たるこに",
+        "isTextline": "true",
+        "confidence": 0.541
+      },
+      {
+        "boundingBox": [
+          [
+            317,
+            521
+          ],
+          [
+            317,
+            571
+          ],
+          [
+            329,
+            521
+          ],
+          [
+            329,
+            571
+          ]
+        ],
+        "id": 72,
+        "isVertical": "true",
+        "text": "ー於之",
+        "isTextline": "true",
+        "confidence": 0.546
+      },
+      {
+        "boundingBox": [
+          [
+            289,
+            151
+          ],
+          [
+            289,
+            174
+          ],
+          [
+            304,
+            151
+          ],
+          [
+            304,
+            174
+          ]
+        ],
+        "id": 73,
+        "isVertical": "true",
+        "text": "販売",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            299,
+            398
+          ],
+          [
+            299,
+            475
+          ],
+          [
+            320,
+            398
+          ],
+          [
+            320,
+            475
+          ]
+        ],
+        "id": 74,
+        "isVertical": "true",
+        "text": "雛限す",
+        "isTextline": "true",
+        "confidence": 0.345
+      },
+      {
+        "boundingBox": [
+          [
+            294,
+            398
+          ],
+          [
+            294,
+            471
+          ],
+          [
+            312,
+            398
+          ],
+          [
+            312,
+            471
+          ]
+        ],
+        "id": 75,
+        "isVertical": "true",
+        "text": "新聞す",
+        "isTextline": "true",
+        "confidence": 0.383
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            520
+          ],
+          [
+            309,
+            569
+          ],
+          [
+            319,
+            520
+          ],
+          [
+            319,
+            569
+          ]
+        ],
+        "id": 76,
+        "isVertical": "true",
+        "text": "上は十六",
+        "isTextline": "true",
+        "confidence": 0.397
+      },
+      {
+        "boundingBox": [
+          [
+            293,
+            521
+          ],
+          [
+            293,
+            571
+          ],
+          [
+            305,
+            521
+          ],
+          [
+            305,
+            571
+          ]
+        ],
+        "id": 77,
+        "isVertical": "true",
+        "text": "時之る便",
+        "isTextline": "true",
+        "confidence": 0.592
+      },
+      {
+        "boundingBox": [
+          [
+            272,
+            398
+          ],
+          [
+            272,
+            467
+          ],
+          [
+            293,
+            398
+          ],
+          [
+            293,
+            467
+          ]
+        ],
+        "id": 78,
+        "isVertical": "true",
+        "text": "器い上べ",
+        "isTextline": "true",
+        "confidence": 0.451
+      },
+      {
+        "boundingBox": [
+          [
+            280,
+            520
+          ],
+          [
+            280,
+            571
+          ],
+          [
+            292,
+            520
+          ],
+          [
+            292,
+            571
+          ]
+        ],
+        "id": 79,
+        "isVertical": "true",
+        "text": "をを感生",
+        "isTextline": "true",
+        "confidence": 0.574
+      },
+      {
+        "boundingBox": [
+          [
+            264,
+            476
+          ],
+          [
+            264,
+            510
+          ],
+          [
+            276,
+            476
+          ],
+          [
+            276,
+            510
+          ]
+        ],
+        "id": 80,
+        "isVertical": "true",
+        "text": "附録",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            268,
+            518
+          ],
+          [
+            268,
+            569
+          ],
+          [
+            280,
+            518
+          ],
+          [
+            280,
+            569
+          ]
+        ],
+        "id": 81,
+        "isVertical": "true",
+        "text": "姉波卒を",
+        "isTextline": "true",
+        "confidence": 0.613
+      },
+      {
+        "boundingBox": [
+          [
+            257,
+            518
+          ],
+          [
+            257,
+            570
+          ],
+          [
+            268,
+            518
+          ],
+          [
+            268,
+            570
+          ]
+        ],
+        "id": 82,
+        "isVertical": "true",
+        "text": "ます",
+        "isTextline": "true",
+        "confidence": 0.552
+      },
+      {
+        "boundingBox": [
+          [
+            255,
+            524
+          ],
+          [
+            255,
+            570
+          ],
+          [
+            263,
+            524
+          ],
+          [
+            263,
+            570
+          ]
+        ],
+        "id": 83,
+        "isVertical": "true",
+        "text": "一一一一一一",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            239,
+            150
+          ],
+          [
+            239,
+            216
+          ],
+          [
+            250,
+            150
+          ],
+          [
+            250,
+            216
+          ]
+        ],
+        "id": 84,
+        "isVertical": "true",
+        "text": "結論を「",
+        "isTextline": "true",
+        "confidence": 0.426
+      },
+      {
+        "boundingBox": [
+          [
+            247,
+            202
+          ],
+          [
+            247,
+            296
+          ],
+          [
+            257,
+            202
+          ],
+          [
+            257,
+            296
+          ]
+        ],
+        "id": 85,
+        "isVertical": "true",
+        "text": "敗三十五回",
+        "isTextline": "true",
+        "confidence": 0.593
+      },
+      {
+        "boundingBox": [
+          [
+            238,
+            197
+          ],
+          [
+            238,
+            298
+          ],
+          [
+            248,
+            197
+          ],
+          [
+            248,
+            298
+          ]
+        ],
+        "id": 86,
+        "isVertical": "true",
+        "text": "一瓦一ノ十羽入金十七貫",
+        "isTextline": "true",
+        "confidence": 0.551
+      },
+      {
+        "boundingBox": [
+          [
+            229,
+            201
+          ],
+          [
+            229,
+            299
+          ],
+          [
+            239,
+            201
+          ],
+          [
+            239,
+            299
+          ]
+        ],
+        "id": 87,
+        "isVertical": "true",
+        "text": "一月廿一日十一日廿五日",
+        "isTextline": "true",
+        "confidence": 0.637
+      },
+      {
+        "boundingBox": [
+          [
+            223,
+            174
+          ],
+          [
+            223,
+            203
+          ],
+          [
+            232,
+            174
+          ],
+          [
+            232,
+            203
+          ]
+        ],
+        "id": 88,
+        "isVertical": "true",
+        "text": "てるへ",
+        "isTextline": "true",
+        "confidence": 0.504
+      },
+      {
+        "boundingBox": [
+          [
+            213,
+            154
+          ],
+          [
+            213,
+            202
+          ],
+          [
+            222,
+            154
+          ],
+          [
+            222,
+            202
+          ]
+        ],
+        "id": 89,
+        "isVertical": "true",
+        "text": "【答】",
+        "isTextline": "true",
+        "confidence": 0.321
+      },
+      {
+        "boundingBox": [
+          [
+            213,
+            166
+          ],
+          [
+            213,
+            205
+          ],
+          [
+            223,
+            166
+          ],
+          [
+            223,
+            205
+          ]
+        ],
+        "id": 90,
+        "isVertical": "true",
+        "text": "二機械一",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            203,
+            153
+          ],
+          [
+            203,
+            209
+          ],
+          [
+            213,
+            153
+          ],
+          [
+            213,
+            209
+          ]
+        ],
+        "id": 91,
+        "isVertical": "true",
+        "text": "同十一円",
+        "isTextline": "true",
+        "confidence": 0.47
+      },
+      {
+        "boundingBox": [
+          [
+            215,
+            203
+          ],
+          [
+            215,
+            295
+          ],
+          [
+            226,
+            203
+          ],
+          [
+            226,
+            295
+          ]
+        ],
+        "id": 92,
+        "isVertical": "true",
+        "text": "特三十羽入金廿二頁",
+        "isTextline": "true",
+        "confidence": 0.547
+      },
+      {
+        "boundingBox": [
+          [
+            206,
+            204
+          ],
+          [
+            206,
+            297
+          ],
+          [
+            215,
+            204
+          ],
+          [
+            215,
+            297
+          ]
+        ],
+        "id": 93,
+        "isVertical": "true",
+        "text": "別一六十年入金廿五圓",
+        "isTextline": "true",
+        "confidence": 0.513
+      },
+      {
+        "boundingBox": [
+          [
+            199,
+            202
+          ],
+          [
+            199,
+            294
+          ],
+          [
+            209,
+            202
+          ],
+          [
+            209,
+            294
+          ]
+        ],
+        "id": 94,
+        "isVertical": "true",
+        "text": "同廿羽入合廿八艘",
+        "isTextline": "true",
+        "confidence": 0.323
+      },
+      {
+        "boundingBox": [
+          [
+            197,
+            200
+          ],
+          [
+            197,
+            296
+          ],
+          [
+            207,
+            200
+          ],
+          [
+            207,
+            296
+          ]
+        ],
+        "id": 95,
+        "isVertical": "true",
+        "text": "四月一月廿九四",
+        "isTextline": "true",
+        "confidence": 0.664
+      },
+      {
+        "boundingBox": [
+          [
+            247,
+            316
+          ],
+          [
+            247,
+            375
+          ],
+          [
+            257,
+            316
+          ],
+          [
+            257,
+            375
+          ]
+        ],
+        "id": 96,
+        "isVertical": "true",
+        "text": "金一百廿五錢",
+        "isTextline": "true",
+        "confidence": 0.681
+      },
+      {
+        "boundingBox": [
+          [
+            237,
+            374
+          ],
+          [
+            237,
+            395
+          ],
+          [
+            246,
+            374
+          ],
+          [
+            246,
+            395
+          ]
+        ],
+        "id": 97,
+        "isVertical": "true",
+        "text": "川市",
+        "isTextline": "true",
+        "confidence": 0.566
+      },
+      {
+        "boundingBox": [
+          [
+            247,
+            396
+          ],
+          [
+            247,
+            449
+          ],
+          [
+            267,
+            396
+          ],
+          [
+            267,
+            449
+          ]
+        ],
+        "id": 98,
+        "isVertical": "true",
+        "text": "を片",
+        "isTextline": "true",
+        "confidence": 0.532
+      },
+      {
+        "boundingBox": [
+          [
+            244,
+            518
+          ],
+          [
+            244,
+            568
+          ],
+          [
+            255,
+            518
+          ],
+          [
+            255,
+            568
+          ]
+        ],
+        "id": 99,
+        "isVertical": "true",
+        "text": "とる移ら",
+        "isTextline": "true",
+        "confidence": 0.614
+      },
+      {
+        "boundingBox": [
+          [
+            237,
+            304
+          ],
+          [
+            237,
+            316
+          ],
+          [
+            246,
+            304
+          ],
+          [
+            246,
+            316
+          ]
+        ],
+        "id": 100,
+        "isVertical": "true",
+        "text": "有",
+        "isTextline": "true",
+        "confidence": 0.33
+      },
+      {
+        "boundingBox": [
+          [
+            224,
+            302
+          ],
+          [
+            224,
+            315
+          ],
+          [
+            233,
+            302
+          ],
+          [
+            233,
+            315
+          ]
+        ],
+        "id": 101,
+        "isVertical": "true",
+        "text": "造",
+        "isTextline": "true",
+        "confidence": 0.378
+      },
+      {
+        "boundingBox": [
+          [
+            238,
+            315
+          ],
+          [
+            238,
+            373
+          ],
+          [
+            247,
+            315
+          ],
+          [
+            247,
+            373
+          ]
+        ],
+        "id": 102,
+        "isVertical": "true",
+        "text": "金一訓五十錢",
+        "isTextline": "true",
+        "confidence": 0.631
+      },
+      {
+        "boundingBox": [
+          [
+            228,
+            316
+          ],
+          [
+            228,
+            374
+          ],
+          [
+            238,
+            316
+          ],
+          [
+            238,
+            374
+          ]
+        ],
+        "id": 103,
+        "isVertical": "true",
+        "text": "金一圓七五錢",
+        "isTextline": "true",
+        "confidence": 0.691
+      },
+      {
+        "boundingBox": [
+          [
+            231,
+            394
+          ],
+          [
+            231,
+            498
+          ],
+          [
+            243,
+            394
+          ],
+          [
+            243,
+            498
+          ]
+        ],
+        "id": 104,
+        "isVertical": "true",
+        "text": "池式有難器は雄",
+        "isTextline": "true",
+        "confidence": 0.514
+      },
+      {
+        "boundingBox": [
+          [
+            229,
+            395
+          ],
+          [
+            229,
+            503
+          ],
+          [
+            240,
+            395
+          ],
+          [
+            240,
+            503
+          ]
+        ],
+        "id": 105,
+        "isVertical": "true",
+        "text": "社式名蘭器に赴",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            228,
+            374
+          ],
+          [
+            228,
+            394
+          ],
+          [
+            236,
+            374
+          ],
+          [
+            236,
+            394
+          ]
+        ],
+        "id": 106,
+        "isVertical": "true",
+        "text": "内持",
+        "isTextline": "true",
+        "confidence": 0.523
+      },
+      {
+        "boundingBox": [
+          [
+            217,
+            373
+          ],
+          [
+            217,
+            394
+          ],
+          [
+            226,
+            373
+          ],
+          [
+            226,
+            394
+          ]
+        ],
+        "id": 107,
+        "isVertical": "true",
+        "text": "出費",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            217,
+            393
+          ],
+          [
+            217,
+            505
+          ],
+          [
+            231,
+            393
+          ],
+          [
+            231,
+            505
+          ]
+        ],
+        "id": 108,
+        "isVertical": "true",
+        "text": "改良其極に達す",
+        "isTextline": "true",
+        "confidence": 0.5
+      },
+      {
+        "boundingBox": [
+          [
+            215,
+            316
+          ],
+          [
+            215,
+            378
+          ],
+          [
+            225,
+            316
+          ],
+          [
+            225,
+            378
+          ]
+        ],
+        "id": 109,
+        "isVertical": "true",
+        "text": "金一証廿五錢",
+        "isTextline": "true",
+        "confidence": 0.557
+      },
+      {
+        "boundingBox": [
+          [
+            231,
+            518
+          ],
+          [
+            231,
+            569
+          ],
+          [
+            243,
+            518
+          ],
+          [
+            243,
+            569
+          ]
+        ],
+        "id": 110,
+        "isVertical": "true",
+        "text": "雖らん",
+        "isTextline": "true",
+        "confidence": 0.626
+      },
+      {
+        "boundingBox": [
+          [
+            219,
+            517
+          ],
+          [
+            219,
+            569
+          ],
+          [
+            231,
+            517
+          ],
+          [
+            231,
+            569
+          ]
+        ],
+        "id": 111,
+        "isVertical": "true",
+        "text": "と大んと",
+        "isTextline": "true",
+        "confidence": 0.507
+      },
+      {
+        "boundingBox": [
+          [
+            208,
+            300
+          ],
+          [
+            208,
+            315
+          ],
+          [
+            219,
+            300
+          ],
+          [
+            219,
+            315
+          ]
+        ],
+        "id": 112,
+        "isVertical": "true",
+        "text": "武",
+        "isTextline": "true",
+        "confidence": 0.41
+      },
+      {
+        "boundingBox": [
+          [
+            206,
+            315
+          ],
+          [
+            206,
+            382
+          ],
+          [
+            215,
+            315
+          ],
+          [
+            215,
+            382
+          ]
+        ],
+        "id": 113,
+        "isVertical": "true",
+        "text": "金一匹五十錢共",
+        "isTextline": "true",
+        "confidence": 0.547
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            199
+          ],
+          [
+            196,
+            374
+          ],
+          [
+            207,
+            199
+          ],
+          [
+            207,
+            374
+          ]
+        ],
+        "id": 114,
+        "isVertical": "true",
+        "text": "〔製(百廿羽入會廿八號〕金一圓七六號",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            208,
+            395
+          ],
+          [
+            208,
+            422
+          ],
+          [
+            216,
+            395
+          ],
+          [
+            216,
+            422
+          ]
+        ],
+        "id": 115,
+        "isVertical": "true",
+        "text": "一ゼり",
+        "isTextline": "true",
+        "confidence": 0.331
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            473
+          ],
+          [
+            195,
+            568
+          ],
+          [
+            206,
+            473
+          ],
+          [
+            206,
+            568
+          ]
+        ],
+        "id": 116,
+        "isVertical": "true",
+        "text": "用最しすす",
+        "isTextline": "true",
+        "confidence": 0.305
+      },
+      {
+        "boundingBox": [
+          [
+            206,
+            517
+          ],
+          [
+            206,
+            567
+          ],
+          [
+            217,
+            517
+          ],
+          [
+            217,
+            567
+          ]
+        ],
+        "id": 117,
+        "isVertical": "true",
+        "text": "も別と鉄",
+        "isTextline": "true",
+        "confidence": 0.585
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            516
+          ],
+          [
+            195,
+            566
+          ],
+          [
+            206,
+            516
+          ],
+          [
+            206,
+            566
+          ]
+        ],
+        "id": 118,
+        "isVertical": "true",
+        "text": "最しすす",
+        "isTextline": "true",
+        "confidence": 0.601
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_027.jpg",
+    "img_name": "page_027.jpg"
+  }
+}

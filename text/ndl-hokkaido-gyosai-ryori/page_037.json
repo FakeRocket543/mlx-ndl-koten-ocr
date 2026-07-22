@@ -1,0 +1,887 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            882,
+            90
+          ],
+          [
+            882,
+            671
+          ],
+          [
+            895,
+            90
+          ],
+          [
+            895,
+            671
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.495
+      },
+      {
+        "boundingBox": [
+          [
+            880,
+            146
+          ],
+          [
+            880,
+            750
+          ],
+          [
+            893,
+            146
+          ],
+          [
+            893,
+            750
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.446
+      },
+      {
+        "boundingBox": [
+          [
+            837,
+            230
+          ],
+          [
+            837,
+            302
+          ],
+          [
+            848,
+            230
+          ],
+          [
+            848,
+            302
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "同郡同",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            803,
+            272
+          ],
+          [
+            803,
+            405
+          ],
+          [
+            819,
+            272
+          ],
+          [
+            819,
+            405
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○塩鱈の料理",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            834,
+            530
+          ],
+          [
+            834,
+            552
+          ],
+          [
+            845,
+            530
+          ],
+          [
+            845,
+            552
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "四四",
+        "isTextline": "true",
+        "confidence": 0.447
+      },
+      {
+        "boundingBox": [
+          [
+            770,
+            185
+          ],
+          [
+            770,
+            658
+          ],
+          [
+            789,
+            185
+          ],
+          [
+            789,
+            658
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "壊断の三杯酢鹽鉛を適宜に切り水に浸し三時間も置き鍋に水を入れ強火に栗",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            748,
+            185
+          ],
+          [
+            748,
+            655
+          ],
+          [
+            767,
+            185
+          ],
+          [
+            767,
+            655
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "け綿騰した所へ敷旗をして鱈を入れ湯煮をして笊共引上げて手にて揉みほどし卸大",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            731,
+            187
+          ],
+          [
+            731,
+            388
+          ],
+          [
+            745,
+            187
+          ],
+          [
+            745,
+            388
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一根に交ぜ三杯酢をかけるのである。",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            707,
+            189
+          ],
+          [
+            707,
+            649
+          ],
+          [
+            723,
+            189
+          ],
+          [
+            723,
+            649
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "●同小皿物鹽のまゝ小口より薄く切り、手藝皿に盛り、よき酒をかけて上に花",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            687,
+            189
+          ],
+          [
+            687,
+            533
+          ],
+          [
+            703,
+            189
+          ],
+          [
+            703,
+            533
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "銃を澤山に置き、附合せには紫蘇の實を添へて出すのである。",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            664,
+            188
+          ],
+          [
+            664,
+            648
+          ],
+          [
+            682,
+            188
+          ],
+          [
+            682,
+            648
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "●餌餅の煮方鹽出しをして適宜に切り、鍋に入れ、中火に架けて一時間程煮て",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            188
+          ],
+          [
+            643,
+            651
+          ],
+          [
+            661,
+            188
+          ],
+          [
+            661,
+            651
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "その内よく泡の浮上るをすぐひ去り、引上げて直に盛り、茹鶏卵の蛋黄許りを碎き、",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            622,
+            186
+          ],
+          [
+            622,
+            651
+          ],
+          [
+            640,
+            186
+          ],
+          [
+            640,
+            651
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "その中へバターを混ぜ、胡椒に鹽を少し加へて味をし、そしてその池にかけて出す",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            608,
+            187
+          ],
+          [
+            608,
+            244
+          ],
+          [
+            619,
+            187
+          ],
+          [
+            619,
+            244
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "のである。",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            581,
+            185
+          ],
+          [
+            581,
+            635
+          ],
+          [
+            600,
+            185
+          ],
+          [
+            600,
+            635
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "●同塩のまゝをよく洗ひ、適宜に切つて鍋に入れ、牛乳をかぶるほどに入れ、",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            559,
+            186
+          ],
+          [
+            559,
+            646
+          ],
+          [
+            578,
+            186
+          ],
+          [
+            578,
+            646
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "これにパン粉を加へ、パターと胡椒とで味をして、煮込むならば、鯰の鹽が出でよ",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            185
+          ],
+          [
+            537,
+            650
+          ],
+          [
+            556,
+            185
+          ],
+          [
+            556,
+            650
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "き鹽海となる、これにメリケン粉を水で解き入れとろ〳〵にして皿に盛り、パセヲ",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            502,
+            75
+          ],
+          [
+            502,
+            640
+          ],
+          [
+            518,
+            75
+          ],
+          [
+            518,
+            640
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一〇、〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇、、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、、〇〇、〇〇、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            498,
+            86
+          ],
+          [
+            498,
+            763
+          ],
+          [
+            518,
+            86
+          ],
+          [
+            518,
+            763
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "十百七十三條之儀ニ付此間ニ関シ其他条ニ至ルニシテ",
+        "isTextline": "true",
+        "confidence": 0.535
+      },
+      {
+        "boundingBox": [
+          [
+            466,
+            189
+          ],
+          [
+            466,
+            297
+          ],
+          [
+            477,
+            189
+          ],
+          [
+            477,
+            297
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "をふりかけて出す。",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            443,
+            187
+          ],
+          [
+            443,
+            644
+          ],
+          [
+            460,
+            187
+          ],
+          [
+            460,
+            644
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "●回鹽盤をよく洗ひ、大切りのまゝ湯煮をして、冷却し、小さくむしり、骨と",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            423,
+            185
+          ],
+          [
+            423,
+            648
+          ],
+          [
+            439,
+            185
+          ],
+          [
+            439,
+            648
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "皮とを取去り、褶鉢に入れてざつと割り、鶏卵と麦粉とを入れ、パターに胡椒を加",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            401,
+            189
+          ],
+          [
+            401,
+            647
+          ],
+          [
+            418,
+            189
+          ],
+          [
+            418,
+            647
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "へよく混合せて、二錢銅貨大位に丸く平くして、胡麻油又はヘツトで揚げ、或はフ",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            186
+          ],
+          [
+            380,
+            521
+          ],
+          [
+            395,
+            186
+          ],
+          [
+            395,
+            521
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "、ライ鍋に油を敷き、寒表を免の附く迄位いて出すのである。",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            268
+          ],
+          [
+            347,
+            402
+          ],
+          [
+            365,
+            268
+          ],
+          [
+            365,
+            402
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "○干餌料理",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            316,
+            191
+          ],
+          [
+            316,
+            646
+          ],
+          [
+            333,
+            191
+          ],
+          [
+            333,
+            646
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "干紙は水に浸して使用するものであるけれども、又水につけないで調理するもよ",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            299,
+            193
+          ],
+          [
+            299,
+            211
+          ],
+          [
+            307,
+            193
+          ],
+          [
+            307,
+            211
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "い",
+        "isTextline": "true",
+        "confidence": 0.341
+      },
+      {
+        "boundingBox": [
+          [
+            275,
+            184
+          ],
+          [
+            275,
+            651
+          ],
+          [
+            292,
+            184
+          ],
+          [
+            292,
+            651
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "●干餌胸水に浸し置いた鱈を焼いて細かにむしり、莨の葉をよく洗ひ、水を搾",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            254,
+            189
+          ],
+          [
+            254,
+            644
+          ],
+          [
+            270,
+            189
+          ],
+          [
+            270,
+            644
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "り、小さく切り、然と流合せて、三杯酢をかけ、上に生姜を細く切り、上に置い",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            191
+          ],
+          [
+            235,
+            236
+          ],
+          [
+            246,
+            191
+          ],
+          [
+            246,
+            236
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "て出す。",
+        "isTextline": "true",
+        "confidence": 0.76
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            191
+          ],
+          [
+            212,
+            645
+          ],
+          [
+            228,
+            191
+          ],
+          [
+            228,
+            645
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "●手竪皿物干鋸をよく短冊なりに切り、旁に酒を入れて、其中につけ、密封を",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            192,
+            192
+          ],
+          [
+            192,
+            346
+          ],
+          [
+            205,
+            192
+          ],
+          [
+            205,
+            346
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "して一週間たつて使用する。",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            170,
+            228
+          ],
+          [
+            170,
+            298
+          ],
+          [
+            180,
+            228
+          ],
+          [
+            180,
+            298
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "財務理",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            527
+          ],
+          [
+            171,
+            548
+          ],
+          [
+            181,
+            527
+          ],
+          [
+            181,
+            548
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "四五",
+        "isTextline": "true",
+        "confidence": 0.435
+      },
+      {
+        "boundingBox": [
+          [
+            125,
+            103
+          ],
+          [
+            125,
+            726
+          ],
+          [
+            139,
+            103
+          ],
+          [
+            139,
+            726
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "權議權的權状權權權、一國權權權一國諸諸國民國民國權國權國權國權國權國權國權國權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權權債權權權權權債權權權權權權權主權債債權權",
+        "isTextline": "true",
+        "confidence": 0.422
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_037.jpg",
+    "img_name": "page_037.jpg"
+  }
+}

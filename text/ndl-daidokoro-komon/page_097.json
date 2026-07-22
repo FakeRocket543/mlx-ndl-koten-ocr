@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            777,
+            150
+          ],
+          [
+            777,
+            168
+          ],
+          [
+            792,
+            150
+          ],
+          [
+            792,
+            168
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "備",
+        "isTextline": "true",
+        "confidence": 0.39
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            150
+          ],
+          [
+            822,
+            166
+          ],
+          [
+            841,
+            150
+          ],
+          [
+            841,
+            166
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "184",
+        "isTextline": "true",
+        "confidence": 0.473
+      },
+      {
+        "boundingBox": [
+          [
+            724,
+            149
+          ],
+          [
+            724,
+            166
+          ],
+          [
+            738,
+            149
+          ],
+          [
+            738,
+            166
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.422
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            148
+          ],
+          [
+            673,
+            165
+          ],
+          [
+            688,
+            148
+          ],
+          [
+            688,
+            165
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "觀",
+        "isTextline": "true",
+        "confidence": 0.436
+      },
+      {
+        "boundingBox": [
+          [
+            620,
+            147
+          ],
+          [
+            620,
+            165
+          ],
+          [
+            634,
+            147
+          ],
+          [
+            634,
+            165
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.435
+      },
+      {
+        "boundingBox": [
+          [
+            825,
+            205
+          ],
+          [
+            825,
+            646
+          ],
+          [
+            846,
+            205
+          ],
+          [
+            846,
+            646
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "〔木綿物の洗濯〕白木綿や浴衣物などは、水が惡いと。迚",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            793,
+            197
+          ],
+          [
+            793,
+            646
+          ],
+          [
+            814,
+            197
+          ],
+          [
+            814,
+            646
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "も綺麗に洗ふことは出來ません。それは白水へ洗濯曹達",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            201
+          ],
+          [
+            761,
+            493
+          ],
+          [
+            778,
+            201
+          ],
+          [
+            778,
+            493
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "を少し入れて洗ふと綺麗になります。",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            725,
+            206
+          ],
+          [
+            725,
+            636
+          ],
+          [
+            746,
+            206
+          ],
+          [
+            746,
+            636
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "また紺飛白などは、水の中へ酢を入れて洗ひますと、",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            194
+          ],
+          [
+            691,
+            642
+          ],
+          [
+            712,
+            194
+          ],
+          [
+            712,
+            642
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "紺の色がよく出ます。が、その代り石鹸は决して使つて",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            657,
+            194
+          ],
+          [
+            657,
+            642
+          ],
+          [
+            679,
+            194
+          ],
+          [
+            679,
+            642
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "はなりません。一體紺の物は、ふのりを使つて洗つても",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            641,
+            198
+          ],
+          [
+            641,
+            235
+          ],
+          [
+            650,
+            198
+          ],
+          [
+            650,
+            235
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "きれい",
+        "isTextline": "true",
+        "confidence": 0.478
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            198
+          ],
+          [
+            625,
+            334
+          ],
+          [
+            642,
+            198
+          ],
+          [
+            642,
+            334
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "綺麗になります。",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            588,
+            198
+          ],
+          [
+            588,
+            640
+          ],
+          [
+            609,
+            198
+          ],
+          [
+            609,
+            640
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "〔テーブル掛のやうなもの〕は白水や曹達で洗つても宜",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            554,
+            194
+          ],
+          [
+            554,
+            643
+          ],
+          [
+            574,
+            194
+          ],
+          [
+            574,
+            643
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "し、アンモニアを水の中へ滴らして洗つても宜しい。ま",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            146
+          ],
+          [
+            321,
+            164
+          ],
+          [
+            335,
+            146
+          ],
+          [
+            335,
+            164
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.371
+      },
+      {
+        "boundingBox": [
+          [
+            371,
+            144
+          ],
+          [
+            371,
+            161
+          ],
+          [
+            387,
+            144
+          ],
+          [
+            387,
+            161
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "囲",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            429,
+            189
+          ],
+          [
+            429,
+            643
+          ],
+          [
+            463,
+            189
+          ],
+          [
+            463,
+            643
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "たそれへ硼砂を混ぜると尚ほ宜しいのですが、大抵のも",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            397,
+            195
+          ],
+          [
+            397,
+            640
+          ],
+          [
+            426,
+            195
+          ],
+          [
+            426,
+            640
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "のなればアンモニアを少し水の中へ滴らして洗ふと綺麗",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            362,
+            194
+          ],
+          [
+            362,
+            642
+          ],
+          [
+            392,
+            194
+          ],
+          [
+            392,
+            642
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "になります。又洗ふ物に、何だか譯の分らないやうなシ。",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            327,
+            193
+          ],
+          [
+            327,
+            643
+          ],
+          [
+            359,
+            193
+          ],
+          [
+            359,
+            643
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ミがついて居れば、先づ洗ふ前に、玉子の黄味をそのシ",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            293,
+            194
+          ],
+          [
+            293,
+            646
+          ],
+          [
+            324,
+            194
+          ],
+          [
+            324,
+            646
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ミへ塗つて置いて、それから洗ひますと、大概は落ちて",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            160,
+            152
+          ],
+          [
+            160,
+            168
+          ],
+          [
+            182,
+            152
+          ],
+          [
+            182,
+            168
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "185",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            214,
+            151
+          ],
+          [
+            214,
+            168
+          ],
+          [
+            228,
+            151
+          ],
+          [
+            228,
+            168
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            266,
+            147
+          ],
+          [
+            266,
+            163
+          ],
+          [
+            281,
+            147
+          ],
+          [
+            281,
+            163
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "商",
+        "isTextline": "true",
+        "confidence": 0.455
+      },
+      {
+        "boundingBox": [
+          [
+            259,
+            200
+          ],
+          [
+            259,
+            293
+          ],
+          [
+            277,
+            200
+          ],
+          [
+            277,
+            293
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "しまひます。",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            225,
+            200
+          ],
+          [
+            225,
+            646
+          ],
+          [
+            256,
+            200
+          ],
+          [
+            256,
+            646
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "〔絹物の洗濯〗絹物を洗ひます時は、若しそれが一反の",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            190,
+            198
+          ],
+          [
+            190,
+            647
+          ],
+          [
+            222,
+            198
+          ],
+          [
+            222,
+            647
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "物でしたら、玉子二ツ位をよく溶かして水へ混ぜて洗ふ",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            156,
+            202
+          ],
+          [
+            156,
+            648
+          ],
+          [
+            188,
+            202
+          ],
+          [
+            188,
+            648
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "と非常に綺麗になります。これもシミがあれば、洗ふ前",
+        "isTextline": "true",
+        "confidence": 0.836
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_097.jpg",
+    "img_name": "page_097.jpg"
+  }
+}

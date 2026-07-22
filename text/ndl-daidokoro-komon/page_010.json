@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            782,
+            146
+          ],
+          [
+            782,
+            164
+          ],
+          [
+            796,
+            146
+          ],
+          [
+            796,
+            164
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "西",
+        "isTextline": "true",
+        "confidence": 0.344
+      },
+      {
+        "boundingBox": [
+          [
+            728,
+            147
+          ],
+          [
+            728,
+            164
+          ],
+          [
+            742,
+            147
+          ],
+          [
+            742,
+            164
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.407
+      },
+      {
+        "boundingBox": [
+          [
+            676,
+            146
+          ],
+          [
+            676,
+            163
+          ],
+          [
+            690,
+            146
+          ],
+          [
+            690,
+            163
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            624,
+            147
+          ],
+          [
+            624,
+            164
+          ],
+          [
+            638,
+            147
+          ],
+          [
+            638,
+            164
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.323
+      },
+      {
+        "boundingBox": [
+          [
+            842,
+            191
+          ],
+          [
+            842,
+            638
+          ],
+          [
+            863,
+            191
+          ],
+          [
+            863,
+            638
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "好いやうにして、あまり夏向のことを考へないものです。",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            808,
+            190
+          ],
+          [
+            808,
+            640
+          ],
+          [
+            830,
+            190
+          ],
+          [
+            830,
+            640
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "またその時が夏ですと、冬のことなどは餘り考へないと",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            191
+          ],
+          [
+            775,
+            636
+          ],
+          [
+            797,
+            191
+          ],
+          [
+            797,
+            636
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "云ふやうな弊害は度々見聞するところであります。です",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            740,
+            189
+          ],
+          [
+            740,
+            640
+          ],
+          [
+            763,
+            189
+          ],
+          [
+            763,
+            640
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "から四季通じてのことを能く〳〵考へて拵へる必要があ",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            707,
+            193
+          ],
+          [
+            707,
+            639
+          ],
+          [
+            729,
+            193
+          ],
+          [
+            729,
+            639
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ります。それから天井のあまり低いのは、室内の温度を",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            191
+          ],
+          [
+            673,
+            642
+          ],
+          [
+            697,
+            191
+          ],
+          [
+            697,
+            642
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "高めますから、却つて食物を腐敗させる憂ひがあります。",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            638,
+            193
+          ],
+          [
+            638,
+            559
+          ],
+          [
+            662,
+            193
+          ],
+          [
+            662,
+            559
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "故に天井は、成るべく高い方が宜しいのです。",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            606,
+            208
+          ],
+          [
+            606,
+            637
+          ],
+          [
+            628,
+            208
+          ],
+          [
+            628,
+            637
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "第二には日光のことです。いくら臺所が明るくなけれ",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            572,
+            198
+          ],
+          [
+            572,
+            639
+          ],
+          [
+            595,
+            198
+          ],
+          [
+            595,
+            639
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ばならないからと云つて、太陽の光線が直接臺所へ照",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            498,
+            180
+          ],
+          [
+            498,
+            720
+          ],
+          [
+            510,
+            180
+          ],
+          [
+            510,
+            720
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            359,
+            148
+          ],
+          [
+            359,
+            164
+          ],
+          [
+            374,
+            148
+          ],
+          [
+            374,
+            164
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "関係",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            148
+          ],
+          [
+            309,
+            165
+          ],
+          [
+            323,
+            148
+          ],
+          [
+            323,
+            165
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.356
+      },
+      {
+        "boundingBox": [
+          [
+            255,
+            149
+          ],
+          [
+            255,
+            166
+          ],
+          [
+            271,
+            149
+          ],
+          [
+            271,
+            166
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "順",
+        "isTextline": "true",
+        "confidence": 0.42
+      },
+      {
+        "boundingBox": [
+          [
+            203,
+            149
+          ],
+          [
+            203,
+            168
+          ],
+          [
+            217,
+            149
+          ],
+          [
+            217,
+            168
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            416,
+            195
+          ],
+          [
+            416,
+            638
+          ],
+          [
+            441,
+            195
+          ],
+          [
+            441,
+            638
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "り込むのはあまり感心いたしません。何でも臺所の光線",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            382,
+            198
+          ],
+          [
+            382,
+            639
+          ],
+          [
+            406,
+            198
+          ],
+          [
+            406,
+            639
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "は反射光と云つて、一旦他の處へ照りつけた光線が反射",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            193
+          ],
+          [
+            347,
+            644
+          ],
+          [
+            372,
+            193
+          ],
+          [
+            372,
+            644
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "して、再び臺所の方を照すやうなのが宜敷のです。さう",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            313,
+            191
+          ],
+          [
+            313,
+            643
+          ],
+          [
+            339,
+            191
+          ],
+          [
+            339,
+            643
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "しませんと、夏向きなど却つて食物の腐敗を早めるやう",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            280,
+            192
+          ],
+          [
+            280,
+            640
+          ],
+          [
+            305,
+            192
+          ],
+          [
+            305,
+            640
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "な憂ひがあるものです。ところが、この光線は中々六ケ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            244,
+            189
+          ],
+          [
+            244,
+            635
+          ],
+          [
+            271,
+            189
+          ],
+          [
+            271,
+            635
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一敷いもので、例へば引窓を明けて硝子を張りましても、",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            210,
+            193
+          ],
+          [
+            210,
+            639
+          ],
+          [
+            236,
+            193
+          ],
+          [
+            236,
+            639
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "正面に日光がカン〳〵と照り付けるやうでは困ります。",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            178,
+            195
+          ],
+          [
+            178,
+            644
+          ],
+          [
+            202,
+            195
+          ],
+          [
+            202,
+            644
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "さう云ふ場合には、糊と胡粉とを水で解いて、それを確",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            144,
+            195
+          ],
+          [
+            144,
+            645
+          ],
+          [
+            171,
+            195
+          ],
+          [
+            171,
+            645
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "子の上に塗るとか、或は白ニスを塗るとか、それでも尚",
+        "isTextline": "true",
+        "confidence": 0.847
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_010.jpg",
+    "img_name": "page_010.jpg"
+  }
+}

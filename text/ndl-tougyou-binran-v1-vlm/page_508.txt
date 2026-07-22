@@ -1,0 +1,17 @@
+926
+第二十五篇 懸垂に関する事項 
+又線路曲線の處に至れば横斜間の取れ根を防爲す程度を要すると共に外圧は内側より嵩むる可からず之て高度云ふも、高差是掛間車の撓力及自餘の
+關係し。即ち次式の出せい 
+E = R - V 284V E=高さ (in)R＝半径(ft)V ＝時速 の分(FT/S ) 
+
+| | | | | | | | | | | | | | | | | | | | |
+| ---	---	---	---	---	---	---	---	---	---	---	---	---	---	---	---	---	---	---	---	---	--- 	-- -- -|-|-- |-- |-||- ||----||||----- ---- ----- ------ ------- |
+|自線牛程 (m)E=高さ(in)|13.8(9ft)V＝時速の分(ft/s )R =半径(f t)(in)m m mmmm|m/m/mm/240(lb/inch)/lb/lblbslbs lbsl bsl bs l |
+|5 67 (m)E=高さ(in)|13.8(9ft)V＝時速の分(ft/s )R =半径(f t)(in)m m mmmm|m/m/mm/240(lb/inch)/lb/lblbslbs lbsl bsl bs l |
+|5 67 (m)E=高さ(in)|13.8(9ft)V＝時速の分(ft/s )R =半径(f t)(in)m m mmmm|m/m/mm/240(lb/inch)/lb/lblbslbs lbsl bsl bs l |
+|5 67 (m)E=高さ(in)|13.8(9ft)V＝時速の分(ft/s )R =半径(f t)(in)m m mmmm|m/m/mm/240(lb/inch)/lb/lblbslbs lbsl bsl bs l |
+|5 67 (m)E=高さ(in)|13.8(9ft)V＝時速の分(ft/s )R =半径(f t)(in)m m mmmm|m/m/mm/240(lb/inch)/lb/lblbslbs lbsl bsl bs l |
+|5 67 (m)E=高さ(in)|13.8(9ft)V＝時速の分(ft/s )R =半径(f t)(in)m m mmmm|m/m/mm/240(lb/inch)/lb/lblbslbs lbsl bsl bs l |
+|5 67 (m)E=高さ(in)|13.8(9ft)V＝時速の分(ft/s )R =半径(f t)(in)m m mmmm|m/m/mm/240(lb/inch)/lb/lblbslbs lbsl bsl bs l |
+|5 67 (m)E=高さ(in)|13.8(9ft)V＝時速の分(ft/s )R =半径(f t)(in)m m mmmm|m/m/mm/240(lb/inch)/lb/lblbslbs lbsl bsl bs l |
+|5 67 (m)E=高さ(in)|13.8(9ft)V＝時速の分(ft/s )R =半径(f t)(in)m m mmmm|m/m/mm/2

@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            808,
+            156
+          ],
+          [
+            808,
+            172
+          ],
+          [
+            824,
+            156
+          ],
+          [
+            824,
+            172
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "四日",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            752,
+            155
+          ],
+          [
+            752,
+            173
+          ],
+          [
+            768,
+            155
+          ],
+          [
+            768,
+            173
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "発",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            702,
+            156
+          ],
+          [
+            702,
+            172
+          ],
+          [
+            716,
+            156
+          ],
+          [
+            716,
+            172
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.439
+      },
+      {
+        "boundingBox": [
+          [
+            651,
+            154
+          ],
+          [
+            651,
+            173
+          ],
+          [
+            666,
+            154
+          ],
+          [
+            666,
+            173
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.387
+      },
+      {
+        "boundingBox": [
+          [
+            813,
+            217
+          ],
+          [
+            813,
+            649
+          ],
+          [
+            832,
+            217
+          ],
+          [
+            832,
+            649
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "これはその構造を改良して、火口を、空気のよく交換",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            777,
+            206
+          ],
+          [
+            777,
+            647
+          ],
+          [
+            797,
+            206
+          ],
+          [
+            797,
+            647
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "するやうな鐵製二口のやうなものに換へ、また横とか後",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            742,
+            198
+          ],
+          [
+            742,
+            649
+          ],
+          [
+            763,
+            198
+          ],
+          [
+            763,
+            649
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "方とか便利のよい方へ烟突の装置をすれば、餘程違ふだ",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            710,
+            200
+          ],
+          [
+            710,
+            648
+          ],
+          [
+            729,
+            200
+          ],
+          [
+            729,
+            648
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "らうと思ひます。その儘使つて居ては、臺所の不潔は申",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            677,
+            201
+          ],
+          [
+            677,
+            499
+          ],
+          [
+            695,
+            201
+          ],
+          [
+            695,
+            499
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "すに及ばず、非常な損害を來します。",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            215
+          ],
+          [
+            643,
+            633
+          ],
+          [
+            663,
+            215
+          ],
+          [
+            663,
+            633
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "いま此際最も重寳で、且つ便利なものは瓦斯竈です。",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            198
+          ],
+          [
+            609,
+            646
+          ],
+          [
+            629,
+            198
+          ],
+          [
+            629,
+            646
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "第一時間の上から申しましても経濟のみならず、経費の",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            574,
+            200
+          ],
+          [
+            574,
+            642
+          ],
+          [
+            594,
+            200
+          ],
+          [
+            594,
+            642
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "上から申しましても東京のやうに高價な薪を焚くことに",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            539,
+            197
+          ],
+          [
+            539,
+            648
+          ],
+          [
+            560,
+            197
+          ],
+          [
+            560,
+            648
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "比べますれば、どんなに経済だか知れません。また鍋炭",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            354,
+            152
+          ],
+          [
+            354,
+            170
+          ],
+          [
+            370,
+            152
+          ],
+          [
+            370,
+            170
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "□□",
+        "isTextline": "true",
+        "confidence": 0.362
+      },
+      {
+        "boundingBox": [
+          [
+            301,
+            151
+          ],
+          [
+            301,
+            169
+          ],
+          [
+            315,
+            151
+          ],
+          [
+            315,
+            169
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            248,
+            149
+          ],
+          [
+            248,
+            166
+          ],
+          [
+            263,
+            149
+          ],
+          [
+            263,
+            166
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "瀬",
+        "isTextline": "true",
+        "confidence": 0.367
+      },
+      {
+        "boundingBox": [
+          [
+            197,
+            147
+          ],
+          [
+            197,
+            166
+          ],
+          [
+            211,
+            147
+          ],
+          [
+            211,
+            166
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            399,
+            200
+          ],
+          [
+            399,
+            649
+          ],
+          [
+            423,
+            200
+          ],
+          [
+            423,
+            649
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "の付く憂ひもなく、薪のやうに烟だの塵埃だのが立つこ",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            366,
+            197
+          ],
+          [
+            366,
+            649
+          ],
+          [
+            390,
+            197
+          ],
+          [
+            390,
+            649
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ともありませんから、いつも臺所は綺麗になつて居りま",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            341,
+            201
+          ],
+          [
+            341,
+            231
+          ],
+          [
+            357,
+            201
+          ],
+          [
+            357,
+            231
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "す。",
+        "isTextline": "true",
+        "confidence": 0.634
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            221
+          ],
+          [
+            321,
+            237
+          ],
+          [
+            330,
+            221
+          ],
+          [
+            330,
+            237
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "しか",
+        "isTextline": "true",
+        "confidence": 0.419
+      },
+      {
+        "boundingBox": [
+          [
+            299,
+            212
+          ],
+          [
+            299,
+            631
+          ],
+          [
+            321,
+            212
+          ],
+          [
+            321,
+            631
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "併しこれは瓦斯の引ひてある土地に限ることですが、",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            262,
+            195
+          ],
+          [
+            262,
+            647
+          ],
+          [
+            287,
+            195
+          ],
+          [
+            287,
+            647
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "若し瓦斯のない地方では、改良竈が徳用です。この改",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            229,
+            197
+          ],
+          [
+            229,
+            641
+          ],
+          [
+            253,
+            197
+          ],
+          [
+            253,
+            641
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "良竈にもいろ〳〵ありますが、最も徳用なのは、鑄物",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            192
+          ],
+          [
+            195,
+            641
+          ],
+          [
+            220,
+            192
+          ],
+          [
+            220,
+            641
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "製のもので、薪も枯枝も、炭もコークスも焚けると云ふ",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            182,
+            350
+          ],
+          [
+            182,
+            426
+          ],
+          [
+            192,
+            350
+          ],
+          [
+            192,
+            426
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "のふりきかまい",
+        "isTextline": "true",
+        "confidence": 0.345
+      },
+      {
+        "boundingBox": [
+          [
+            161,
+            193
+          ],
+          [
+            161,
+            640
+          ],
+          [
+            186,
+            193
+          ],
+          [
+            186,
+            640
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "のが便利です。近頃は富貴竈(東京浅草區茅町一丁目阿",
+        "isTextline": "true",
+        "confidence": 0.787
+      },
+      {
+        "boundingBox": [
+          [
+            150,
+            257
+          ],
+          [
+            150,
+            346
+          ],
+          [
+            160,
+            257
+          ],
+          [
+            160,
+            346
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "おようめだかまご",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            129,
+            193
+          ],
+          [
+            129,
+            638
+          ],
+          [
+            152,
+            193
+          ],
+          [
+            152,
+            638
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "部商店)及び梅田竈(東京日本橋區通油町)などが、大分家",
+        "isTextline": "true",
+        "confidence": 0.838
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_034.jpg",
+    "img_name": "page_034.jpg"
+  }
+}

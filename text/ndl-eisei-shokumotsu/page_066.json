@@ -1,0 +1,1137 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            890,
+            22
+          ],
+          [
+            890,
+            736
+          ],
+          [
+            906,
+            22
+          ],
+          [
+            906,
+            736
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.443
+      },
+      {
+        "boundingBox": [
+          [
+            835,
+            233
+          ],
+          [
+            835,
+            320
+          ],
+          [
+            845,
+            233
+          ],
+          [
+            845,
+            320
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "衛生食物調理法",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            815,
+            186
+          ],
+          [
+            815,
+            267
+          ],
+          [
+            827,
+            186
+          ],
+          [
+            827,
+            267
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "芸汁山葵など",
+        "isTextline": "true",
+        "confidence": 0.662
+      },
+      {
+        "boundingBox": [
+          [
+            833,
+            578
+          ],
+          [
+            833,
+            596
+          ],
+          [
+            842,
+            578
+          ],
+          [
+            842,
+            596
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "百六",
+        "isTextline": "true",
+        "confidence": 0.406
+      },
+      {
+        "boundingBox": [
+          [
+            783,
+            170
+          ],
+          [
+            783,
+            261
+          ],
+          [
+            800,
+            170
+          ],
+          [
+            800,
+            261
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○芋かけ卵",
+        "isTextline": "true",
+        "confidence": 0.408
+      },
+      {
+        "boundingBox": [
+          [
+            791,
+            279
+          ],
+          [
+            791,
+            668
+          ],
+          [
+            805,
+            279
+          ],
+          [
+            805,
+            668
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "馬鈴薯を呑て醤油加減の出し汁にて卵と共にすり鉢に入蒸し切て",
+        "isTextline": "true",
+        "confidence": 0.641
+      },
+      {
+        "boundingBox": [
+          [
+            772,
+            277
+          ],
+          [
+            772,
+            441
+          ],
+          [
+            784,
+            277
+          ],
+          [
+            784,
+            441
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "摘薬剤をかけ出汁にて食す",
+        "isTextline": "true",
+        "confidence": 0.61
+      },
+      {
+        "boundingBox": [
+          [
+            748,
+            276
+          ],
+          [
+            748,
+            672
+          ],
+          [
+            763,
+            276
+          ],
+          [
+            763,
+            672
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "糞卵の白味を碎き饂飩粉少入れ延し眞に黄味を入れ悉き布包し悶",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            740,
+            170
+          ],
+          [
+            740,
+            264
+          ],
+          [
+            757,
+            170
+          ],
+          [
+            757,
+            264
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○花がた卵。",
+        "isTextline": "true",
+        "confidence": 0.486
+      },
+      {
+        "boundingBox": [
+          [
+            730,
+            281
+          ],
+          [
+            730,
+            452
+          ],
+          [
+            741,
+            281
+          ],
+          [
+            741,
+            452
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "りに箸五六本付湯煮するなり",
+        "isTextline": "true",
+        "confidence": 0.515
+      },
+      {
+        "boundingBox": [
+          [
+            706,
+            287
+          ],
+          [
+            706,
+            669
+          ],
+          [
+            720,
+            287
+          ],
+          [
+            720,
+            669
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "我の塩煮又は焼肉を布にて能参り揉て細にし箸もて山葵卸に、少",
+        "isTextline": "true",
+        "confidence": 0.681
+      },
+      {
+        "boundingBox": [
+          [
+            697,
+            168
+          ],
+          [
+            697,
+            275
+          ],
+          [
+            714,
+            168
+          ],
+          [
+            714,
+            275
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "○鯛のそぼろ",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            290
+          ],
+          [
+            686,
+            435
+          ],
+          [
+            697,
+            290
+          ],
+          [
+            697,
+            435
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "し宛補付れば針の如なる",
+        "isTextline": "true",
+        "confidence": 0.556
+      },
+      {
+        "boundingBox": [
+          [
+            663,
+            290
+          ],
+          [
+            663,
+            669
+          ],
+          [
+            678,
+            290
+          ],
+          [
+            678,
+            669
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "・鷄肉をすり藥を入晒寒粉を水に溶き入、とろゝ汁の如くする味",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            655,
+            168
+          ],
+          [
+            655,
+            293
+          ],
+          [
+            671,
+            168
+          ],
+          [
+            671,
+            293
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "○鯛のそぼろ汁",
+        "isTextline": "true",
+        "confidence": 0.478
+      },
+      {
+        "boundingBox": [
+          [
+            644,
+            300
+          ],
+          [
+            644,
+            466
+          ],
+          [
+            656,
+            300
+          ],
+          [
+            656,
+            466
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "●酢汁又は清汁に掬ひ入るれ",
+        "isTextline": "true",
+        "confidence": 0.634
+      },
+      {
+        "boundingBox": [
+          [
+            620,
+            276
+          ],
+          [
+            620,
+            674
+          ],
+          [
+            635,
+            276
+          ],
+          [
+            635,
+            674
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "鰹節酒、醤油、等分にて潤肉を衣水飴を澤山入れて弱火にて徐々に煮",
+        "isTextline": "true",
+        "confidence": 0.677
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            166
+          ],
+          [
+            612,
+            260
+          ],
+          [
+            629,
+            166
+          ],
+          [
+            629,
+            260
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○釧甘露煮",
+        "isTextline": "true",
+        "confidence": 0.469
+      },
+      {
+        "boundingBox": [
+          [
+            602,
+            274
+          ],
+          [
+            602,
+            482
+          ],
+          [
+            614,
+            274
+          ],
+          [
+            614,
+            482
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "大根おろし胡麻などあしらふべし",
+        "isTextline": "true",
+        "confidence": 0.712
+      },
+      {
+        "boundingBox": [
+          [
+            573,
+            118
+          ],
+          [
+            573,
+            153
+          ],
+          [
+            585,
+            118
+          ],
+          [
+            585,
+            153
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "五度の四",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            578,
+            278
+          ],
+          [
+            578,
+            663
+          ],
+          [
+            593,
+            278
+          ],
+          [
+            593,
+            663
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "豆腐をすり裏漉し美濃紙に延し又其上に美濃紙しき悪す、紙共、細く",
+        "isTextline": "true",
+        "confidence": 0.707
+      },
+      {
+        "boundingBox": [
+          [
+            570,
+            170
+          ],
+          [
+            570,
+            258
+          ],
+          [
+            586,
+            170
+          ],
+          [
+            586,
+            258
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○豆腐素麺",
+        "isTextline": "true",
+        "confidence": 0.397
+      },
+      {
+        "boundingBox": [
+          [
+            559,
+            271
+          ],
+          [
+            559,
+            424
+          ],
+          [
+            571,
+            271
+          ],
+          [
+            571,
+            424
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "切り水に入れば紙取れる",
+        "isTextline": "true",
+        "confidence": 0.734
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            166
+          ],
+          [
+            537,
+            664
+          ],
+          [
+            552,
+            166
+          ],
+          [
+            552,
+            664
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "○色紙豆腐豆腐の水を塗り帰臼を埋まぜ枝に返し蓋し黄味を査て採従ごして",
+        "isTextline": "true",
+        "confidence": 0.691
+      },
+      {
+        "boundingBox": [
+          [
+            496,
+            182
+          ],
+          [
+            496,
+            314
+          ],
+          [
+            507,
+            182
+          ],
+          [
+            507,
+            314
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "かけ色紙形に切るなり",
+        "isTextline": "true",
+        "confidence": 0.479
+      },
+      {
+        "boundingBox": [
+          [
+            462,
+            167
+          ],
+          [
+            462,
+            258
+          ],
+          [
+            480,
+            167
+          ],
+          [
+            480,
+            258
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "○胡麻豆腐",
+        "isTextline": "true",
+        "confidence": 0.455
+      },
+      {
+        "boundingBox": [
+          [
+            470,
+            274
+          ],
+          [
+            470,
+            665
+          ],
+          [
+            486,
+            274
+          ],
+          [
+            486,
+            665
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "熬り胡麻をすりて花を少し硬くねり此中に入れ砂糖を加へ掻まぜ",
+        "isTextline": "true",
+        "confidence": 0.745
+      },
+      {
+        "boundingBox": [
+          [
+            451,
+            272
+          ],
+          [
+            451,
+            479
+          ],
+          [
+            464,
+            272
+          ],
+          [
+            464,
+            479
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "煮る切りて砂糖水を入れ吸物とす",
+        "isTextline": "true",
+        "confidence": 0.727
+      },
+      {
+        "boundingBox": [
+          [
+            427,
+            276
+          ],
+          [
+            427,
+            665
+          ],
+          [
+            443,
+            276
+          ],
+          [
+            443,
+            665
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "牛肉の筋を去り肉を庖刀にて能々敲き、饂飩粉、糞を入れ丸く単たく",
+        "isTextline": "true",
+        "confidence": 0.738
+      },
+      {
+        "boundingBox": [
+          [
+            419,
+            165
+          ],
+          [
+            419,
+            258
+          ],
+          [
+            435,
+            165
+          ],
+          [
+            435,
+            258
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "○牛肉菽糞",
+        "isTextline": "true",
+        "confidence": 0.441
+      },
+      {
+        "boundingBox": [
+          [
+            408,
+            272
+          ],
+          [
+            408,
+            431
+          ],
+          [
+            421,
+            272
+          ],
+          [
+            421,
+            431
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "して砂糖、醤油、にて煮付く",
+        "isTextline": "true",
+        "confidence": 0.704
+      },
+      {
+        "boundingBox": [
+          [
+            383,
+            273
+          ],
+          [
+            383,
+            665
+          ],
+          [
+            398,
+            273
+          ],
+          [
+            398,
+            665
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "赤味噌をすりて裏漉とし柚子乾皮と維茸を水に浸し細に刻みて入",
+        "isTextline": "true",
+        "confidence": 0.744
+      },
+      {
+        "boundingBox": [
+          [
+            376,
+            165
+          ],
+          [
+            376,
+            257
+          ],
+          [
+            393,
+            165
+          ],
+          [
+            393,
+            257
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "○常磐味噌",
+        "isTextline": "true",
+        "confidence": 0.648
+      },
+      {
+        "boundingBox": [
+          [
+            361,
+            269
+          ],
+          [
+            361,
+            670
+          ],
+          [
+            377,
+            269
+          ],
+          [
+            377,
+            670
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "れ味淋にて延べ温火にて煮詰る冷後、無胡廓の皮を去り山葵を薄く",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            341,
+            163
+          ],
+          [
+            341,
+            572
+          ],
+          [
+            357,
+            163
+          ],
+          [
+            357,
+            572
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "短量に切り混るなり魚の刺身に入れ吸物、又は湯豆腐、田楽などにつ",
+        "isTextline": "true",
+        "confidence": 0.614
+      },
+      {
+        "boundingBox": [
+          [
+            319,
+            162
+          ],
+          [
+            319,
+            622
+          ],
+          [
+            336,
+            162
+          ],
+          [
+            336,
+            622
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "○小豆卵小さき鶏卵を煮拔にして皮をむき水飴を塗りて煮小豆をつけ",
+        "isTextline": "true",
+        "confidence": 0.611
+      },
+      {
+        "boundingBox": [
+          [
+            291,
+            164
+          ],
+          [
+            291,
+            254
+          ],
+          [
+            307,
+            164
+          ],
+          [
+            307,
+            254
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "○漉筋製法",
+        "isTextline": "true",
+        "confidence": 0.681
+      },
+      {
+        "boundingBox": [
+          [
+            298,
+            273
+          ],
+          [
+            298,
+            663
+          ],
+          [
+            313,
+            273
+          ],
+          [
+            313,
+            663
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "小豆を湯煮して湯をかけつゝ裏流し此小豆汁を布袋に入搾り砂糖",
+        "isTextline": "true",
+        "confidence": 0.749
+      },
+      {
+        "boundingBox": [
+          [
+            279,
+            271
+          ],
+          [
+            279,
+            381
+          ],
+          [
+            291,
+            271
+          ],
+          [
+            291,
+            381
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "鹽水、少し入て煮る",
+        "isTextline": "true",
+        "confidence": 0.778
+      },
+      {
+        "boundingBox": [
+          [
+            249,
+            163
+          ],
+          [
+            249,
+            234
+          ],
+          [
+            265,
+            163
+          ],
+          [
+            265,
+            234
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "○小倉箔",
+        "isTextline": "true",
+        "confidence": 0.701
+      },
+      {
+        "boundingBox": [
+          [
+            255,
+            255
+          ],
+          [
+            255,
+            664
+          ],
+          [
+            271,
+            255
+          ],
+          [
+            271,
+            664
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "小豆を鹽砂糖にて煮て前の濾餾を混ぜる也小豆を早く煮るには初よ",
+        "isTextline": "true",
+        "confidence": 0.677
+      },
+      {
+        "boundingBox": [
+          [
+            237,
+            262
+          ],
+          [
+            237,
+            369
+          ],
+          [
+            249,
+            262
+          ],
+          [
+            249,
+            369
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "り砂糖を入るべし。",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            213,
+            165
+          ],
+          [
+            213,
+            660
+          ],
+          [
+            230,
+            165
+          ],
+          [
+            230,
+            660
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "○摘入れ吸物魚の油身を目の荒き篩にて裏薄し堅少しと卵白味又は葛を入て",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            197,
+            220
+          ],
+          [
+            197,
+            281
+          ],
+          [
+            207,
+            220
+          ],
+          [
+            207,
+            281
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "旧現社集",
+        "isTextline": "true",
+        "confidence": 0.726
+      },
+      {
+        "boundingBox": [
+          [
+            135,
+            47
+          ],
+          [
+            135,
+            727
+          ],
+          [
+            155,
+            47
+          ],
+          [
+            155,
+            727
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.566
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_066.jpg",
+    "img_name": "page_066.jpg"
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            1379,
+            368
+          ],
+          [
+            1379,
+            845
+          ],
+          [
+            1423,
+            368
+          ],
+          [
+            1423,
+            845
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "五十一",
+        "isTextline": "true",
+        "confidence": 0.428
+      },
+      {
+        "boundingBox": [
+          [
+            1273,
+            359
+          ],
+          [
+            1273,
+            839
+          ],
+          [
+            1359,
+            359
+          ],
+          [
+            1359,
+            839
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "特十一二十八匁",
+        "isTextline": "true",
+        "confidence": 0.59
+      },
+      {
+        "boundingBox": [
+          [
+            1189,
+            476
+          ],
+          [
+            1189,
+            880
+          ],
+          [
+            1269,
+            476
+          ],
+          [
+            1269,
+            880
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一一一一一一",
+        "isTextline": "true",
+        "confidence": 0.451
+      },
+      {
+        "boundingBox": [
+          [
+            992,
+            476
+          ],
+          [
+            992,
+            827
+          ],
+          [
+            1068,
+            476
+          ],
+          [
+            1068,
+            827
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "同四十七日",
+        "isTextline": "true",
+        "confidence": 0.45
+      },
+      {
+        "boundingBox": [
+          [
+            965,
+            1302
+          ],
+          [
+            965,
+            1592
+          ],
+          [
+            991,
+            1302
+          ],
+          [
+            991,
+            1592
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ないだれたいというこ",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            554,
+            803
+          ],
+          [
+            554,
+            1406
+          ],
+          [
+            666,
+            803
+          ],
+          [
+            666,
+            1406
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□",
+        "isTextline": "true",
+        "confidence": 0.396
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            1424
+          ],
+          [
+            609,
+            2270
+          ],
+          [
+            805,
+            1424
+          ],
+          [
+            805,
+            2270
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "都山国",
+        "isTextline": "true",
+        "confidence": 0.453
+      },
+      {
+        "boundingBox": [
+          [
+            567,
+            2356
+          ],
+          [
+            567,
+            2657
+          ],
+          [
+            642,
+            2356
+          ],
+          [
+            642,
+            2657
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "十一",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            414,
+            727
+          ],
+          [
+            414,
+            2716
+          ],
+          [
+            512,
+            727
+          ],
+          [
+            512,
+            2716
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.361
+      },
+      {
+        "boundingBox": [
+          [
+            329,
+            378
+          ],
+          [
+            329,
+            2710
+          ],
+          [
+            393,
+            378
+          ],
+          [
+            393,
+            2710
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.39
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            325
+          ],
+          [
+            325,
+            2215
+          ],
+          [
+            370,
+            325
+          ],
+          [
+            370,
+            2215
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.381
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_002.jpg",
+    "img_name": "page_002.jpg"
+  }
+}

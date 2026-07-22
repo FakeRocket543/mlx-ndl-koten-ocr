@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3095,
+            735
+          ],
+          [
+            3095,
+            2614
+          ],
+          [
+            3177,
+            735
+          ],
+          [
+            3177,
+            2614
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "弱火て豆腹の龜裂せぬ様注意して柔かに煮揚げ清水を掛け冷し置き",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            3002,
+            768
+          ],
+          [
+            3002,
+            2612
+          ],
+          [
+            3080,
+            768
+          ],
+          [
+            3080,
+            2612
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "次に鍋に前記の粗目糖と清水を加へ火に当て煮沸し濃く煮詰め其中",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            2910,
+            767
+          ],
+          [
+            2910,
+            2608
+          ],
+          [
+            2987,
+            767
+          ],
+          [
+            2987,
+            2608
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "に豆を入れ掻交ぜつゝ雑と煮沸し豆汁共に笊に汲揚げ蜜のみを絞取",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            2819,
+            774
+          ],
+          [
+            2819,
+            2593
+          ],
+          [
+            2898,
+            774
+          ],
+          [
+            2898,
+            2593
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "り鍋に移し再び暫時煮沸し稍濃く煮詰め其中に前の豆を投し交ぜな",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            2728,
+            770
+          ],
+          [
+            2728,
+            2594
+          ],
+          [
+            2804,
+            770
+          ],
+          [
+            2804,
+            2594
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "がら一寸煮やし火を去り桶か鉢に流し入れ一兩日其儘漬け置き後鍋",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            2635,
+            768
+          ],
+          [
+            2635,
+            2592
+          ],
+          [
+            2709,
+            768
+          ],
+          [
+            2709,
+            2592
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "内に其蜜豆ともに移しあけ强火に当て杓子で混ぜ熱し笊にあけ蜜を",
+        "isTextline": "true",
+        "confidence": 0.896
+      },
+      {
+        "boundingBox": [
+          [
+            2545,
+            740
+          ],
+          [
+            2545,
+            2617
+          ],
+          [
+            2622,
+            740
+          ],
+          [
+            2622,
+            2617
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "のみ鍋に入れ煮沸し濃く煮詰まりし頃杓子先に煮蜜を附け冷水に浸",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            2457,
+            769
+          ],
+          [
+            2457,
+            2587
+          ],
+          [
+            2532,
+            769
+          ],
+          [
+            2532,
+            2587
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "し見計りピンと固まる位を見定め其中に豆を入れ暫く攪廻しつゝ充",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2362,
+            755
+          ],
+          [
+            2362,
+            2599
+          ],
+          [
+            2442,
+            755
+          ],
+          [
+            2442,
+            2599
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "分熱し揚げ笊に注ぎ込み蜜を離し垂し直に白砂糖上に豆をあげ杓子",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            2271,
+            767
+          ],
+          [
+            2271,
+            2589
+          ],
+          [
+            2345,
+            767
+          ],
+          [
+            2345,
+            2589
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "て徐々と掻交ぜ返し豆の周囲に糖衣を移し附着し能く冷し乾かし雑",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            2184,
+            777
+          ],
+          [
+            2184,
+            2059
+          ],
+          [
+            2250,
+            777
+          ],
+          [
+            2250,
+            2059
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "と揉み解し散々となし壜類に詰入れ貯用すべし",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            1724,
+            1136
+          ],
+          [
+            1724,
+            1535
+          ],
+          [
+            1795,
+            1136
+          ],
+          [
+            1795,
+            1535
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "胡麻於こし",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            1593,
+            756
+          ],
+          [
+            1593,
+            2581
+          ],
+          [
+            1666,
+            756
+          ],
+          [
+            1666,
+            2581
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白砂糖卅五匁二上水飴拾五匁三清水三勺",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            1506,
+            788
+          ],
+          [
+            1506,
+            2163
+          ],
+          [
+            1567,
+            788
+          ],
+          [
+            1567,
+            2163
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "一四荒子繁種四合五黒胡麻種二勺位但し熬り用ゆ",
+        "isTextline": "true",
+        "confidence": 0.736
+      },
+      {
+        "boundingBox": [
+          [
+            1361,
+            665
+          ],
+          [
+            1361,
+            713
+          ],
+          [
+            1402,
+            665
+          ],
+          [
+            1402,
+            713
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "詰",
+        "isTextline": "true",
+        "confidence": 0.347
+      },
+      {
+        "boundingBox": [
+          [
+            1284,
+            664
+          ],
+          [
+            1284,
+            715
+          ],
+          [
+            1329,
+            664
+          ],
+          [
+            1329,
+            715
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "物{",
+        "isTextline": "true",
+        "confidence": 0.385
+      },
+      {
+        "boundingBox": [
+          [
+            1206,
+            661
+          ],
+          [
+            1206,
+            713
+          ],
+          [
+            1249,
+            661
+          ],
+          [
+            1249,
+            713
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "類",
+        "isTextline": "true",
+        "confidence": 0.45
+      },
+      {
+        "boundingBox": [
+          [
+            1127,
+            660
+          ],
+          [
+            1127,
+            715
+          ],
+          [
+            1167,
+            660
+          ],
+          [
+            1167,
+            715
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.387
+      },
+      {
+        "boundingBox": [
+          [
+            1410,
+            746
+          ],
+          [
+            1410,
+            2573
+          ],
+          [
+            1482,
+            746
+          ],
+          [
+            1482,
+            2573
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "先づ琺瑯鍋中に前記分量の砂糖と水飴清水等を投じ七輪烈火上に掛",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            1315,
+            752
+          ],
+          [
+            1315,
+            2558
+          ],
+          [
+            1389,
+            752
+          ],
+          [
+            1389,
+            2558
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "け杓子で掻交ぜ煮溶かし濃く煮詰まりたれば煮蜜を掬ひ取り冷水に",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            1223,
+            737
+          ],
+          [
+            1223,
+            2571
+          ],
+          [
+            1294,
+            737
+          ],
+          [
+            1294,
+            2571
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "浸し見計り柔かく固まる位を程度とし火を去り次に濡桶内に前述の",
+        "isTextline": "true",
+        "confidence": 0.903
+      },
+      {
+        "boundingBox": [
+          [
+            1131,
+            749
+          ],
+          [
+            1131,
+            2558
+          ],
+          [
+            1202,
+            749
+          ],
+          [
+            1202,
+            2558
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "荒子種と熱麻胡種を投じ其中に糞蜜を注ぎあけ手早く濡杓子で掻廻",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            1046,
+            658
+          ],
+          [
+            1046,
+            711
+          ],
+          [
+            1085,
+            658
+          ],
+          [
+            1085,
+            711
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            1037,
+            719
+          ],
+          [
+            1037,
+            2578
+          ],
+          [
+            1109,
+            719
+          ],
+          [
+            1109,
+            2578
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "し交ぜ更に手を濕して摘み取り小さく細長く握り締め胡麻油販の葭",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            948,
+            715
+          ],
+          [
+            948,
+            2410
+          ],
+          [
+            1013,
+            715
+          ],
+          [
+            1013,
+            2410
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "一簀上に列べ入れ能く冷し固め離し壺類に詰入れ貯へ用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            756,
+            650
+          ],
+          [
+            756,
+            707
+          ],
+          [
+            827,
+            650
+          ],
+          [
+            827,
+            707
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "(67)",
+        "isTextline": "true",
+        "confidence": 0.396
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            1136
+          ],
+          [
+            809,
+            1447
+          ],
+          [
+            879,
+            1136
+          ],
+          [
+            879,
+            1447
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "薄荷糖板",
+        "isTextline": "true",
+        "confidence": 0.839
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_042.jpg",
+    "img_name": "page_042.jpg"
+  }
+}

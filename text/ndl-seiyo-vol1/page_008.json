@@ -1,0 +1,337 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2704,
+            825
+          ],
+          [
+            2704,
+            2369
+          ],
+          [
+            2812,
+            825
+          ],
+          [
+            2812,
+            2369
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "志ノ輩疾ニ西洋割焙ノ方法ヲ妻婢ニ傳ヘテ三",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            2565,
+            814
+          ],
+          [
+            2565,
+            2397
+          ],
+          [
+            2682,
+            814
+          ],
+          [
+            2682,
+            2397
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "次ニ之ヲ用ヒンヿヲ真ニ食餌ハ人ノ生命ニ関",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            2420,
+            824
+          ],
+          [
+            2420,
+            2397
+          ],
+          [
+            2525,
+            824
+          ],
+          [
+            2525,
+            2397
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "係セル物ニシテ怎ニスベカラサルモノナリ何",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            2285,
+            841
+          ],
+          [
+            2285,
+            2391
+          ],
+          [
+            2391,
+            841
+          ],
+          [
+            2391,
+            2391
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ソ菜根ヲ咬ツテ百事ヲ做シ得ベケンヤ世人能",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            2264,
+            882
+          ],
+          [
+            2264,
+            1257
+          ],
+          [
+            2358,
+            882
+          ],
+          [
+            2358,
+            1257
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "菜根ヲ絞リ",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            2135,
+            827
+          ],
+          [
+            2135,
+            2393
+          ],
+          [
+            2250,
+            827
+          ],
+          [
+            2250,
+            2393
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ク眼ヲ剖フテ政化日ニ新ナルヿ今ヨリ三年ノ",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            1987,
+            825
+          ],
+          [
+            1987,
+            2401
+          ],
+          [
+            2110,
+            825
+          ],
+          [
+            2110,
+            2401
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "後ハ如何ナル景況ト云ヿヲ察スベシ此書ノ如",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            1849,
+            831
+          ],
+          [
+            1849,
+            2382
+          ],
+          [
+            1967,
+            831
+          ],
+          [
+            1967,
+            2382
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "キハ鎖々タル一小冊ト雖モ亦政化ニ裨益ナシ",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            1401,
+            862
+          ],
+          [
+            1401,
+            2404
+          ],
+          [
+            1490,
+            862
+          ],
+          [
+            1490,
+            2404
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ト云ベカラス之ヲ讀者能ク生ケル為ニ食ハ子",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            1259,
+            853
+          ],
+          [
+            1259,
+            2423
+          ],
+          [
+            1348,
+            853
+          ],
+          [
+            1348,
+            2423
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ハナラス食ノ為ニ生子ハナラスト云語ヲ翫味",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            1126,
+            861
+          ],
+          [
+            1126,
+            1324
+          ],
+          [
+            1200,
+            861
+          ],
+          [
+            1200,
+            1324
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "スヘント云亦",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            887,
+            988
+          ],
+          [
+            887,
+            2415
+          ],
+          [
+            987,
+            988
+          ],
+          [
+            987,
+            2415
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "明治五年晩春櫻雲漫爛花馨治ス",
+        "isTextline": "true",
+        "confidence": 0.742
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            999
+          ],
+          [
+            761,
+            2117
+          ],
+          [
+            855,
+            999
+          ],
+          [
+            855,
+            2117
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "可キ所ニ撰ス敬學堂主人",
+        "isTextline": "true",
+        "confidence": 0.66
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_008.jpg",
+    "img_name": "page_008.jpg"
+  }
+}

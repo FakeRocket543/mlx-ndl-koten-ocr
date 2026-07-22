@@ -1,0 +1,562 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            884,
+            544
+          ],
+          [
+            884,
+            565
+          ],
+          [
+            897,
+            544
+          ],
+          [
+            897,
+            565
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "七四",
+        "isTextline": "true",
+        "confidence": 0.434
+      },
+      {
+        "boundingBox": [
+          [
+            770,
+            161
+          ],
+          [
+            770,
+            179
+          ],
+          [
+            784,
+            161
+          ],
+          [
+            784,
+            179
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "第一",
+        "isTextline": "true",
+        "confidence": 0.422
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            160
+          ],
+          [
+            744,
+            179
+          ],
+          [
+            758,
+            160
+          ],
+          [
+            758,
+            179
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "二",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            717,
+            162
+          ],
+          [
+            717,
+            177
+          ],
+          [
+            730,
+            162
+          ],
+          [
+            730,
+            177
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "十",
+        "isTextline": "true",
+        "confidence": 0.432
+      },
+      {
+        "boundingBox": [
+          [
+            692,
+            161
+          ],
+          [
+            692,
+            176
+          ],
+          [
+            706,
+            161
+          ],
+          [
+            706,
+            176
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "七",
+        "isTextline": "true",
+        "confidence": 0.383
+      },
+      {
+        "boundingBox": [
+          [
+            666,
+            162
+          ],
+          [
+            666,
+            179
+          ],
+          [
+            680,
+            162
+          ],
+          [
+            680,
+            179
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.411
+      },
+      {
+        "boundingBox": [
+          [
+            758,
+            346
+          ],
+          [
+            758,
+            427
+          ],
+          [
+            768,
+            346
+          ],
+          [
+            768,
+            427
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.312
+      },
+      {
+        "boundingBox": [
+          [
+            549,
+            156
+          ],
+          [
+            549,
+            671
+          ],
+          [
+            567,
+            156
+          ],
+          [
+            567,
+            671
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ノラヒ活魚ヲ剌身ヨリ薄ク切リ清水中ニテ冷シ肉ヲ縮メタルモノナリ其他ハ前ニ同シ。",
+        "isTextline": "true",
+        "confidence": 0.65
+      },
+      {
+        "boundingBox": [
+          [
+            476,
+            246
+          ],
+          [
+            476,
+            328
+          ],
+          [
+            489,
+            246
+          ],
+          [
+            489,
+            328
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "其六酢ノ物",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            449,
+            155
+          ],
+          [
+            449,
+            669
+          ],
+          [
+            466,
+            155
+          ],
+          [
+            466,
+            669
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "酢ノ物ハ刺身ノ一種ニシテ重ニ魚介類ノ肉ヲ適宜ニ切リテ酢ニ浸シ酢ト醤油ト味淋或ハ",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            425,
+            151
+          ],
+          [
+            425,
+            424
+          ],
+          [
+            438,
+            151
+          ],
+          [
+            438,
+            424
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "砂糖トヲ調和シタルモノヲ付ケテ食スルナリ",
+        "isTextline": "true",
+        "confidence": 0.896
+      },
+      {
+        "boundingBox": [
+          [
+            398,
+            151
+          ],
+          [
+            398,
+            685
+          ],
+          [
+            417,
+            151
+          ],
+          [
+            417,
+            685
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "沖鎗生魚ヲ細ク切リ酢ニテ和エタルモノヲ云フ材料ハ鯰、釁、針嘴魚、鰹等ニシテ三",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            372,
+            153
+          ],
+          [
+            372,
+            620
+          ],
+          [
+            390,
+            153
+          ],
+          [
+            390,
+            620
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "枚ニ下シ大キク薄クヘギテ紫蘇、製等ト共ニ切リ込ミ三杯酢ニテ仕立ツルナリ",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            149
+          ],
+          [
+            347,
+            681
+          ],
+          [
+            366,
+            149
+          ],
+          [
+            366,
+            681
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "田舎館大根ヲ短冊ニ切リ廻揉ミニシテ能ク洗ヒ油揚豆腐ヲ炒リテ二枚ニ剥キ煎餅麩及",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            322,
+            155
+          ],
+          [
+            322,
+            674
+          ],
+          [
+            339,
+            155
+          ],
+          [
+            339,
+            674
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "椎茸ヲ薄ク刻ミ尚序ヲ一寸程ツツニ切リ之ニ焼キ味噌、揆豆腐ヲ摺リ合セ三杯酢ヲ少シ",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            156
+          ],
+          [
+            297,
+            303
+          ],
+          [
+            311,
+            156
+          ],
+          [
+            311,
+            303
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "入レテ延へ和エタルナリ",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            156
+          ],
+          [
+            271,
+            576
+          ],
+          [
+            286,
+            156
+          ],
+          [
+            286,
+            576
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "蔗子ノ膾煎子ヲ湯食シ煮出汁ト醤油トヲ合セテ煮付ケ酢ヲ掛タルナリ",
+        "isTextline": "true",
+        "confidence": 0.742
+      },
+      {
+        "boundingBox": [
+          [
+            244,
+            157
+          ],
+          [
+            244,
+            675
+          ],
+          [
+            262,
+            157
+          ],
+          [
+            262,
+            675
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "綿路燃鵡ヲ可成薄ク切リ之レニ大根ヲ刻ミ鹽揉ニシタルヲ加ヘ胡麻酢ニテ和エタルナ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            223,
+            161
+          ],
+          [
+            223,
+            195
+          ],
+          [
+            231,
+            161
+          ],
+          [
+            231,
+            195
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "リ…",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            194,
+            157
+          ],
+          [
+            194,
+            672
+          ],
+          [
+            211,
+            157
+          ],
+          [
+            211,
+            672
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "蛸ノカクシ酢煤銷ヲ糸作又ハ薄ク木口切ニシ燒鹽ヲ加ヘタル酢ニ浸シテ能ク揉ミ絞リ",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            170,
+            157
+          ],
+          [
+            170,
+            304
+          ],
+          [
+            184,
+            157
+          ],
+          [
+            184,
+            304
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "生姜の絞切を添ふるなり",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            151,
+            552
+          ],
+          [
+            151,
+            573
+          ],
+          [
+            161,
+            552
+          ],
+          [
+            161,
+            573
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "七五",
+        "isTextline": "true",
+        "confidence": 0.326
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_048.jpg",
+    "img_name": "page_048.jpg"
+  }
+}

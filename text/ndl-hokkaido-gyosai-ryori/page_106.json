@@ -1,0 +1,812 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            859,
+            83
+          ],
+          [
+            859,
+            739
+          ],
+          [
+            876,
+            83
+          ],
+          [
+            876,
+            739
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一一一、一一、〇〇〇、〇〇、〇〇",
+        "isTextline": "true",
+        "confidence": 0.54
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            224
+          ],
+          [
+            819,
+            235
+          ],
+          [
+            830,
+            224
+          ],
+          [
+            830,
+            235
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "温",
+        "isTextline": "true",
+        "confidence": 0.438
+      },
+      {
+        "boundingBox": [
+          [
+            818,
+            222
+          ],
+          [
+            818,
+            296
+          ],
+          [
+            830,
+            222
+          ],
+          [
+            830,
+            296
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "監督",
+        "isTextline": "true",
+        "confidence": 0.638
+      },
+      {
+        "boundingBox": [
+          [
+            816,
+            525
+          ],
+          [
+            816,
+            553
+          ],
+          [
+            826,
+            525
+          ],
+          [
+            826,
+            553
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一八二",
+        "isTextline": "true",
+        "confidence": 0.388
+      },
+      {
+        "boundingBox": [
+          [
+            786,
+            193
+          ],
+          [
+            786,
+            603
+          ],
+          [
+            803,
+            193
+          ],
+          [
+            803,
+            603
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "とが出來る、一家内の多少に依つて博歩大小を見料ふことが必要である。",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            755,
+            268
+          ],
+          [
+            755,
+            402
+          ],
+          [
+            771,
+            268
+          ],
+          [
+            771,
+            402
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○人根當座潰",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            723,
+            184
+          ],
+          [
+            723,
+            648
+          ],
+          [
+            739,
+            184
+          ],
+          [
+            739,
+            648
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "大根を助く洗つて三枚に削り、鹽を塗りつけて一日置き、晩方に桶に漬り、来の",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            184
+          ],
+          [
+            703,
+            644
+          ],
+          [
+            718,
+            184
+          ],
+          [
+            718,
+            644
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "洗ひ汁の一番を少量入れ、大根に少し来る位にする、三日目位には出してもよいや",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            187
+          ],
+          [
+            686,
+            245
+          ],
+          [
+            696,
+            187
+          ],
+          [
+            696,
+            245
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "うになる。",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            665,
+            285
+          ],
+          [
+            665,
+            300
+          ],
+          [
+            673,
+            285
+          ],
+          [
+            673,
+            300
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "□□",
+        "isTextline": "true",
+        "confidence": 0.358
+      },
+      {
+        "boundingBox": [
+          [
+            650,
+            264
+          ],
+          [
+            650,
+            404
+          ],
+          [
+            665,
+            264
+          ],
+          [
+            665,
+            404
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○並淺漬",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            189
+          ],
+          [
+            618,
+            646
+          ],
+          [
+            635,
+            189
+          ],
+          [
+            635,
+            646
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "細い大根を洗ひ、乗と共に四斗樽ならば熱一升を加へ、強い壓をかけて漬けるの",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            598,
+            186
+          ],
+          [
+            598,
+            556
+          ],
+          [
+            614,
+            186
+          ],
+          [
+            614,
+            556
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "である二十日許り経つたのち、刻んで醤油をかけ、常座用にする。",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            565,
+            267
+          ],
+          [
+            565,
+            400
+          ],
+          [
+            582,
+            267
+          ],
+          [
+            582,
+            400
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○蕪新漬",
+        "isTextline": "true",
+        "confidence": 0.739
+      },
+      {
+        "boundingBox": [
+          [
+            532,
+            183
+          ],
+          [
+            532,
+            647
+          ],
+          [
+            548,
+            183
+          ],
+          [
+            548,
+            647
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "華の根元の黒いものを剖き取り、一個を四つに割り、十本程を一把として、普通",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            512,
+            180
+          ],
+          [
+            512,
+            644
+          ],
+          [
+            528,
+            180
+          ],
+          [
+            528,
+            644
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "新液より少し曇目に鹽を振りかけて重石を置き、水の上に上つた時石を取り、斯の",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            446,
+            181
+          ],
+          [
+            446,
+            646
+          ],
+          [
+            464,
+            181
+          ],
+          [
+            464,
+            646
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "桶に漬け込み、河の白水(米洗ひ水の一番を少し入れて、初の分よりは少し輕い石",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            425,
+            182
+          ],
+          [
+            425,
+            645
+          ],
+          [
+            441,
+            182
+          ],
+          [
+            441,
+            645
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "を置き、二二日目に出すと好い、出しかけて七分迄なくなつたならば、後を又鹽を",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            403,
+            183
+          ],
+          [
+            403,
+            646
+          ],
+          [
+            420,
+            183
+          ],
+          [
+            420,
+            646
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "して前の通りにし、残つた三分を上げて、換りに新しい鹽漬の分を入れ、その上に",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            383,
+            182
+          ],
+          [
+            383,
+            645
+          ],
+          [
+            399,
+            182
+          ],
+          [
+            399,
+            645
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "取り上げな残りの三分を置く、そうすれば、上の変の分がなくなる時分に、下の新",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            362,
+            184
+          ],
+          [
+            362,
+            643
+          ],
+          [
+            378,
+            184
+          ],
+          [
+            378,
+            643
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "しい分が丁度悉く漬つて居る、からすれば新潰の切れることがなく、何時味善い徳",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            341,
+            177
+          ],
+          [
+            341,
+            492
+          ],
+          [
+            355,
+            177
+          ],
+          [
+            355,
+            492
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "物を食膳に上すことが出來る。訓菜も同じ漬方で好い。",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            308,
+            265
+          ],
+          [
+            308,
+            396
+          ],
+          [
+            324,
+            265
+          ],
+          [
+            324,
+            396
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○大根もみ漬",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            277,
+            184
+          ],
+          [
+            277,
+            645
+          ],
+          [
+            293,
+            184
+          ],
+          [
+            293,
+            645
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "大根を生酢大根の後に薄く切り、鹽を少量入れて能く揉み、六時間許り置いて手",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            257,
+            184
+          ],
+          [
+            257,
+            488
+          ],
+          [
+            272,
+            184
+          ],
+          [
+            272,
+            488
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "で水を搾り、二杯酢に煎り胡麻を上に振りかけて出す。",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            224,
+            264
+          ],
+          [
+            224,
+            299
+          ],
+          [
+            241,
+            264
+          ],
+          [
+            241,
+            299
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "○菜",
+        "isTextline": "true",
+        "confidence": 0.63
+      },
+      {
+        "boundingBox": [
+          [
+            224,
+            378
+          ],
+          [
+            224,
+            396
+          ],
+          [
+            241,
+            378
+          ],
+          [
+            241,
+            396
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "漬",
+        "isTextline": "true",
+        "confidence": 0.497
+      },
+      {
+        "boundingBox": [
+          [
+            194,
+            188
+          ],
+          [
+            194,
+            646
+          ],
+          [
+            209,
+            188
+          ],
+          [
+            209,
+            646
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "菜をよく洗つて根を切捨て、庖丁目を入れ、一樽に鹽一升位で漬け、一夜重石",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            172,
+            176
+          ],
+          [
+            172,
+            454
+          ],
+          [
+            187,
+            176
+          ],
+          [
+            187,
+            454
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "をして水の上つた後下し、軽い石をおいてよい。",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            150,
+            218
+          ],
+          [
+            150,
+            290
+          ],
+          [
+            162,
+            218
+          ],
+          [
+            162,
+            290
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "演物",
+        "isTextline": "true",
+        "confidence": 0.579
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            521
+          ],
+          [
+            149,
+            549
+          ],
+          [
+            161,
+            521
+          ],
+          [
+            161,
+            549
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "一八三",
+        "isTextline": "true",
+        "confidence": 0.441
+      },
+      {
+        "boundingBox": [
+          [
+            102,
+            80
+          ],
+          [
+            102,
+            716
+          ],
+          [
+            120,
+            80
+          ],
+          [
+            120,
+            716
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "同一、二一一一一、一、一、、一、、一、一",
+        "isTextline": "true",
+        "confidence": 0.546
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_106.jpg",
+    "img_name": "page_106.jpg"
+  }
+}

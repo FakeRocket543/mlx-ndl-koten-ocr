@@ -1,0 +1,837 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            880,
+            91
+          ],
+          [
+            880,
+            675
+          ],
+          [
+            895,
+            91
+          ],
+          [
+            895,
+            675
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.432
+      },
+      {
+        "boundingBox": [
+          [
+            879,
+            162
+          ],
+          [
+            879,
+            732
+          ],
+          [
+            893,
+            162
+          ],
+          [
+            893,
+            732
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "同一一",
+        "isTextline": "true",
+        "confidence": 0.339
+      },
+      {
+        "boundingBox": [
+          [
+            867,
+            83
+          ],
+          [
+            867,
+            731
+          ],
+          [
+            887,
+            83
+          ],
+          [
+            887,
+            731
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一一一一一一一一一一一、、一一一一一一一一一一一一一、一一、一",
+        "isTextline": "true",
+        "confidence": 0.566
+      },
+      {
+        "boundingBox": [
+          [
+            836,
+            235
+          ],
+          [
+            836,
+            305
+          ],
+          [
+            847,
+            235
+          ],
+          [
+            847,
+            305
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "原内将理",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            827,
+            532
+          ],
+          [
+            827,
+            554
+          ],
+          [
+            838,
+            532
+          ],
+          [
+            838,
+            554
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "八二",
+        "isTextline": "true",
+        "confidence": 0.442
+      },
+      {
+        "boundingBox": [
+          [
+            800,
+            276
+          ],
+          [
+            800,
+            440
+          ],
+          [
+            818,
+            276
+          ],
+          [
+            818,
+            440
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○ロールホークフライ",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            785,
+            209
+          ],
+          [
+            785,
+            292
+          ],
+          [
+            793,
+            209
+          ],
+          [
+            793,
+            292
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "上んりそう上工にくたひら",
+        "isTextline": "true",
+        "confidence": 0.451
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            198
+          ],
+          [
+            765,
+            652
+          ],
+          [
+            788,
+            198
+          ],
+          [
+            788,
+            652
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "分量は豚肉平にする方は五人前に百目位、挽肉は五十匁位、鹽と胡椒は少しづゝ",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            194
+          ],
+          [
+            744,
+            657
+          ],
+          [
+            766,
+            194
+          ],
+          [
+            766,
+            657
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "でよい。先づ豚肉を薄く平にとりて(五人前ならば五枚)鹽胡椒をふり残り五十匁",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            188
+          ],
+          [
+            722,
+            660
+          ],
+          [
+            746,
+            188
+          ],
+          [
+            746,
+            660
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "の分を挽肉にして(小さく切りたゝいてもよい)掃鉢に入れ、よく摺つて鶏荷骸で",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            701,
+            189
+          ],
+          [
+            701,
+            657
+          ],
+          [
+            725,
+            189
+          ],
+          [
+            725,
+            657
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "味を附け、前の不にした肉の中へ少しづゝ入れてまき、鶏卵の蛋白で卷とめをとち",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            681,
+            192
+          ],
+          [
+            681,
+            654
+          ],
+          [
+            703,
+            192
+          ],
+          [
+            703,
+            654
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "て、鷄卵の蛋黄をよくときて、全體につけ、パン粉をまぶし、ヘツトをフライ篇に",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            191
+          ],
+          [
+            660,
+            654
+          ],
+          [
+            682,
+            191
+          ],
+          [
+            682,
+            654
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "入れ、火にかけ、煙が出だしたなら肉を入れてあげる、これはよくあげないと、中",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            640,
+            192
+          ],
+          [
+            640,
+            653
+          ],
+          [
+            660,
+            192
+          ],
+          [
+            660,
+            653
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "の肉迄通り兼ねることがある、あがつたなら、西洋紙の上に取り油をとる、附合せ",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            191
+          ],
+          [
+            625,
+            411
+          ],
+          [
+            641,
+            191
+          ],
+          [
+            641,
+            411
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "にタリンピース、つぶし芋位をつかふ。",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            590,
+            226
+          ],
+          [
+            590,
+            237
+          ],
+          [
+            601,
+            226
+          ],
+          [
+            601,
+            237
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ン",
+        "isTextline": "true",
+        "confidence": 0.365
+      },
+      {
+        "boundingBox": [
+          [
+            600,
+            289
+          ],
+          [
+            600,
+            305
+          ],
+          [
+            614,
+            289
+          ],
+          [
+            614,
+            305
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "附",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            564,
+            270
+          ],
+          [
+            564,
+            406
+          ],
+          [
+            580,
+            270
+          ],
+          [
+            580,
+            406
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○ポイルトハム",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            526,
+            201
+          ],
+          [
+            526,
+            653
+          ],
+          [
+            549,
+            201
+          ],
+          [
+            549,
+            653
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ハムを厚さ三分、大さ三寸四方ほどに切り、鏡板をよく熱して、其上に載せ、裏",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            459,
+            189
+          ],
+          [
+            459,
+            659
+          ],
+          [
+            475,
+            189
+          ],
+          [
+            475,
+            659
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "返して雨面共に黒色になし、直に水に入れ、暫時く冷し、更に斯くすること三四回",
+        "isTextline": "true",
+        "confidence": 0.761
+      },
+      {
+        "boundingBox": [
+          [
+            439,
+            191
+          ],
+          [
+            439,
+            554
+          ],
+          [
+            455,
+            191
+          ],
+          [
+            455,
+            554
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "にして、温めたる量に盛り、少量のパタをのせて出すのである。",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            407,
+            272
+          ],
+          [
+            407,
+            406
+          ],
+          [
+            424,
+            272
+          ],
+          [
+            424,
+            406
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○同朝飯用",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            372,
+            192
+          ],
+          [
+            372,
+            653
+          ],
+          [
+            391,
+            192
+          ],
+          [
+            391,
+            653
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "これも前の通りにハスを切り、直にスチユー鍋に入れ、それに残るほどの熱湯を",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            351,
+            189
+          ],
+          [
+            351,
+            649
+          ],
+          [
+            371,
+            189
+          ],
+          [
+            371,
+            649
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "加へ、暫時く煮込み、軟かになつたれば取出してよく水気を拭ひ置き、それよりフ",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            191
+          ],
+          [
+            330,
+            647
+          ],
+          [
+            349,
+            191
+          ],
+          [
+            349,
+            647
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ライ鍋にヘツトを少し入れ、中火に架け、沸発するを待ち、両面を焼き、直に皿に",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            308,
+            185
+          ],
+          [
+            308,
+            650
+          ],
+          [
+            328,
+            185
+          ],
+          [
+            328,
+            650
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "盛り、その鍋の中に鶏卵をそつと割り込み、蛋黄の碎けぬように焼き上け、右のハ",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            288,
+            187
+          ],
+          [
+            288,
+            639
+          ],
+          [
+            306,
+            187
+          ],
+          [
+            306,
+            639
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "ムの上に載せ、間板をふりかけて出す、これは主に朝の食事に出すものである。",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            252,
+            236
+          ],
+          [
+            252,
+            410
+          ],
+          [
+            270,
+            236
+          ],
+          [
+            270,
+            410
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "十八、牛肉料理",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            218,
+            267
+          ],
+          [
+            218,
+            402
+          ],
+          [
+            234,
+            267
+          ],
+          [
+            234,
+            402
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "○牛肉敷味噌",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            182,
+            189
+          ],
+          [
+            182,
+            647
+          ],
+          [
+            199,
+            189
+          ],
+          [
+            199,
+            647
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "牛のロース肉を薄く切り、平鉢に鹽をばら〳〵と振りて上に紙を敷き、その上に",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            164,
+            222
+          ],
+          [
+            164,
+            293
+          ],
+          [
+            174,
+            222
+          ],
+          [
+            174,
+            293
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "牛肉料理",
+        "isTextline": "true",
+        "confidence": 0.727
+      },
+      {
+        "boundingBox": [
+          [
+            161,
+            521
+          ],
+          [
+            161,
+            542
+          ],
+          [
+            170,
+            521
+          ],
+          [
+            170,
+            542
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "八三",
+        "isTextline": "true",
+        "confidence": 0.566
+      },
+      {
+        "boundingBox": [
+          [
+            129,
+            83
+          ],
+          [
+            129,
+            606
+          ],
+          [
+            139,
+            83
+          ],
+          [
+            139,
+            606
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "一一一一、一、一六、一九、一九一一、一九、一九一一、一九、一六、六六、一六、六六、一九、一六、一六、一九、一九",
+        "isTextline": "true",
+        "confidence": 0.36
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_056.jpg",
+    "img_name": "page_056.jpg"
+  }
+}

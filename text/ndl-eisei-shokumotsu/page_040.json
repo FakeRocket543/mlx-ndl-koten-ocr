@@ -1,0 +1,1437 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            876,
+            34
+          ],
+          [
+            876,
+            737
+          ],
+          [
+            897,
+            34
+          ],
+          [
+            897,
+            737
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.481
+      },
+      {
+        "boundingBox": [
+          [
+            810,
+            218
+          ],
+          [
+            810,
+            307
+          ],
+          [
+            819,
+            218
+          ],
+          [
+            819,
+            307
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "徳主食物品等社",
+        "isTextline": "true",
+        "confidence": 0.729
+      },
+      {
+        "boundingBox": [
+          [
+            816,
+            574
+          ],
+          [
+            816,
+            601
+          ],
+          [
+            825,
+            574
+          ],
+          [
+            825,
+            601
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "五十四",
+        "isTextline": "true",
+        "confidence": 0.312
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            159
+          ],
+          [
+            775,
+            213
+          ],
+          [
+            792,
+            159
+          ],
+          [
+            792,
+            213
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○白酢",
+        "isTextline": "true",
+        "confidence": 0.709
+      },
+      {
+        "boundingBox": [
+          [
+            790,
+            215
+          ],
+          [
+            790,
+            669
+          ],
+          [
+            808,
+            215
+          ],
+          [
+            808,
+            669
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "は豆腐の水を搾り白胡麻を腐りて、擂り混ぜ之を酢にて溶き篩にて漉した",
+        "isTextline": "true",
+        "confidence": 0.711
+      },
+      {
+        "boundingBox": [
+          [
+            770,
+            228
+          ],
+          [
+            770,
+            268
+          ],
+          [
+            778,
+            228
+          ],
+          [
+            778,
+            268
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "るなり",
+        "isTextline": "true",
+        "confidence": 0.746
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            154
+          ],
+          [
+            744,
+            499
+          ],
+          [
+            762,
+            154
+          ],
+          [
+            762,
+            499
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○黒酢昆布を黒焼にして溜り酢にて溶きたるなり",
+        "isTextline": "true",
+        "confidence": 0.573
+      },
+      {
+        "boundingBox": [
+          [
+            740,
+            157
+          ],
+          [
+            740,
+            214
+          ],
+          [
+            756,
+            157
+          ],
+          [
+            756,
+            214
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○黒酢",
+        "isTextline": "true",
+        "confidence": 0.329
+      },
+      {
+        "boundingBox": [
+          [
+            724,
+            155
+          ],
+          [
+            724,
+            638
+          ],
+          [
+            742,
+            155
+          ],
+          [
+            742,
+            638
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○青稚菽役草を落煮し其水分を搾り切りて酢を以てのべて漉したるなり",
+        "isTextline": "true",
+        "confidence": 0.637
+      },
+      {
+        "boundingBox": [
+          [
+            719,
+            160
+          ],
+          [
+            719,
+            214
+          ],
+          [
+            735,
+            160
+          ],
+          [
+            735,
+            214
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○青酢",
+        "isTextline": "true",
+        "confidence": 0.427
+      },
+      {
+        "boundingBox": [
+          [
+            700,
+            145
+          ],
+          [
+            700,
+            582
+          ],
+          [
+            721,
+            145
+          ],
+          [
+            721,
+            582
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○梅肉酢梅干の肉を擂りて砂糖を少し加へ酒にて延べたるなり",
+        "isTextline": "true",
+        "confidence": 0.634
+      },
+      {
+        "boundingBox": [
+          [
+            678,
+            153
+          ],
+          [
+            678,
+            498
+          ],
+          [
+            697,
+            153
+          ],
+          [
+            697,
+            498
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "○梅酢梅質を漬け紫蘇の葉をもみ入れたる汁なり",
+        "isTextline": "true",
+        "confidence": 0.682
+      },
+      {
+        "boundingBox": [
+          [
+            676,
+            162
+          ],
+          [
+            676,
+            215
+          ],
+          [
+            692,
+            162
+          ],
+          [
+            692,
+            215
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○梅酢",
+        "isTextline": "true",
+        "confidence": 0.377
+      },
+      {
+        "boundingBox": [
+          [
+            658,
+            152
+          ],
+          [
+            658,
+            504
+          ],
+          [
+            676,
+            152
+          ],
+          [
+            676,
+            504
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○うに酢雲丹を酒にて溶き達して酢に混ぜたるなり",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            655,
+            160
+          ],
+          [
+            655,
+            232
+          ],
+          [
+            669,
+            160
+          ],
+          [
+            669,
+            232
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "○うに酢",
+        "isTextline": "true",
+        "confidence": 0.334
+      },
+      {
+        "boundingBox": [
+          [
+            632,
+            109
+          ],
+          [
+            632,
+            148
+          ],
+          [
+            651,
+            109
+          ],
+          [
+            651,
+            148
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "かけ雪恋",
+        "isTextline": "true",
+        "confidence": 0.486
+      },
+      {
+        "boundingBox": [
+          [
+            635,
+            197
+          ],
+          [
+            635,
+            289
+          ],
+          [
+            650,
+            197
+          ],
+          [
+            650,
+            289
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "注け醤油類",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            613,
+            160
+          ],
+          [
+            613,
+            647
+          ],
+          [
+            633,
+            160
+          ],
+          [
+            633,
+            647
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○胡麻醤油○罌粟子醤油何れも熬りて擂鉢にて握り醤油に混ぜたるなり",
+        "isTextline": "true",
+        "confidence": 0.689
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            160
+          ],
+          [
+            609,
+            345
+          ],
+          [
+            626,
+            160
+          ],
+          [
+            626,
+            345
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "○胡麻醤油○罌粟子醤油",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            593,
+            162
+          ],
+          [
+            593,
+            529
+          ],
+          [
+            609,
+            162
+          ],
+          [
+            609,
+            529
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "り箇所由初荘を養油に浸たし置きたるなり漠して用ゆ",
+        "isTextline": "true",
+        "confidence": 0.686
+      },
+      {
+        "boundingBox": [
+          [
+            588,
+            162
+          ],
+          [
+            588,
+            236
+          ],
+          [
+            602,
+            162
+          ],
+          [
+            602,
+            236
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "○菌醤油",
+        "isTextline": "true",
+        "confidence": 0.478
+      },
+      {
+        "boundingBox": [
+          [
+            571,
+            152
+          ],
+          [
+            571,
+            530
+          ],
+          [
+            588,
+            152
+          ],
+          [
+            588,
+            530
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○芥子醤油粉がらしを能くかきて醤油に混ぜたるなり",
+        "isTextline": "true",
+        "confidence": 0.587
+      },
+      {
+        "boundingBox": [
+          [
+            567,
+            161
+          ],
+          [
+            567,
+            252
+          ],
+          [
+            584,
+            161
+          ],
+          [
+            584,
+            252
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○芥子醤油",
+        "isTextline": "true",
+        "confidence": 0.547
+      },
+      {
+        "boundingBox": [
+          [
+            546,
+            161
+          ],
+          [
+            546,
+            252
+          ],
+          [
+            562,
+            161
+          ],
+          [
+            562,
+            252
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "○砂糖醤油",
+        "isTextline": "true",
+        "confidence": 0.556
+      },
+      {
+        "boundingBox": [
+          [
+            553,
+            256
+          ],
+          [
+            553,
+            429
+          ],
+          [
+            566,
+            256
+          ],
+          [
+            566,
+            429
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "砂糖を醤油に混ぜたるなり",
+        "isTextline": "true",
+        "confidence": 0.637
+      },
+      {
+        "boundingBox": [
+          [
+            551,
+            253
+          ],
+          [
+            551,
+            363
+          ],
+          [
+            566,
+            253
+          ],
+          [
+            566,
+            363
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "砂糖を醤油に混じ",
+        "isTextline": "true",
+        "confidence": 0.312
+      },
+      {
+        "boundingBox": [
+          [
+            528,
+            155
+          ],
+          [
+            528,
+            618
+          ],
+          [
+            548,
+            155
+          ],
+          [
+            548,
+            618
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "○山葵醤油○生姜醤油何れも山葵卸にてすりて混ぜたるなり",
+        "isTextline": "true",
+        "confidence": 0.554
+      },
+      {
+        "boundingBox": [
+          [
+            525,
+            267
+          ],
+          [
+            525,
+            360
+          ],
+          [
+            541,
+            267
+          ],
+          [
+            541,
+            360
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "○生姜醤油",
+        "isTextline": "true",
+        "confidence": 0.445
+      },
+      {
+        "boundingBox": [
+          [
+            524,
+            162
+          ],
+          [
+            524,
+            253
+          ],
+          [
+            539,
+            162
+          ],
+          [
+            539,
+            253
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "◇山葵醤油",
+        "isTextline": "true",
+        "confidence": 0.421
+      },
+      {
+        "boundingBox": [
+          [
+            511,
+            385
+          ],
+          [
+            511,
+            590
+          ],
+          [
+            524,
+            385
+          ],
+          [
+            524,
+            590
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "何れも生にてすりて混ぜたるなり",
+        "isTextline": "true",
+        "confidence": 0.544
+      },
+      {
+        "boundingBox": [
+          [
+            505,
+            269
+          ],
+          [
+            505,
+            359
+          ],
+          [
+            520,
+            269
+          ],
+          [
+            520,
+            359
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "○山椒醤油",
+        "isTextline": "true",
+        "confidence": 0.369
+      },
+      {
+        "boundingBox": [
+          [
+            503,
+            163
+          ],
+          [
+            503,
+            253
+          ],
+          [
+            519,
+            163
+          ],
+          [
+            519,
+            253
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "○木芽醤油",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            491,
+            161
+          ],
+          [
+            491,
+            800
+          ],
+          [
+            507,
+            161
+          ],
+          [
+            507,
+            800
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.443
+      },
+      {
+        "boundingBox": [
+          [
+            462,
+            166
+          ],
+          [
+            462,
+            641
+          ],
+          [
+            480,
+            166
+          ],
+          [
+            480,
+            641
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "右の醤油は何れも一旦交返し置きたるものにて製するなり",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            435,
+            120
+          ],
+          [
+            435,
+            155
+          ],
+          [
+            446,
+            120
+          ],
+          [
+            446,
+            155
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "かけ酒類",
+        "isTextline": "true",
+        "confidence": 0.564
+      },
+      {
+        "boundingBox": [
+          [
+            436,
+            206
+          ],
+          [
+            436,
+            278
+          ],
+          [
+            451,
+            206
+          ],
+          [
+            451,
+            278
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "注け酒類",
+        "isTextline": "true",
+        "confidence": 0.778
+      },
+      {
+        "boundingBox": [
+          [
+            401,
+            170
+          ],
+          [
+            401,
+            223
+          ],
+          [
+            417,
+            170
+          ],
+          [
+            417,
+            223
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "○甘酒",
+        "isTextline": "true",
+        "confidence": 0.617
+      },
+      {
+        "boundingBox": [
+          [
+            365,
+            169
+          ],
+          [
+            365,
+            223
+          ],
+          [
+            382,
+            169
+          ],
+          [
+            382,
+            223
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "○煉酒",
+        "isTextline": "true",
+        "confidence": 0.471
+      },
+      {
+        "boundingBox": [
+          [
+            337,
+            172
+          ],
+          [
+            337,
+            224
+          ],
+          [
+            355,
+            172
+          ],
+          [
+            355,
+            224
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "○熬酒",
+        "isTextline": "true",
+        "confidence": 0.68
+      },
+      {
+        "boundingBox": [
+          [
+            413,
+            233
+          ],
+          [
+            413,
+            679
+          ],
+          [
+            429,
+            233
+          ],
+          [
+            429,
+            679
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "道明寺端一升起一升を湯にて洗ひすり沖にてすり水一升五合程を入れ尚",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            392,
+            237
+          ],
+          [
+            392,
+            447
+          ],
+          [
+            404,
+            237
+          ],
+          [
+            404,
+            447
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "能くすりて鍋にて煉り搾りて用ふ",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            370,
+            230
+          ],
+          [
+            370,
+            680
+          ],
+          [
+            387,
+            230
+          ],
+          [
+            387,
+            680
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "鶏卵二個、白味許を砂糖一斤酒一升の割合にて土鍋にて煉り合せたるなり",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            349,
+            233
+          ],
+          [
+            349,
+            683
+          ],
+          [
+            364,
+            233
+          ],
+          [
+            364,
+            683
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "味淋酒に桑種を入れ整りて濁を入るゝ也又法けづりたる鰹節五合程",
+        "isTextline": "true",
+        "confidence": 0.764
+      },
+      {
+        "boundingBox": [
+          [
+            327,
+            230
+          ],
+          [
+            327,
+            684
+          ],
+          [
+            345,
+            230
+          ],
+          [
+            345,
+            684
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "古酒一升に入れ戔出したる梅干二十個以上を加へ渇少し加へて水を入れ",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            245,
+            119
+          ],
+          [
+            245,
+            158
+          ],
+          [
+            257,
+            119
+          ],
+          [
+            257,
+            158
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "附け味噌",
+        "isTextline": "true",
+        "confidence": 0.441
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            117
+          ],
+          [
+            235,
+            159
+          ],
+          [
+            253,
+            117
+          ],
+          [
+            253,
+            159
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "同一",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            230,
+            119
+          ],
+          [
+            230,
+            150
+          ],
+          [
+            239,
+            119
+          ],
+          [
+            239,
+            150
+          ]
+        ],
+        "id": 46,
+        "isVertical": "true",
+        "text": "林中新一",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            182
+          ],
+          [
+            306,
+            321
+          ],
+          [
+            318,
+            182
+          ],
+          [
+            318,
+            321
+          ]
+        ],
+        "id": 47,
+        "isVertical": "true",
+        "text": "五合程に煑詰漉すなり",
+        "isTextline": "true",
+        "confidence": 0.737
+      },
+      {
+        "boundingBox": [
+          [
+            283,
+            166
+          ],
+          [
+            283,
+            655
+          ],
+          [
+            301,
+            166
+          ],
+          [
+            301,
+            655
+          ]
+        ],
+        "id": 48,
+        "isVertical": "true",
+        "text": "○生姜麺おろし生姜に味噌を少し入れ鍋にぬり付け焼きて酒を入るゝなり",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            165
+          ],
+          [
+            263,
+            671
+          ],
+          [
+            280,
+            165
+          ],
+          [
+            280,
+            671
+          ]
+        ],
+        "id": 49,
+        "isVertical": "true",
+        "text": "○芋百山芋を卸し能くすりて冷泊にかきまぜ温めながら不絶かさまぜるなり",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            260,
+            171
+          ],
+          [
+            260,
+            224
+          ],
+          [
+            276,
+            171
+          ],
+          [
+            276,
+            224
+          ]
+        ],
+        "id": 50,
+        "isVertical": "true",
+        "text": "○芋酒",
+        "isTextline": "true",
+        "confidence": 0.389
+      },
+      {
+        "boundingBox": [
+          [
+            237,
+            206
+          ],
+          [
+            237,
+            388
+          ],
+          [
+            255,
+            206
+          ],
+          [
+            255,
+            388
+          ]
+        ],
+        "id": 51,
+        "isVertical": "true",
+        "text": "附け味噌及混ぜ味噌類",
+        "isTextline": "true",
+        "confidence": 0.787
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            166
+          ],
+          [
+            212,
+            681
+          ],
+          [
+            232,
+            166
+          ],
+          [
+            232,
+            681
+          ]
+        ],
+        "id": 52,
+        "isVertical": "true",
+        "text": "味噌の種類は數多し其二三を挙れば醋味噌、胡麻味噌木芽、胡椒、唐",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            186,
+            161
+          ],
+          [
+            186,
+            678
+          ],
+          [
+            205,
+            161
+          ],
+          [
+            205,
+            678
+          ]
+        ],
+        "id": 53,
+        "isVertical": "true",
+        "text": "辛。芥子、油、山椒、蕗の臺、燒豆腐、葱、胡桃、芹、三つ葉。燒味噌、の類なり青物",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            167,
+            229
+          ],
+          [
+            167,
+            468
+          ],
+          [
+            178,
+            229
+          ],
+          [
+            178,
+            468
+          ]
+        ],
+        "id": 54,
+        "isVertical": "true",
+        "text": "注け酢、注け醤油、注け酒、甘味噌、洗味噌の製法",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            170,
+            587
+          ],
+          [
+            170,
+            615
+          ],
+          [
+            180,
+            587
+          ],
+          [
+            180,
+            615
+          ]
+        ],
+        "id": 55,
+        "isVertical": "true",
+        "text": "五十五",
+        "isTextline": "true",
+        "confidence": 0.39
+      },
+      {
+        "boundingBox": [
+          [
+            113,
+            20
+          ],
+          [
+            113,
+            657
+          ],
+          [
+            125,
+            20
+          ],
+          [
+            125,
+            657
+          ]
+        ],
+        "id": 56,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.396
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_040.jpg",
+    "img_name": "page_040.jpg"
+  }
+}

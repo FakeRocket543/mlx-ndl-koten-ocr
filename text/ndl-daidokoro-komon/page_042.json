@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            753,
+            142
+          ],
+          [
+            753,
+            159
+          ],
+          [
+            768,
+            142
+          ],
+          [
+            768,
+            159
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "斑",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            806,
+            142
+          ],
+          [
+            806,
+            157
+          ],
+          [
+            821,
+            142
+          ],
+          [
+            821,
+            157
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "74",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            698,
+            142
+          ],
+          [
+            698,
+            159
+          ],
+          [
+            712,
+            142
+          ],
+          [
+            712,
+            159
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.358
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            142
+          ],
+          [
+            646,
+            159
+          ],
+          [
+            660,
+            142
+          ],
+          [
+            660,
+            159
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顯",
+        "isTextline": "true",
+        "confidence": 0.312
+      },
+      {
+        "boundingBox": [
+          [
+            593,
+            141
+          ],
+          [
+            593,
+            159
+          ],
+          [
+            607,
+            141
+          ],
+          [
+            607,
+            159
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            811,
+            185
+          ],
+          [
+            811,
+            641
+          ],
+          [
+            831,
+            185
+          ],
+          [
+            831,
+            641
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "やうです。若し濃過ぎて困るやうなれば、お湯を注して",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            777,
+            185
+          ],
+          [
+            777,
+            641
+          ],
+          [
+            798,
+            185
+          ],
+          [
+            798,
+            641
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "沸立てゝも間に合ひますが、淡いのは始末にいけないも",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            185
+          ],
+          [
+            744,
+            642
+          ],
+          [
+            764,
+            185
+          ],
+          [
+            764,
+            642
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "のです。料理の心得にも、味噌汁は淡過ぎるな、吸物は",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            708,
+            193
+          ],
+          [
+            708,
+            447
+          ],
+          [
+            729,
+            193
+          ],
+          [
+            729,
+            447
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "辛過ぎるなと云つてある位です。",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            197
+          ],
+          [
+            673,
+            628
+          ],
+          [
+            692,
+            197
+          ],
+          [
+            692,
+            628
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "けれども、若し味噌汁の中へ魚を入れました時には、",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            641,
+            191
+          ],
+          [
+            641,
+            631
+          ],
+          [
+            660,
+            191
+          ],
+          [
+            660,
+            631
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "その魚の味を出させる爲めに、少し長く煮た方が宜しい",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            605,
+            186
+          ],
+          [
+            605,
+            635
+          ],
+          [
+            626,
+            186
+          ],
+          [
+            626,
+            635
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "のです。併し魚類を味噌汁へ入れます時には、大概は一",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            571,
+            186
+          ],
+          [
+            571,
+            639
+          ],
+          [
+            592,
+            186
+          ],
+          [
+            592,
+            639
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "度燒いてから入れませんと、生臭くて困ることがありま",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            185
+          ],
+          [
+            537,
+            640
+          ],
+          [
+            558,
+            185
+          ],
+          [
+            558,
+            640
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "す。殊に鯔や、缶などを、生で入れては生臭くつて、迚",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            470,
+            105
+          ],
+          [
+            470,
+            764
+          ],
+          [
+            487,
+            105
+          ],
+          [
+            487,
+            764
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一〇、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇、、、、、、、、〇〇、〇〇、、、、、、、、、〇〇、〇〇〇〇、〇〇〇〇、〇〇、、、、〇〇、〇〇、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.412
+      },
+      {
+        "boundingBox": [
+          [
+            413,
+            192
+          ],
+          [
+            413,
+            472
+          ],
+          [
+            431,
+            192
+          ],
+          [
+            431,
+            472
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "も食べられたものではありません。",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            428,
+            210
+          ],
+          [
+            428,
+            223
+          ],
+          [
+            441,
+            210
+          ],
+          [
+            441,
+            223
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ナ",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            393,
+            474
+          ],
+          [
+            393,
+            566
+          ],
+          [
+            403,
+            474
+          ],
+          [
+            403,
+            566
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "かつな上したくさん",
+        "isTextline": "true",
+        "confidence": 0.377
+      },
+      {
+        "boundingBox": [
+          [
+            375,
+            202
+          ],
+          [
+            375,
+            625
+          ],
+          [
+            399,
+            202
+          ],
+          [
+            399,
+            625
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ふくさ味噌を拵へますには、先づ鰹節を拵へますには、先づ鰹節を澤山かいて、",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            361,
+            139
+          ],
+          [
+            361,
+            224
+          ],
+          [
+            377,
+            139
+          ],
+          [
+            377,
+            224
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "にた",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            340,
+            191
+          ],
+          [
+            340,
+            637
+          ],
+          [
+            364,
+            191
+          ],
+          [
+            364,
+            637
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "沸立つたお湯へ入れ、三州味噌か何かの上等の味噌をそ",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            142
+          ],
+          [
+            309,
+            158
+          ],
+          [
+            323,
+            142
+          ],
+          [
+            323,
+            158
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.356
+      },
+      {
+        "boundingBox": [
+          [
+            307,
+            184
+          ],
+          [
+            307,
+            641
+          ],
+          [
+            330,
+            184
+          ],
+          [
+            330,
+            641
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "のまゝ入れて、またざつと沸立てましたら直ぐに録して",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            155,
+            137
+          ],
+          [
+            155,
+            150
+          ],
+          [
+            169,
+            137
+          ],
+          [
+            169,
+            150
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "75",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            256,
+            140
+          ],
+          [
+            256,
+            157
+          ],
+          [
+            271,
+            140
+          ],
+          [
+            271,
+            157
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "額",
+        "isTextline": "true",
+        "confidence": 0.409
+      },
+      {
+        "boundingBox": [
+          [
+            272,
+            185
+          ],
+          [
+            272,
+            636
+          ],
+          [
+            296,
+            185
+          ],
+          [
+            296,
+            636
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "味噌濯しで濾すのですが、これも决て長く煮過ぎない",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            241,
+            190
+          ],
+          [
+            241,
+            465
+          ],
+          [
+            260,
+            190
+          ],
+          [
+            260,
+            465
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "やうに氣をつけることが必要です。",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            226,
+            241
+          ],
+          [
+            226,
+            270
+          ],
+          [
+            235,
+            241
+          ],
+          [
+            235,
+            270
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "みそ",
+        "isTextline": "true",
+        "confidence": 0.333
+      },
+      {
+        "boundingBox": [
+          [
+            204,
+            196
+          ],
+          [
+            204,
+            634
+          ],
+          [
+            225,
+            196
+          ],
+          [
+            225,
+            634
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "また味噌は、余程注意して置きませんと酸敗するもの",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            172,
+            185
+          ],
+          [
+            172,
+            635
+          ],
+          [
+            195,
+            185
+          ],
+          [
+            195,
+            635
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "ですが、若し少しでも酸くなつたやうな場合には、重炭",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            138,
+            181
+          ],
+          [
+            138,
+            629
+          ],
+          [
+            162,
+            181
+          ],
+          [
+            162,
+            629
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "酸曹達を少し入れて置きますと、大概は直るものです。",
+        "isTextline": "true",
+        "confidence": 0.817
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_042.jpg",
+    "img_name": "page_042.jpg"
+  }
+}

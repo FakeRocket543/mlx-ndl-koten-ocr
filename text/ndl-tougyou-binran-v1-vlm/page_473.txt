@@ -1,0 +1,17 @@
+856
+第 四章部材に関する事項
+
+
+
+| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 種別名（例）：木材、鉄筋コンクリート等。用途や規格を明記する場合は「～用」「～基準」などを追加します。<br>・表の左端に記載されているのは、「種類」として分類されたものです。「品目」、「等級」、またはその他の区分項目として使用されます<br><table border="1" class="_Toc39-2">	<tr align=center valign=top bgcolor=#ffffcc height=40 width="">
+<th scope=row>種別名</th></tr>
+
+ <td colspan = "6"><br>(例) 木材、鉄筋コンクリート等。用途や規格を明記する場合は「～用」「～基準」などを追加します。<table border="1" class="_Toc39-2">	<tr align=center valign=top bgcolor=#ffffcc height=40 width="">
+<th scope=row>種別名</th></tr><td colspan = "6"><br>(例) 木材、鉄筋コンクリート等。用途や規格を明記する場合は「～用」「～基準」などを追加します。<table border="1" class="_Toc39-2">	<tr align=center valign=top bgcolor=#ffffcc height=40 width="">
+<th scope=row>種別名</th></tr><td colspan = "6"><br>(例) 木材、鉄筋コンクリート等。用途や規格を明記する場合は「～用」「～基準」などを追加します。<table border="1" class="_Toc39-2">	<tr align=center valign=top bgcolor=#ffffcc height=40 width="">
+<th scope=row>種別名</th></tr><td colspan = "6"><br>(例) 木材、鉄筋コンクリート等。用途や規格を明記する場合は「～用」「～基準」などを追加します。<table border="1" class="_Toc39-2">	<tr align=center valign=top bgcolor=#ffffcc height=40 width="">
+<th scope=row>種別名</th></tr><td colspan = "6"><br>(例) 木材、鉄筋コンクリート等。用途や規格を明記する場合は「～用」「～基準」などを追加します。<table border="1" class="_Toc39-2">	<tr align=center valign=top bgcolor=#ffffcc height=40 width="">
+<th scope=row>種別名</th></tr><td colspan = "6"><br>(例) 木材、鉄筋コンクリート等。用途や規格を明記する場合は「～用」「～基準」などを追加します。<table border="1" class="_Toc39-2">	<tr align=center valign=top bgcolor=#ffffcc height=40 width="">
+<th scope=row>種別名</th></tr><td colspan = "6"><br>(例) 木材、鉄筋コンクリート等。用途や

@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            862,
+            87
+          ],
+          [
+            862,
+            740
+          ],
+          [
+            879,
+            87
+          ],
+          [
+            879,
+            740
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同一一一一一一一一、一一、一一一、一一、、、、一、、、、一",
+        "isTextline": "true",
+        "confidence": 0.549
+      },
+      {
+        "boundingBox": [
+          [
+            814,
+            223
+          ],
+          [
+            814,
+            296
+          ],
+          [
+            825,
+            223
+          ],
+          [
+            825,
+            296
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "通物",
+        "isTextline": "true",
+        "confidence": 0.428
+      },
+      {
+        "boundingBox": [
+          [
+            811,
+            527
+          ],
+          [
+            811,
+            555
+          ],
+          [
+            823,
+            527
+          ],
+          [
+            823,
+            555
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一九六",
+        "isTextline": "true",
+        "confidence": 0.494
+      },
+      {
+        "boundingBox": [
+          [
+            788,
+            195
+          ],
+          [
+            788,
+            642
+          ],
+          [
+            804,
+            195
+          ],
+          [
+            804,
+            642
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "これは水一升に鹽三合の割合にして、前の樣に一旦漬けて、よく漬つた所を湯げ",
+        "isTextline": "true",
+        "confidence": 0.641
+      },
+      {
+        "boundingBox": [
+          [
+            767,
+            187
+          ],
+          [
+            767,
+            650
+          ],
+          [
+            784,
+            187
+          ],
+          [
+            784,
+            650
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "て、二日程日に干して粕に漬けるのである、尤も芋と芋と附合はぬよう注意せねば",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            748,
+            186
+          ],
+          [
+            748,
+            357
+          ],
+          [
+            762,
+            186
+          ],
+          [
+            762,
+            357
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ならぬ、三十日程たてばよい。",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            730,
+            284
+          ],
+          [
+            730,
+            322
+          ],
+          [
+            737,
+            284
+          ],
+          [
+            737,
+            322
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○おこし",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            714,
+            266
+          ],
+          [
+            714,
+            401
+          ],
+          [
+            730,
+            266
+          ],
+          [
+            730,
+            401
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○同味噌漬",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            681,
+            188
+          ],
+          [
+            681,
+            650
+          ],
+          [
+            698,
+            188
+          ],
+          [
+            698,
+            650
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "これは前の通りよく洗ひ、五分位の厚みに切り、一日天日に干して漬込むのであ",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            667,
+            188
+          ],
+          [
+            667,
+            208
+          ],
+          [
+            676,
+            188
+          ],
+          [
+            676,
+            208
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "る。",
+        "isTextline": "true",
+        "confidence": 0.54
+      },
+      {
+        "boundingBox": [
+          [
+            640,
+            191
+          ],
+          [
+            640,
+            644
+          ],
+          [
+            657,
+            191
+          ],
+          [
+            657,
+            644
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "以上挙げたのは否の物として食ふものであるが、以下鹽に漬けて貯へ置き料理に",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            622,
+            186
+          ],
+          [
+            622,
+            332
+          ],
+          [
+            636,
+            186
+          ],
+          [
+            636,
+            332
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "も用ひるものを擧げやう。",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            587,
+            263
+          ],
+          [
+            587,
+            399
+          ],
+          [
+            605,
+            263
+          ],
+          [
+            605,
+            399
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○枝豆鹽漬",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            556,
+            184
+          ],
+          [
+            556,
+            650
+          ],
+          [
+            572,
+            184
+          ],
+          [
+            572,
+            650
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "枝豆の青く新鮮なるを選み、湯をくゞらせ、中腹にして、蟷期影を少し加へ、鰹",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            182
+          ],
+          [
+            537,
+            455
+          ],
+          [
+            550,
+            182
+          ],
+          [
+            550,
+            455
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "く際して貯へおき、用ひる時は鹽出してゆでる。",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            443,
+            258
+          ],
+          [
+            443,
+            393
+          ],
+          [
+            460,
+            258
+          ],
+          [
+            460,
+            393
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "○扁豆の鹽漬",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            425,
+            194
+          ],
+          [
+            425,
+            252
+          ],
+          [
+            433,
+            194
+          ],
+          [
+            433,
+            252
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "いふげんともふ",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            410,
+            179
+          ],
+          [
+            410,
+            647
+          ],
+          [
+            427,
+            179
+          ],
+          [
+            427,
+            647
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "扁豆を豆畠のからで親演にするものである、からは成るたけ水気を搾り、鹽を等",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            389,
+            175
+          ],
+          [
+            389,
+            631
+          ],
+          [
+            406,
+            175
+          ],
+          [
+            406,
+            631
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "分に混ぜて、漬込む、冬より春にかけ、煤でゝ用ひれば其色が生のやうである。",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            358,
+            258
+          ],
+          [
+            358,
+            393
+          ],
+          [
+            375,
+            258
+          ],
+          [
+            375,
+            393
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "○款冬鹽漬",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            179
+          ],
+          [
+            326,
+            636
+          ],
+          [
+            343,
+            179
+          ],
+          [
+            343,
+            636
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "款冬の皮を剥き、業を襦鉢に入れ、鹽で揉み、青き汁を取り、景冬を清込む時、",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            305,
+            179
+          ],
+          [
+            305,
+            636
+          ],
+          [
+            322,
+            179
+          ],
+          [
+            322,
+            636
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "その青汁を入れて壓をするのである、用ひる時は竪出しをする、煮物などに入れる",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            287,
+            177
+          ],
+          [
+            287,
+            322
+          ],
+          [
+            300,
+            177
+          ],
+          [
+            300,
+            322
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "時は生款冬のやうである。",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            252,
+            262
+          ],
+          [
+            252,
+            359
+          ],
+          [
+            270,
+            262
+          ],
+          [
+            270,
+            359
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "○炭古",
+        "isTextline": "true",
+        "confidence": 0.416
+      },
+      {
+        "boundingBox": [
+          [
+            247,
+            260
+          ],
+          [
+            247,
+            359
+          ],
+          [
+            266,
+            260
+          ],
+          [
+            266,
+            359
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "○蕨漬",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            215,
+            176
+          ],
+          [
+            215,
+            644
+          ],
+          [
+            231,
+            176
+          ],
+          [
+            231,
+            644
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "蕨の柔かなる所を取り、坂を合せて漬けるのである、用ひる前に、水に浸し置き",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            197,
+            175
+          ],
+          [
+            197,
+            334
+          ],
+          [
+            210,
+            175
+          ],
+          [
+            210,
+            334
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "熱湯をかけて用ふればよい。",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            160,
+            213
+          ],
+          [
+            160,
+            282
+          ],
+          [
+            171,
+            213
+          ],
+          [
+            171,
+            282
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "新物",
+        "isTextline": "true",
+        "confidence": 0.464
+      },
+      {
+        "boundingBox": [
+          [
+            157,
+            515
+          ],
+          [
+            157,
+            544
+          ],
+          [
+            168,
+            515
+          ],
+          [
+            168,
+            544
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一九七",
+        "isTextline": "true",
+        "confidence": 0.571
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_113.jpg",
+    "img_name": "page_113.jpg"
+  }
+}

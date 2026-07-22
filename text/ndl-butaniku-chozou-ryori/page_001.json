@@ -1,0 +1,112 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            392,
+            174
+          ],
+          [
+            392,
+            198
+          ],
+          [
+            401,
+            174
+          ],
+          [
+            401,
+            198
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一同",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            390,
+            190
+          ],
+          [
+            390,
+            509
+          ],
+          [
+            418,
+            190
+          ],
+          [
+            418,
+            509
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "”伯農事試驗塲長池久吉著",
+        "isTextline": "true",
+        "confidence": 0.615
+      },
+      {
+        "boundingBox": [
+          [
+            287,
+            603
+          ],
+          [
+            287,
+            621
+          ],
+          [
+            303,
+            603
+          ],
+          [
+            303,
+            621
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "全",
+        "isTextline": "true",
+        "confidence": 0.44
+      },
+      {
+        "boundingBox": [
+          [
+            160,
+            192
+          ],
+          [
+            160,
+            645
+          ],
+          [
+            190,
+            192
+          ],
+          [
+            190,
+            645
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "發行所東京京内藤新新町新宿農事試驗編輯",
+        "isTextline": "true",
+        "confidence": 0.713
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_001.jpg",
+    "img_name": "page_001.jpg"
+  }
+}

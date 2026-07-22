@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3157,
+            630
+          ],
+          [
+            3157,
+            690
+          ],
+          [
+            3244,
+            630
+          ],
+          [
+            3244,
+            690
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(166)",
+        "isTextline": "true",
+        "confidence": 0.324
+      },
+      {
+        "boundingBox": [
+          [
+            3176,
+            692
+          ],
+          [
+            3176,
+            2553
+          ],
+          [
+            3248,
+            692
+          ],
+          [
+            3248,
+            2553
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "なら半束位何れも弱火で一寸焙り乾し揉崩し落し込み雨手先て静に",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            3081,
+            730
+          ],
+          [
+            3081,
+            2533
+          ],
+          [
+            3157,
+            730
+          ],
+          [
+            3157,
+            2533
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "折返し交ぜて捏ね固め麺粉を敷し箱中に取出し周囲に粉を附け小さ",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            2986,
+            726
+          ],
+          [
+            2986,
+            2535
+          ],
+          [
+            3058,
+            726
+          ],
+          [
+            3058,
+            2535
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "く摘み切分け上皮とし椽を兩指先で薄く摘み展べ拡げ其中に中割傾",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            2896,
+            726
+          ],
+          [
+            2896,
+            2537
+          ],
+          [
+            2967,
+            726
+          ],
+          [
+            2967,
+            2537
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "玉を手頭で除々と押詰入れ底を寄せ括り附け合し。案内で囲め轉ばし",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            2807,
+            727
+          ],
+          [
+            2807,
+            2535
+          ],
+          [
+            2877,
+            727
+          ],
+          [
+            2877,
+            2535
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "細長く小判状に作り更に上面を掌で稍押平たく薄くし例の胡麻油を",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            2714,
+            724
+          ],
+          [
+            2714,
+            2536
+          ],
+          [
+            2786,
+            724
+          ],
+          [
+            2786,
+            2536
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "少々塗附し鉄板鍋上に間を少々づゝ離して列べ載せ其上面を濡刷毛",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            2621,
+            722
+          ],
+          [
+            2621,
+            2535
+          ],
+          [
+            2692,
+            722
+          ],
+          [
+            2692,
+            2535
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "で撫引き濕し直に前記雪松葉より一層強熱度の火蓋中に板鍋を差込",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            2529,
+            727
+          ],
+          [
+            2529,
+            2537
+          ],
+          [
+            2600,
+            727
+          ],
+          [
+            2600,
+            2537
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "み暫時注意して燃さぬ様焼膨脹し加減を見計り鍋を厚き乾布で摘み",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            2432,
+            730
+          ],
+          [
+            2432,
+            2535
+          ],
+          [
+            2506,
+            730
+          ],
+          [
+            2506,
+            2535
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "引出し金箆で掬ひ取り簀上に列べ冷し後其上面に、暖き擦蜜汁を長毛",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2339,
+            720
+          ],
+          [
+            2339,
+            2534
+          ],
+          [
+            2410,
+            720
+          ],
+          [
+            2410,
+            2534
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "の刷毛先に浸し軽く撫で引き蜜粒を點々と塗附け冷し乾かし用ゆべ",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            2262,
+            743
+          ],
+          [
+            2262,
+            802
+          ],
+          [
+            2305,
+            743
+          ],
+          [
+            2305,
+            802
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "し",
+        "isTextline": "true",
+        "confidence": 0.432
+      },
+      {
+        "boundingBox": [
+          [
+            2157,
+            797
+          ],
+          [
+            2157,
+            2538
+          ],
+          [
+            2228,
+            797
+          ],
+          [
+            2228,
+            2538
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "但し擦蜜汁は白擦蜜を小鍋に取入れ弱火に当て箆先で掻き混ぜ溶",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            1714,
+            751
+          ],
+          [
+            1714,
+            2542
+          ],
+          [
+            1780,
+            751
+          ],
+          [
+            1780,
+            2542
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "き解し清水少許垂し濃流體に柔かく延べ試みに溶蜜内に指先を差込",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            1641,
+            716
+          ],
+          [
+            1641,
+            1744
+          ],
+          [
+            1698,
+            716
+          ],
+          [
+            1698,
+            1744
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "つみ見計り温熱の感ずる位を用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            1485,
+            1126
+          ],
+          [
+            1485,
+            1442
+          ],
+          [
+            1549,
+            1126
+          ],
+          [
+            1549,
+            1442
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "養生饅頭",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            1345,
+            739
+          ],
+          [
+            1345,
+            2570
+          ],
+          [
+            1417,
+            739
+          ],
+          [
+            1417,
+            2570
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一其膜皮調合分量一白砂糖卅六匁二鶏卵壱個分位堅練に足る程)",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            1251,
+            763
+          ],
+          [
+            1251,
+            2544
+          ],
+          [
+            1320,
+            763
+          ],
+          [
+            1320,
+            2544
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "イスパタ薬粉三分程四片粟粉五拾五匁別に白中割飴と蛋白汁",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            1160,
+            732
+          ],
+          [
+            1160,
+            2553
+          ],
+          [
+            1228,
+            732
+          ],
+          [
+            1228,
+            2553
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "是は鉢内に前記分量の塊を去りし白砂糖を投じ次に片栗粉とイスパ",
+        "isTextline": "true",
+        "confidence": 0.906
+      },
+      {
+        "boundingBox": [
+          [
+            1063,
+            739
+          ],
+          [
+            1063,
+            2548
+          ],
+          [
+            1136,
+            739
+          ],
+          [
+            1136,
+            2548
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "タ薬粉を毛篩を以て振ひ渡込み砂糖と揉交ぜ合し後玉子を割落し指",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            970,
+            724
+          ],
+          [
+            970,
+            2562
+          ],
+          [
+            1043,
+            724
+          ],
+          [
+            1043,
+            2562
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "頭で擦り練混ぜ堅目に捏ね固めて片栗粉上に揚げ周囲に粉を移し掌",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            876,
+            740
+          ],
+          [
+            876,
+            2543
+          ],
+          [
+            951,
+            740
+          ],
+          [
+            951,
+            2543
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "で細く撚り握出し小さく摘み切り其生種を両指で摘み薄く擴げ其中",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            787,
+            733
+          ],
+          [
+            787,
+            2549
+          ],
+          [
+            857,
+            733
+          ],
+          [
+            857,
+            2549
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "に白中割飴玉を指先で徐々と押詰入れ底を寄せ括り附け次に瓢箪状",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            693,
+            691
+          ],
+          [
+            693,
+            2541
+          ],
+          [
+            764,
+            691
+          ],
+          [
+            764,
+            2541
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "に格好を作り例の胡麻油を塗敷いた鉄板鍋上に稍間を離して載せ列",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            487,
+            338
+          ],
+          [
+            487,
+            2167
+          ],
+          [
+            530,
+            338
+          ],
+          [
+            530,
+            2167
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.319
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_092.jpg",
+    "img_name": "page_092.jpg"
+  }
+}

@@ -1,0 +1,862 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            930,
+            184
+          ],
+          [
+            930,
+            744
+          ],
+          [
+            941,
+            184
+          ],
+          [
+            941,
+            744
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "ある………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.343
+      },
+      {
+        "boundingBox": [
+          [
+            885,
+            591
+          ],
+          [
+            885,
+            638
+          ],
+          [
+            900,
+            591
+          ],
+          [
+            900,
+            638
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "三十四",
+        "isTextline": "true",
+        "confidence": 0.569
+      },
+      {
+        "boundingBox": [
+          [
+            853,
+            183
+          ],
+          [
+            853,
+            712
+          ],
+          [
+            874,
+            183
+          ],
+          [
+            874,
+            712
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "にてとくとむし大豆二升餅米一升右二品とも煎て粉に",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            852,
+            16
+          ],
+          [
+            852,
+            714
+          ],
+          [
+            871,
+            16
+          ],
+          [
+            871,
+            714
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "にてとくとむし大豆二升餅米一升右二品とも煎て粉に",
+        "isTextline": "true",
+        "confidence": 0.371
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            180
+          ],
+          [
+            822,
+            717
+          ],
+          [
+            843,
+            180
+          ],
+          [
+            843,
+            717
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "はたきむしたる小麥にまぜあはせ翹にねさせ花のつき",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            793,
+            177
+          ],
+          [
+            793,
+            722
+          ],
+          [
+            813,
+            177
+          ],
+          [
+            813,
+            722
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "たるときとりいだして手にてもみくだき二三日日にほ",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            792,
+            5
+          ],
+          [
+            792,
+            692
+          ],
+          [
+            811,
+            5
+          ],
+          [
+            811,
+            692
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "たるときとりいだして手にてもみくだき二三日日に",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            764,
+            180
+          ],
+          [
+            764,
+            714
+          ],
+          [
+            784,
+            180
+          ],
+          [
+            784,
+            714
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "しよくさましてしこむなり鐚二升一合水七升を入て煎",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            736,
+            177
+          ],
+          [
+            736,
+            716
+          ],
+          [
+            755,
+            177
+          ],
+          [
+            755,
+            716
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "じさまして上下よく〳〵かきまぜて毎日〳〵杓子にて",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            705,
+            177
+          ],
+          [
+            705,
+            716
+          ],
+          [
+            726,
+            177
+          ],
+          [
+            726,
+            716
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "かきまはすべし廿日ほどもかくすればよし跡は蓋をか",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            676,
+            178
+          ],
+          [
+            676,
+            716
+          ],
+          [
+            695,
+            178
+          ],
+          [
+            695,
+            716
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "たくして蓄ふべし生物のはいらぬやうに用じんあるべ",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            648,
+            175
+          ],
+          [
+            648,
+            452
+          ],
+          [
+            664,
+            175
+          ],
+          [
+            664,
+            452
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "し五十日たてばなるゝなり",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            632,
+            160
+          ],
+          [
+            632,
+            229
+          ],
+          [
+            641,
+            160
+          ],
+          [
+            641,
+            229
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "皮やさげ",
+        "isTextline": "true",
+        "confidence": 0.498
+      },
+      {
+        "boundingBox": [
+          [
+            619,
+            160
+          ],
+          [
+            619,
+            270
+          ],
+          [
+            634,
+            160
+          ],
+          [
+            634,
+            270
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "早煎酒の法",
+        "isTextline": "true",
+        "confidence": 0.734
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            179
+          ],
+          [
+            589,
+            718
+          ],
+          [
+            608,
+            179
+          ],
+          [
+            608,
+            718
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "古酒四杯醤油一杯酢半杯右の三色を合せ炭火にて三ふ",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            561,
+            0
+          ],
+          [
+            561,
+            555
+          ],
+          [
+            577,
+            0
+          ],
+          [
+            577,
+            555
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "きほどにえたてそのまゝおろしはしに",
+        "isTextline": "true",
+        "confidence": 0.378
+      },
+      {
+        "boundingBox": [
+          [
+            560,
+            182
+          ],
+          [
+            560,
+            720
+          ],
+          [
+            579,
+            182
+          ],
+          [
+            579,
+            720
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "きほどにえたてそのまゝおろしはしにてかきまはし人",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            530,
+            178
+          ],
+          [
+            530,
+            720
+          ],
+          [
+            548,
+            178
+          ],
+          [
+            548,
+            720
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "はだにさめたるとき又火にかけてにやし右のごとく三",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            491,
+            189
+          ],
+          [
+            491,
+            205
+          ],
+          [
+            500,
+            189
+          ],
+          [
+            500,
+            205
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "べん",
+        "isTextline": "true",
+        "confidence": 0.39
+      },
+      {
+        "boundingBox": [
+          [
+            477,
+            181
+          ],
+          [
+            477,
+            523
+          ],
+          [
+            491,
+            181
+          ],
+          [
+            491,
+            523
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "返すればよきいりざけになるなり",
+        "isTextline": "true",
+        "confidence": 0.659
+      },
+      {
+        "boundingBox": [
+          [
+            447,
+            188
+          ],
+          [
+            447,
+            227
+          ],
+          [
+            461,
+            188
+          ],
+          [
+            461,
+            227
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "附録",
+        "isTextline": "true",
+        "confidence": 0.573
+      },
+      {
+        "boundingBox": [
+          [
+            430,
+            270
+          ],
+          [
+            430,
+            339
+          ],
+          [
+            440,
+            270
+          ],
+          [
+            440,
+            339
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "さつをい玉平いだ",
+        "isTextline": "true",
+        "confidence": 0.361
+      },
+      {
+        "boundingBox": [
+          [
+            416,
+            234
+          ],
+          [
+            416,
+            339
+          ],
+          [
+            432,
+            234
+          ],
+          [
+            432,
+            339
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "日用惣菜組",
+        "isTextline": "true",
+        "confidence": 0.71
+      },
+      {
+        "boundingBox": [
+          [
+            401,
+            166
+          ],
+          [
+            401,
+            357
+          ],
+          [
+            410,
+            166
+          ],
+          [
+            410,
+            357
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "しきさうざいし玉ひらさらこんぎ一",
+        "isTextline": "true",
+        "confidence": 0.458
+      },
+      {
+        "boundingBox": [
+          [
+            387,
+            161
+          ],
+          [
+            387,
+            362
+          ],
+          [
+            401,
+            161
+          ],
+          [
+            401,
+            362
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "四季惣菜汁平皿混雜",
+        "isTextline": "true",
+        "confidence": 0.661
+      },
+      {
+        "boundingBox": [
+          [
+            359,
+            187
+          ],
+          [
+            359,
+            253
+          ],
+          [
+            373,
+            187
+          ],
+          [
+            373,
+            253
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "春の汁",
+        "isTextline": "true",
+        "confidence": 0.642
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            204
+          ],
+          [
+            326,
+            701
+          ],
+          [
+            343,
+            204
+          ],
+          [
+            343,
+            701
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "○ほし大こんうす〳〵うどたんざくもみ海苔",
+        "isTextline": "true",
+        "confidence": 0.719
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            204
+          ],
+          [
+            297,
+            662
+          ],
+          [
+            313,
+            204
+          ],
+          [
+            313,
+            662
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "○やきとうふさいのめ水ぶきつぶ〳〵ぎり",
+        "isTextline": "true",
+        "confidence": 0.631
+      },
+      {
+        "boundingBox": [
+          [
+            269,
+            208
+          ],
+          [
+            269,
+            399
+          ],
+          [
+            284,
+            208
+          ],
+          [
+            284,
+            399
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "○新わかめこま〳〵",
+        "isTextline": "true",
+        "confidence": 0.709
+      },
+      {
+        "boundingBox": [
+          [
+            241,
+            207
+          ],
+          [
+            241,
+            452
+          ],
+          [
+            256,
+            207
+          ],
+          [
+            256,
+            452
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "○あさりむきみほしな",
+        "isTextline": "true",
+        "confidence": 0.679
+      },
+      {
+        "boundingBox": [
+          [
+            211,
+            208
+          ],
+          [
+            211,
+            450
+          ],
+          [
+            227,
+            208
+          ],
+          [
+            227,
+            450
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "○小まつ菜かきかつほ",
+        "isTextline": "true",
+        "confidence": 0.629
+      },
+      {
+        "boundingBox": [
+          [
+            182,
+            210
+          ],
+          [
+            182,
+            473
+          ],
+          [
+            196,
+            210
+          ],
+          [
+            196,
+            473
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "○蒲鉾さいのめちさのは",
+        "isTextline": "true",
+        "confidence": 0.651
+      },
+      {
+        "boundingBox": [
+          [
+            155,
+            207
+          ],
+          [
+            155,
+            366
+          ],
+          [
+            168,
+            207
+          ],
+          [
+            168,
+            366
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "○ねいもいか",
+        "isTextline": "true",
+        "confidence": 0.535
+      },
+      {
+        "boundingBox": [
+          [
+            121,
+            595
+          ],
+          [
+            121,
+            643
+          ],
+          [
+            137,
+            595
+          ],
+          [
+            137,
+            643
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "三十五",
+        "isTextline": "true",
+        "confidence": 0.536
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 855,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/fuji-chinkyaku-hocho/page_020.jpg",
+    "img_name": "page_020.jpg"
+  }
+}

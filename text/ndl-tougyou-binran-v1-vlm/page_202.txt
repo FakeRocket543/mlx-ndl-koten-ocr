@@ -1,0 +1,46 @@
+316
+第七章 製糖に関する事項
+第4四 他の燃料と比較される“バガス”の熱量價
+総
+建設熱能 B.T.U. (七表當9)
+ラエニル スチール
+トレン・パブディ アスファティイ
+ムレカサツヤ一
+ランシマタイヤー
+メロワザン
+アーストロヨアン
+インデイアン
+バケタフーミール
+蒸乾滓材(水分25%)
+ガソル (水含45%)
+流 派(水合10%)
+糖液(含水85%)
+石 油
+炭素
+第四五 “クラツシヤー”と“ローラーミル”を有し“Iンジエクション・ウォーター”を“コンデンサー”に直結し"II% "ファイバー”を含む甘蔗を毎時100米噸要換する粗糖工場にて消費さるゝ動力の見積
+[Noel Deerr]
+甘根蒸却及後処理 宝馬力
+圧搾室(“ストレーナー”) “クレーム・レベーター"等を含み
+35
+粉 空 輪 送 1,096
+汽 器 給水 28
+压水槽供給ポンプ 50
+荷重排出液槽の "ポンツ” 100
+蒸気凝縮用の“ポンツ”45
+分圧濾過用原動機装置 60
+"デ・スタラタイザー” 139
+粉汁 “ポンツ”類28
+石炭小 “ポンプ”等75
+総乾及水素供給45
+保 理工 場20
+計1,650
+
+第四六 加熱処理方式を異にする場合の蒸気消費量比 較 (Webre & Robinson P. B. 38 "Evaporation")
+THE VARIOUS CYCLES ARE IN PARAGRAPHS
+E=EXHAUST STEAM
+F=FRESH WATER FEEDER
+G=GASOLINE FUEL HEATER
+H-HOT AIR DRYING UNIT
+I-INDUCIBLE STOVE J-JET PUMP K-KETTLE L-LABORATORY M-MANUAL N-NATURAL GAS O-OIL BURNER P-PRESSURE VACUUM T-THERMAL U-UPTAKE W-WATER HEATING X-XENON Y-YELLOW Z-ZINC
+The analysis of various cycles are based on the grinding rate of 10,000 lbs. per hour producing 56,842 lbs. of dilute juice from which 73,900 lbs. are evaporated in multiple effect. We assume: I) Power (150 P.) = 3/4 lb. steam F & A 212°F
+II Vacuum pump - 20,680 " III Radiation Losses-2,500 " IV Total=29,740 available bagasse steam Fiber% cane=-10) -=56,840 Vavailable for heating evaporation =37,580

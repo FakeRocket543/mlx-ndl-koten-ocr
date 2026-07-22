@@ -1,0 +1,462 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2731,
+            908
+          ],
+          [
+            2731,
+            2456
+          ],
+          [
+            2823,
+            908
+          ],
+          [
+            2823,
+            2456
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "ヲ加ヘ凝固スルヲ待テ模ヨリ出シテ皿ニ盛",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            2697,
+            1180
+          ],
+          [
+            2697,
+            1303
+          ],
+          [
+            2744,
+            1180
+          ],
+          [
+            2744,
+            1303
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "カタマル",
+        "isTextline": "true",
+        "confidence": 0.458
+      },
+      {
+        "boundingBox": [
+          [
+            2613,
+            930
+          ],
+          [
+            2613,
+            1131
+          ],
+          [
+            2669,
+            930
+          ],
+          [
+            2669,
+            1131
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ルベシ",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            2430,
+            810
+          ],
+          [
+            2430,
+            2447
+          ],
+          [
+            2532,
+            810
+          ],
+          [
+            2532,
+            2447
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "◎③小菱粉一升ト牛脂三合ト交ゼ其中ヘ乾葡萄",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            2290,
+            899
+          ],
+          [
+            2290,
+            2429
+          ],
+          [
+            2388,
+            899
+          ],
+          [
+            2388,
+            2429
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "三合又ハ柚子ノ砂糖漬大約五勺ヲ加ヘ水ヲ",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            2141,
+            887
+          ],
+          [
+            2141,
+            2432
+          ],
+          [
+            2250,
+            887
+          ],
+          [
+            2250,
+            2432
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "以テ練リ布ヘ包ミ能ク布ノ口ヲ結ヒ西洋四",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            2000,
+            890
+          ],
+          [
+            2000,
+            2439
+          ],
+          [
+            2101,
+            890
+          ],
+          [
+            2101,
+            2439
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "字ノ間之ヲ煮テ煮了テ布ヲ脱シ皿ヘ盛リ食",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            1855,
+            891
+          ],
+          [
+            1855,
+            2429
+          ],
+          [
+            1947,
+            891
+          ],
+          [
+            1947,
+            2429
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "按ヘ上ス此品ヘハ牛乳鶏卵及ヒ「セリー」酒砂",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            1385,
+            903
+          ],
+          [
+            1385,
+            2269
+          ],
+          [
+            1471,
+            903
+          ],
+          [
+            1471,
+            2269
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "糖ヨリ製シタル汁ヲ施ス製法別ニ附ス",
+        "isTextline": "true",
+        "confidence": 0.729
+      },
+      {
+        "boundingBox": [
+          [
+            1241,
+            879
+          ],
+          [
+            1241,
+            2436
+          ],
+          [
+            1330,
+            879
+          ],
+          [
+            1330,
+            2436
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○凡我國有セル所ノ四季ノ果實及ヒ乾果ノ類",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            1094,
+            902
+          ],
+          [
+            1094,
+            2450
+          ],
+          [
+            1187,
+            902
+          ],
+          [
+            1187,
+            2450
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一ハ食ノ了タル後ニ食フベシ砂糖漬ハ天門冬乾",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            949,
+            917
+          ],
+          [
+            949,
+            2418
+          ],
+          [
+            1032,
+            917
+          ],
+          [
+            1032,
+            2418
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "姜ノ類ヲ用ユル可ナリ乾果ハ甲斐ヨリ出セ",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            812,
+            927
+          ],
+          [
+            812,
+            2426
+          ],
+          [
+            902,
+            927
+          ],
+          [
+            902,
+            2426
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ル乾葡萄美濃ヨリ出セル乾柿子丹波ヨリ出",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            666,
+            946
+          ],
+          [
+            666,
+            1959
+          ],
+          [
+            748,
+            946
+          ],
+          [
+            748,
+            1959
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "セル樸栗子等ハ真ニ佳品トス",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            517,
+            1068
+          ],
+          [
+            517,
+            1488
+          ],
+          [
+            596,
+            1068
+          ],
+          [
+            596,
+            1488
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "菓子類ノ汁",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            374,
+            1082
+          ],
+          [
+            374,
+            1297
+          ],
+          [
+            434,
+            1082
+          ],
+          [
+            434,
+            1297
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.431
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            2652
+          ],
+          [
+            809,
+            2691
+          ],
+          [
+            863,
+            2652
+          ],
+          [
+            863,
+            2691
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "四日",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            401,
+            2927
+          ],
+          [
+            401,
+            2964
+          ],
+          [
+            528,
+            2927
+          ],
+          [
+            528,
+            2964
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "浅瀬川",
+        "isTextline": "true",
+        "confidence": 0.465
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_038.jpg",
+    "img_name": "page_038.jpg"
+  }
+}

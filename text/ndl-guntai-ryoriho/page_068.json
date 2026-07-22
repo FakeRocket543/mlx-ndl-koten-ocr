@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            917,
+            155
+          ],
+          [
+            917,
+            720
+          ],
+          [
+            928,
+            155
+          ],
+          [
+            928,
+            720
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "当時には、そのものである。それである。それは、これは、それである。それである。そのためではない。それが、",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            916,
+            66
+          ],
+          [
+            916,
+            619
+          ],
+          [
+            928,
+            66
+          ],
+          [
+            928,
+            619
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一一一六一一一一一一一、一、一一、一九、七七、七七、七七、七七、七七、七六、七七、七六、七七、七七、七七、一六、七七、七七、七六、一六、七六、七六、、、六六、一六、一六、一九、一九、一九、一九、一一、",
+        "isTextline": "true",
+        "confidence": 0.47
+      },
+      {
+        "boundingBox": [
+          [
+            880,
+            538
+          ],
+          [
+            880,
+            573
+          ],
+          [
+            890,
+            538
+          ],
+          [
+            890,
+            573
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一一四",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            852,
+            157
+          ],
+          [
+            852,
+            344
+          ],
+          [
+            865,
+            157
+          ],
+          [
+            865,
+            344
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ビーフ、カツレツ(牛肉ノ油揚)",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            825,
+            154
+          ],
+          [
+            825,
+            671
+          ],
+          [
+            843,
+            154
+          ],
+          [
+            843,
+            671
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "牛肉ヲ薄ク大切ニシ庖丁ノ脊ニテ能ク叩キ鹽、胡椒ヲ振リ掛ケ三十分間程重ネ置キ之レ",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            800,
+            156
+          ],
+          [
+            800,
+            677
+          ],
+          [
+            818,
+            156
+          ],
+          [
+            818,
+            677
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ニ米利堅粉ヲ両面ニ着ケ卵ニ水ヲ加ヘテ溶キタルモノヲ樹毛ニテ塗リ麺包粉ヲ着ケヘツ",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            147
+          ],
+          [
+            775,
+            518
+          ],
+          [
+            791,
+            147
+          ],
+          [
+            791,
+            518
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ト又ハラードノ充分流騰シタル中ニテ揚物ノ如ク揚クルナリ",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            750,
+            174
+          ],
+          [
+            750,
+            673
+          ],
+          [
+            767,
+            174
+          ],
+          [
+            767,
+            673
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "注意若シ卵ヲ用井サルトキハ水ニテ米利堅粉ノ上ヲ濕シ肉ヨリ離レサル樣ニスヘ",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            672,
+            154
+          ],
+          [
+            672,
+            515
+          ],
+          [
+            688,
+            154
+          ],
+          [
+            688,
+            515
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "牛肉ト同様ニ製スルモノナレトモ稍長時間揚クルヲ宜シトス",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            698,
+            153
+          ],
+          [
+            698,
+            348
+          ],
+          [
+            712,
+            153
+          ],
+          [
+            712,
+            348
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ボーク、カツレツ(豚肉ノ油揚)",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            725,
+            198
+          ],
+          [
+            725,
+            208
+          ],
+          [
+            736,
+            198
+          ],
+          [
+            736,
+            208
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "シ",
+        "isTextline": "true",
+        "confidence": 0.587
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            156
+          ],
+          [
+            646,
+            360
+          ],
+          [
+            659,
+            156
+          ],
+          [
+            659,
+            360
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "フライ、フイツシユ(魚類ノ油揚)",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            619,
+            152
+          ],
+          [
+            619,
+            676
+          ],
+          [
+            636,
+            152
+          ],
+          [
+            636,
+            676
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "小魚ハ腹部ヲ出シテ其儘大魚ハ適當ニ庖丁シテザツト洗ヒテ竃ニ掲ケ水気ヲ充分ニ去リ",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            594,
+            155
+          ],
+          [
+            594,
+            676
+          ],
+          [
+            612,
+            155
+          ],
+          [
+            612,
+            676
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "臺ノ上ニ載セテ鹽ヲ振リ之レニ米利堅粉ヲ着ケ卵ヲ水ニ加ヘテ溶キタルモノヲ刷毛ニテ",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            569,
+            154
+          ],
+          [
+            569,
+            507
+          ],
+          [
+            586,
+            154
+          ],
+          [
+            586,
+            507
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "塗リ更ニ麺包粉ヲ若ケサヘツト又ハラードニテ揚ケルナリ",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            544,
+            156
+          ],
+          [
+            544,
+            673
+          ],
+          [
+            562,
+            156
+          ],
+          [
+            562,
+            673
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "オイスタール、フライ(牡蠣ヲ鹽水ニテ能ク洗ヒ二時間程水ニテ能ク洗ヒ二時間程水ヲ切リ之レニ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            470,
+            152
+          ],
+          [
+            470,
+            683
+          ],
+          [
+            492,
+            152
+          ],
+          [
+            492,
+            683
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "米利堅粉ヲ着ケ其上ニ卵ト米利堅粉ヲ水ニテ溶キタルモノヲ塗リ麺包粉ヲ被セ揚ケルナリ",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            456,
+            160
+          ],
+          [
+            456,
+            172
+          ],
+          [
+            464,
+            160
+          ],
+          [
+            464,
+            172
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "リ",
+        "isTextline": "true",
+        "confidence": 0.438
+      },
+      {
+        "boundingBox": [
+          [
+            419,
+            157
+          ],
+          [
+            419,
+            675
+          ],
+          [
+            439,
+            157
+          ],
+          [
+            439,
+            675
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ビーフ、ステツキ肉ノ油煎ノ肉ハ宜シカラス冬期ナ",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            398,
+            156
+          ],
+          [
+            398,
+            396
+          ],
+          [
+            413,
+            156
+          ],
+          [
+            413,
+            396
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "レハ三四日間經タルモノヲ選フヲ可トス",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            369,
+            155
+          ],
+          [
+            369,
+            677
+          ],
+          [
+            389,
+            155
+          ],
+          [
+            389,
+            677
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "其製法上等ノ肉ヲ約厚サ三、四分位ノ大切トナシ之ヲ庖丁ノ脊又ハ焔木ニテ能ク叩キ",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            341,
+            152
+          ],
+          [
+            341,
+            678
+          ],
+          [
+            364,
+            152
+          ],
+          [
+            364,
+            678
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "肉ノ稍軟カニナリタルトキ類、胡椒ヲ振リ掛ケ肉ヲ重ネ約十分間置キ鍋ノ底ヲ掩フニ足",
+        "isTextline": "true",
+        "confidence": 0.909
+      },
+      {
+        "boundingBox": [
+          [
+            318,
+            155
+          ],
+          [
+            318,
+            674
+          ],
+          [
+            338,
+            155
+          ],
+          [
+            338,
+            674
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ルヘキ程ノラード或ハヘツトニテ鍋ノ柄ヲ持テ廻シツツ肉ノ両面ヲ蒸色ニ炙クナリ之レ",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            157
+          ],
+          [
+            297,
+            381
+          ],
+          [
+            312,
+            157
+          ],
+          [
+            312,
+            381
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "に煑汁に塩、胡椒を加味して掛くへし",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            272,
+            242
+          ],
+          [
+            272,
+            328
+          ],
+          [
+            286,
+            242
+          ],
+          [
+            286,
+            328
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "其五湯煮",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            239,
+            146
+          ],
+          [
+            239,
+            681
+          ],
+          [
+            261,
+            146
+          ],
+          [
+            261,
+            681
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "肉ヲ薄ク大切ニシ之ヲ一端ヨリ卷キテ上ヲ破レサル樣ニ絲ニテ巻キ之ヲ野菜ト共ニ約二",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            149
+          ],
+          [
+            216,
+            598
+          ],
+          [
+            235,
+            149
+          ],
+          [
+            235,
+            598
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "時間利墜湯煮ニスルナリ其野菜及煮汁ハソーストシテ使用スルモノトス",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            155
+          ],
+          [
+            195,
+            325
+          ],
+          [
+            210,
+            155
+          ],
+          [
+            210,
+            325
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "コーンド、ビーフ鹽漬牛肉",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            164,
+            151
+          ],
+          [
+            164,
+            674
+          ],
+          [
+            184,
+            151
+          ],
+          [
+            184,
+            674
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "鹽漬牛肉ヲ二時間程泌炎ニシ其間一時間ヲ經過シタルトキ玉薬ヲ丸ノ儘入レテ三十分間",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            141,
+            539
+          ],
+          [
+            141,
+            567
+          ],
+          [
+            153,
+            539
+          ],
+          [
+            153,
+            567
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "一一五",
+        "isTextline": "true",
+        "confidence": 0.379
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_068.jpg",
+    "img_name": "page_068.jpg"
+  }
+}

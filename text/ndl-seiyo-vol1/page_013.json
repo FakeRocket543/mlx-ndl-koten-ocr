@@ -1,0 +1,387 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2693,
+            868
+          ],
+          [
+            2693,
+            2409
+          ],
+          [
+            2803,
+            868
+          ],
+          [
+            2803,
+            2409
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "免レズ又文ヲ続スル甚タ拙ナリ宇句ヲ以テ",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            2560,
+            870
+          ],
+          [
+            2560,
+            2408
+          ],
+          [
+            2662,
+            870
+          ],
+          [
+            2662,
+            2408
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "意ヲ害スヿ無カランヲ要ス看官幸ニ之ヲ諒",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            2395,
+            889
+          ],
+          [
+            2395,
+            1109
+          ],
+          [
+            2500,
+            889
+          ],
+          [
+            2500,
+            1109
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "擦セヨ",
+        "isTextline": "true",
+        "confidence": 0.62
+      },
+      {
+        "boundingBox": [
+          [
+            1389,
+            851
+          ],
+          [
+            1389,
+            1516
+          ],
+          [
+            1474,
+            851
+          ],
+          [
+            1474,
+            1516
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "英語「スタフ」ト云我カ「シチ",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            1293,
+            863
+          ],
+          [
+            1293,
+            1496
+          ],
+          [
+            1372,
+            863
+          ],
+          [
+            1372,
+            1496
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "リシ」ナリ諸コノ物ヲ煮ルニ",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            1159,
+            1050
+          ],
+          [
+            1159,
+            1519
+          ],
+          [
+            1231,
+            1050
+          ],
+          [
+            1231,
+            1519
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "十二丁",
+        "isTextline": "true",
+        "confidence": 0.405
+      },
+      {
+        "boundingBox": [
+          [
+            961,
+            876
+          ],
+          [
+            961,
+            1486
+          ],
+          [
+            1050,
+            876
+          ],
+          [
+            1050,
+            1486
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ハ銕鍋ヲ上ヘ置キ焙ルニ、",
+        "isTextline": "true",
+        "confidence": 0.695
+      },
+      {
+        "boundingBox": [
+          [
+            858,
+            868
+          ],
+          [
+            858,
+            1515
+          ],
+          [
+            941,
+            868
+          ],
+          [
+            941,
+            1515
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ハ横面ノ戸内ヘ噐ニ盛リ",
+        "isTextline": "true",
+        "confidence": 0.718
+      },
+      {
+        "boundingBox": [
+          [
+            749,
+            1100
+          ],
+          [
+            749,
+            1498
+          ],
+          [
+            832,
+            1100
+          ],
+          [
+            832,
+            1498
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "石炭ハ横面左",
+        "isTextline": "true",
+        "confidence": 0.391
+      },
+      {
+        "boundingBox": [
+          [
+            743,
+            873
+          ],
+          [
+            743,
+            1491
+          ],
+          [
+            824,
+            873
+          ],
+          [
+            824,
+            1491
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "テ入ルヘシ石炭ハ横面左",
+        "isTextline": "true",
+        "confidence": 0.658
+      },
+      {
+        "boundingBox": [
+          [
+            631,
+            866
+          ],
+          [
+            631,
+            1497
+          ],
+          [
+            714,
+            866
+          ],
+          [
+            714,
+            1497
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "リノ方ノ戸内ヘ投入スベ",
+        "isTextline": "true",
+        "confidence": 0.63
+      },
+      {
+        "boundingBox": [
+          [
+            538,
+            885
+          ],
+          [
+            538,
+            927
+          ],
+          [
+            581,
+            885
+          ],
+          [
+            581,
+            927
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "シ",
+        "isTextline": "true",
+        "confidence": 0.473
+      },
+      {
+        "boundingBox": [
+          [
+            834,
+            1929
+          ],
+          [
+            834,
+            2059
+          ],
+          [
+            887,
+            1929
+          ],
+          [
+            887,
+            2059
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "十四日",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            390,
+            1159
+          ],
+          [
+            390,
+            1388
+          ],
+          [
+            450,
+            1159
+          ],
+          [
+            450,
+            1388
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.455
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            1101
+          ],
+          [
+            380,
+            2721
+          ],
+          [
+            438,
+            1101
+          ],
+          [
+            438,
+            2721
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "第二一",
+        "isTextline": "true",
+        "confidence": 0.47
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_013.jpg",
+    "img_name": "page_013.jpg"
+  }
+}

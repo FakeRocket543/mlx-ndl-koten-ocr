@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            849,
+            218
+          ],
+          [
+            849,
+            645
+          ],
+          [
+            866,
+            218
+          ],
+          [
+            866,
+            645
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "夫より豚の頭肉(牛肉にてもよし)をカツタに掛けて軟かにてなし之れに食",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            825,
+            219
+          ],
+          [
+            825,
+            646
+          ],
+          [
+            843,
+            219
+          ],
+          [
+            843,
+            646
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "鹽胡椒粉香草(セイジタイム)にて香味を加はへ右の薄葉紙の如き空胸の口",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            802,
+            215
+          ],
+          [
+            802,
+            647
+          ],
+          [
+            820,
+            215
+          ],
+          [
+            820,
+            647
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "へ瀉斗をあて痒を以つて除々と押詰め而ふして二三寸位宛に縊り玉を拵らへ",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            218
+          ],
+          [
+            778,
+            560
+          ],
+          [
+            794,
+            218
+          ],
+          [
+            794,
+            560
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "肉の片寄らぬようにする之れにて生膓詰めは出來上がるなり",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            736,
+            283
+          ],
+          [
+            736,
+            379
+          ],
+          [
+            753,
+            283
+          ],
+          [
+            753,
+            379
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "食用法",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            701,
+            217
+          ],
+          [
+            701,
+            644
+          ],
+          [
+            720,
+            217
+          ],
+          [
+            720,
+            644
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "之れを食用に供せんとするには此の儘にて熱湯に投じ二三十分間茹で出たし",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            677,
+            213
+          ],
+          [
+            677,
+            650
+          ],
+          [
+            696,
+            213
+          ],
+          [
+            696,
+            650
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "このあいだ膓皮の破裂を防せぐ為め針にて外面より幾度も突き刺し小穴をる",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            653,
+            212
+          ],
+          [
+            653,
+            649
+          ],
+          [
+            672,
+            212
+          ],
+          [
+            672,
+            649
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "けて内気を抜くべし、茹で揚がりたる時右の縊り玉のところより切り適宜の",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            629,
+            218
+          ],
+          [
+            629,
+            309
+          ],
+          [
+            642,
+            218
+          ],
+          [
+            642,
+            309
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "料理法を行なふ",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            604,
+            205
+          ],
+          [
+            604,
+            601
+          ],
+          [
+            623,
+            205
+          ],
+          [
+            623,
+            601
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一、酒醤油にて味付けたる煮出汁の中に投じてから〳〵に煮てもよし",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            582,
+            207
+          ],
+          [
+            582,
+            408
+          ],
+          [
+            596,
+            207
+          ],
+          [
+            596,
+            408
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一、其の儘食鹽をつけて食ふもよし",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            304,
+            174
+          ],
+          [
+            304,
+            187
+          ],
+          [
+            313,
+            174
+          ],
+          [
+            313,
+            187
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "略",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            286,
+            174
+          ],
+          [
+            286,
+            187
+          ],
+          [
+            297,
+            174
+          ],
+          [
+            297,
+            187
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "松",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            459,
+            208
+          ],
+          [
+            459,
+            648
+          ],
+          [
+            476,
+            208
+          ],
+          [
+            476,
+            648
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "一、メリケン粉を玉子の黄味にてとかしパン粉をつけて天ぶらに掲げてもよし",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            435,
+            209
+          ],
+          [
+            435,
+            581
+          ],
+          [
+            452,
+            209
+          ],
+          [
+            452,
+            581
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一、茹で玉菜。サラダ、三ツ葉を附合せに芥子醤油をかけてもよし",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            410,
+            210
+          ],
+          [
+            410,
+            646
+          ],
+          [
+            428,
+            210
+          ],
+          [
+            428,
+            646
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一、焼き膓詰めにするには之れを茹でずに縊り玉より切りたるものを針にて小",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            386,
+            215
+          ],
+          [
+            386,
+            639
+          ],
+          [
+            403,
+            215
+          ],
+          [
+            403,
+            639
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "穴をあけフライパンに油をひきて焼き附合せに玉桑、芹（ざつと同じフライ",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            363,
+            212
+          ],
+          [
+            363,
+            616
+          ],
+          [
+            380,
+            212
+          ],
+          [
+            380,
+            616
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "パンに揚げたる)林檎なとよろし、ソースをかけて食すれば美味なり",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            324,
+            276
+          ],
+          [
+            324,
+            413
+          ],
+          [
+            343,
+            276
+          ],
+          [
+            343,
+            413
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "燻製膓詰め",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            289,
+            211
+          ],
+          [
+            289,
+            642
+          ],
+          [
+            306,
+            211
+          ],
+          [
+            306,
+            642
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一、燻製鶏詰めは既に前の如くに出来上がりたる膓詰めを針にて小穴をあけ之",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            264,
+            209
+          ],
+          [
+            264,
+            645
+          ],
+          [
+            282,
+            209
+          ],
+          [
+            282,
+            645
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "れを適宜に釣り下げ大鋸屑を以つて成るべく密室に燻ぶし立てること三日間",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            240,
+            215
+          ],
+          [
+            240,
+            639
+          ],
+          [
+            259,
+            215
+          ],
+          [
+            259,
+            639
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "位その色飴色になるを度合にとり下ろし冷所に置いて自然に乾燥冷却せしむ",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            210
+          ],
+          [
+            216,
+            646
+          ],
+          [
+            234,
+            210
+          ],
+          [
+            234,
+            646
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "もなり、燻製中は豚油の滴下を防せぐ為めその下に油受けの風をおく、豚油",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            193,
+            210
+          ],
+          [
+            193,
+            482
+          ],
+          [
+            207,
+            210
+          ],
+          [
+            207,
+            482
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "に火の移つるときは或は火災を起こすの憂あり",
+        "isTextline": "true",
+        "confidence": 0.69
+      },
+      {
+        "boundingBox": [
+          [
+            139,
+            69
+          ],
+          [
+            139,
+            619
+          ],
+          [
+            150,
+            69
+          ],
+          [
+            150,
+            619
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金融資金",
+        "isTextline": "true",
+        "confidence": 0.36
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_024.jpg",
+    "img_name": "page_024.jpg"
+  }
+}

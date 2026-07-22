@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            872,
+            101
+          ],
+          [
+            872,
+            194
+          ],
+          [
+            879,
+            101
+          ],
+          [
+            879,
+            194
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一一一一一一一、、、、、、、、、、、、、、、、、、、一",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            860,
+            82
+          ],
+          [
+            860,
+            716
+          ],
+          [
+            878,
+            82
+          ],
+          [
+            878,
+            716
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一一一一一一一一、、一一、一九、、一一、一九、一一、一九、一六、、一、、一六、一九一一",
+        "isTextline": "true",
+        "confidence": 0.571
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            221
+          ],
+          [
+            819,
+            295
+          ],
+          [
+            830,
+            221
+          ],
+          [
+            830,
+            295
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "事業物",
+        "isTextline": "true",
+        "confidence": 0.556
+      },
+      {
+        "boundingBox": [
+          [
+            796,
+            189
+          ],
+          [
+            796,
+            347
+          ],
+          [
+            809,
+            189
+          ],
+          [
+            809,
+            347
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "色になつた頃出してよろし。",
+        "isTextline": "true",
+        "confidence": 0.74
+      },
+      {
+        "boundingBox": [
+          [
+            762,
+            238
+          ],
+          [
+            762,
+            418
+          ],
+          [
+            779,
+            238
+          ],
+          [
+            779,
+            418
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "二十五飯の種類",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            815,
+            522
+          ],
+          [
+            815,
+            553
+          ],
+          [
+            825,
+            522
+          ],
+          [
+            825,
+            553
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "二〇〇",
+        "isTextline": "true",
+        "confidence": 0.411
+      },
+      {
+        "boundingBox": [
+          [
+            723,
+            266
+          ],
+          [
+            723,
+            403
+          ],
+          [
+            740,
+            266
+          ],
+          [
+            740,
+            403
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○豆腐飯",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            189
+          ],
+          [
+            691,
+            645
+          ],
+          [
+            708,
+            189
+          ],
+          [
+            708,
+            645
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "豆腐を湯煮をして布巾で包み、搾つて胡麻油で煎りながら小さく碎き、薄醤油と",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            190
+          ],
+          [
+            670,
+            643
+          ],
+          [
+            688,
+            190
+          ],
+          [
+            688,
+            643
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "砂糖で味をつけ、椀に飯を盛つて、其上に右の豆腐を乘せ、滞汁をして上から掛け",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            668,
+            391
+          ],
+          [
+            668,
+            643
+          ],
+          [
+            685,
+            391
+          ],
+          [
+            685,
+            643
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "其上に右の豆腐を乘せ、荷汁をして上から掛け",
+        "isTextline": "true",
+        "confidence": 0.414
+      },
+      {
+        "boundingBox": [
+          [
+            653,
+            188
+          ],
+          [
+            653,
+            372
+          ],
+          [
+            667,
+            188
+          ],
+          [
+            667,
+            372
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "更に灸り海苔を揉み掛けて出す。",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            619,
+            269
+          ],
+          [
+            619,
+            402
+          ],
+          [
+            637,
+            269
+          ],
+          [
+            637,
+            402
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "○海老飯",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            587,
+            192
+          ],
+          [
+            587,
+            644
+          ],
+          [
+            605,
+            192
+          ],
+          [
+            605,
+            644
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "済老を皮の糀頭の先きと尾の先きとを切り去り、此を水に漬けて二時間許り置き",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            564,
+            186
+          ],
+          [
+            564,
+            646
+          ],
+          [
+            584,
+            186
+          ],
+          [
+            584,
+            646
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "米に上げて水を切り串にさし、醤油に砂糖を少量醤油一合酒五勺砂糖少し酒を入",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            544,
+            187
+          ],
+          [
+            544,
+            644
+          ],
+          [
+            563,
+            187
+          ],
+          [
+            563,
+            644
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "れて付け焼きにし、此を真魚板の上で庖丁で敲きソボロの様にして鍋に入れ、中火",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            522,
+            186
+          ],
+          [
+            522,
+            645
+          ],
+          [
+            541,
+            186
+          ],
+          [
+            541,
+            645
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "に掛けて取り、パラ〳〵にする、更に出汁に大根、銀杏、切葱(五分位)椎茸の緩切",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            489,
+            116
+          ],
+          [
+            489,
+            153
+          ],
+          [
+            497,
+            116
+          ],
+          [
+            497,
+            153
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.349
+      },
+      {
+        "boundingBox": [
+          [
+            448,
+            189
+          ],
+          [
+            448,
+            638
+          ],
+          [
+            467,
+            189
+          ],
+          [
+            467,
+            638
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "を入れ、煮えた時分に、醤油味醂を入れて満汁にし、釜取りの飯を茶碗に盛り、先",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            427,
+            185
+          ],
+          [
+            427,
+            645
+          ],
+          [
+            444,
+            185
+          ],
+          [
+            444,
+            645
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "づ大根葱等の汁をかけ、其上に焼海苔と右のソボロを授け、七味を掛りかけて出す",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            412,
+            191
+          ],
+          [
+            412,
+            222
+          ],
+          [
+            422,
+            191
+          ],
+          [
+            422,
+            222
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "こと。",
+        "isTextline": "true",
+        "confidence": 0.689
+      },
+      {
+        "boundingBox": [
+          [
+            374,
+            268
+          ],
+          [
+            374,
+            400
+          ],
+          [
+            391,
+            268
+          ],
+          [
+            391,
+            400
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "○紫蘇飯",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            343,
+            190
+          ],
+          [
+            343,
+            646
+          ],
+          [
+            359,
+            190
+          ],
+          [
+            359,
+            646
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "青紫蘇の葉を翳で挟み、水で洗つて採り、細かに刻んで飯の半は煮えた時分に入",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            323,
+            189
+          ],
+          [
+            323,
+            478
+          ],
+          [
+            337,
+            189
+          ],
+          [
+            337,
+            478
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "れて炊き上げるのである、少し鹽を加へた方が善い。",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            266
+          ],
+          [
+            290,
+            401
+          ],
+          [
+            307,
+            266
+          ],
+          [
+            307,
+            401
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "○鰈具飯",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            258,
+            189
+          ],
+          [
+            258,
+            645
+          ],
+          [
+            275,
+            189
+          ],
+          [
+            275,
+            645
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "鮭の頭と尾とを切り去り、能く洗つて湯煮をし、煮えたならば引上げて手で骨を",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            236,
+            184
+          ],
+          [
+            236,
+            648
+          ],
+          [
+            254,
+            184
+          ],
+          [
+            254,
+            648
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "取り、身許りを小さく碎き、其湯煮をした汁に出し昆布を細く引きさいて入れ、煮",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            187
+          ],
+          [
+            216,
+            641
+          ],
+          [
+            233,
+            187
+          ],
+          [
+            233,
+            641
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "え立つたならば昆布を引き上げて、海老飯の通りに野菜を小さく切り、前の鯰の身",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            194,
+            184
+          ],
+          [
+            194,
+            645
+          ],
+          [
+            212,
+            184
+          ],
+          [
+            212,
+            645
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "も共に入れて、醤油に少量の砂糖を加へて味をし、釜取りの飯を椀又は茶碗に盛り",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            175,
+            187
+          ],
+          [
+            175,
+            477
+          ],
+          [
+            189,
+            187
+          ],
+          [
+            189,
+            477
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "上からかけ、更に極海苔又は胡椒をふりかけて出す。",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            156,
+            224
+          ],
+          [
+            156,
+            294
+          ],
+          [
+            166,
+            224
+          ],
+          [
+            166,
+            294
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "佐の種類",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            152,
+            519
+          ],
+          [
+            152,
+            548
+          ],
+          [
+            163,
+            519
+          ],
+          [
+            163,
+            548
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "二〇一",
+        "isTextline": "true",
+        "confidence": 0.49
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_115.jpg",
+    "img_name": "page_115.jpg"
+  }
+}

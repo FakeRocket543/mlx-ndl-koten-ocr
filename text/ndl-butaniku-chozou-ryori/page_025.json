@@ -1,0 +1,662 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            844,
+            207
+          ],
+          [
+            844,
+            639
+          ],
+          [
+            862,
+            207
+          ],
+          [
+            862,
+            639
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "燻製貼詰めは耐久食料品として航海、旅行、遊獵、行軍等時宜に應じて山",
+        "isTextline": "true",
+        "confidence": 0.737
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            210
+          ],
+          [
+            821,
+            617
+          ],
+          [
+            838,
+            210
+          ],
+          [
+            838,
+            617
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "中海上に肉思動くのとき之れを食し得らるゝ機輕輕便實用の製肉法なり",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            173
+          ],
+          [
+            778,
+            187
+          ],
+          [
+            789,
+            173
+          ],
+          [
+            789,
+            187
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "琉球",
+        "isTextline": "true",
+        "confidence": 0.345
+      },
+      {
+        "boundingBox": [
+          [
+            779,
+            250
+          ],
+          [
+            779,
+            361
+          ],
+          [
+            799,
+            250
+          ],
+          [
+            799,
+            361
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "(八)醤汁",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            214
+          ],
+          [
+            747,
+            644
+          ],
+          [
+            764,
+            214
+          ],
+          [
+            764,
+            644
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一、醤汁醤汁は食物に香気或は胃味を魚たふるが爲めに用ゆる液汁にしてそ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            215
+          ],
+          [
+            722,
+            643
+          ],
+          [
+            740,
+            215
+          ],
+          [
+            740,
+            643
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "の連類甚だ多し、原料としては牛酪あり生肉あり菜蔬あり肉類あり一々放挙",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            698,
+            213
+          ],
+          [
+            698,
+            647
+          ],
+          [
+            716,
+            213
+          ],
+          [
+            716,
+            647
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "に遑あらずと雖も要するに製法の巧拙に依りて其の旨味を甚だしく異にする",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            676,
+            213
+          ],
+          [
+            676,
+            649
+          ],
+          [
+            693,
+            213
+          ],
+          [
+            693,
+            649
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "は此のソースなり、譬へば蓬莱の醤汁にして恰かも肉汁の如き豪桑なる香味",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            212
+          ],
+          [
+            652,
+            650
+          ],
+          [
+            670,
+            212
+          ],
+          [
+            670,
+            650
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "を有せしむるが如き畢竟製法の巧者なるにあらざれば能はず菜蔬中愈、菌類、",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            628,
+            212
+          ],
+          [
+            628,
+            649
+          ],
+          [
+            646,
+            212
+          ],
+          [
+            646,
+            649
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "胡蘿蔔等は尤も右の原料に適合し就中肉類は醤汁の最善なる代用をなし牛",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            603,
+            218
+          ],
+          [
+            603,
+            369
+          ],
+          [
+            616,
+            218
+          ],
+          [
+            616,
+            369
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "肉汁に彷彿たりと稱せらる",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            579,
+            218
+          ],
+          [
+            579,
+            641
+          ],
+          [
+            597,
+            218
+          ],
+          [
+            597,
+            641
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "予が家にて実験使用しつゝある養汁は又た一種特別なる簡便法に依りて製造",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            516,
+            4
+          ],
+          [
+            516,
+            134
+          ],
+          [
+            530,
+            4
+          ],
+          [
+            530,
+            134
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            460,
+            220
+          ],
+          [
+            460,
+            273
+          ],
+          [
+            471,
+            220
+          ],
+          [
+            471,
+            273
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "する即ち",
+        "isTextline": "true",
+        "confidence": 0.749
+      },
+      {
+        "boundingBox": [
+          [
+            434,
+            214
+          ],
+          [
+            434,
+            645
+          ],
+          [
+            451,
+            214
+          ],
+          [
+            451,
+            645
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "先づ醤油と食酢を各等分量に深か鍋に入れ之れに一升に付き西洋赤茄子(ト",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            214
+          ],
+          [
+            409,
+            650
+          ],
+          [
+            427,
+            214
+          ],
+          [
+            427,
+            650
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "マト)二十箇、玉葱二三箇、胡蘿蔔五六本を編末に切り胡椒粉を加はへて文",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            386,
+            218
+          ],
+          [
+            386,
+            647
+          ],
+          [
+            403,
+            218
+          ],
+          [
+            403,
+            647
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "火にて大凡三時間位煮詰め皆どろ〳〵に溶け合ふを度合に之れを布切れに爐",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            363,
+            218
+          ],
+          [
+            363,
+            531
+          ],
+          [
+            378,
+            218
+          ],
+          [
+            378,
+            531
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "通し大熱又た壺に貯藏冷却せしむれば出來上がるなり",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            338,
+            216
+          ],
+          [
+            338,
+            651
+          ],
+          [
+            355,
+            216
+          ],
+          [
+            355,
+            651
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "近来日本醤油の輸出頻繁なるは彼の関に在りてその一部は此のソースの原料",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            315,
+            213
+          ],
+          [
+            315,
+            652
+          ],
+          [
+            332,
+            213
+          ],
+          [
+            332,
+            652
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "に使用せられつゝあるなりと云ふ故に漫りに高價なる紬來ソースにのみに心",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            291,
+            211
+          ],
+          [
+            291,
+            649
+          ],
+          [
+            308,
+            211
+          ],
+          [
+            308,
+            649
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "醉せず日本国有の資油の美質を應用し右の如く手製のソースを造くり出たせ",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            267,
+            215
+          ],
+          [
+            267,
+            599
+          ],
+          [
+            284,
+            215
+          ],
+          [
+            284,
+            599
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ば啻に廉價なるのみならず又た以つて國盆の一助ともなるべきなり",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            244,
+            216
+          ],
+          [
+            244,
+            460
+          ],
+          [
+            259,
+            216
+          ],
+          [
+            259,
+            460
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "序なれば西洋ソースの二三製法を記すべし",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            218,
+            208
+          ],
+          [
+            218,
+            657
+          ],
+          [
+            235,
+            208
+          ],
+          [
+            235,
+            657
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一、菌製ソース菌類の莖を擇み出たして皮を剥き之れを細片に切りてよく洗",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            193,
+            216
+          ],
+          [
+            193,
+            647
+          ],
+          [
+            210,
+            216
+          ],
+          [
+            210,
+            647
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ひ鍋に水を狭ぶる位にして投じ入れ軟かになるまで煮て之れに少許の花粉と",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            139,
+            75
+          ],
+          [
+            139,
+            704
+          ],
+          [
+            153,
+            75
+          ],
+          [
+            153,
+            704
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一一〇、、、、、、、、、、、〇〇、〇〇、、、〇〇、〇〇〇〇、〇〇〇〇、〇〇、〇〇、〇〇、〇〇、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.453
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_025.jpg",
+    "img_name": "page_025.jpg"
+  }
+}

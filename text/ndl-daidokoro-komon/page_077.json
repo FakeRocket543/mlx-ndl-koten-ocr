@@ -1,0 +1,612 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            755,
+            168
+          ],
+          [
+            755,
+            185
+          ],
+          [
+            770,
+            168
+          ],
+          [
+            770,
+            185
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "",
+        "isTextline": "true",
+        "confidence": 0.402
+      },
+      {
+        "boundingBox": [
+          [
+            801,
+            166
+          ],
+          [
+            801,
+            184
+          ],
+          [
+            821,
+            166
+          ],
+          [
+            821,
+            184
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "144",
+        "isTextline": "true",
+        "confidence": 0.389
+      },
+      {
+        "boundingBox": [
+          [
+            704,
+            169
+          ],
+          [
+            704,
+            184
+          ],
+          [
+            718,
+            169
+          ],
+          [
+            718,
+            184
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.442
+      },
+      {
+        "boundingBox": [
+          [
+            651,
+            167
+          ],
+          [
+            651,
+            185
+          ],
+          [
+            666,
+            167
+          ],
+          [
+            666,
+            185
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.361
+      },
+      {
+        "boundingBox": [
+          [
+            598,
+            167
+          ],
+          [
+            598,
+            185
+          ],
+          [
+            612,
+            167
+          ],
+          [
+            612,
+            185
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.408
+      },
+      {
+        "boundingBox": [
+          [
+            812,
+            211
+          ],
+          [
+            812,
+            660
+          ],
+          [
+            833,
+            211
+          ],
+          [
+            833,
+            660
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ことは、第一に決して日の当るやうな處へ置いてはなり",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            779,
+            210
+          ],
+          [
+            779,
+            660
+          ],
+          [
+            800,
+            210
+          ],
+          [
+            800,
+            660
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ません。ハメ板へ日が當つて、その中に漬物が置いてあ",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            746,
+            210
+          ],
+          [
+            746,
+            662
+          ],
+          [
+            767,
+            210
+          ],
+          [
+            767,
+            662
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "るやうでは直ぐ悪くなつて酸味を持つて來ます。また漬",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            731,
+            529
+          ],
+          [
+            731,
+            643
+          ],
+          [
+            741,
+            529
+          ],
+          [
+            741,
+            643
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "さおところ",
+        "isTextline": "true",
+        "confidence": 0.348
+      },
+      {
+        "boundingBox": [
+          [
+            713,
+            213
+          ],
+          [
+            713,
+            656
+          ],
+          [
+            733,
+            213
+          ],
+          [
+            733,
+            656
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "けた時の場所を動かさないことです。一度置いた所から",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            678,
+            208
+          ],
+          [
+            678,
+            655
+          ],
+          [
+            700,
+            208
+          ],
+          [
+            700,
+            655
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "途中で外の場所へ移すと、屹度味が惡くなるものです。",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            644,
+            216
+          ],
+          [
+            644,
+            654
+          ],
+          [
+            665,
+            216
+          ],
+          [
+            665,
+            654
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ですから中の物を食べてしまふまでは、决して漬物の樽",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            215
+          ],
+          [
+            609,
+            594
+          ],
+          [
+            629,
+            215
+          ],
+          [
+            629,
+            594
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "を他へ動かさないやうにしなければなりません。",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            574,
+            230
+          ],
+          [
+            574,
+            653
+          ],
+          [
+            595,
+            230
+          ],
+          [
+            595,
+            653
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "澤庵にも、糖味噌と同じやうに、新らしい糖で漬ける",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            542,
+            221
+          ],
+          [
+            542,
+            656
+          ],
+          [
+            563,
+            221
+          ],
+          [
+            563,
+            656
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ことは大禁物です。また菜の類の漬け方は、水で洗つた",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            429,
+            208
+          ],
+          [
+            429,
+            647
+          ],
+          [
+            449,
+            208
+          ],
+          [
+            449,
+            647
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "時に擂木で莖を叩いて漬けますと、大層柔らかになつて、",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            396,
+            209
+          ],
+          [
+            396,
+            431
+          ],
+          [
+            414,
+            209
+          ],
+          [
+            414,
+            431
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "味も非常に好く漬かります。",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            362,
+            215
+          ],
+          [
+            362,
+            651
+          ],
+          [
+            383,
+            215
+          ],
+          [
+            383,
+            651
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "また澤庵や菜漬などを、最も美味しく漬けやうと思ひ",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            329,
+            206
+          ],
+          [
+            329,
+            651
+          ],
+          [
+            350,
+            206
+          ],
+          [
+            350,
+            651
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ますれば、大豆を煎つて粉に挽いたものを、澤庵なり菜",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            272,
+            161
+          ],
+          [
+            272,
+            177
+          ],
+          [
+            285,
+            161
+          ],
+          [
+            285,
+            177
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.348
+      },
+      {
+        "boundingBox": [
+          [
+            295,
+            203
+          ],
+          [
+            295,
+            652
+          ],
+          [
+            316,
+            203
+          ],
+          [
+            316,
+            652
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "漬なりの一側へ、一握りづゝ振りまいて漬けて置きます",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            208
+          ],
+          [
+            263,
+            485
+          ],
+          [
+            280,
+            208
+          ],
+          [
+            280,
+            485
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "と、それは〳〵美味しくなります。",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            207,
+            252
+          ],
+          [
+            207,
+            491
+          ],
+          [
+            229,
+            252
+          ],
+          [
+            229,
+            491
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "1211212100",
+        "isTextline": "true",
+        "confidence": 0.663
+      },
+      {
+        "boundingBox": [
+          [
+            159,
+            224
+          ],
+          [
+            159,
+            646
+          ],
+          [
+            179,
+            224
+          ],
+          [
+            179,
+            646
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "水道の布設してある處では、その儘生の水を飮んでも",
+        "isTextline": "true",
+        "confidence": 0.735
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_077.jpg",
+    "img_name": "page_077.jpg"
+  }
+}

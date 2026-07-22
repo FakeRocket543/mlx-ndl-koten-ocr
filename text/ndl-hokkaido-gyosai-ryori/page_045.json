@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            870,
+            88
+          ],
+          [
+            870,
+            727
+          ],
+          [
+            890,
+            88
+          ],
+          [
+            890,
+            727
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同月月一日午年一月十一日",
+        "isTextline": "true",
+        "confidence": 0.646
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            236
+          ],
+          [
+            822,
+            304
+          ],
+          [
+            833,
+            236
+          ],
+          [
+            833,
+            304
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "特徴者",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            529
+          ],
+          [
+            819,
+            549
+          ],
+          [
+            830,
+            529
+          ],
+          [
+            830,
+            549
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "六〇",
+        "isTextline": "true",
+        "confidence": 0.437
+      },
+      {
+        "boundingBox": [
+          [
+            789,
+            276
+          ],
+          [
+            789,
+            409
+          ],
+          [
+            805,
+            276
+          ],
+          [
+            805,
+            409
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○同雲丹焼",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            757,
+            195
+          ],
+          [
+            757,
+            653
+          ],
+          [
+            775,
+            195
+          ],
+          [
+            775,
+            653
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "海老の皮を剥き、薄嚢をして串にならべさしにして火に架け、半焼けの時、雲丹",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            735,
+            197
+          ],
+          [
+            735,
+            649
+          ],
+          [
+            753,
+            197
+          ],
+          [
+            753,
+            649
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "を附けて一寸あぶり、裏返して又よく焼く、雲丹は直に入れ、酒を少し入れ大根の",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            195
+          ],
+          [
+            718,
+            401
+          ],
+          [
+            731,
+            195
+          ],
+          [
+            731,
+            401
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "切れでとけばすぐとけるものである。",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            683,
+            274
+          ],
+          [
+            683,
+            408
+          ],
+          [
+            700,
+            274
+          ],
+          [
+            700,
+            408
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○海老のスープ",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            651,
+            197
+          ],
+          [
+            651,
+            650
+          ],
+          [
+            669,
+            197
+          ],
+          [
+            669,
+            650
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "海老三四十尾を皮を剥き、鍋に入れ、水を海老のかぶる程に入れ、煮たてゝから",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            630,
+            193
+          ],
+          [
+            630,
+            655
+          ],
+          [
+            648,
+            193
+          ],
+          [
+            648,
+            655
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "海老を入れ、凡一時間も煮て海老を引きあげ、汁はフランネルか本綿にて漉し、海",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            193
+          ],
+          [
+            609,
+            651
+          ],
+          [
+            627,
+            193
+          ],
+          [
+            627,
+            651
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "老は摺鉢でよく摺りつぶして汁に入れ、蓮と胡椒とに西洋酢を少し入れて味をして",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            591,
+            196
+          ],
+          [
+            591,
+            449
+          ],
+          [
+            606,
+            196
+          ],
+          [
+            606,
+            449
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "スープ皿に入れて、バセリ少し浮かして出す。",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            556,
+            273
+          ],
+          [
+            556,
+            407
+          ],
+          [
+            572,
+            273
+          ],
+          [
+            572,
+            407
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○海老のフライ",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            524,
+            203
+          ],
+          [
+            524,
+            647
+          ],
+          [
+            540,
+            203
+          ],
+          [
+            540,
+            647
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "海老は東海老、伊勢海老などが一番よいのである、生のまゝ皮を剥いて菅の方か",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            496,
+            170
+          ],
+          [
+            496,
+            768
+          ],
+          [
+            515,
+            170
+          ],
+          [
+            515,
+            768
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一歳二十五歳二十五歳",
+        "isTextline": "true",
+        "confidence": 0.339
+      },
+      {
+        "boundingBox": [
+          [
+            473,
+            189
+          ],
+          [
+            473,
+            648
+          ],
+          [
+            490,
+            189
+          ],
+          [
+            490,
+            648
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ら庖丁を入れて開き、甕と胡猿とをふり、一時間も置いてメリケン粉を附け、前に",
+        "isTextline": "true",
+        "confidence": 0.764
+      },
+      {
+        "boundingBox": [
+          [
+            451,
+            189
+          ],
+          [
+            451,
+            648
+          ],
+          [
+            469,
+            189
+          ],
+          [
+            469,
+            648
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ある様に、鶏卵の蛋黄をよくときて、其中へつけ直ぐに引上げてバン粉をまぶし、",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            430,
+            193
+          ],
+          [
+            430,
+            646
+          ],
+          [
+            449,
+            193
+          ],
+          [
+            449,
+            646
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "フライ鍋にヘツトを入れ、火にかけ、煙が出だしたなら、海老を入れて狐色になる",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            193
+          ],
+          [
+            409,
+            647
+          ],
+          [
+            427,
+            193
+          ],
+          [
+            427,
+            647
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "まで揚げ、洋紙の上にあげて、皿に登る、附合せは、馬鈴薯位でよい、北海道にあ",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            192
+          ],
+          [
+            388,
+            548
+          ],
+          [
+            405,
+            192
+          ],
+          [
+            405,
+            548
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "る海老は小さいけれ共、味はよいから、やはり前の仕方でよい。",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            353,
+            246
+          ],
+          [
+            353,
+            420
+          ],
+          [
+            368,
+            246
+          ],
+          [
+            368,
+            420
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "十二、チカ料理",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            314,
+            276
+          ],
+          [
+            314,
+            410
+          ],
+          [
+            330,
+            276
+          ],
+          [
+            330,
+            410
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○チカの田樂",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            282,
+            200
+          ],
+          [
+            282,
+            651
+          ],
+          [
+            299,
+            200
+          ],
+          [
+            299,
+            651
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "チカは其儘能く洗ひ、大きさを揃へて金串にさし、木の芽、生姜などの味噌を付",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            260,
+            197
+          ],
+          [
+            260,
+            649
+          ],
+          [
+            278,
+            197
+          ],
+          [
+            278,
+            649
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "けて焼き、皿に盛れば好い、その金串にさすに暫の上部へ一定に挿し、焼くには骨",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            240,
+            196
+          ],
+          [
+            240,
+            649
+          ],
+          [
+            257,
+            196
+          ],
+          [
+            257,
+            649
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "を下にする方が好ひ、かへした時骨を上にすれば、焼けた時割れて落ちることがな",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            218,
+            196
+          ],
+          [
+            218,
+            650
+          ],
+          [
+            236,
+            196
+          ],
+          [
+            236,
+            650
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "い、初め骨を上にして焼くと、味噌の歪みで半分落ちることがある、味噌は本の芽",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            197,
+            192
+          ],
+          [
+            197,
+            654
+          ],
+          [
+            215,
+            192
+          ],
+          [
+            215,
+            654
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "を先きに擂鉢で揺り、やがて味噌を入れて又擂り、喪遮にして砂糖少量を加へるの",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            177,
+            236
+          ],
+          [
+            177,
+            303
+          ],
+          [
+            186,
+            236
+          ],
+          [
+            186,
+            303
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "チカ料理",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            178,
+            529
+          ],
+          [
+            178,
+            548
+          ],
+          [
+            189,
+            529
+          ],
+          [
+            189,
+            548
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "六一",
+        "isTextline": "true",
+        "confidence": 0.482
+      },
+      {
+        "boundingBox": [
+          [
+            130,
+            91
+          ],
+          [
+            130,
+            508
+          ],
+          [
+            141,
+            91
+          ],
+          [
+            141,
+            508
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "一一九九九七、九九、九九、九九、一九、一九、一九、一九、一九、一九、一九、一九、一九二、九九、一九、一九、一九、九九、一九、一九、一九、一九、一九九一、一九、一九、一九、一九、一九、一九、一九、",
+        "isTextline": "true",
+        "confidence": 0.359
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_045.jpg",
+    "img_name": "page_045.jpg"
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            747,
+            147
+          ],
+          [
+            747,
+            165
+          ],
+          [
+            764,
+            147
+          ],
+          [
+            764,
+            165
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "十四",
+        "isTextline": "true",
+        "confidence": 0.439
+      },
+      {
+        "boundingBox": [
+          [
+            800,
+            148
+          ],
+          [
+            800,
+            163
+          ],
+          [
+            815,
+            148
+          ],
+          [
+            815,
+            163
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "70",
+        "isTextline": "true",
+        "confidence": 0.359
+      },
+      {
+        "boundingBox": [
+          [
+            696,
+            148
+          ],
+          [
+            696,
+            165
+          ],
+          [
+            709,
+            148
+          ],
+          [
+            709,
+            165
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.404
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            147
+          ],
+          [
+            643,
+            165
+          ],
+          [
+            658,
+            147
+          ],
+          [
+            658,
+            165
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.356
+      },
+      {
+        "boundingBox": [
+          [
+            591,
+            147
+          ],
+          [
+            591,
+            164
+          ],
+          [
+            604,
+            147
+          ],
+          [
+            604,
+            164
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.332
+      },
+      {
+        "boundingBox": [
+          [
+            807,
+            198
+          ],
+          [
+            807,
+            642
+          ],
+          [
+            826,
+            198
+          ],
+          [
+            826,
+            642
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "いものです。ですから先づ第一に改良すべきことは、そ",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            773,
+            192
+          ],
+          [
+            773,
+            646
+          ],
+          [
+            794,
+            192
+          ],
+          [
+            794,
+            646
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "の中が明るくつて、光線さへ通ればよいのですから、板",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            740,
+            197
+          ],
+          [
+            740,
+            640
+          ],
+          [
+            760,
+            197
+          ],
+          [
+            760,
+            640
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "で造つてある戸を、硝子戸に改良するのが最も宜しいの",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            704,
+            194
+          ],
+          [
+            704,
+            643
+          ],
+          [
+            724,
+            194
+          ],
+          [
+            724,
+            643
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "です。第一硝子戸にすれば、内部がよく透いて見えます",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            671,
+            193
+          ],
+          [
+            671,
+            644
+          ],
+          [
+            690,
+            193
+          ],
+          [
+            690,
+            644
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "から、その中の食器や食物を不體裁に並べて置くやうな",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            638,
+            193
+          ],
+          [
+            638,
+            545
+          ],
+          [
+            657,
+            193
+          ],
+          [
+            657,
+            545
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "横着が出來ない上に掃除も仕易いものです。",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            602,
+            197
+          ],
+          [
+            602,
+            642
+          ],
+          [
+            623,
+            197
+          ],
+          [
+            623,
+            642
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "第八〔瀬戸引鍋は誠に便利で、何れの家庭でも使用",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            567,
+            190
+          ],
+          [
+            567,
+            646
+          ],
+          [
+            588,
+            190
+          ],
+          [
+            588,
+            646
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "せられて居りますが、保存期間が短かく、直ぐに瀬戸が",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            533,
+            192
+          ],
+          [
+            533,
+            643
+          ],
+          [
+            553,
+            192
+          ],
+          [
+            553,
+            643
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "はげて用ひられなくなります。のみならず瓦斯に適しま",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            467,
+            66
+          ],
+          [
+            467,
+            688
+          ],
+          [
+            483,
+            66
+          ],
+          [
+            483,
+            688
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・",
+        "isTextline": "true",
+        "confidence": 0.369
+      },
+      {
+        "boundingBox": [
+          [
+            477,
+            694
+          ],
+          [
+            477,
+            770
+          ],
+          [
+            485,
+            694
+          ],
+          [
+            485,
+            770
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一、一六、、、、、、、〇、〇〇、〇〇、、、、、、、、、、〇",
+        "isTextline": "true",
+        "confidence": 0.442
+      },
+      {
+        "boundingBox": [
+          [
+            350,
+            144
+          ],
+          [
+            350,
+            160
+          ],
+          [
+            364,
+            144
+          ],
+          [
+            364,
+            160
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "整",
+        "isTextline": "true",
+        "confidence": 0.362
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            581
+          ],
+          [
+            409,
+            637
+          ],
+          [
+            420,
+            581
+          ],
+          [
+            420,
+            637
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ほかてつなべ",
+        "isTextline": "true",
+        "confidence": 0.379
+      },
+      {
+        "boundingBox": [
+          [
+            394,
+            192
+          ],
+          [
+            394,
+            648
+          ],
+          [
+            417,
+            192
+          ],
+          [
+            417,
+            648
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "せんから、是非何とか改良したいものです。その外鐵鍋",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            376,
+            462
+          ],
+          [
+            376,
+            560
+          ],
+          [
+            385,
+            462
+          ],
+          [
+            385,
+            560
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "なべるゐどう",
+        "isTextline": "true",
+        "confidence": 0.396
+      },
+      {
+        "boundingBox": [
+          [
+            358,
+            191
+          ],
+          [
+            358,
+            644
+          ],
+          [
+            383,
+            191
+          ],
+          [
+            383,
+            644
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "は煮えるのが遲くていけません。一體鍋類の銅のとめは、",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            195
+          ],
+          [
+            326,
+            560
+          ],
+          [
+            348,
+            195
+          ],
+          [
+            348,
+            560
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "鐵の琺瑯引きのものに改良したいと思ひます。",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            298,
+            143
+          ],
+          [
+            298,
+            159
+          ],
+          [
+            313,
+            143
+          ],
+          [
+            313,
+            159
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            289,
+            201
+          ],
+          [
+            289,
+            638
+          ],
+          [
+            314,
+            201
+          ],
+          [
+            314,
+            638
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "以上は臺所整理上差し當り是非共改良しなければなら",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            139
+          ],
+          [
+            195,
+            156
+          ],
+          [
+            210,
+            139
+          ],
+          [
+            210,
+            156
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "問題",
+        "isTextline": "true",
+        "confidence": 0.302
+      },
+      {
+        "boundingBox": [
+          [
+            245,
+            141
+          ],
+          [
+            245,
+            158
+          ],
+          [
+            262,
+            141
+          ],
+          [
+            262,
+            158
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "願",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            257,
+            190
+          ],
+          [
+            257,
+            637
+          ],
+          [
+            280,
+            190
+          ],
+          [
+            280,
+            637
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "ない、最も重要なるものゝ一二に過ぎないのです、まだ",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            222,
+            190
+          ],
+          [
+            222,
+            632
+          ],
+          [
+            247,
+            190
+          ],
+          [
+            247,
+            632
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "〳〵斯う云ふ風に一々掲げて來ますれば、殆んど全部と",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            190,
+            186
+          ],
+          [
+            190,
+            631
+          ],
+          [
+            214,
+            186
+          ],
+          [
+            214,
+            631
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "云つても好い位なのですが、それ等は追々に改良したい",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            164,
+            188
+          ],
+          [
+            164,
+            323
+          ],
+          [
+            181,
+            188
+          ],
+          [
+            181,
+            323
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "ものであります。",
+        "isTextline": "true",
+        "confidence": 0.724
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_040.jpg",
+    "img_name": "page_040.jpg"
+  }
+}

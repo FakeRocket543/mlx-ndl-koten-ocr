@@ -1,0 +1,812 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            860,
+            96
+          ],
+          [
+            860,
+            706
+          ],
+          [
+            874,
+            96
+          ],
+          [
+            874,
+            706
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一六一一、一、、、六一",
+        "isTextline": "true",
+        "confidence": 0.38
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            228
+          ],
+          [
+            822,
+            299
+          ],
+          [
+            833,
+            228
+          ],
+          [
+            833,
+            299
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.574
+      },
+      {
+        "boundingBox": [
+          [
+            816,
+            522
+          ],
+          [
+            816,
+            553
+          ],
+          [
+            828,
+            522
+          ],
+          [
+            828,
+            553
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "四二",
+        "isTextline": "true",
+        "confidence": 0.436
+      },
+      {
+        "boundingBox": [
+          [
+            794,
+            191
+          ],
+          [
+            794,
+            642
+          ],
+          [
+            813,
+            191
+          ],
+          [
+            813,
+            642
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "たる分を掬ひ上けると、ふは〳〵して丁度はんべんの樣になるから、其れに醤油、",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            772,
+            187
+          ],
+          [
+            772,
+            649
+          ],
+          [
+            793,
+            187
+          ],
+          [
+            793,
+            649
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "胡麻、豆粉の何れなりとを各人の好みのものを用ゐるのである、醤油には砂糖を加",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            751,
+            189
+          ],
+          [
+            751,
+            648
+          ],
+          [
+            771,
+            189
+          ],
+          [
+            771,
+            648
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "へ、鍋に入れ、片栗を少し水にとき、沸騰した處へ入れ、よくかきまぜて、鍋を下",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            731,
+            193
+          ],
+          [
+            731,
+            643
+          ],
+          [
+            750,
+            193
+          ],
+          [
+            750,
+            643
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "し、冷のた處を附て出す、胡麻は黒蘭麻の砂を取つて煎り、摺鉢で摺り、砂糖を胡",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            710,
+            186
+          ],
+          [
+            710,
+            645
+          ],
+          [
+            730,
+            186
+          ],
+          [
+            730,
+            645
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "麻の量程入れ、混合せてまぶして出す、豆粉も砂糖と塩を混合せてまぶして出す。",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            690,
+            186
+          ],
+          [
+            690,
+            640
+          ],
+          [
+            708,
+            186
+          ],
+          [
+            708,
+            640
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "そうすれば、香り良く、夏の食物としてもあつさりとしてよいものである。",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            190
+          ],
+          [
+            659,
+            202
+          ],
+          [
+            668,
+            190
+          ],
+          [
+            668,
+            202
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "二",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            266
+          ],
+          [
+            660,
+            398
+          ],
+          [
+            677,
+            266
+          ],
+          [
+            677,
+            398
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○同白玉團子",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            632,
+            200
+          ],
+          [
+            632,
+            282
+          ],
+          [
+            647,
+            200
+          ],
+          [
+            647,
+            282
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "白玉を摺鉢で埋",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            627,
+            187
+          ],
+          [
+            627,
+            646
+          ],
+          [
+            645,
+            187
+          ],
+          [
+            645,
+            646
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "白玉を摺鉢で摺り、その中に冷飯を入れ、攪ね合せてかたければ水を少しさして",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            606,
+            187
+          ],
+          [
+            606,
+            640
+          ],
+          [
+            624,
+            187
+          ],
+          [
+            624,
+            640
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "前の様に團子に作り、熱湯に入れて浮き上りたる分を引上け、前の様に醤油、胡麻",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            183
+          ],
+          [
+            586,
+            621
+          ],
+          [
+            604,
+            183
+          ],
+          [
+            604,
+            621
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "豆粉、飴など附けて出す、此分量は、冷飯の多い方がよい、四六に合すこと。",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            551,
+            265
+          ],
+          [
+            551,
+            398
+          ],
+          [
+            569,
+            265
+          ],
+          [
+            569,
+            398
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "○同白玉柏餅一",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            518,
+            190
+          ],
+          [
+            518,
+            645
+          ],
+          [
+            537,
+            190
+          ],
+          [
+            537,
+            645
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "前の白玉と冷飯とを半々に摺り合せて、それを適宜の大きさに切り、薄く丸くし",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            433,
+            177
+          ],
+          [
+            433,
+            635
+          ],
+          [
+            449,
+            177
+          ],
+          [
+            449,
+            635
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "で、その中に飴なり、砂糖味噌なりを入れ、二つに折り、ふちをよぐ附け合せて海海",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            412,
+            173
+          ],
+          [
+            412,
+            638
+          ],
+          [
+            428,
+            173
+          ],
+          [
+            428,
+            638
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "柿の葉に包み、蒸籠にて十五分間程蒸して出す、又、粕餅にせずに、飴又は味噌を",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            392,
+            175
+          ],
+          [
+            392,
+            470
+          ],
+          [
+            405,
+            175
+          ],
+          [
+            405,
+            470
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "包みて、熱湯に入れて、浮上る迄煮て出してもよい。",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            359,
+            258
+          ],
+          [
+            359,
+            389
+          ],
+          [
+            376,
+            258
+          ],
+          [
+            376,
+            389
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "○同蒸し物",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            177
+          ],
+          [
+            326,
+            641
+          ],
+          [
+            344,
+            177
+          ],
+          [
+            344,
+            641
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "鶏卵五個を蛋黄と蛋白を分け、蛋黄の方へ牛乳を大匙三杯に砂糖一杯を加へ、よ",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            180
+          ],
+          [
+            306,
+            634
+          ],
+          [
+            323,
+            180
+          ],
+          [
+            323,
+            634
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "くかきまぜ、別に蛋白を泡立てて入れ、冷飯を茶碗に一杯を入れ。よく掻まぜて、レレ",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            285,
+            180
+          ],
+          [
+            285,
+            634
+          ],
+          [
+            303,
+            180
+          ],
+          [
+            303,
+            634
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "モンを少しさし、一寸香りをつけて、これを一人前づゝに茶碗に入れ、蒸籠して寸",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            267,
+            178
+          ],
+          [
+            267,
+            410
+          ],
+          [
+            281,
+            178
+          ],
+          [
+            281,
+            410
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "五分間許り蒸して取り出し、冷して出す。",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            234,
+            256
+          ],
+          [
+            234,
+            389
+          ],
+          [
+            251,
+            256
+          ],
+          [
+            251,
+            389
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "○同菓子",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            203,
+            179
+          ],
+          [
+            203,
+            629
+          ],
+          [
+            220,
+            179
+          ],
+          [
+            220,
+            629
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "鶏卵の蚕黄一個に、砂糖大匙に一杯、メリクン粉大匙に一杯の割合によく担ね、",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            182,
+            174
+          ],
+          [
+            182,
+            637
+          ],
+          [
+            198,
+            174
+          ],
+          [
+            198,
+            637
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "共に蛋白を泡立てて入れ、冷飯凡を茶碗に一杯を加へてよく変ぜ合し、これを二銭",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            162,
+            180
+          ],
+          [
+            162,
+            629
+          ],
+          [
+            177,
+            180
+          ],
+          [
+            177,
+            629
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "銅貨大に平たく作り、ヘツトかパターを塗つたフライ鏡の中で、色附く迄兩面から",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            143,
+            215
+          ],
+          [
+            143,
+            284
+          ],
+          [
+            154,
+            215
+          ],
+          [
+            154,
+            284
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.626
+      },
+      {
+        "boundingBox": [
+          [
+            141,
+            512
+          ],
+          [
+            141,
+            543
+          ],
+          [
+            153,
+            512
+          ],
+          [
+            153,
+            543
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "二四三",
+        "isTextline": "true",
+        "confidence": 0.595
+      },
+      {
+        "boundingBox": [
+          [
+            101,
+            94
+          ],
+          [
+            101,
+            709
+          ],
+          [
+            116,
+            94
+          ],
+          [
+            116,
+            709
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.434
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_130.jpg",
+    "img_name": "page_130.jpg"
+  }
+}

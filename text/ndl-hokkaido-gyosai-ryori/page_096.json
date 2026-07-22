@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            824,
+            229
+          ],
+          [
+            824,
+            299
+          ],
+          [
+            834,
+            229
+          ],
+          [
+            834,
+            299
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "豆料理",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            530
+          ],
+          [
+            822,
+            555
+          ],
+          [
+            833,
+            530
+          ],
+          [
+            833,
+            555
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一六二",
+        "isTextline": "true",
+        "confidence": 0.495
+      },
+      {
+        "boundingBox": [
+          [
+            799,
+            193
+          ],
+          [
+            799,
+            644
+          ],
+          [
+            815,
+            193
+          ],
+          [
+            815,
+            644
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "豆は前の通りにして湯煮をし、柔かになれば湯も減る、そこへ、牛蒡、蒟蒻、胡菜",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            777,
+            188
+          ],
+          [
+            777,
+            652
+          ],
+          [
+            794,
+            188
+          ],
+          [
+            794,
+            652
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "蔔を小さく切つて湯煮をしたものを、砂糖と共に入れて、中火で二十分間程煮込み",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            758,
+            191
+          ],
+          [
+            758,
+            423
+          ],
+          [
+            771,
+            191
+          ],
+          [
+            771,
+            423
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "更に醤油と生姜とを加へて味をすること。",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            725,
+            270
+          ],
+          [
+            725,
+            408
+          ],
+          [
+            743,
+            270
+          ],
+          [
+            743,
+            408
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○新空豆(蠶豆)金剛",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            695,
+            196
+          ],
+          [
+            695,
+            597
+          ],
+          [
+            710,
+            196
+          ],
+          [
+            710,
+            597
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "新空夏三合、長芋の中一本、三本引砂糖七十匁計り、墜三匁、水五勺。",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            187
+          ],
+          [
+            673,
+            648
+          ],
+          [
+            690,
+            187
+          ],
+          [
+            690,
+            648
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "新空豆の皮を剃きおき、先づ水五勺、砂糖三十匁、鹽一匁許り入れて煮立てる、豆",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            192
+          ],
+          [
+            652,
+            649
+          ],
+          [
+            668,
+            192
+          ],
+          [
+            668,
+            649
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "立つたならば豆を入れる、六七分間でさえるから、これを丼に小さな笊を受けて豆",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            631,
+            189
+          ],
+          [
+            631,
+            653
+          ],
+          [
+            647,
+            189
+          ],
+          [
+            647,
+            653
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "を上げ、煮汁を下の井に取り、別に長芋の皮も剥き、五分程の輪切りにして湯煮を",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            610,
+            188
+          ],
+          [
+            610,
+            653
+          ],
+          [
+            626,
+            188
+          ],
+          [
+            626,
+            653
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "し、一旦笊に上げて水を切り、直に裏港にして、前に井に取つてある汁に、四十匁",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            189
+          ],
+          [
+            589,
+            645
+          ],
+          [
+            605,
+            189
+          ],
+          [
+            605,
+            645
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "の砂糖と響とを加へ鍋に入れて木杓子で能く煉り一凡十分間）難に煮置いた豆を入れ",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            186
+          ],
+          [
+            568,
+            636
+          ],
+          [
+            584,
+            186
+          ],
+          [
+            584,
+            636
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "て棄へるのである、これは豆の青いのに、衣の白いので中々上品な斜理である。",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            268
+          ],
+          [
+            537,
+            488
+          ],
+          [
+            553,
+            268
+          ],
+          [
+            553,
+            488
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○レモビン(総豆)",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            450,
+            193
+          ],
+          [
+            450,
+            638
+          ],
+          [
+            466,
+            193
+          ],
+          [
+            466,
+            638
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "これは新蚕豆を軟かに爆で、笊に上げてスチエー鍋に移し、豆五合に、大匙に一",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            427,
+            181
+          ],
+          [
+            427,
+            643
+          ],
+          [
+            445,
+            181
+          ],
+          [
+            445,
+            643
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "杯半のバターを入れ、脳と胡椒とを加へて味の加減を試て、六七分間程煮込みて出",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            413,
+            186
+          ],
+          [
+            413,
+            205
+          ],
+          [
+            425,
+            186
+          ],
+          [
+            425,
+            205
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "す。",
+        "isTextline": "true",
+        "confidence": 0.575
+      },
+      {
+        "boundingBox": [
+          [
+            376,
+            259
+          ],
+          [
+            376,
+            397
+          ],
+          [
+            393,
+            259
+          ],
+          [
+            393,
+            397
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○同一法",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            346,
+            198
+          ],
+          [
+            346,
+            300
+          ],
+          [
+            364,
+            198
+          ],
+          [
+            364,
+            300
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "新筑豆を軟かに鹽塩",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            344,
+            184
+          ],
+          [
+            344,
+            647
+          ],
+          [
+            361,
+            184
+          ],
+          [
+            361,
+            647
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "新雑豆を軟かに鹽焼て、それより豚肉を三分ほどに賽形に切り、フライ鍋に豆と",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            323,
+            181
+          ],
+          [
+            323,
+            646
+          ],
+          [
+            340,
+            181
+          ],
+          [
+            340,
+            646
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "共に入れ、バターを加へて、中火に架け、煮溶けたならば、メリケン粉をふり込み",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            303,
+            186
+          ],
+          [
+            303,
+            643
+          ],
+          [
+            320,
+            186
+          ],
+          [
+            320,
+            643
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "かきまはしながら、鹽胡椒にて味をつけ、五分間ほど立て、チツキンメーブを少し",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            282,
+            187
+          ],
+          [
+            282,
+            642
+          ],
+          [
+            299,
+            187
+          ],
+          [
+            299,
+            642
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "と、酢を少し加へ、よくかきまはして、尚ほ三分間程煮込み、皿に盛りて出すので",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            268,
+            186
+          ],
+          [
+            268,
+            215
+          ],
+          [
+            276,
+            186
+          ],
+          [
+            276,
+            215
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "南石ニ",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            225,
+            238
+          ],
+          [
+            225,
+            396
+          ],
+          [
+            242,
+            238
+          ],
+          [
+            242,
+            396
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "一七蕗料理",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            187,
+            261
+          ],
+          [
+            187,
+            396
+          ],
+          [
+            204,
+            261
+          ],
+          [
+            204,
+            396
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "○蕗三杯酢",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            160,
+            220
+          ],
+          [
+            160,
+            290
+          ],
+          [
+            169,
+            220
+          ],
+          [
+            169,
+            290
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "野料理",
+        "isTextline": "true",
+        "confidence": 0.66
+      },
+      {
+        "boundingBox": [
+          [
+            156,
+            523
+          ],
+          [
+            156,
+            551
+          ],
+          [
+            166,
+            523
+          ],
+          [
+            166,
+            551
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一六三",
+        "isTextline": "true",
+        "confidence": 0.65
+      },
+      {
+        "boundingBox": [
+          [
+            107,
+            86
+          ],
+          [
+            107,
+            725
+          ],
+          [
+            125,
+            86
+          ],
+          [
+            125,
+            725
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.55
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_096.jpg",
+    "img_name": "page_096.jpg"
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            909,
+            56
+          ],
+          [
+            909,
+            652
+          ],
+          [
+            923,
+            56
+          ],
+          [
+            923,
+            652
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "社日本社社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会会会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会会会社会会会",
+        "isTextline": "true",
+        "confidence": 0.445
+      },
+      {
+        "boundingBox": [
+          [
+            875,
+            554
+          ],
+          [
+            875,
+            565
+          ],
+          [
+            886,
+            554
+          ],
+          [
+            886,
+            565
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "八",
+        "isTextline": "true",
+        "confidence": 0.446
+      },
+      {
+        "boundingBox": [
+          [
+            850,
+            421
+          ],
+          [
+            850,
+            661
+          ],
+          [
+            865,
+            421
+          ],
+          [
+            865,
+            661
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "廻シツツ輕ク皮ヲ剥キ或ハ丸形ニ取ルヘ",
+        "isTextline": "true",
+        "confidence": 0.602
+      },
+      {
+        "boundingBox": [
+          [
+            826,
+            426
+          ],
+          [
+            826,
+            437
+          ],
+          [
+            836,
+            426
+          ],
+          [
+            836,
+            437
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "シ",
+        "isTextline": "true",
+        "confidence": 0.529
+      },
+      {
+        "boundingBox": [
+          [
+            760,
+            158
+          ],
+          [
+            760,
+            174
+          ],
+          [
+            774,
+            158
+          ],
+          [
+            774,
+            174
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "第",
+        "isTextline": "true",
+        "confidence": 0.505
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            418
+          ],
+          [
+            798,
+            671
+          ],
+          [
+            813,
+            418
+          ],
+          [
+            813,
+            671
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "魚類魚類ハ第六圖ノ如ク先ヅ燐ヲ除キ",
+        "isTextline": "true",
+        "confidence": 0.618
+      },
+      {
+        "boundingBox": [
+          [
+            773,
+            419
+          ],
+          [
+            773,
+            666
+          ],
+          [
+            787,
+            419
+          ],
+          [
+            787,
+            666
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "次ニ第七圖ノ如ク鰓ヲ拔キ出シ腹鰭ノ下",
+        "isTextline": "true",
+        "confidence": 0.695
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            419
+          ],
+          [
+            747,
+            667
+          ],
+          [
+            762,
+            419
+          ],
+          [
+            762,
+            667
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "部ヨリ庖丁ヲ入レ臓物ヲ拔キ去リ水洗ヲ",
+        "isTextline": "true",
+        "confidence": 0.719
+      },
+      {
+        "boundingBox": [
+          [
+            721,
+            423
+          ],
+          [
+            721,
+            660
+          ],
+          [
+            736,
+            423
+          ],
+          [
+            736,
+            660
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ナス又第八圖ノ脊開キハ魚ノ裏面ノ肩ノ",
+        "isTextline": "true",
+        "confidence": 0.686
+      },
+      {
+        "boundingBox": [
+          [
+            694,
+            158
+          ],
+          [
+            694,
+            173
+          ],
+          [
+            708,
+            158
+          ],
+          [
+            708,
+            173
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "五",
+        "isTextline": "true",
+        "confidence": 0.513
+      },
+      {
+        "boundingBox": [
+          [
+            695,
+            419
+          ],
+          [
+            695,
+            666
+          ],
+          [
+            710,
+            419
+          ],
+          [
+            710,
+            666
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "方ヨリ庖丁ヲ入レ手前ノ方へ切リ下ケ其",
+        "isTextline": "true",
+        "confidence": 0.746
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            423
+          ],
+          [
+            670,
+            533
+          ],
+          [
+            683,
+            423
+          ],
+          [
+            683,
+            533
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "肉を切り開くへし。",
+        "isTextline": "true",
+        "confidence": 0.663
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            431
+          ],
+          [
+            643,
+            664
+          ],
+          [
+            658,
+            431
+          ],
+          [
+            658,
+            664
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "(注意)魚ノ表裏トハ頭ヲ左ニシ腹部",
+        "isTextline": "true",
+        "confidence": 0.538
+      },
+      {
+        "boundingBox": [
+          [
+            628,
+            157
+          ],
+          [
+            628,
+            173
+          ],
+          [
+            642,
+            157
+          ],
+          [
+            642,
+            173
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.498
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            446
+          ],
+          [
+            618,
+            667
+          ],
+          [
+            631,
+            446
+          ],
+          [
+            631,
+            667
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ヲ手前ニシタルトキ其上面ヲ表ト云",
+        "isTextline": "true",
+        "confidence": 0.47
+      },
+      {
+        "boundingBox": [
+          [
+            590,
+            452
+          ],
+          [
+            590,
+            557
+          ],
+          [
+            604,
+            452
+          ],
+          [
+            604,
+            557
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ヒ下面ヲ裏ト云フ",
+        "isTextline": "true",
+        "confidence": 0.587
+      },
+      {
+        "boundingBox": [
+          [
+            515,
+            31
+          ],
+          [
+            515,
+            67
+          ],
+          [
+            529,
+            31
+          ],
+          [
+            529,
+            67
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            504,
+            29
+          ],
+          [
+            504,
+            732
+          ],
+          [
+            520,
+            29
+          ],
+          [
+            520,
+            732
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一一一〇、一〇〇〇、〇〇、〇〇、、、〇〇、〇〇〇、〇〇〇、〇〇",
+        "isTextline": "true",
+        "confidence": 0.488
+      },
+      {
+        "boundingBox": [
+          [
+            480,
+            199
+          ],
+          [
+            480,
+            292
+          ],
+          [
+            495,
+            199
+          ],
+          [
+            495,
+            292
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "第六圖",
+        "isTextline": "true",
+        "confidence": 0.47
+      },
+      {
+        "boundingBox": [
+          [
+            480,
+            447
+          ],
+          [
+            480,
+            547
+          ],
+          [
+            493,
+            447
+          ],
+          [
+            493,
+            547
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "第七図",
+        "isTextline": "true",
+        "confidence": 0.507
+      },
+      {
+        "boundingBox": [
+          [
+            438,
+            293
+          ],
+          [
+            438,
+            319
+          ],
+          [
+            445,
+            293
+          ],
+          [
+            445,
+            319
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "□□",
+        "isTextline": "true",
+        "confidence": 0.303
+      },
+      {
+        "boundingBox": [
+          [
+            137,
+            550
+          ],
+          [
+            137,
+            562
+          ],
+          [
+            146,
+            550
+          ],
+          [
+            146,
+            562
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "九",
+        "isTextline": "true",
+        "confidence": 0.306
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_013.jpg",
+    "img_name": "page_013.jpg"
+  }
+}

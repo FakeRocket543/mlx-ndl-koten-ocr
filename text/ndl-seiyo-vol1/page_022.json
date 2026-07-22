@@ -1,0 +1,437 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2790,
+            793
+          ],
+          [
+            2790,
+            2405
+          ],
+          [
+            2896,
+            793
+          ],
+          [
+            2896,
+            2405
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "○此大皿ノ圖ハ磁噐ニシテ蓋ノ上等ハ銀中等ハ銅ヘ鍍金シタル一",
+        "isTextline": "true",
+        "confidence": 0.711
+      },
+      {
+        "boundingBox": [
+          [
+            2683,
+            801
+          ],
+          [
+            2683,
+            2422
+          ],
+          [
+            2776,
+            801
+          ],
+          [
+            2776,
+            2422
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "ヽモノナリ焙牛焙鶏等ノ大ヒナル肉物ヲ盛リ案ヘ上セテ主人",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            2582,
+            842
+          ],
+          [
+            2582,
+            1858
+          ],
+          [
+            2656,
+            842
+          ],
+          [
+            2656,
+            1858
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "之ヲ調理シ各皿ヘ遷シ分與スルトキニ用ユ",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            1488,
+            887
+          ],
+          [
+            1488,
+            2229
+          ],
+          [
+            1536,
+            887
+          ],
+          [
+            1536,
+            2229
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "シベーベーシベイスープモ",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            1425,
+            844
+          ],
+          [
+            1425,
+            2271
+          ],
+          [
+            1496,
+            844
+          ],
+          [
+            1496,
+            2271
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○磁皿ハ諸ノ物ヲ○磁皿ハ羹汁ヲ盛リ",
+        "isTextline": "true",
+        "confidence": 0.511
+      },
+      {
+        "boundingBox": [
+          [
+            1425,
+            1770
+          ],
+          [
+            1425,
+            2266
+          ],
+          [
+            1505,
+            1770
+          ],
+          [
+            1505,
+            2266
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "磁皿ハ羹汁ヲ盛リ",
+        "isTextline": "true",
+        "confidence": 0.429
+      },
+      {
+        "boundingBox": [
+          [
+            1419,
+            841
+          ],
+          [
+            1419,
+            1287
+          ],
+          [
+            1497,
+            841
+          ],
+          [
+            1497,
+            1287
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○磁皿ハ諸ノ物ヲ",
+        "isTextline": "true",
+        "confidence": 0.531
+      },
+      {
+        "boundingBox": [
+          [
+            1326,
+            875
+          ],
+          [
+            1326,
+            1251
+          ],
+          [
+            1392,
+            875
+          ],
+          [
+            1392,
+            1251
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "食フニ用ユ牛内",
+        "isTextline": "true",
+        "confidence": 0.663
+      },
+      {
+        "boundingBox": [
+          [
+            1320,
+            1784
+          ],
+          [
+            1320,
+            2204
+          ],
+          [
+            1405,
+            1784
+          ],
+          [
+            1405,
+            2204
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "大匙ヲ係フベシ",
+        "isTextline": "true",
+        "confidence": 0.538
+      },
+      {
+        "boundingBox": [
+          [
+            1219,
+            880
+          ],
+          [
+            1219,
+            1250
+          ],
+          [
+            1290,
+            880
+          ],
+          [
+            1290,
+            1250
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "其外肉類ハ庖",
+        "isTextline": "true",
+        "confidence": 0.727
+      },
+      {
+        "boundingBox": [
+          [
+            1276,
+            1794
+          ],
+          [
+            1276,
+            1927
+          ],
+          [
+            1316,
+            1794
+          ],
+          [
+            1316,
+            1927
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "オヽサジ",
+        "isTextline": "true",
+        "confidence": 0.452
+      },
+      {
+        "boundingBox": [
+          [
+            1106,
+            883
+          ],
+          [
+            1106,
+            1250
+          ],
+          [
+            1181,
+            883
+          ],
+          [
+            1181,
+            1250
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "片三人ヲ持テ此",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            994,
+            887
+          ],
+          [
+            994,
+            1266
+          ],
+          [
+            1062,
+            887
+          ],
+          [
+            1062,
+            1266
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "器中ニ於テ切リ",
+        "isTextline": "true",
+        "confidence": 0.679
+      },
+      {
+        "boundingBox": [
+          [
+            888,
+            883
+          ],
+          [
+            888,
+            1266
+          ],
+          [
+            966,
+            883
+          ],
+          [
+            966,
+            1266
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "テ食フベシ便チ",
+        "isTextline": "true",
+        "confidence": 0.727
+      },
+      {
+        "boundingBox": [
+          [
+            787,
+            890
+          ],
+          [
+            787,
+            1260
+          ],
+          [
+            844,
+            890
+          ],
+          [
+            844,
+            1260
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "庖丁ニテ切リ肉",
+        "isTextline": "true",
+        "confidence": 0.73
+      },
+      {
+        "boundingBox": [
+          [
+            668,
+            892
+          ],
+          [
+            668,
+            1251
+          ],
+          [
+            745,
+            892
+          ],
+          [
+            745,
+            1251
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "刺ニテ食フベシ",
+        "isTextline": "true",
+        "confidence": 0.746
+      },
+      {
+        "boundingBox": [
+          [
+            433,
+            1152
+          ],
+          [
+            433,
+            1375
+          ],
+          [
+            484,
+            1152
+          ],
+          [
+            484,
+            1375
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.42
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_022.jpg",
+    "img_name": "page_022.jpg"
+  }
+}

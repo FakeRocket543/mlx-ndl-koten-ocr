@@ -1,0 +1,887 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            906,
+            63
+          ],
+          [
+            906,
+            656
+          ],
+          [
+            919,
+            63
+          ],
+          [
+            919,
+            656
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一味下の事あるでは其性は、諸國の意味を發展案とを知るものである。そのもので、現在なものである。そのものである。此後は、彼は如何等になることである。其のである。",
+        "isTextline": "true",
+        "confidence": 0.453
+      },
+      {
+        "boundingBox": [
+          [
+            846,
+            181
+          ],
+          [
+            846,
+            233
+          ],
+          [
+            859,
+            181
+          ],
+          [
+            859,
+            233
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "等ノ如シ",
+        "isTextline": "true",
+        "confidence": 0.693
+      },
+      {
+        "boundingBox": [
+          [
+            864,
+            349
+          ],
+          [
+            864,
+            358
+          ],
+          [
+            877,
+            349
+          ],
+          [
+            877,
+            358
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.349
+      },
+      {
+        "boundingBox": [
+          [
+            874,
+            556
+          ],
+          [
+            874,
+            567
+          ],
+          [
+            884,
+            556
+          ],
+          [
+            884,
+            567
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.452
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            173
+          ],
+          [
+            819,
+            667
+          ],
+          [
+            836,
+            173
+          ],
+          [
+            836,
+            667
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "五、新釜ノ使方釜ノ新シキハ燈氣ヲ含ムヲ以テ食物ノ味ヲ損ス之ヲ要スルニハ多量",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            794,
+            176
+          ],
+          [
+            794,
+            669
+          ],
+          [
+            811,
+            176
+          ],
+          [
+            811,
+            669
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ノ薩芋ヲ二、三度煑ルヘシ又釜ニ水ヲ入レ黒砂糖ヲ加ヘ長ク煮ル時ハ更ニ宜シ其",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            769,
+            180
+          ],
+          [
+            769,
+            339
+          ],
+          [
+            783,
+            180
+          ],
+          [
+            783,
+            339
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "他小豆を數囘煮るも可なり",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            743,
+            167
+          ],
+          [
+            743,
+            669
+          ],
+          [
+            759,
+            167
+          ],
+          [
+            759,
+            669
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "六、瀬戸物ノ使方瀬戸物ヲ最初使用セントスル時釜ニ水ヲ入レ之ニ窯若干ヲ加へ其",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            719,
+            178
+          ],
+          [
+            719,
+            379
+          ],
+          [
+            731,
+            178
+          ],
+          [
+            731,
+            379
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "中にて煑るときは強固になるへし",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            222
+          ],
+          [
+            691,
+            346
+          ],
+          [
+            707,
+            222
+          ],
+          [
+            707,
+            346
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "第五節切方",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            666,
+            156
+          ],
+          [
+            666,
+            671
+          ],
+          [
+            682,
+            156
+          ],
+          [
+            682,
+            671
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "調理ニハ庖丁ノ入レ方ヲ心得サルヘカラス一般ニ言ヘハ厚ク切ルハ惡シク薄ク平ニ切ル",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            641,
+            154
+          ],
+          [
+            641,
+            431
+          ],
+          [
+            656,
+            154
+          ],
+          [
+            656,
+            431
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "を可とす但し調理の種類に依り各切方を異にす",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            615,
+            154
+          ],
+          [
+            615,
+            671
+          ],
+          [
+            632,
+            154
+          ],
+          [
+            632,
+            671
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "筋目ニ沿ヒテ切レハ咀嚼シ難ク且味モ美ナラサルヲ以テ横ヘ切ルヲ可トス然シ質ノ軟弱",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            591,
+            155
+          ],
+          [
+            591,
+            667
+          ],
+          [
+            607,
+            155
+          ],
+          [
+            607,
+            667
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ナル魚肉ノ如キハ横ニ切レハ肉ノ滋味切口ヨリ拔ケ出ルヲ以テ少シ斜目ニ切ルヲ宜シト",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            538,
+            151
+          ],
+          [
+            538,
+            668
+          ],
+          [
+            555,
+            151
+          ],
+          [
+            555,
+            668
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "庖丁ノ持テ方□何レノ庖丁ヲ使フニモ爼ニ向フ時ハ俵ヲ斜メニ俎ノ左ノ方ヘ寄セ材料ヲ",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            565,
+            155
+          ],
+          [
+            565,
+            167
+          ],
+          [
+            577,
+            155
+          ],
+          [
+            577,
+            167
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ス",
+        "isTextline": "true",
+        "confidence": 0.599
+      },
+      {
+        "boundingBox": [
+          [
+            518,
+            36
+          ],
+          [
+            518,
+            72
+          ],
+          [
+            526,
+            36
+          ],
+          [
+            526,
+            72
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            502,
+            49
+          ],
+          [
+            502,
+            710
+          ],
+          [
+            517,
+            49
+          ],
+          [
+            517,
+            710
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ヲ以テハ、其ノ一法ニハ其ノ所ニシテ其ノ如キモノナリ。其ノ者ニ至ルモノナリ。其ノ所ニシテ其ノ",
+        "isTextline": "true",
+        "confidence": 0.438
+      },
+      {
+        "boundingBox": [
+          [
+            249,
+            159
+          ],
+          [
+            249,
+            175
+          ],
+          [
+            263,
+            159
+          ],
+          [
+            263,
+            175
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            313,
+            164
+          ],
+          [
+            313,
+            173
+          ],
+          [
+            327,
+            164
+          ],
+          [
+            327,
+            173
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            376,
+            161
+          ],
+          [
+            376,
+            176
+          ],
+          [
+            390,
+            161
+          ],
+          [
+            390,
+            176
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "鎗",
+        "isTextline": "true",
+        "confidence": 0.507
+      },
+      {
+        "boundingBox": [
+          [
+            466,
+            436
+          ],
+          [
+            466,
+            663
+          ],
+          [
+            480,
+            436
+          ],
+          [
+            480,
+            663
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "銀ニ眞一文字ニ載セ木口ヨリ切リ始ム",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            442,
+            440
+          ],
+          [
+            442,
+            506
+          ],
+          [
+            453,
+            440
+          ],
+          [
+            453,
+            506
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ルモノナリ",
+        "isTextline": "true",
+        "confidence": 0.715
+      },
+      {
+        "boundingBox": [
+          [
+            414,
+            434
+          ],
+          [
+            414,
+            661
+          ],
+          [
+            428,
+            434
+          ],
+          [
+            428,
+            661
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "庖丁ノ種類に依り其使方を左に示すへ",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            391,
+            439
+          ],
+          [
+            391,
+            450
+          ],
+          [
+            401,
+            439
+          ],
+          [
+            401,
+            450
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "シ",
+        "isTextline": "true",
+        "confidence": 0.523
+      },
+      {
+        "boundingBox": [
+          [
+            362,
+            435
+          ],
+          [
+            362,
+            663
+          ],
+          [
+            377,
+            435
+          ],
+          [
+            377,
+            663
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "薄刄庖丁薄刄庖丁ハ主ニ野菜類ノ皮",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            338,
+            435
+          ],
+          [
+            338,
+            659
+          ],
+          [
+            352,
+            435
+          ],
+          [
+            352,
+            659
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "を剥き或は輸切り線打手等をなす時に",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            312,
+            432
+          ],
+          [
+            312,
+            664
+          ],
+          [
+            326,
+            432
+          ],
+          [
+            326,
+            664
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "使フモノニシテ其使ヒ方ハ第一圖ノ如",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            286,
+            435
+          ],
+          [
+            286,
+            661
+          ],
+          [
+            301,
+            435
+          ],
+          [
+            301,
+            661
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "ク小指、拇指、人指指の三本ニ力を入",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            261,
+            435
+          ],
+          [
+            261,
+            659
+          ],
+          [
+            275,
+            435
+          ],
+          [
+            275,
+            659
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "レ向ヒノ方へ壓シ加減ニ切リ又材料ニ",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            433
+          ],
+          [
+            235,
+            660
+          ],
+          [
+            249,
+            433
+          ],
+          [
+            249,
+            660
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "依リテハ手前ノ方へ引キ加減ニ切ルコ",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            210,
+            434
+          ],
+          [
+            210,
+            658
+          ],
+          [
+            223,
+            434
+          ],
+          [
+            223,
+            658
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "トモアリ平ニ上ヨリ壓シ切リニナスハ",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            183,
+            431
+          ],
+          [
+            183,
+            660
+          ],
+          [
+            197,
+            431
+          ],
+          [
+            197,
+            660
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "切リ難キノミナラス材料ノ形容ヲ損ス",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            159,
+            437
+          ],
+          [
+            159,
+            487
+          ],
+          [
+            171,
+            437
+          ],
+          [
+            171,
+            487
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "る嫌あり",
+        "isTextline": "true",
+        "confidence": 0.668
+      },
+      {
+        "boundingBox": [
+          [
+            135,
+            548
+          ],
+          [
+            135,
+            559
+          ],
+          [
+            145,
+            548
+          ],
+          [
+            145,
+            559
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "玉",
+        "isTextline": "true",
+        "confidence": 0.341
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_011.jpg",
+    "img_name": "page_011.jpg"
+  }
+}

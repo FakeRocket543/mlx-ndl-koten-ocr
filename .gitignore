@@ -1,0 +1,32 @@
+# Model weights (push to HF later)
+*.npz
+*.onnx
+*.bin
+*.pth
+*.safetensors
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Images (too large for git)
+pages/
+debug_onnx_intermediates.npz
+
+# OS
+.DS_Store
+
+# NDL official repos (submodules or reference only)
+ndlkotenocr_cli/
+ndlkotenocr-lite/src/model/
+ndlkotenocr-lite/src/__pycache__/
+
+# Debug files
+debug_*.py
+debug_*.npz
+
+# Crawl scripts (not core)
+search_ndl_playwright.py

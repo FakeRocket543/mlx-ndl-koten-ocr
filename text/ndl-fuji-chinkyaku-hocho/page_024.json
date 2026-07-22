@@ -1,0 +1,887 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            929,
+            199
+          ],
+          [
+            929,
+            767
+          ],
+          [
+            944,
+            199
+          ],
+          [
+            944,
+            767
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "いうことではなさざるが、その時間では、それなこては、その意味では、それには、その意味のものである。それである。それである。",
+        "isTextline": "true",
+        "confidence": 0.428
+      },
+      {
+        "boundingBox": [
+          [
+            884,
+            588
+          ],
+          [
+            884,
+            639
+          ],
+          [
+            900,
+            588
+          ],
+          [
+            900,
+            639
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "四十二",
+        "isTextline": "true",
+        "confidence": 0.495
+      },
+      {
+        "boundingBox": [
+          [
+            851,
+            201
+          ],
+          [
+            851,
+            649
+          ],
+          [
+            870,
+            201
+          ],
+          [
+            870,
+            649
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "○むきみ大はまぐりみそ煮粉とうがらし",
+        "isTextline": "true",
+        "confidence": 0.717
+      },
+      {
+        "boundingBox": [
+          [
+            849,
+            -4
+          ],
+          [
+            849,
+            621
+          ],
+          [
+            869,
+            -4
+          ],
+          [
+            869,
+            621
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.391
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            203
+          ],
+          [
+            821,
+            542
+          ],
+          [
+            838,
+            203
+          ],
+          [
+            838,
+            542
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○きざみこぶ黒まめあぶらげ",
+        "isTextline": "true",
+        "confidence": 0.71
+      },
+      {
+        "boundingBox": [
+          [
+            793,
+            202
+          ],
+          [
+            793,
+            563
+          ],
+          [
+            810,
+            202
+          ],
+          [
+            810,
+            563
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○ばかめざしとうがらしいりつけ",
+        "isTextline": "true",
+        "confidence": 0.742
+      },
+      {
+        "boundingBox": [
+          [
+            762,
+            199
+          ],
+          [
+            762,
+            685
+          ],
+          [
+            782,
+            199
+          ],
+          [
+            782,
+            685
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○牛房小口切するめこまじてつくわみそ煮",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            733,
+            200
+          ],
+          [
+            733,
+            728
+          ],
+          [
+            752,
+            200
+          ],
+          [
+            752,
+            728
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○きんぴら牛房ばかむきみごまめ粉とうがら",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            671,
+            205
+          ],
+          [
+            671,
+            615
+          ],
+          [
+            690,
+            205
+          ],
+          [
+            690,
+            615
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○風呂吹大根黒ごまとうがらしみそ",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            208
+          ],
+          [
+            643,
+            670
+          ],
+          [
+            661,
+            208
+          ],
+          [
+            661,
+            670
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○にんじんふとに牛房あんかけすりせうが",
+        "isTextline": "true",
+        "confidence": 0.661
+      },
+      {
+        "boundingBox": [
+          [
+            641,
+            10
+          ],
+          [
+            641,
+            547
+          ],
+          [
+            660,
+            10
+          ],
+          [
+            660,
+            547
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○にんじんふとに牛房あばかな",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            613,
+            202
+          ],
+          [
+            613,
+            522
+          ],
+          [
+            630,
+            202
+          ],
+          [
+            630,
+            522
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "○さヽのゆき湯豆腐ねぎみそ",
+        "isTextline": "true",
+        "confidence": 0.737
+      },
+      {
+        "boundingBox": [
+          [
+            583,
+            200
+          ],
+          [
+            583,
+            731
+          ],
+          [
+            602,
+            200
+          ],
+          [
+            602,
+            731
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○いわつきねぎまぐろすいしたじ粉とうがらし",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            582,
+            201
+          ],
+          [
+            582,
+            366
+          ],
+          [
+            598,
+            201
+          ],
+          [
+            598,
+            366
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○いわつきねぎ",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            554,
+            224
+          ],
+          [
+            554,
+            547
+          ],
+          [
+            570,
+            224
+          ],
+          [
+            570,
+            547
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "地大根わぎりあぶらげうま煮",
+        "isTextline": "true",
+        "confidence": 0.613
+      },
+      {
+        "boundingBox": [
+          [
+            550,
+            -14
+          ],
+          [
+            550,
+            551
+          ],
+          [
+            570,
+            -14
+          ],
+          [
+            570,
+            551
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.395
+      },
+      {
+        "boundingBox": [
+          [
+            473,
+            -34
+          ],
+          [
+            473,
+            514
+          ],
+          [
+            495,
+            -34
+          ],
+          [
+            495,
+            514
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.44
+      },
+      {
+        "boundingBox": [
+          [
+            437,
+            -13
+          ],
+          [
+            437,
+            436
+          ],
+          [
+            457,
+            -13
+          ],
+          [
+            457,
+            436
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            475,
+            170
+          ],
+          [
+            475,
+            510
+          ],
+          [
+            494,
+            170
+          ],
+          [
+            494,
+            510
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "明治十八年六月五日出版御届",
+        "isTextline": "true",
+        "confidence": 0.522
+      },
+      {
+        "boundingBox": [
+          [
+            475,
+            370
+          ],
+          [
+            475,
+            520
+          ],
+          [
+            495,
+            370
+          ],
+          [
+            495,
+            520
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "五日出版御届",
+        "isTextline": "true",
+        "confidence": 0.447
+      },
+      {
+        "boundingBox": [
+          [
+            455,
+            578
+          ],
+          [
+            455,
+            699
+          ],
+          [
+            476,
+            578
+          ],
+          [
+            476,
+            699
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "(定價十五錢)",
+        "isTextline": "true",
+        "confidence": 0.575
+      },
+      {
+        "boundingBox": [
+          [
+            440,
+            173
+          ],
+          [
+            440,
+            195
+          ],
+          [
+            456,
+            173
+          ],
+          [
+            456,
+            195
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.441
+      },
+      {
+        "boundingBox": [
+          [
+            437,
+            269
+          ],
+          [
+            437,
+            343
+          ],
+          [
+            457,
+            269
+          ],
+          [
+            457,
+            343
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "年同月",
+        "isTextline": "true",
+        "confidence": 0.416
+      },
+      {
+        "boundingBox": [
+          [
+            436,
+            466
+          ],
+          [
+            436,
+            511
+          ],
+          [
+            455,
+            466
+          ],
+          [
+            455,
+            511
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "發行",
+        "isTextline": "true",
+        "confidence": 0.499
+      },
+      {
+        "boundingBox": [
+          [
+            396,
+            501
+          ],
+          [
+            396,
+            611
+          ],
+          [
+            413,
+            501
+          ],
+          [
+            413,
+            611
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "滋賀県士族",
+        "isTextline": "true",
+        "confidence": 0.683
+      },
+      {
+        "boundingBox": [
+          [
+            371,
+            328
+          ],
+          [
+            371,
+            457
+          ],
+          [
+            391,
+            328
+          ],
+          [
+            391,
+            457
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "編輯兼出版人",
+        "isTextline": "true",
+        "confidence": 0.579
+      },
+      {
+        "boundingBox": [
+          [
+            369,
+            334
+          ],
+          [
+            369,
+            694
+          ],
+          [
+            389,
+            334
+          ],
+          [
+            389,
+            694
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "編輯兼出版人石原干城",
+        "isTextline": "true",
+        "confidence": 0.48
+      },
+      {
+        "boundingBox": [
+          [
+            348,
+            565
+          ],
+          [
+            348,
+            700
+          ],
+          [
+            363,
+            565
+          ],
+          [
+            363,
+            700
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "淺草區聖天横町",
+        "isTextline": "true",
+        "confidence": 0.413
+      },
+      {
+        "boundingBox": [
+          [
+            333,
+            567
+          ],
+          [
+            333,
+            701
+          ],
+          [
+            348,
+            567
+          ],
+          [
+            348,
+            701
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "廿五番地",
+        "isTextline": "true",
+        "confidence": 0.392
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            496
+          ],
+          [
+            297,
+            653
+          ],
+          [
+            313,
+            496
+          ],
+          [
+            313,
+            653
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "東京南鍋町一丁目",
+        "isTextline": "true",
+        "confidence": 0.536
+      },
+      {
+        "boundingBox": [
+          [
+            265,
+            332
+          ],
+          [
+            265,
+            354
+          ],
+          [
+            283,
+            332
+          ],
+          [
+            283,
+            354
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "發",
+        "isTextline": "true",
+        "confidence": 0.562
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            330
+          ],
+          [
+            263,
+            708
+          ],
+          [
+            283,
+            330
+          ],
+          [
+            283,
+            708
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "發兌兎屋誠",
+        "isTextline": "true",
+        "confidence": 0.489
+      },
+      {
+        "boundingBox": [
+          [
+            227,
+            498
+          ],
+          [
+            227,
+            650
+          ],
+          [
+            243,
+            498
+          ],
+          [
+            243,
+            650
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "大坂順慶町一丁目",
+        "isTextline": "true",
+        "confidence": 0.502
+      },
+      {
+        "boundingBox": [
+          [
+            201,
+            343
+          ],
+          [
+            201,
+            688
+          ],
+          [
+            218,
+            343
+          ],
+          [
+            218,
+            688
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "同同支店",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            199,
+            607
+          ],
+          [
+            199,
+            695
+          ],
+          [
+            218,
+            607
+          ],
+          [
+            218,
+            695
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "支店",
+        "isTextline": "true",
+        "confidence": 0.319
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 855,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/fuji-chinkyaku-hocho/page_024.jpg",
+    "img_name": "page_024.jpg"
+  }
+}

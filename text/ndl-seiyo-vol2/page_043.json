@@ -1,0 +1,512 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2952,
+            97
+          ],
+          [
+            2952,
+            2381
+          ],
+          [
+            3033,
+            97
+          ],
+          [
+            3033,
+            2381
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            1719,
+            285
+          ],
+          [
+            1719,
+            328
+          ],
+          [
+            1930,
+            285
+          ],
+          [
+            1930,
+            328
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "十二十二日の内には、",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            1715,
+            292
+          ],
+          [
+            1715,
+            331
+          ],
+          [
+            1839,
+            292
+          ],
+          [
+            1839,
+            331
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "時代信濃守",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            1739,
+            568
+          ],
+          [
+            1739,
+            609
+          ],
+          [
+            1807,
+            568
+          ],
+          [
+            1807,
+            609
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "おります。",
+        "isTextline": "true",
+        "confidence": 0.335
+      },
+      {
+        "boundingBox": [
+          [
+            2724,
+            932
+          ],
+          [
+            2724,
+            2350
+          ],
+          [
+            2822,
+            932
+          ],
+          [
+            2822,
+            2350
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "トヲ除ノ外ハ適宜ニ製シ内ニ副テ食フベシ",
+        "isTextline": "true",
+        "confidence": 0.719
+      },
+      {
+        "boundingBox": [
+          [
+            2582,
+            880
+          ],
+          [
+            2582,
+            2343
+          ],
+          [
+            2670,
+            880
+          ],
+          [
+            2670,
+            2343
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "外國ノ野釆ニ非ザルヨリハ西洋風ノ調鼎ニ",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            2443,
+            873
+          ],
+          [
+            2443,
+            2234
+          ],
+          [
+            2528,
+            873
+          ],
+          [
+            2528,
+            2234
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "用ヒズトスルハ固陋ノ甚シキモノトス",
+        "isTextline": "true",
+        "confidence": 0.763
+      },
+      {
+        "boundingBox": [
+          [
+            2292,
+            816
+          ],
+          [
+            2292,
+            2393
+          ],
+          [
+            2397,
+            816
+          ],
+          [
+            2397,
+            2393
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "賓客ニ供セシニハ山海ノ珍味ヲ用ユベシ一家内",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            2145,
+            881
+          ],
+          [
+            2145,
+            2389
+          ],
+          [
+            2245,
+            881
+          ],
+          [
+            2245,
+            2389
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ノ常食ノ如キハ其家ノ貧富ニヨルト雖モ畢",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            2008,
+            869
+          ],
+          [
+            2008,
+            2392
+          ],
+          [
+            2113,
+            869
+          ],
+          [
+            2113,
+            2392
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一竟節儉ヲ要ス是西洋ノ事情ナリ西洋ノ食餌",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            1861,
+            879
+          ],
+          [
+            1861,
+            2399
+          ],
+          [
+            1973,
+            879
+          ],
+          [
+            1973,
+            2399
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ヲ倣ハント欲スル者ハ窮メテ三次ノ食餌ヲ",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            1343,
+            892
+          ],
+          [
+            1343,
+            1055
+          ],
+          [
+            1479,
+            892
+          ],
+          [
+            1479,
+            1055
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "職場",
+        "isTextline": "true",
+        "confidence": 0.309
+      },
+      {
+        "boundingBox": [
+          [
+            1348,
+            894
+          ],
+          [
+            1348,
+            2384
+          ],
+          [
+            1447,
+            894
+          ],
+          [
+            1447,
+            2384
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "簡易ニスベシ然レトモ牛肉牛酪等ノ滋養ノ為",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            1214,
+            897
+          ],
+          [
+            1214,
+            2302
+          ],
+          [
+            1296,
+            897
+          ],
+          [
+            1296,
+            2302
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "メニスルモノハ毎日欠クヘカラザルベシ",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            1066,
+            792
+          ],
+          [
+            1066,
+            2363
+          ],
+          [
+            1168,
+            792
+          ],
+          [
+            1168,
+            2363
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一三次ノ食ハ朝ハ各人業ニ就キ日課ヲ成スノ",
+        "isTextline": "true",
+        "confidence": 0.738
+      },
+      {
+        "boundingBox": [
+          [
+            921,
+            871
+          ],
+          [
+            921,
+            2394
+          ],
+          [
+            1016,
+            871
+          ],
+          [
+            1016,
+            2394
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "始メナレハ疾カニ食ヲ了ンヲ要ス故ニ食膳",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            777,
+            866
+          ],
+          [
+            777,
+            2396
+          ],
+          [
+            872,
+            866
+          ],
+          [
+            872,
+            2396
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "最モ簡易ナルベシ晝ハ日課未ダ了ラザレトモ",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            626,
+            883
+          ],
+          [
+            626,
+            2371
+          ],
+          [
+            730,
+            883
+          ],
+          [
+            730,
+            2371
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "朝ニ比スレハ少シク優ナリ故ニ食按ニ上ル",
+        "isTextline": "true",
+        "confidence": 0.713
+      },
+      {
+        "boundingBox": [
+          [
+            486,
+            894
+          ],
+          [
+            486,
+            2376
+          ],
+          [
+            577,
+            894
+          ],
+          [
+            577,
+            2376
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "品物朝ヨリモ多カルベシタハ案上ノ品物畫",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            353,
+            1001
+          ],
+          [
+            353,
+            2171
+          ],
+          [
+            400,
+            1001
+          ],
+          [
+            400,
+            2171
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.346
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_043.jpg",
+    "img_name": "page_043.jpg"
+  }
+}

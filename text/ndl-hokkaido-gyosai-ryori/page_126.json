@@ -1,0 +1,837 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            856,
+            101
+          ],
+          [
+            856,
+            705
+          ],
+          [
+            871,
+            101
+          ],
+          [
+            871,
+            705
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "中…同同………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.344
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            222
+          ],
+          [
+            821,
+            291
+          ],
+          [
+            832,
+            222
+          ],
+          [
+            832,
+            291
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.653
+      },
+      {
+        "boundingBox": [
+          [
+            794,
+            189
+          ],
+          [
+            794,
+            636
+          ],
+          [
+            812,
+            189
+          ],
+          [
+            812,
+            636
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "是は大豆粉を鉢の中に一合五勺、砂糖四拾匁を入れ、食鹽小匙にかるく半杯を加",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            772,
+            179
+          ],
+          [
+            772,
+            640
+          ],
+          [
+            792,
+            179
+          ],
+          [
+            792,
+            640
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "へ、よく混ぜ合し、前と同じく柔かに焚き、よく冷した結飯を濡手で飛切り固め、",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            751,
+            177
+          ],
+          [
+            751,
+            626
+          ],
+          [
+            771,
+            177
+          ],
+          [
+            771,
+            626
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "濡布の上に列べ置き、順次に前のきなこに穂ばし、尚上にきなこを掛けて用ふ。",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            262
+          ],
+          [
+            718,
+            394
+          ],
+          [
+            736,
+            262
+          ],
+          [
+            736,
+            394
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○吉野饅頭",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            685,
+            187
+          ],
+          [
+            685,
+            640
+          ],
+          [
+            703,
+            187
+          ],
+          [
+            703,
+            640
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "分量、白砂糖卅匁、上水飴拾五匁、水六勺程、イスバク粉二匁程、メリケン粉百",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            680,
+            196
+          ],
+          [
+            680,
+            263
+          ],
+          [
+            689,
+            196
+          ],
+          [
+            689,
+            263
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ちんめけがらん",
+        "isTextline": "true",
+        "confidence": 0.399
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            195
+          ],
+          [
+            670,
+            263
+          ],
+          [
+            682,
+            195
+          ],
+          [
+            682,
+            263
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "匁、外に飴。",
+        "isTextline": "true",
+        "confidence": 0.712
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            181
+          ],
+          [
+            643,
+            637
+          ],
+          [
+            661,
+            181
+          ],
+          [
+            661,
+            637
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "先つ鉢に白砂糖の塊のなき様篩ひ込み、次に水飴も水を入れて、手類で飴をよく解",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            621,
+            180
+          ],
+          [
+            621,
+            638
+          ],
+          [
+            641,
+            180
+          ],
+          [
+            641,
+            638
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "き、其中にイスバタ粉とメリゲン粉を縮ひ込み、杓子を以て徐々と練交ぜ、面板の",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            601,
+            181
+          ],
+          [
+            601,
+            636
+          ],
+          [
+            619,
+            181
+          ],
+          [
+            619,
+            636
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "上に粉を痛ひ、その上に掬ひ揚げ、一寸折混せつゝ、まはりに粉を附け、五匁位づ",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            580,
+            181
+          ],
+          [
+            580,
+            635
+          ],
+          [
+            598,
+            181
+          ],
+          [
+            598,
+            635
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ゝに切り、切口に粉を附け、左の手に載せ、縁を薄く眞中を厚く展べ、その中に扇",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            559,
+            177
+          ],
+          [
+            559,
+            637
+          ],
+          [
+            579,
+            177
+          ],
+          [
+            579,
+            637
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "を箆で掬ひ、徐々と詰め、底を寄せ附けて固形と為し、濡布を敷いて蒸籠内に聞を",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            539,
+            181
+          ],
+          [
+            539,
+            633
+          ],
+          [
+            557,
+            181
+          ],
+          [
+            557,
+            633
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "少々はなし列べて、十分間程蒸して下して一寸冷して直ぐに落手で取出し、油を吸",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            522,
+            178
+          ],
+          [
+            522,
+            373
+          ],
+          [
+            536,
+            178
+          ],
+          [
+            536,
+            373
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "いて葭簀の上に列べ、冷して用ふ。",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            445,
+            14
+          ],
+          [
+            445,
+            382
+          ],
+          [
+            460,
+            14
+          ],
+          [
+            460,
+            382
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "○黄味饅頭",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            444,
+            256
+          ],
+          [
+            444,
+            389
+          ],
+          [
+            460,
+            256
+          ],
+          [
+            460,
+            389
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○黄味饅頭",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            413,
+            179
+          ],
+          [
+            413,
+            632
+          ],
+          [
+            430,
+            179
+          ],
+          [
+            430,
+            632
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "分量、汽砂糖四拾匁、玉子竃黄二個、上水飴拾匁、黄金粉五分水一勺餘、イスパ",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            393,
+            188
+          ],
+          [
+            393,
+            356
+          ],
+          [
+            405,
+            188
+          ],
+          [
+            405,
+            356
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "タ粉五分、メリケン粉六拾匁。",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            370,
+            177
+          ],
+          [
+            370,
+            627
+          ],
+          [
+            386,
+            177
+          ],
+          [
+            386,
+            627
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "先ず鉢に塊なき砂糖を入れ、次に雲黄と水飴を入れ、手頭を以てよく変ぜ合せ、尚",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            348,
+            170
+          ],
+          [
+            348,
+            632
+          ],
+          [
+            365,
+            170
+          ],
+          [
+            365,
+            632
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "黄金粉と水を加へてよく溶き、其中にメリケン粉とイスバタ粉を誘ひ込み、杓子で",
+        "isTextline": "true",
+        "confidence": 0.906
+      },
+      {
+        "boundingBox": [
+          [
+            328,
+            170
+          ],
+          [
+            328,
+            631
+          ],
+          [
+            344,
+            170
+          ],
+          [
+            344,
+            631
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "徐々と複ねて面板の上にメリケン粉を篩ひ、その上に揚げ、雑と折返して、まはり",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            170
+          ],
+          [
+            306,
+            633
+          ],
+          [
+            323,
+            170
+          ],
+          [
+            323,
+            633
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "に粉を附け、少ごく切り、その切口に粉を附、左の手に取り上げ、指先で縁を摘み",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            285,
+            170
+          ],
+          [
+            285,
+            633
+          ],
+          [
+            302,
+            170
+          ],
+          [
+            302,
+            633
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "展べ揚げ、その中に小倉鞘を食先で掬ひ取り包み、底皮は極薄く寄せ附けて、小判",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            264,
+            169
+          ],
+          [
+            264,
+            633
+          ],
+          [
+            281,
+            169
+          ],
+          [
+            281,
+            633
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "形となし、例の諸布を敷き蒸籠に間をはなしつゝ列べ込み、直に蒸し、ふくれたら",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            243,
+            170
+          ],
+          [
+            243,
+            635
+          ],
+          [
+            259,
+            170
+          ],
+          [
+            259,
+            635
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "ば蒸籠を下し、濡手で摘み、布よりはなし、油をしきたる葭簀の上に揚げ、冷して",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            224,
+            174
+          ],
+          [
+            224,
+            525
+          ],
+          [
+            238,
+            174
+          ],
+          [
+            238,
+            525
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "用ふ、但し小倉飴は普通飴に赤豆の密液を少し混ぜるのである。",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            190,
+            256
+          ],
+          [
+            190,
+            386
+          ],
+          [
+            207,
+            256
+          ],
+          [
+            207,
+            386
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "○飛白饅頭",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            164,
+            214
+          ],
+          [
+            164,
+            226
+          ],
+          [
+            174,
+            214
+          ],
+          [
+            174,
+            226
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.494
+      },
+      {
+        "boundingBox": [
+          [
+            163,
+            510
+          ],
+          [
+            163,
+            540
+          ],
+          [
+            174,
+            510
+          ],
+          [
+            174,
+            540
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "二三五",
+        "isTextline": "true",
+        "confidence": 0.41
+      },
+      {
+        "boundingBox": [
+          [
+            105,
+            69
+          ],
+          [
+            105,
+            687
+          ],
+          [
+            119,
+            69
+          ],
+          [
+            119,
+            687
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            102,
+            86
+          ],
+          [
+            102,
+            707
+          ],
+          [
+            117,
+            86
+          ],
+          [
+            117,
+            707
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "}}",
+        "isTextline": "true",
+        "confidence": 0.391
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_126.jpg",
+    "img_name": "page_126.jpg"
+  }
+}

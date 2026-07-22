@@ -1,0 +1,16 @@
+第二二 蒸発水の単位重量に対する凝縮用水の量
+其の一 “シングル・エバポ”の場合。
+
+
+
+| | Thrott. °C of Injection Water.| Temperature of water leaving out Condenser in C°: ||||||||2013845679-|-|\n---|---|---|--\r\n\rule{0pt}{ 1em}
+Throt.ting Temp., Centigrade | \multicolumn { }{|c}|Temperature of Water leaving out Condenser in C°: ||||||||23845679-|-|\nRule the line. |\rule[ ]{}|---\r\n\rule{0pt}{ 1em}
+Throttling Temp., Centigrade | \multicolumn { }{|c}|Temperature of Water leaving out Condenser in C°: ||||||||23845679-|-|\nRule the line. |\rule[ ]{}|---\r\n\rule{0pt}{ 1em}
+Throttling Temp., Centigrade | \multicolumn { }{|c}|Temperature of Water leaving out Condenser in C°: ||||||||23845679-|-|\nRule the line. |\rule[ ]{}|---\r\n\rule{0pt}{ 1em}
+Throttling Temp., Centigrade | \multicolumn { }{|c}|Temperature of Water leaving out Condenser in C°: ||||||||23845679-|-|\nRule the line. |\rule[ ]{}|---\r\n\rule{0pt}{ 1em}
+Throttling Temp., Centigrade | \multicolumn { }{|c}|Temperature of Water leaving out Condenser in C°: ||||||||23845679-|-|\nRule the line. |\rule[ ]{}|---\r\n\rule{0pt}{ 1em}
+Throttling Temp., Centigrade | \multicolumn { }{|c}|Temperature of Water leaving out Condenser in C°: ||||||||23845679-|-|\nRule the line. |\rule[ ]{}|---\r\n\rule{0pt}{ 1em}
+Throttling Temp., Centigrade | \multicolumn { }{|c}|Temperature of Water leaving out Condenser in C°: ||||||||23845679-|-|\nRule the line. |\rule[ ]{}|---\r\n\rule{0pt}{ 1em}
+Throttling Temp., Centigrade | \multicolumn { }{|c}|Temperature of Water leaving out Condenser in C°: ||||||||23845679-|-|\nRule the line. |\rule[ ]{}|---\r\n\rule{0pt}{ 1em}
+Throttling Temp., Centigrade | \multicolumn { }{|c}|Temperature of Water leaving out Condenser in C°: ||||||||23845679-|-|\nRule the line. |\rule[ ]{}|---\r\n\rule{0pt}{ 1em}
+Throttling Temp., Centigrade | \multicolumn { }{|c}|Temperature of Water leaving out Condenser in C°: ||||||||23845679-|-|\nRule the line. |\rule[ ]{}|---\

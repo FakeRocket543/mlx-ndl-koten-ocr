@@ -1,0 +1,2762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            907,
+            45
+          ],
+          [
+            907,
+            715
+          ],
+          [
+            922,
+            45
+          ],
+          [
+            922,
+            715
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            830,
+            393
+          ],
+          [
+            830,
+            522
+          ],
+          [
+            843,
+            393
+          ],
+          [
+            843,
+            522
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "八百善主人著",
+        "isTextline": "true",
+        "confidence": 0.397
+      },
+      {
+        "boundingBox": [
+          [
+            824,
+            118
+          ],
+          [
+            824,
+            317
+          ],
+          [
+            841,
+            118
+          ],
+          [
+            841,
+            317
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "佐々木孝次郎君編第九版』",
+        "isTextline": "true",
+        "confidence": 0.526
+      },
+      {
+        "boundingBox": [
+          [
+            818,
+            582
+          ],
+          [
+            818,
+            665
+          ],
+          [
+            829,
+            582
+          ],
+          [
+            829,
+            665
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "中本和裝・",
+        "isTextline": "true",
+        "confidence": 0.501
+      },
+      {
+        "boundingBox": [
+          [
+            815,
+            582
+          ],
+          [
+            815,
+            663
+          ],
+          [
+            826,
+            582
+          ],
+          [
+            826,
+            663
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "中木材状",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            810,
+            306
+          ],
+          [
+            810,
+            391
+          ],
+          [
+            820,
+            306
+          ],
+          [
+            820,
+            391
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "大判洋・統一",
+        "isTextline": "true",
+        "confidence": 0.441
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            124
+          ],
+          [
+            798,
+            592
+          ],
+          [
+            817,
+            124
+          ],
+          [
+            817,
+            592
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "西洋料理法八百善判理",
+        "isTextline": "true",
+        "confidence": 0.363
+      },
+      {
+        "boundingBox": [
+          [
+            795,
+            131
+          ],
+          [
+            795,
+            292
+          ],
+          [
+            815,
+            131
+          ],
+          [
+            815,
+            292
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "西洋料理法",
+        "isTextline": "true",
+        "confidence": 0.382
+      },
+      {
+        "boundingBox": [
+          [
+            794,
+            124
+          ],
+          [
+            794,
+            393
+          ],
+          [
+            810,
+            124
+          ],
+          [
+            810,
+            393
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "西洋米理法正價貮拾五錢",
+        "isTextline": "true",
+        "confidence": 0.469
+      },
+      {
+        "boundingBox": [
+          [
+            806,
+            405
+          ],
+          [
+            806,
+            564
+          ],
+          [
+            821,
+            405
+          ],
+          [
+            821,
+            564
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "八百善料理通",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            803,
+            412
+          ],
+          [
+            803,
+            667
+          ],
+          [
+            818,
+            412
+          ],
+          [
+            818,
+            667
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "八百善料理通正價參拾五錢。",
+        "isTextline": "true",
+        "confidence": 0.42
+      },
+      {
+        "boundingBox": [
+          [
+            800,
+            401
+          ],
+          [
+            800,
+            564
+          ],
+          [
+            819,
+            401
+          ],
+          [
+            819,
+            564
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "八百善料理通",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            795,
+            582
+          ],
+          [
+            795,
+            665
+          ],
+          [
+            805,
+            582
+          ],
+          [
+            805,
+            665
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "脚新六俵",
+        "isTextline": "true",
+        "confidence": 0.391
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            126
+          ],
+          [
+            781,
+            395
+          ],
+          [
+            794,
+            126
+          ],
+          [
+            794,
+            395
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "府長崎料理法郵税六歳",
+        "isTextline": "true",
+        "confidence": 0.443
+      },
+      {
+        "boundingBox": [
+          [
+            776,
+            394
+          ],
+          [
+            776,
+            532
+          ],
+          [
+            788,
+            394
+          ],
+          [
+            788,
+            532
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・",
+        "isTextline": "true",
+        "confidence": 0.402
+      },
+      {
+        "boundingBox": [
+          [
+            764,
+            117
+          ],
+          [
+            764,
+            388
+          ],
+          [
+            777,
+            117
+          ],
+          [
+            777,
+            388
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "方今内外の交際漸く頻繁となり諸級の改良風を爲して",
+        "isTextline": "true",
+        "confidence": 0.648
+      },
+      {
+        "boundingBox": [
+          [
+            753,
+            113
+          ],
+          [
+            753,
+            392
+          ],
+          [
+            765,
+            113
+          ],
+          [
+            765,
+            392
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "起る西洋料理の流行亦以ある也蓋し心身纎養の必要に",
+        "isTextline": "true",
+        "confidence": 0.673
+      },
+      {
+        "boundingBox": [
+          [
+            743,
+            135
+          ],
+          [
+            743,
+            647
+          ],
+          [
+            762,
+            135
+          ],
+          [
+            762,
+            647
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "くこの西洋料理法は多年斯道に從學せる者の著書に米理目土井吉",
+        "isTextline": "true",
+        "confidence": 0.413
+      },
+      {
+        "boundingBox": [
+          [
+            742,
+            115
+          ],
+          [
+            742,
+            390
+          ],
+          [
+            754,
+            115
+          ],
+          [
+            754,
+            390
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "基くこの西洋科理法は多年斯道に從事せる者の著書に",
+        "isTextline": "true",
+        "confidence": 0.616
+      },
+      {
+        "boundingBox": [
+          [
+            763,
+            581
+          ],
+          [
+            763,
+            666
+          ],
+          [
+            774,
+            581
+          ],
+          [
+            774,
+            666
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "中本和裝",
+        "isTextline": "true",
+        "confidence": 0.506
+      },
+      {
+        "boundingBox": [
+          [
+            750,
+            409
+          ],
+          [
+            750,
+            666
+          ],
+          [
+            764,
+            409
+          ],
+          [
+            764,
+            666
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "料四甲十十正價貳拾五錢",
+        "isTextline": "true",
+        "confidence": 0.425
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            401
+          ],
+          [
+            744,
+            667
+          ],
+          [
+            760,
+            401
+          ],
+          [
+            760,
+            667
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一米五年井戸岡部村五郎",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            740,
+            582
+          ],
+          [
+            740,
+            664
+          ],
+          [
+            750,
+            582
+          ],
+          [
+            750,
+            664
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "御説円錢",
+        "isTextline": "true",
+        "confidence": 0.363
+      },
+      {
+        "boundingBox": [
+          [
+            732,
+            115
+          ],
+          [
+            732,
+            390
+          ],
+          [
+            743,
+            115
+          ],
+          [
+            743,
+            390
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "して、世間何人と陳ども、容易に割烹せらるべきやう、",
+        "isTextline": "true",
+        "confidence": 0.715
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            117
+          ],
+          [
+            722,
+            388
+          ],
+          [
+            733,
+            117
+          ],
+          [
+            733,
+            388
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "簡潔實用的に説明せるものなり、故に大家の令閣或は",
+        "isTextline": "true",
+        "confidence": 0.649
+      },
+      {
+        "boundingBox": [
+          [
+            721,
+            393
+          ],
+          [
+            721,
+            525
+          ],
+          [
+            734,
+            393
+          ],
+          [
+            734,
+            525
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "醍醐山人編",
+        "isTextline": "true",
+        "confidence": 0.503
+      },
+      {
+        "boundingBox": [
+          [
+            710,
+            117
+          ],
+          [
+            710,
+            387
+          ],
+          [
+            722,
+            117
+          ],
+          [
+            722,
+            387
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "交際家の令孃抔、力を勞すること少なくして自から周",
+        "isTextline": "true",
+        "confidence": 0.699
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            114
+          ],
+          [
+            699,
+            385
+          ],
+          [
+            711,
+            114
+          ],
+          [
+            711,
+            385
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "味美き肉姿を調進するを得、實に無上の好著述なり。",
+        "isTextline": "true",
+        "confidence": 0.733
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            584
+          ],
+          [
+            699,
+            664
+          ],
+          [
+            708,
+            584
+          ],
+          [
+            708,
+            664
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "三個拾八錢",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            697,
+            103
+          ],
+          [
+            697,
+            470
+          ],
+          [
+            713,
+            103
+          ],
+          [
+            713,
+            470
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "味美き肉薬を調進するを得、買に無上の好著述なり。外理は",
+        "isTextline": "true",
+        "confidence": 0.335
+      },
+      {
+        "boundingBox": [
+          [
+            695,
+            410
+          ],
+          [
+            695,
+            668
+          ],
+          [
+            709,
+            410
+          ],
+          [
+            709,
+            668
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "料理いろは庖丁一通着人儀",
+        "isTextline": "true",
+        "confidence": 0.504
+      },
+      {
+        "boundingBox": [
+          [
+            694,
+            117
+          ],
+          [
+            694,
+            558
+          ],
+          [
+            711,
+            117
+          ],
+          [
+            711,
+            558
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "味美き肉羮を製進するを料、實に無土の好著述なり",
+        "isTextline": "true",
+        "confidence": 0.452
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            403
+          ],
+          [
+            691,
+            558
+          ],
+          [
+            711,
+            403
+          ],
+          [
+            711,
+            558
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "料理いろは庖丁",
+        "isTextline": "true",
+        "confidence": 0.347
+      },
+      {
+        "boundingBox": [
+          [
+            672,
+            117
+          ],
+          [
+            672,
+            319
+          ],
+          [
+            688,
+            117
+          ],
+          [
+            688,
+            319
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "藤本藤隆君編第二十四",
+        "isTextline": "true",
+        "confidence": 0.628
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            306
+          ],
+          [
+            659,
+            390
+          ],
+          [
+            670,
+            306
+          ],
+          [
+            670,
+            390
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "大判洋裝",
+        "isTextline": "true",
+        "confidence": 0.702
+      },
+      {
+        "boundingBox": [
+          [
+            648,
+            308
+          ],
+          [
+            648,
+            392
+          ],
+          [
+            658,
+            308
+          ],
+          [
+            658,
+            392
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "正價貳拾五錢",
+        "isTextline": "true",
+        "confidence": 0.649
+      },
+      {
+        "boundingBox": [
+          [
+            641,
+            129
+          ],
+          [
+            641,
+            290
+          ],
+          [
+            661,
+            129
+          ],
+          [
+            661,
+            290
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "實用料理法",
+        "isTextline": "true",
+        "confidence": 0.58
+      },
+      {
+        "boundingBox": [
+          [
+            636,
+            307
+          ],
+          [
+            636,
+            389
+          ],
+          [
+            647,
+            307
+          ],
+          [
+            647,
+            389
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "郵税六條",
+        "isTextline": "true",
+        "confidence": 0.717
+      },
+      {
+        "boundingBox": [
+          [
+            667,
+            394
+          ],
+          [
+            667,
+            525
+          ],
+          [
+            680,
+            394
+          ],
+          [
+            680,
+            525
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "小田原屋主人編",
+        "isTextline": "true",
+        "confidence": 0.598
+      },
+      {
+        "boundingBox": [
+          [
+            656,
+            404
+          ],
+          [
+            656,
+            670
+          ],
+          [
+            667,
+            404
+          ],
+          [
+            667,
+            670
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "中本和袋「",
+        "isTextline": "true",
+        "confidence": 0.362
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            395
+          ],
+          [
+            652,
+            671
+          ],
+          [
+            665,
+            395
+          ],
+          [
+            665,
+            671
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "一リーー中本和裝",
+        "isTextline": "true",
+        "confidence": 0.369
+      },
+      {
+        "boundingBox": [
+          [
+            642,
+            405
+          ],
+          [
+            642,
+            668
+          ],
+          [
+            658,
+            405
+          ],
+          [
+            658,
+            668
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "責物早指南正価格試儀",
+        "isTextline": "true",
+        "confidence": 0.365
+      },
+      {
+        "boundingBox": [
+          [
+            640,
+            402
+          ],
+          [
+            640,
+            670
+          ],
+          [
+            654,
+            402
+          ],
+          [
+            654,
+            670
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "一漬物早指南団師監獄獄一",
+        "isTextline": "true",
+        "confidence": 0.418
+      },
+      {
+        "boundingBox": [
+          [
+            637,
+            403
+          ],
+          [
+            637,
+            564
+          ],
+          [
+            656,
+            403
+          ],
+          [
+            656,
+            564
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "漬物早指南",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            636,
+            399
+          ],
+          [
+            636,
+            668
+          ],
+          [
+            651,
+            399
+          ],
+          [
+            651,
+            668
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "一法物耳打百一冊",
+        "isTextline": "true",
+        "confidence": 0.463
+      },
+      {
+        "boundingBox": [
+          [
+            634,
+            583
+          ],
+          [
+            634,
+            665
+          ],
+          [
+            643,
+            583
+          ],
+          [
+            643,
+            665
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "一種四錢",
+        "isTextline": "true",
+        "confidence": 0.309
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            115
+          ],
+          [
+            618,
+            394
+          ],
+          [
+            632,
+            115
+          ],
+          [
+            632,
+            394
+          ]
+        ],
+        "id": 46,
+        "isVertical": "true",
+        "text": "金錢の使用にも死活の二法あり同じ肉菜にても廃梅飼",
+        "isTextline": "true",
+        "confidence": 0.735
+      },
+      {
+        "boundingBox": [
+          [
+            608,
+            394
+          ],
+          [
+            608,
+            664
+          ],
+          [
+            620,
+            394
+          ],
+          [
+            620,
+            664
+          ]
+        ],
+        "id": 47,
+        "isVertical": "true",
+        "text": "右圖書は何れも春夏秋冬の氣候に應じて其調理法を區",
+        "isTextline": "true",
+        "confidence": 0.687
+      },
+      {
+        "boundingBox": [
+          [
+            605,
+            117
+          ],
+          [
+            605,
+            392
+          ],
+          [
+            618,
+            117
+          ],
+          [
+            618,
+            392
+          ]
+        ],
+        "id": 48,
+        "isVertical": "true",
+        "text": "理の巧拙によつては味に天地の相違あり故に賢くして",
+        "isTextline": "true",
+        "confidence": 0.639
+      },
+      {
+        "boundingBox": [
+          [
+            597,
+            392
+          ],
+          [
+            597,
+            666
+          ],
+          [
+            609,
+            392
+          ],
+          [
+            609,
+            666
+          ]
+        ],
+        "id": 49,
+        "isVertical": "true",
+        "text": "別し全文平假名にて平易簡潔に説示す殊に圖解を以て",
+        "isTextline": "true",
+        "confidence": 0.662
+      },
+      {
+        "boundingBox": [
+          [
+            592,
+            115
+          ],
+          [
+            592,
+            393
+          ],
+          [
+            605,
+            115
+          ],
+          [
+            605,
+            393
+          ]
+        ],
+        "id": 50,
+        "isVertical": "true",
+        "text": "節儉なる一家の主婦は最も料理法に注意し廉價にして",
+        "isTextline": "true",
+        "confidence": 0.712
+      },
+      {
+        "boundingBox": [
+          [
+            587,
+            394
+          ],
+          [
+            587,
+            664
+          ],
+          [
+            598,
+            394
+          ],
+          [
+            598,
+            664
+          ]
+        ],
+        "id": 51,
+        "isVertical": "true",
+        "text": "本文の意味を補足する導止に此活の著述を見す其急料",
+        "isTextline": "true",
+        "confidence": 0.736
+      },
+      {
+        "boundingBox": [
+          [
+            579,
+            117
+          ],
+          [
+            579,
+            390
+          ],
+          [
+            591,
+            117
+          ],
+          [
+            591,
+            390
+          ]
+        ],
+        "id": 52,
+        "isVertical": "true",
+        "text": "味ひ善き食物を調ふべし此書は此等の人々のために日",
+        "isTextline": "true",
+        "confidence": 0.714
+      },
+      {
+        "boundingBox": [
+          [
+            576,
+            390
+          ],
+          [
+            576,
+            666
+          ],
+          [
+            588,
+            390
+          ],
+          [
+            588,
+            666
+          ]
+        ],
+        "id": 53,
+        "isVertical": "true",
+        "text": "は山川湖海に於ける珍味奇草一として漏らす事無し顛",
+        "isTextline": "true",
+        "confidence": 0.678
+      },
+      {
+        "boundingBox": [
+          [
+            566,
+            118
+          ],
+          [
+            566,
+            390
+          ],
+          [
+            578,
+            118
+          ],
+          [
+            578,
+            390
+          ]
+        ],
+        "id": 54,
+        "isVertical": "true",
+        "text": "本支那西洋三国に渉り最も簡便にして又最も實用に適",
+        "isTextline": "true",
+        "confidence": 0.735
+      },
+      {
+        "boundingBox": [
+          [
+            566,
+            393
+          ],
+          [
+            566,
+            663
+          ],
+          [
+            577,
+            393
+          ],
+          [
+            577,
+            663
+          ]
+        ],
+        "id": 55,
+        "isVertical": "true",
+        "text": "くは業に割烹料理に從ふものは勿論一般五十は必ず一",
+        "isTextline": "true",
+        "confidence": 0.663
+      },
+      {
+        "boundingBox": [
+          [
+            555,
+            394
+          ],
+          [
+            555,
+            663
+          ],
+          [
+            566,
+            394
+          ],
+          [
+            566,
+            663
+          ]
+        ],
+        "id": 56,
+        "isVertical": "true",
+        "text": "本を匠へて天然の人工と相俟て如何なる趣味を吾人に",
+        "isTextline": "true",
+        "confidence": 0.677
+      },
+      {
+        "boundingBox": [
+          [
+            552,
+            114
+          ],
+          [
+            552,
+            394
+          ],
+          [
+            565,
+            114
+          ],
+          [
+            565,
+            394
+          ]
+        ],
+        "id": 57,
+        "isVertical": "true",
+        "text": "する自般の調理法及び献立等を詳記し兼て古今の料理",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            538,
+            114
+          ],
+          [
+            538,
+            388
+          ],
+          [
+            551,
+            114
+          ],
+          [
+            551,
+            388
+          ]
+        ],
+        "id": 58,
+        "isVertical": "true",
+        "text": "法にも及べり戸々日常必需の書は實に是れなるべし。",
+        "isTextline": "true",
+        "confidence": 0.632
+      },
+      {
+        "boundingBox": [
+          [
+            542,
+            397
+          ],
+          [
+            542,
+            512
+          ],
+          [
+            554,
+            397
+          ],
+          [
+            554,
+            512
+          ]
+        ],
+        "id": 59,
+        "isVertical": "true",
+        "text": "與ふるやを試みて可也",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            502,
+            107
+          ],
+          [
+            502,
+            639
+          ],
+          [
+            523,
+            107
+          ],
+          [
+            523,
+            639
+          ]
+        ],
+        "id": 60,
+        "isVertical": "true",
+        "text": "故大橋乙羽君著(第十九販)吉田調子女史著(第二十版)・",
+        "isTextline": "true",
+        "confidence": 0.496
+      },
+      {
+        "boundingBox": [
+          [
+            489,
+            310
+          ],
+          [
+            489,
+            392
+          ],
+          [
+            499,
+            310
+          ],
+          [
+            499,
+            392
+          ]
+        ],
+        "id": 61,
+        "isVertical": "true",
+        "text": "大判洋裝",
+        "isTextline": "true",
+        "confidence": 0.621
+      },
+      {
+        "boundingBox": [
+          [
+            490,
+            586
+          ],
+          [
+            490,
+            668
+          ],
+          [
+            499,
+            586
+          ],
+          [
+            499,
+            668
+          ]
+        ],
+        "id": 62,
+        "isVertical": "true",
+        "text": "大割洋裝",
+        "isTextline": "true",
+        "confidence": 0.452
+      },
+      {
+        "boundingBox": [
+          [
+            478,
+            586
+          ],
+          [
+            478,
+            669
+          ],
+          [
+            489,
+            586
+          ],
+          [
+            489,
+            669
+          ]
+        ],
+        "id": 63,
+        "isVertical": "true",
+        "text": "正價貳拾五錢",
+        "isTextline": "true",
+        "confidence": 0.525
+      },
+      {
+        "boundingBox": [
+          [
+            477,
+            313
+          ],
+          [
+            477,
+            392
+          ],
+          [
+            488,
+            313
+          ],
+          [
+            488,
+            392
+          ]
+        ],
+        "id": 64,
+        "isVertical": "true",
+        "text": "正價貳拾五錢",
+        "isTextline": "true",
+        "confidence": 0.515
+      },
+      {
+        "boundingBox": [
+          [
+            474,
+            134
+          ],
+          [
+            474,
+            293
+          ],
+          [
+            492,
+            134
+          ],
+          [
+            492,
+            293
+          ]
+        ],
+        "id": 65,
+        "isVertical": "true",
+        "text": "和洋禮式",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            469,
+            128
+          ],
+          [
+            469,
+            677
+          ],
+          [
+            495,
+            128
+          ],
+          [
+            495,
+            677
+          ]
+        ],
+        "id": 66,
+        "isVertical": "true",
+        "text": "和洋禮式正信武拾五歳",
+        "isTextline": "true",
+        "confidence": 0.511
+      },
+      {
+        "boundingBox": [
+          [
+            466,
+            312
+          ],
+          [
+            466,
+            391
+          ],
+          [
+            476,
+            312
+          ],
+          [
+            476,
+            391
+          ]
+        ],
+        "id": 67,
+        "isVertical": "true",
+        "text": "垂秋六部",
+        "isTextline": "true",
+        "confidence": 0.562
+      },
+      {
+        "boundingBox": [
+          [
+            467,
+            587
+          ],
+          [
+            467,
+            668
+          ],
+          [
+            477,
+            587
+          ],
+          [
+            477,
+            668
+          ]
+        ],
+        "id": 68,
+        "isVertical": "true",
+        "text": "垂親六位",
+        "isTextline": "true",
+        "confidence": 0.538
+      },
+      {
+        "boundingBox": [
+          [
+            466,
+            128
+          ],
+          [
+            466,
+            393
+          ],
+          [
+            477,
+            128
+          ],
+          [
+            477,
+            393
+          ]
+        ],
+        "id": 69,
+        "isVertical": "true",
+        "text": "一郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.399
+      },
+      {
+        "boundingBox": [
+          [
+            446,
+            125
+          ],
+          [
+            446,
+            392
+          ],
+          [
+            459,
+            125
+          ],
+          [
+            459,
+            392
+          ]
+        ],
+        "id": 70,
+        "isVertical": "true",
+        "text": "人生交際の道、禮を以て第一とす、本書は世に得易か",
+        "isTextline": "true",
+        "confidence": 0.679
+      },
+      {
+        "boundingBox": [
+          [
+            437,
+            122
+          ],
+          [
+            437,
+            395
+          ],
+          [
+            450,
+            122
+          ],
+          [
+            450,
+            395
+          ]
+        ],
+        "id": 71,
+        "isVertical": "true",
+        "text": "といふと思ふの多少し、その男男の妻賜を補ひ、",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            433,
+            123
+          ],
+          [
+            433,
+            389
+          ],
+          [
+            445,
+            123
+          ],
+          [
+            445,
+            389
+          ]
+        ],
+        "id": 72,
+        "isVertical": "true",
+        "text": "らざる幾多の珍書を參考し、專門師匠の校閲を結ひ、",
+        "isTextline": "true",
+        "confidence": 0.703
+      },
+      {
+        "boundingBox": [
+          [
+            419,
+            120
+          ],
+          [
+            419,
+            394
+          ],
+          [
+            431,
+            120
+          ],
+          [
+            431,
+            394
+          ]
+        ],
+        "id": 73,
+        "isVertical": "true",
+        "text": "優位なる図を加へ、順序のよき區別下に、反覆叮嚀に",
+        "isTextline": "true",
+        "confidence": 0.678
+      },
+      {
+        "boundingBox": [
+          [
+            406,
+            122
+          ],
+          [
+            406,
+            395
+          ],
+          [
+            418,
+            122
+          ],
+          [
+            418,
+            395
+          ]
+        ],
+        "id": 74,
+        "isVertical": "true",
+        "text": "冠婚喪祭の読法、起居、言語、衣服、顚對、宴遊、献",
+        "isTextline": "true",
+        "confidence": 0.708
+      },
+      {
+        "boundingBox": [
+          [
+            393,
+            120
+          ],
+          [
+            393,
+            395
+          ],
+          [
+            405,
+            120
+          ],
+          [
+            405,
+            395
+          ]
+        ],
+        "id": 75,
+        "isVertical": "true",
+        "text": "一新の諸式より上下、父子、夫妻、兄弟、親戚、知友等",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            445,
+            398
+          ],
+          [
+            445,
+            671
+          ],
+          [
+            457,
+            398
+          ],
+          [
+            457,
+            671
+          ]
+        ],
+        "id": 76,
+        "isVertical": "true",
+        "text": "女子の尊き天職は母として子女を育成し妻として一家",
+        "isTextline": "true",
+        "confidence": 0.742
+      },
+      {
+        "boundingBox": [
+          [
+            430,
+            399
+          ],
+          [
+            430,
+            670
+          ],
+          [
+            444,
+            399
+          ],
+          [
+            444,
+            670
+          ]
+        ],
+        "id": 77,
+        "isVertical": "true",
+        "text": "を齊整するを主とす特に家族の衣服類は一として女子",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            417,
+            399
+          ],
+          [
+            417,
+            671
+          ],
+          [
+            430,
+            399
+          ],
+          [
+            430,
+            671
+          ]
+        ],
+        "id": 78,
+        "isVertical": "true",
+        "text": "の手に繋からざるなく裁縫及び絹物は實に女子として",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            404,
+            399
+          ],
+          [
+            404,
+            664
+          ],
+          [
+            416,
+            399
+          ],
+          [
+            416,
+            664
+          ]
+        ],
+        "id": 79,
+        "isVertical": "true",
+        "text": "尊卑に論無く最も必要の手藝なり本書に於て懇切叮嚀",
+        "isTextline": "true",
+        "confidence": 0.744
+      },
+      {
+        "boundingBox": [
+          [
+            390,
+            396
+          ],
+          [
+            390,
+            649
+          ],
+          [
+            403,
+            396
+          ],
+          [
+            403,
+            649
+          ]
+        ],
+        "id": 80,
+        "isVertical": "true",
+        "text": "其順序方法を解明し一部其術に精通すべからしむ",
+        "isTextline": "true",
+        "confidence": 0.688
+      },
+      {
+        "boundingBox": [
+          [
+            379,
+            121
+          ],
+          [
+            379,
+            367
+          ],
+          [
+            391,
+            121
+          ],
+          [
+            391,
+            367
+          ]
+        ],
+        "id": 81,
+        "isVertical": "true",
+        "text": "一の諸作法まで、凡て和洋の禮式一切を記述せり。",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            401
+          ],
+          [
+            380,
+            628
+          ],
+          [
+            388,
+            401
+          ],
+          [
+            388,
+            628
+          ]
+        ],
+        "id": 82,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            364,
+            395
+          ],
+          [
+            364,
+            628
+          ],
+          [
+            380,
+            395
+          ],
+          [
+            380,
+            628
+          ]
+        ],
+        "id": 83,
+        "isVertical": "true",
+        "text": "(博文館編輯局編纂(第三版)",
+        "isTextline": "true",
+        "confidence": 0.478
+      },
+      {
+        "boundingBox": [
+          [
+            362,
+            398
+          ],
+          [
+            362,
+            536
+          ],
+          [
+            378,
+            398
+          ],
+          [
+            378,
+            536
+          ]
+        ],
+        "id": 84,
+        "isVertical": "true",
+        "text": "博文館編輯局編纂",
+        "isTextline": "true",
+        "confidence": 0.579
+      },
+      {
+        "boundingBox": [
+          [
+            349,
+            123
+          ],
+          [
+            349,
+            312
+          ],
+          [
+            364,
+            123
+          ],
+          [
+            364,
+            312
+          ]
+        ],
+        "id": 85,
+        "isVertical": "true",
+        "text": "東京女學校長西田敬正君編",
+        "isTextline": "true",
+        "confidence": 0.624
+      },
+      {
+        "boundingBox": [
+          [
+            333,
+            313
+          ],
+          [
+            333,
+            394
+          ],
+          [
+            342,
+            313
+          ],
+          [
+            342,
+            394
+          ]
+        ],
+        "id": 86,
+        "isVertical": "true",
+        "text": "大野洋裝",
+        "isTextline": "true",
+        "confidence": 0.585
+      },
+      {
+        "boundingBox": [
+          [
+            322,
+            313
+          ],
+          [
+            322,
+            394
+          ],
+          [
+            332,
+            313
+          ],
+          [
+            332,
+            394
+          ]
+        ],
+        "id": 87,
+        "isVertical": "true",
+        "text": "正價貳拾五錢",
+        "isTextline": "true",
+        "confidence": 0.609
+      },
+      {
+        "boundingBox": [
+          [
+            313,
+            132
+          ],
+          [
+            313,
+            395
+          ],
+          [
+            337,
+            132
+          ],
+          [
+            337,
+            395
+          ]
+        ],
+        "id": 88,
+        "isVertical": "true",
+        "text": "育兒と衞生",
+        "isTextline": "true",
+        "confidence": 0.439
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            588
+          ],
+          [
+            347,
+            669
+          ],
+          [
+            356,
+            588
+          ],
+          [
+            356,
+            669
+          ]
+        ],
+        "id": 89,
+        "isVertical": "true",
+        "text": "大判普製",
+        "isTextline": "true",
+        "confidence": 0.611
+      },
+      {
+        "boundingBox": [
+          [
+            336,
+            589
+          ],
+          [
+            336,
+            670
+          ],
+          [
+            346,
+            589
+          ],
+          [
+            346,
+            670
+          ]
+        ],
+        "id": 90,
+        "isVertical": "true",
+        "text": "正價貳拾五錢",
+        "isTextline": "true",
+        "confidence": 0.515
+      },
+      {
+        "boundingBox": [
+          [
+            329,
+            404
+          ],
+          [
+            329,
+            573
+          ],
+          [
+            349,
+            404
+          ],
+          [
+            349,
+            573
+          ]
+        ],
+        "id": 91,
+        "isVertical": "true",
+        "text": "衣服と流行",
+        "isTextline": "true",
+        "confidence": 0.548
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            588
+          ],
+          [
+            325,
+            669
+          ],
+          [
+            335,
+            588
+          ],
+          [
+            335,
+            669
+          ]
+        ],
+        "id": 92,
+        "isVertical": "true",
+        "text": "郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.553
+      },
+      {
+        "boundingBox": [
+          [
+            310,
+            313
+          ],
+          [
+            310,
+            395
+          ],
+          [
+            321,
+            313
+          ],
+          [
+            321,
+            395
+          ]
+        ],
+        "id": 93,
+        "isVertical": "true",
+        "text": "郵税八錢",
+        "isTextline": "true",
+        "confidence": 0.608
+      },
+      {
+        "boundingBox": [
+          [
+            308,
+            313
+          ],
+          [
+            308,
+            392
+          ],
+          [
+            318,
+            313
+          ],
+          [
+            318,
+            392
+          ]
+        ],
+        "id": 94,
+        "isVertical": "true",
+        "text": "正和戸彰",
+        "isTextline": "true",
+        "confidence": 0.344
+      },
+      {
+        "boundingBox": [
+          [
+            302,
+            398
+          ],
+          [
+            302,
+            672
+          ],
+          [
+            317,
+            398
+          ],
+          [
+            317,
+            672
+          ]
+        ],
+        "id": 95,
+        "isVertical": "true",
+        "text": "衣服は歯を蔽ひ寒を防ぐ實用の外又美を添へ気品を加",
+        "isTextline": "true",
+        "confidence": 0.691
+      },
+      {
+        "boundingBox": [
+          [
+            293,
+            118
+          ],
+          [
+            293,
+            401
+          ],
+          [
+            307,
+            118
+          ],
+          [
+            307,
+            401
+          ]
+        ],
+        "id": 96,
+        "isVertical": "true",
+        "text": "危く健全なる小兒を生育し、又家族の途者を保つは、",
+        "isTextline": "true",
+        "confidence": 0.354
+      },
+      {
+        "boundingBox": [
+          [
+            292,
+            624
+          ],
+          [
+            292,
+            667
+          ],
+          [
+            302,
+            624
+          ],
+          [
+            302,
+            667
+          ]
+        ],
+        "id": 97,
+        "isVertical": "true",
+        "text": "々盛なり",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            123
+          ],
+          [
+            290,
+            386
+          ],
+          [
+            302,
+            123
+          ],
+          [
+            302,
+            386
+          ]
+        ],
+        "id": 98,
+        "isVertical": "true",
+        "text": "能く健全なる小兒を生育し、又家族の健康を保つは、",
+        "isTextline": "true",
+        "confidence": 0.696
+      },
+      {
+        "boundingBox": [
+          [
+            289,
+            399
+          ],
+          [
+            289,
+            670
+          ],
+          [
+            302,
+            399
+          ],
+          [
+            302,
+            670
+          ]
+        ],
+        "id": 99,
+        "isVertical": "true",
+        "text": "ふ故に社會の進歩に而て衣服彌よ美に流行盆々盛なり",
+        "isTextline": "true",
+        "confidence": 0.583
+      },
+      {
+        "boundingBox": [
+          [
+            275,
+            401
+          ],
+          [
+            275,
+            671
+          ],
+          [
+            288,
+            401
+          ],
+          [
+            288,
+            671
+          ]
+        ],
+        "id": 100,
+        "isVertical": "true",
+        "text": "本書は和洋兩盟の製法用法より模樣色合を始め古來流",
+        "isTextline": "true",
+        "confidence": 0.627
+      },
+      {
+        "boundingBox": [
+          [
+            275,
+            118
+          ],
+          [
+            275,
+            394
+          ],
+          [
+            286,
+            118
+          ],
+          [
+            286,
+            394
+          ]
+        ],
+        "id": 101,
+        "isVertical": "true",
+        "text": "一一是れ人間第一の幸福なり、若者幾切に、平易明瞭に、",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            262,
+            124
+          ],
+          [
+            262,
+            391
+          ],
+          [
+            273,
+            124
+          ],
+          [
+            273,
+            391
+          ]
+        ],
+        "id": 102,
+        "isVertical": "true",
+        "text": "其の次第を詳叙し、文字の足らざる處は鮮明美麗の書",
+        "isTextline": "true",
+        "confidence": 0.642
+      },
+      {
+        "boundingBox": [
+          [
+            262,
+            400
+          ],
+          [
+            262,
+            673
+          ],
+          [
+            274,
+            400
+          ],
+          [
+            274,
+            673
+          ]
+        ],
+        "id": 103,
+        "isVertical": "true",
+        "text": "行嗜好の變遷及び今時の流行等を詳叙し文の足らざる",
+        "isTextline": "true",
+        "confidence": 0.586
+      },
+      {
+        "boundingBox": [
+          [
+            249,
+            123
+          ],
+          [
+            249,
+            395
+          ],
+          [
+            260,
+            123
+          ],
+          [
+            260,
+            395
+          ]
+        ],
+        "id": 104,
+        "isVertical": "true",
+        "text": "を以て之を捕ひ、熱篤至らざる所なし。世の文字を解",
+        "isTextline": "true",
+        "confidence": 0.693
+      },
+      {
+        "boundingBox": [
+          [
+            248,
+            400
+          ],
+          [
+            248,
+            670
+          ],
+          [
+            262,
+            400
+          ],
+          [
+            262,
+            670
+          ]
+        ],
+        "id": 105,
+        "isVertical": "true",
+        "text": "所は優麗精緻の畫を用ゐ懇切叮嚀に之を説明す紳士貴",
+        "isTextline": "true",
+        "confidence": 0.649
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            400
+          ],
+          [
+            235,
+            669
+          ],
+          [
+            248,
+            400
+          ],
+          [
+            248,
+            669
+          ]
+        ],
+        "id": 106,
+        "isVertical": "true",
+        "text": "女等若し本書を身邊裝諭の參考に資せば風来韓に優美",
+        "isTextline": "true",
+        "confidence": 0.637
+      },
+      {
+        "boundingBox": [
+          [
+            234,
+            120
+          ],
+          [
+            234,
+            395
+          ],
+          [
+            246,
+            120
+          ],
+          [
+            246,
+            395
+          ]
+        ],
+        "id": 107,
+        "isVertical": "true",
+        "text": "する人々之を讀みて育兒衛生に注意し以て優勝の健兒",
+        "isTextline": "true",
+        "confidence": 0.772
+      },
+      {
+        "boundingBox": [
+          [
+            218,
+            124
+          ],
+          [
+            218,
+            217
+          ],
+          [
+            229,
+            124
+          ],
+          [
+            229,
+            217
+          ]
+        ],
+        "id": 108,
+        "isVertical": "true",
+        "text": "を養成すべきなり",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            402
+          ],
+          [
+            221,
+            470
+          ],
+          [
+            231,
+            402
+          ],
+          [
+            231,
+            470
+          ]
+        ],
+        "id": 109,
+        "isVertical": "true",
+        "text": "高尚なるべし",
+        "isTextline": "true",
+        "confidence": 0.7
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_084.jpg",
+    "img_name": "page_084.jpg"
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            825,
+            184
+          ],
+          [
+            825,
+            502
+          ],
+          [
+            847,
+            184
+          ],
+          [
+            847,
+            502
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "方が、萬事都合がよいやうに思ひます。",
+        "isTextline": "true",
+        "confidence": 0.757
+      },
+      {
+        "boundingBox": [
+          [
+            813,
+            141
+          ],
+          [
+            813,
+            156
+          ],
+          [
+            831,
+            141
+          ],
+          [
+            831,
+            156
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "196",
+        "isTextline": "true",
+        "confidence": 0.368
+      },
+      {
+        "boundingBox": [
+          [
+            792,
+            198
+          ],
+          [
+            792,
+            635
+          ],
+          [
+            814,
+            198
+          ],
+          [
+            814,
+            635
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "それから持病のことなどは、取りわけよく聞き糺して",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            766,
+            141
+          ],
+          [
+            766,
+            157
+          ],
+          [
+            780,
+            141
+          ],
+          [
+            780,
+            157
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "吉",
+        "isTextline": "true",
+        "confidence": 0.374
+      },
+      {
+        "boundingBox": [
+          [
+            713,
+            142
+          ],
+          [
+            713,
+            158
+          ],
+          [
+            726,
+            142
+          ],
+          [
+            726,
+            158
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.404
+      },
+      {
+        "boundingBox": [
+          [
+            663,
+            143
+          ],
+          [
+            663,
+            159
+          ],
+          [
+            675,
+            143
+          ],
+          [
+            675,
+            159
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.421
+      },
+      {
+        "boundingBox": [
+          [
+            610,
+            144
+          ],
+          [
+            610,
+            159
+          ],
+          [
+            622,
+            144
+          ],
+          [
+            622,
+            159
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.329
+      },
+      {
+        "boundingBox": [
+          [
+            756,
+            189
+          ],
+          [
+            756,
+            629
+          ],
+          [
+            780,
+            189
+          ],
+          [
+            780,
+            629
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "置く必要があるのです。例へば耳漏があるとか、脇臭が",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            721,
+            188
+          ],
+          [
+            721,
+            636
+          ],
+          [
+            745,
+            188
+          ],
+          [
+            745,
+            636
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "あるとか、夜目盲だとか、癩癇持だとか、その他吸呼器",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            688,
+            191
+          ],
+          [
+            688,
+            634
+          ],
+          [
+            712,
+            191
+          ],
+          [
+            712,
+            634
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "に異状があるもの、甚だしきはレウマチス及び神経痛の",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            656,
+            187
+          ],
+          [
+            656,
+            637
+          ],
+          [
+            679,
+            187
+          ],
+          [
+            679,
+            637
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ある者などを知らずに雇ふやうなことがありますと、雇",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            619,
+            188
+          ],
+          [
+            619,
+            637
+          ],
+          [
+            645,
+            188
+          ],
+          [
+            645,
+            637
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "主は随分困難することがあるものです。尚ほその外女中",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            585,
+            189
+          ],
+          [
+            585,
+            638
+          ],
+          [
+            610,
+            189
+          ],
+          [
+            610,
+            638
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "の選擇に就いては、各自の家庭に依つてそれ〴〵注意も",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            551,
+            187
+          ],
+          [
+            551,
+            639
+          ],
+          [
+            576,
+            187
+          ],
+          [
+            576,
+            639
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "あるでせうが、先づ以上に述べましたことは、必ず注意",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            487,
+            9
+          ],
+          [
+            487,
+            88
+          ],
+          [
+            499,
+            9
+          ],
+          [
+            499,
+            88
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.413
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            138
+          ],
+          [
+            355,
+            155
+          ],
+          [
+            370,
+            138
+          ],
+          [
+            370,
+            155
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "墨",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            139
+          ],
+          [
+            306,
+            156
+          ],
+          [
+            320,
+            139
+          ],
+          [
+            320,
+            156
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.417
+      },
+      {
+        "boundingBox": [
+          [
+            254,
+            139
+          ],
+          [
+            254,
+            156
+          ],
+          [
+            268,
+            139
+          ],
+          [
+            268,
+            156
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "願",
+        "isTextline": "true",
+        "confidence": 0.431
+      },
+      {
+        "boundingBox": [
+          [
+            148,
+            137
+          ],
+          [
+            148,
+            155
+          ],
+          [
+            169,
+            137
+          ],
+          [
+            169,
+            155
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "197",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            416,
+            191
+          ],
+          [
+            416,
+            374
+          ],
+          [
+            433,
+            191
+          ],
+          [
+            433,
+            374
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "しなければなりません。",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            373,
+            200
+          ],
+          [
+            373,
+            629
+          ],
+          [
+            395,
+            200
+          ],
+          [
+            395,
+            629
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "以上はたゞ雇ひ入れる際の注意事項ですが、雇ひ入れ",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            338,
+            184
+          ],
+          [
+            338,
+            630
+          ],
+          [
+            361,
+            184
+          ],
+          [
+            361,
+            630
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "たからは、女中部屋の整理は申すに及ばす、その外すべ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            183
+          ],
+          [
+            306,
+            631
+          ],
+          [
+            330,
+            183
+          ],
+          [
+            330,
+            631
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ての点に於いて、それ〴〵と主婦たる人は注意しなけれ",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            273,
+            187
+          ],
+          [
+            273,
+            620
+          ],
+          [
+            294,
+            187
+          ],
+          [
+            294,
+            620
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ばなりません。また主家より女中達に貸てある物品は、",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            240,
+            183
+          ],
+          [
+            240,
+            625
+          ],
+          [
+            262,
+            183
+          ],
+          [
+            262,
+            625
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "必ず一定の場所に置くことから肌着、足袋、髪の道具、",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            206,
+            188
+          ],
+          [
+            206,
+            627
+          ],
+          [
+            227,
+            188
+          ],
+          [
+            227,
+            627
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "衣物などの整理には必ず注意を與へ、一週間に一度は必",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            172,
+            184
+          ],
+          [
+            172,
+            631
+          ],
+          [
+            194,
+            184
+          ],
+          [
+            194,
+            631
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "ず主婦が臨験して室内の特別掃除を行はせ、部屋の隅々",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            138,
+            183
+          ],
+          [
+            138,
+            634
+          ],
+          [
+            159,
+            183
+          ],
+          [
+            159,
+            634
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "に塵埃の積つて居る様なこと、の無いやうにしなければ",
+        "isTextline": "true",
+        "confidence": 0.842
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_103.jpg",
+    "img_name": "page_103.jpg"
+  }
+}

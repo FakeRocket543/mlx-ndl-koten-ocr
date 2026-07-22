@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            896,
+            549
+          ],
+          [
+            896,
+            571
+          ],
+          [
+            907,
+            549
+          ],
+          [
+            907,
+            571
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "九六",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            868,
+            177
+          ],
+          [
+            868,
+            671
+          ],
+          [
+            886,
+            177
+          ],
+          [
+            886,
+            671
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "テ四斗樽一箇ニ對シ小糠七升鹽三升トス永ク貯藏センニハ適宜鹽ヲ多クシ糠ヲ減スル",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            842,
+            170
+          ],
+          [
+            842,
+            681
+          ],
+          [
+            860,
+            170
+          ],
+          [
+            860,
+            681
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "モノトス此分量ニ対シ大根ハ其ノ大中小ニ依リ五六十本乃至七八十本又ハ百本トス」",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            817,
+            171
+          ],
+          [
+            817,
+            650
+          ],
+          [
+            834,
+            171
+          ],
+          [
+            834,
+            650
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "右ノ配合量ハ貯蔵ノ期間、気候ノ寒暖、乾シ加減等ニ依リ斟酌セサル可ラス",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            792,
+            172
+          ],
+          [
+            792,
+            674
+          ],
+          [
+            809,
+            172
+          ],
+          [
+            809,
+            674
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "広方桶ノ底ノ方ヘ大根ノ太キモノヲ置キ一段毎ニ好ク揉合セタル鹽袋ヲ振リ掛ケ",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            766,
+            174
+          ],
+          [
+            766,
+            673
+          ],
+          [
+            784,
+            174
+          ],
+          [
+            784,
+            673
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "テ漬ケ込ミ最後ニ鹽糠一升位ヲ覆リ揚ケ所器ヲナシ重石ヲ置クナリ水ノ上ルニ従ヒ",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            741,
+            175
+          ],
+          [
+            741,
+            674
+          ],
+          [
+            758,
+            175
+          ],
+          [
+            758,
+            674
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "重石ヲ少シツツ緩メ鹽水ノ漏レザル様ニスヘシ総テ漬物ハ初メニ充分水ノ上ル如ク",
+        "isTextline": "true",
+        "confidence": 0.903
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            179
+          ],
+          [
+            718,
+            485
+          ],
+          [
+            732,
+            179
+          ],
+          [
+            732,
+            485
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ニ重石ヲ置キ鹽氣ヲ全體ニ滲ミ込マスルヲ肝要トス",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            692,
+            164
+          ],
+          [
+            692,
+            252
+          ],
+          [
+            707,
+            164
+          ],
+          [
+            707,
+            252
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "二、糠味噌漬、",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            665,
+            176
+          ],
+          [
+            665,
+            676
+          ],
+          [
+            683,
+            176
+          ],
+          [
+            683,
+            676
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "糠味噌漬ハ澤庵漬ニ次キ必要ナル漬物ナリ博味噌ヲ拵へ置ク時ハ四季ニ応スル野菜",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            639,
+            174
+          ],
+          [
+            639,
+            675
+          ],
+          [
+            656,
+            174
+          ],
+          [
+            656,
+            675
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ヲ設ケ直ニ用ヰルコトヲ得ルナリ又食事ノ都度収出シテ使用シ得ルヲ以テ最モ便利",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            616,
+            180
+          ],
+          [
+            616,
+            285
+          ],
+          [
+            629,
+            180
+          ],
+          [
+            629,
+            285
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "に且ツ經濟的なり",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            174
+          ],
+          [
+            589,
+            670
+          ],
+          [
+            606,
+            174
+          ],
+          [
+            606,
+            670
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "練味噌ノ拵方、鹽五升ニ水五升ヲ混シ好ク濃騰セシメテ後一夜冷シ置キ之ニ縷一斗",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            562,
+            173
+          ],
+          [
+            562,
+            671
+          ],
+          [
+            580,
+            173
+          ],
+          [
+            580,
+            671
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ヲ待ネ合セヘト〳〵トナルヲ度トシテ檢ニ入ルナリ棹ハ好ク好ク篩ニ掛ケテ小米ヲ去",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            490,
+            169
+          ],
+          [
+            490,
+            384
+          ],
+          [
+            506,
+            169
+          ],
+          [
+            506,
+            384
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ルヘシ然ラサルトキハ腐敗ノ虞アリ",
+        "isTextline": "true",
+        "confidence": 0.901
+      },
+      {
+        "boundingBox": [
+          [
+            461,
+            169
+          ],
+          [
+            461,
+            664
+          ],
+          [
+            479,
+            169
+          ],
+          [
+            479,
+            664
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "總テ棹味噌ハ古ク馴レタルヲ宜シトス若シ巳ムコトヲ得ス早造セントセハ拵ヘタル",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            435,
+            169
+          ],
+          [
+            435,
+            662
+          ],
+          [
+            454,
+            169
+          ],
+          [
+            454,
+            662
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "当分ハ毎日屡々手ヲ入レテ遙キ廻スヲ可トス而シテ古キ澤庵ヲ五六本棟ノ儘ニテ入",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            164
+          ],
+          [
+            409,
+            670
+          ],
+          [
+            428,
+            164
+          ],
+          [
+            428,
+            670
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ルル時ハ早ク醸シ成スコトヲ得ヘシ初メノ間ハ甚タ堕滅クシテ味美ナラサレトモ十一",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            386,
+            165
+          ],
+          [
+            386,
+            579
+          ],
+          [
+            403,
+            165
+          ],
+          [
+            403,
+            579
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "日餘ヲ經過スルトキハ好ク馴シテ古キ糖味噌ト少シモ異ナルコトナシ",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            358,
+            167
+          ],
+          [
+            358,
+            660
+          ],
+          [
+            377,
+            167
+          ],
+          [
+            377,
+            660
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "糠味噌ニハ瓜、茄子、大根等其季節ニ応スル野菜類ヲ漬ケ其部度塩ヲ入レ攪拌スル",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            337,
+            170
+          ],
+          [
+            337,
+            220
+          ],
+          [
+            349,
+            170
+          ],
+          [
+            349,
+            220
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ヲ可トス",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            169
+          ],
+          [
+            306,
+            661
+          ],
+          [
+            325,
+            169
+          ],
+          [
+            325,
+            661
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "糠ノ臭気止ノ法、新造リノ糠味噌ハ糠ノ臭気アルヲ以テ炒リ粽ヲ用ヰルカ又ハ爛サ",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            280,
+            168
+          ],
+          [
+            280,
+            662
+          ],
+          [
+            299,
+            168
+          ],
+          [
+            299,
+            662
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "マシ、シタミ酒、黄油ノ蒙等ヲ入レテ攪拌スルトキハ之ヲ浚クコトヲ得ヘシ其他味",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            255,
+            163
+          ],
+          [
+            255,
+            662
+          ],
+          [
+            273,
+            163
+          ],
+          [
+            273,
+            662
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "噌漬ノ味噌、粕漬ノ粕等何レニテモ投入スルトキハ三十日ソ経サルニ永年ヲ経ルモ",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            236,
+            167
+          ],
+          [
+            236,
+            274
+          ],
+          [
+            248,
+            167
+          ],
+          [
+            248,
+            274
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ノノ如クナルヘシ",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            209,
+            154
+          ],
+          [
+            209,
+            209
+          ],
+          [
+            223,
+            154
+          ],
+          [
+            223,
+            209
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "三、淺漬",
+        "isTextline": "true",
+        "confidence": 0.749
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            207
+          ],
+          [
+            196,
+            235
+          ],
+          [
+            203,
+            207
+          ],
+          [
+            203,
+            235
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "アナサ",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            178,
+            167
+          ],
+          [
+            178,
+            657
+          ],
+          [
+            196,
+            167
+          ],
+          [
+            196,
+            657
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "大根ヲ淡白ト漬クルナリ是レハ秋ノ末ヨリ漆庵ノ出來ル間ニ最モ多ク用ヰラルルモ",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            156,
+            534
+          ],
+          [
+            156,
+            558
+          ],
+          [
+            167,
+            534
+          ],
+          [
+            167,
+            558
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "九七",
+        "isTextline": "true",
+        "confidence": 0.366
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_059.jpg",
+    "img_name": "page_059.jpg"
+  }
+}

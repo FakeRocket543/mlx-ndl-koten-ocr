@@ -1,0 +1,662 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            785,
+            340
+          ],
+          [
+            785,
+            365
+          ],
+          [
+            806,
+            340
+          ],
+          [
+            806,
+            365
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.404
+      },
+      {
+        "boundingBox": [
+          [
+            757,
+            237
+          ],
+          [
+            757,
+            535
+          ],
+          [
+            779,
+            237
+          ],
+          [
+            779,
+            535
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "理3",
+        "isTextline": "true",
+        "confidence": 0.385
+      },
+      {
+        "boundingBox": [
+          [
+            736,
+            247
+          ],
+          [
+            736,
+            526
+          ],
+          [
+            756,
+            247
+          ],
+          [
+            756,
+            526
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "0米14",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            246
+          ],
+          [
+            718,
+            534
+          ],
+          [
+            742,
+            246
+          ],
+          [
+            742,
+            534
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "0及10",
+        "isTextline": "true",
+        "confidence": 0.37
+      },
+      {
+        "boundingBox": [
+          [
+            707,
+            246
+          ],
+          [
+            707,
+            539
+          ],
+          [
+            734,
+            246
+          ],
+          [
+            734,
+            539
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "0万40",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            243
+          ],
+          [
+            691,
+            542
+          ],
+          [
+            717,
+            243
+          ],
+          [
+            717,
+            542
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○蔵lom",
+        "isTextline": "true",
+        "confidence": 0.389
+      },
+      {
+        "boundingBox": [
+          [
+            676,
+            249
+          ],
+          [
+            676,
+            535
+          ],
+          [
+            695,
+            249
+          ],
+          [
+            695,
+            535
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ケ貯",
+        "isTextline": "true",
+        "confidence": 0.366
+      },
+      {
+        "boundingBox": [
+          [
+            667,
+            232
+          ],
+          [
+            667,
+            554
+          ],
+          [
+            692,
+            232
+          ],
+          [
+            692,
+            554
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "〇町、一訓",
+        "isTextline": "true",
+        "confidence": 0.312
+      },
+      {
+        "boundingBox": [
+          [
+            653,
+            241
+          ],
+          [
+            653,
+            528
+          ],
+          [
+            670,
+            241
+          ],
+          [
+            670,
+            528
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "19肉香",
+        "isTextline": "true",
+        "confidence": 0.324
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            244
+          ],
+          [
+            643,
+            550
+          ],
+          [
+            664,
+            244
+          ],
+          [
+            664,
+            550
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "197100",
+        "isTextline": "true",
+        "confidence": 0.378
+      },
+      {
+        "boundingBox": [
+          [
+            623,
+            235
+          ],
+          [
+            623,
+            540
+          ],
+          [
+            648,
+            235
+          ],
+          [
+            648,
+            540
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "8.800",
+        "isTextline": "true",
+        "confidence": 0.369
+      },
+      {
+        "boundingBox": [
+          [
+            607,
+            240
+          ],
+          [
+            607,
+            526
+          ],
+          [
+            629,
+            240
+          ],
+          [
+            629,
+            526
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "便吉〇",
+        "isTextline": "true",
+        "confidence": 0.379
+      },
+      {
+        "boundingBox": [
+          [
+            599,
+            231
+          ],
+          [
+            599,
+            538
+          ],
+          [
+            625,
+            231
+          ],
+          [
+            625,
+            538
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "・6一便吉C",
+        "isTextline": "true",
+        "confidence": 0.338
+      },
+      {
+        "boundingBox": [
+          [
+            592,
+            339
+          ],
+          [
+            592,
+            407
+          ],
+          [
+            609,
+            339
+          ],
+          [
+            609,
+            407
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "径久",
+        "isTextline": "true",
+        "confidence": 0.427
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            241
+          ],
+          [
+            586,
+            412
+          ],
+          [
+            606,
+            241
+          ],
+          [
+            606,
+            412
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "05軽久",
+        "isTextline": "true",
+        "confidence": 0.308
+      },
+      {
+        "boundingBox": [
+          [
+            574,
+            299
+          ],
+          [
+            574,
+            317
+          ],
+          [
+            584,
+            299
+          ],
+          [
+            584,
+            317
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "2",
+        "isTextline": "true",
+        "confidence": 0.533
+      },
+      {
+        "boundingBox": [
+          [
+            562,
+            384
+          ],
+          [
+            562,
+            405
+          ],
+          [
+            577,
+            384
+          ],
+          [
+            577,
+            405
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "池",
+        "isTextline": "true",
+        "confidence": 0.592
+      },
+      {
+        "boundingBox": [
+          [
+            542,
+            462
+          ],
+          [
+            542,
+            580
+          ],
+          [
+            549,
+            462
+          ],
+          [
+            549,
+            580
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一、・、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.516
+      },
+      {
+        "boundingBox": [
+          [
+            456,
+            192
+          ],
+          [
+            456,
+            701
+          ],
+          [
+            475,
+            192
+          ],
+          [
+            475,
+            701
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "一一、、〇",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            446,
+            194
+          ],
+          [
+            446,
+            706
+          ],
+          [
+            464,
+            194
+          ],
+          [
+            464,
+            706
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.324
+      },
+      {
+        "boundingBox": [
+          [
+            426,
+            190
+          ],
+          [
+            426,
+            704
+          ],
+          [
+            443,
+            190
+          ],
+          [
+            443,
+            704
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一、〇〇、〇〇、〇〇、、、、、、、、〇〇、〇〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、、、、、、、、〇〇、〇〇、〇〇〇〇、〇〇",
+        "isTextline": "true",
+        "confidence": 0.331
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            329
+          ],
+          [
+            309,
+            385
+          ],
+          [
+            319,
+            329
+          ],
+          [
+            319,
+            385
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "十九日本所",
+        "isTextline": "true",
+        "confidence": 0.516
+      },
+      {
+        "boundingBox": [
+          [
+            264,
+            328
+          ],
+          [
+            264,
+            386
+          ],
+          [
+            273,
+            328
+          ],
+          [
+            273,
+            386
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "十二月十一日",
+        "isTextline": "true",
+        "confidence": 0.58
+      },
+      {
+        "boundingBox": [
+          [
+            156,
+            134
+          ],
+          [
+            156,
+            721
+          ],
+          [
+            179,
+            134
+          ],
+          [
+            179,
+            721
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一十一年十一",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            115,
+            131
+          ],
+          [
+            115,
+            714
+          ],
+          [
+            136,
+            131
+          ],
+          [
+            136,
+            714
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ノ如キモノトナルモノナリ。此ノ如キモノナリ。此ノ如キモノナリ。左ノ如キモノ",
+        "isTextline": "true",
+        "confidence": 0.316
+      },
+      {
+        "boundingBox": [
+          [
+            100,
+            131
+          ],
+          [
+            100,
+            704
+          ],
+          [
+            118,
+            131
+          ],
+          [
+            118,
+            704
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一一、、〇〇、〇〇、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇、、、、、、、、、〇〇、〇〇、、、、、、、、、、、、、〇〇、〇〇、、、、、、、、、〇〇、〇〇、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.404
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_035.jpg",
+    "img_name": "page_035.jpg"
+  }
+}

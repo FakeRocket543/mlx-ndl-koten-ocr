@@ -1,0 +1,1112 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            876,
+            30
+          ],
+          [
+            876,
+            741
+          ],
+          [
+            896,
+            30
+          ],
+          [
+            896,
+            741
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.478
+      },
+      {
+        "boundingBox": [
+          [
+            817,
+            235
+          ],
+          [
+            817,
+            323
+          ],
+          [
+            827,
+            235
+          ],
+          [
+            827,
+            323
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "衛生食物調理法",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            817,
+            590
+          ],
+          [
+            817,
+            616
+          ],
+          [
+            826,
+            590
+          ],
+          [
+            826,
+            616
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "六十八",
+        "isTextline": "true",
+        "confidence": 0.33
+      },
+      {
+        "boundingBox": [
+          [
+            796,
+            266
+          ],
+          [
+            796,
+            684
+          ],
+          [
+            810,
+            266
+          ],
+          [
+            810,
+            684
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "又は洗ひ味噌とも云ふ普通の味噌を其儘出し汁と法少許を加へ煮上",
+        "isTextline": "true",
+        "confidence": 0.713
+      },
+      {
+        "boundingBox": [
+          [
+            786,
+            179
+          ],
+          [
+            786,
+            267
+          ],
+          [
+            801,
+            179
+          ],
+          [
+            801,
+            267
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○黄ぬき汁",
+        "isTextline": "true",
+        "confidence": 0.658
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            272
+          ],
+          [
+            775,
+            381
+          ],
+          [
+            786,
+            272
+          ],
+          [
+            786,
+            381
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "げて渡したるなり",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            752,
+            179
+          ],
+          [
+            752,
+            631
+          ],
+          [
+            767,
+            179
+          ],
+          [
+            767,
+            631
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○白味噌汁白みそを括りて酒にて延べ水を和して漉し煮たるなり",
+        "isTextline": "true",
+        "confidence": 0.518
+      },
+      {
+        "boundingBox": [
+          [
+            749,
+            176
+          ],
+          [
+            749,
+            269
+          ],
+          [
+            766,
+            176
+          ],
+          [
+            766,
+            269
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○白味噌汁",
+        "isTextline": "true",
+        "confidence": 0.343
+      },
+      {
+        "boundingBox": [
+          [
+            721,
+            177
+          ],
+          [
+            721,
+            284
+          ],
+          [
+            737,
+            177
+          ],
+          [
+            737,
+            284
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○田舎味噌汁",
+        "isTextline": "true",
+        "confidence": 0.632
+      },
+      {
+        "boundingBox": [
+          [
+            732,
+            296
+          ],
+          [
+            732,
+            682
+          ],
+          [
+            746,
+            296
+          ],
+          [
+            746,
+            682
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "麦効味噌六分白味噌四分位の御にてすりまぜ漉して煮返し葛少",
+        "isTextline": "true",
+        "confidence": 0.766
+      },
+      {
+        "boundingBox": [
+          [
+            712,
+            297
+          ],
+          [
+            712,
+            410
+          ],
+          [
+            722,
+            297
+          ],
+          [
+            722,
+            410
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "許を入れたるなり",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            690,
+            301
+          ],
+          [
+            690,
+            681
+          ],
+          [
+            705,
+            301
+          ],
+          [
+            705,
+            681
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "揺らずして水に落し煮返へし煮返へし難し醤油少し入れて加減",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            679,
+            176
+          ],
+          [
+            679,
+            305
+          ],
+          [
+            695,
+            176
+          ],
+          [
+            695,
+            305
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○名古屋味噌汁",
+        "isTextline": "true",
+        "confidence": 0.696
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            163
+          ],
+          [
+            646,
+            649
+          ],
+          [
+            661,
+            163
+          ],
+          [
+            661,
+            649
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "一○糟汁酒糟と替通味噌とを等分に擂りて出し汁に入れ煮返し漉して用ゆゝ",
+        "isTextline": "true",
+        "confidence": 0.724
+      },
+      {
+        "boundingBox": [
+          [
+            615,
+            177
+          ],
+          [
+            615,
+            249
+          ],
+          [
+            631,
+            177
+          ],
+          [
+            631,
+            249
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "○納豆汁",
+        "isTextline": "true",
+        "confidence": 0.731
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            250
+          ],
+          [
+            625,
+            677
+          ],
+          [
+            639,
+            250
+          ],
+          [
+            639,
+            677
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "普通の味噌汁に納豆を入れ煮立たる後拗へ上げ納豆をすり再び汁の由",
+        "isTextline": "true",
+        "confidence": 0.659
+      },
+      {
+        "boundingBox": [
+          [
+            604,
+            259
+          ],
+          [
+            604,
+            342
+          ],
+          [
+            616,
+            259
+          ],
+          [
+            616,
+            342
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "に入れたる也",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            571,
+            177
+          ],
+          [
+            571,
+            248
+          ],
+          [
+            587,
+            177
+          ],
+          [
+            587,
+            248
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○皺鯨汁",
+        "isTextline": "true",
+        "confidence": 0.446
+      },
+      {
+        "boundingBox": [
+          [
+            582,
+            258
+          ],
+          [
+            582,
+            677
+          ],
+          [
+            596,
+            258
+          ],
+          [
+            596,
+            677
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "皮を剥きておろし肉も皮も膓も適宜に切りまでゝ水に冷し味噌汁には",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            560,
+            256
+          ],
+          [
+            560,
+            676
+          ],
+          [
+            575,
+            256
+          ],
+          [
+            575,
+            676
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "れ酒落を捕りて漉して入れる但し味噌汁の能く沸騰したるときに入ス",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            540,
+            190
+          ],
+          [
+            540,
+            315
+          ],
+          [
+            553,
+            190
+          ],
+          [
+            553,
+            315
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "べし取合節の臺など",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            516,
+            173
+          ],
+          [
+            516,
+            676
+          ],
+          [
+            532,
+            173
+          ],
+          [
+            532,
+            676
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○鯉のこくしやうこくしやうとは濃き味噌汁を云ふなり白味噌七分酒二分位",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            475,
+            172
+          ],
+          [
+            475,
+            672
+          ],
+          [
+            492,
+            172
+          ],
+          [
+            492,
+            672
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "の割にてすり交ぜ遊ぶしの出し汁にて煮上る鯉は鶏をとらずして五分群に筒切す",
+        "isTextline": "true",
+        "confidence": 0.736
+      },
+      {
+        "boundingBox": [
+          [
+            458,
+            177
+          ],
+          [
+            458,
+            346
+          ],
+          [
+            470,
+            177
+          ],
+          [
+            470,
+            346
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "べし粉山椒など入れてよし",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            427,
+            164
+          ],
+          [
+            427,
+            235
+          ],
+          [
+            442,
+            164
+          ],
+          [
+            442,
+            235
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "○胡麻汁",
+        "isTextline": "true",
+        "confidence": 0.707
+      },
+      {
+        "boundingBox": [
+          [
+            431,
+            225
+          ],
+          [
+            431,
+            673
+          ],
+          [
+            448,
+            225
+          ],
+          [
+            448,
+            673
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "胡麻を捕り白味噌をすりまぜ慕滝にして出し汁もてのべて煮る黒胡麻",
+        "isTextline": "true",
+        "confidence": 0.61
+      },
+      {
+        "boundingBox": [
+          [
+            414,
+            243
+          ],
+          [
+            414,
+            397
+          ],
+          [
+            425,
+            243
+          ],
+          [
+            425,
+            397
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "なれば普通味噌にてまし",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            383,
+            164
+          ],
+          [
+            383,
+            216
+          ],
+          [
+            399,
+            164
+          ],
+          [
+            399,
+            216
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "○青汁",
+        "isTextline": "true",
+        "confidence": 0.488
+      },
+      {
+        "boundingBox": [
+          [
+            390,
+            126
+          ],
+          [
+            390,
+            643
+          ],
+          [
+            407,
+            126
+          ],
+          [
+            407,
+            643
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一一拾七浅草を湯煮し水を搾り素みて白味噌に交ぜ漉して煮返し置少し入",
+        "isTextline": "true",
+        "confidence": 0.331
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            229
+          ],
+          [
+            388,
+            663
+          ],
+          [
+            405,
+            229
+          ],
+          [
+            405,
+            663
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "一薐草を湯煮し水を搾り窮みて白味噌に交ぜ漉して煮返し塩少し入るか",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            372,
+            230
+          ],
+          [
+            372,
+            328
+          ],
+          [
+            384,
+            230
+          ],
+          [
+            384,
+            328
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "り靑菜でもよし",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            278
+          ],
+          [
+            345,
+            667
+          ],
+          [
+            360,
+            278
+          ],
+          [
+            360,
+            667
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "檀卵子を細に刻み薄錆、振豆腐、蕉布、茗荷おろし。生姜、海苔、海苔、節など",
+        "isTextline": "true",
+        "confidence": 0.74
+      },
+      {
+        "boundingBox": [
+          [
+            339,
+            155
+          ],
+          [
+            339,
+            268
+          ],
+          [
+            354,
+            155
+          ],
+          [
+            354,
+            268
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "○はうばん汁",
+        "isTextline": "true",
+        "confidence": 0.613
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            281
+          ],
+          [
+            326,
+            449
+          ],
+          [
+            338,
+            281
+          ],
+          [
+            338,
+            449
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "を味噌汁に入れ煮たるなり",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            298,
+            157
+          ],
+          [
+            298,
+            269
+          ],
+          [
+            313,
+            157
+          ],
+          [
+            313,
+            269
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "○落葉に千鳥",
+        "isTextline": "true",
+        "confidence": 0.705
+      },
+      {
+        "boundingBox": [
+          [
+            303,
+            282
+          ],
+          [
+            303,
+            668
+          ],
+          [
+            318,
+            282
+          ],
+          [
+            318,
+            668
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "又は霞に千鳥自事に千鳥などゝ可笑き名を附したる素人法",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            280,
+            278
+          ],
+          [
+            280,
+            673
+          ],
+          [
+            297,
+            278
+          ],
+          [
+            297,
+            673
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "あり子鳥は乾き蛤又は竪を入れ落葉は乾菜、霞は織切大根、白雪は、",
+        "isTextline": "true",
+        "confidence": 0.76
+      },
+      {
+        "boundingBox": [
+          [
+            260,
+            173
+          ],
+          [
+            260,
+            670
+          ],
+          [
+            277,
+            173
+          ],
+          [
+            277,
+            670
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "くづし豆腐なり何れも味噌汁仕立又椀に毛まりなどゝ名付け摘み菜に夏芋の丸又",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            242,
+            172
+          ],
+          [
+            242,
+            450
+          ],
+          [
+            256,
+            172
+          ],
+          [
+            256,
+            450
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "はもみ大根に団子などを入れたる味噌汁あり",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            161
+          ],
+          [
+            212,
+            233
+          ],
+          [
+            227,
+            161
+          ],
+          [
+            227,
+            233
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "○薩摩汁",
+        "isTextline": "true",
+        "confidence": 0.664
+      },
+      {
+        "boundingBox": [
+          [
+            218,
+            227
+          ],
+          [
+            218,
+            664
+          ],
+          [
+            235,
+            227
+          ],
+          [
+            235,
+            664
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "鶏の肉又は牛肉など葱五分程に切り大根、甘藷、又は虫芋、を養の目に助り",
+        "isTextline": "true",
+        "confidence": 0.722
+      },
+      {
+        "boundingBox": [
+          [
+            197,
+            231
+          ],
+          [
+            197,
+            667
+          ],
+          [
+            213,
+            231
+          ],
+          [
+            213,
+            667
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "さゝがし牛蒡など直之に種々の野菜を入に裏漉したる味噌持にて長く",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            183,
+            276
+          ],
+          [
+            183,
+            284
+          ],
+          [
+            191,
+            276
+          ],
+          [
+            191,
+            284
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "指",
+        "isTextline": "true",
+        "confidence": 0.323
+      },
+      {
+        "boundingBox": [
+          [
+            178,
+            573
+          ],
+          [
+            178,
+            600
+          ],
+          [
+            186,
+            573
+          ],
+          [
+            186,
+            600
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "六十九",
+        "isTextline": "true",
+        "confidence": 0.427
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_047.jpg",
+    "img_name": "page_047.jpg"
+  }
+}

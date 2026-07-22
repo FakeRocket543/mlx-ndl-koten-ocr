@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            665,
+            114
+          ],
+          [
+            665,
+            142
+          ],
+          [
+            676,
+            114
+          ],
+          [
+            676,
+            142
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "海道",
+        "isTextline": "true",
+        "confidence": 0.316
+      },
+      {
+        "boundingBox": [
+          [
+            826,
+            220
+          ],
+          [
+            826,
+            308
+          ],
+          [
+            837,
+            220
+          ],
+          [
+            837,
+            308
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "衛生食物調査法",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            801,
+            164
+          ],
+          [
+            801,
+            661
+          ],
+          [
+            821,
+            164
+          ],
+          [
+            821,
+            661
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "位を水一斗に入大略二十分時間を過れば良水となり炭酸石灰、は",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            772,
+            164
+          ],
+          [
+            772,
+            655
+          ],
+          [
+            793,
+            164
+          ],
+          [
+            793,
+            655
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "硫酸石灰となり明礬は游離して不潔物と共に沈降す又方",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            745,
+            163
+          ],
+          [
+            745,
+            663
+          ],
+          [
+            765,
+            163
+          ],
+          [
+            765,
+            663
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "炭酸曹達を少し入れ炙沸すれば良水となる又方石灰乳少",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            160
+          ],
+          [
+            718,
+            666
+          ],
+          [
+            738,
+            160
+          ],
+          [
+            738,
+            666
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "許を入れ過滿奄酸加里、三分位を水二斗五升に入れば有機分、固形",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            160
+          ],
+          [
+            691,
+            489
+          ],
+          [
+            707,
+            160
+          ],
+          [
+            707,
+            489
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "分は滿奄石灰と共に沈降して良水となる",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            664,
+            162
+          ],
+          [
+            664,
+            661
+          ],
+          [
+            682,
+            162
+          ],
+          [
+            682,
+            661
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "濾過法水を濾過するには木炭、骨炭。海綿、棕櫚、細砂、綿荏、木綿な",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            639,
+            165
+          ],
+          [
+            639,
+            234
+          ],
+          [
+            651,
+            165
+          ],
+          [
+            651,
+            234
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "どを用ふ",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            164
+          ],
+          [
+            609,
+            661
+          ],
+          [
+            629,
+            164
+          ],
+          [
+            629,
+            661
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "簡便に水をこすには太き孟宗竹を二三尺の長さに切りて竹の下",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            581,
+            164
+          ],
+          [
+            581,
+            663
+          ],
+          [
+            602,
+            164
+          ],
+          [
+            602,
+            663
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "端に木綿四五枚の厚もて能く包み厳く紮り置き此筒の内に奇麗",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            554,
+            162
+          ],
+          [
+            554,
+            662
+          ],
+          [
+            574,
+            162
+          ],
+          [
+            574,
+            662
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "なる米藁又は麥藁を一二寸位に切りたるものを澤山につめ込み",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            529,
+            163
+          ],
+          [
+            529,
+            661
+          ],
+          [
+            547,
+            163
+          ],
+          [
+            547,
+            661
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "能く壓し付けて其上に豆粉位に碎きたる木炭屑又は細き砂を布",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            488,
+            163
+          ],
+          [
+            488,
+            659
+          ],
+          [
+            506,
+            163
+          ],
+          [
+            506,
+            659
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "の袋に包み圧し付けて入れ尚其上に切り藁を積みて又其上に木",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            461,
+            160
+          ],
+          [
+            461,
+            660
+          ],
+          [
+            480,
+            160
+          ],
+          [
+            480,
+            660
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "炭か砂を入れ此竹筒を悪水の中に入れ置けば水は漸々濾過せら",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            434,
+            160
+          ],
+          [
+            434,
+            660
+          ],
+          [
+            453,
+            160
+          ],
+          [
+            453,
+            660
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "れて上部竹筒の空所に出て此竹筒の空所に外部より横穴を穿ち",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            406,
+            157
+          ],
+          [
+            406,
+            663
+          ],
+          [
+            426,
+            157
+          ],
+          [
+            426,
+            663
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "細き竹をさし置けば此口より不絶水流れ出づるなり又吸上げの",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            379,
+            160
+          ],
+          [
+            379,
+            659
+          ],
+          [
+            398,
+            160
+          ],
+          [
+            398,
+            659
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "如きものを竹筒の中に入れて一度水を吸ひ出せば不絶流れ出づ",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            165
+          ],
+          [
+            355,
+            197
+          ],
+          [
+            368,
+            165
+          ],
+          [
+            368,
+            197
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "べし",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            324,
+            155
+          ],
+          [
+            324,
+            662
+          ],
+          [
+            343,
+            155
+          ],
+          [
+            343,
+            662
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "水は能く瓦斯を吸收するものなれば水を室内に置くときは常に",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            159
+          ],
+          [
+            297,
+            659
+          ],
+          [
+            316,
+            159
+          ],
+          [
+            316,
+            659
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "蓋を覆ふこと忘る可らず二三時にして腐敗瓦斯を吸収して室内",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            270,
+            158
+          ],
+          [
+            270,
+            659
+          ],
+          [
+            290,
+            158
+          ],
+          [
+            290,
+            659
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "は清潔となれども水は汚穢となる普通手桶一杯の水は炭酸瓦斯",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            243,
+            160
+          ],
+          [
+            243,
+            659
+          ],
+          [
+            263,
+            160
+          ],
+          [
+            263,
+            659
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "の一パイント(ホカ)安門の数パイントを吸收す水冷却するときは",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            156
+          ],
+          [
+            216,
+            538
+          ],
+          [
+            233,
+            156
+          ],
+          [
+            233,
+            538
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "吸収愈多し氷點以下に至れば二倍となると云ふ",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            198,
+            218
+          ],
+          [
+            198,
+            277
+          ],
+          [
+            208,
+            218
+          ],
+          [
+            208,
+            277
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "飮料水の事",
+        "isTextline": "true",
+        "confidence": 0.763
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            570
+          ],
+          [
+            196,
+            596
+          ],
+          [
+            206,
+            570
+          ],
+          [
+            206,
+            596
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "二十五",
+        "isTextline": "true",
+        "confidence": 0.386
+      },
+      {
+        "boundingBox": [
+          [
+            130,
+            146
+          ],
+          [
+            130,
+            734
+          ],
+          [
+            146,
+            146
+          ],
+          [
+            146,
+            734
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.401
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_025.jpg",
+    "img_name": "page_025.jpg"
+  }
+}

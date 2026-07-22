@@ -1,0 +1,1087 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            899,
+            7
+          ],
+          [
+            899,
+            647
+          ],
+          [
+            912,
+            7
+          ],
+          [
+            912,
+            647
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            899,
+            145
+          ],
+          [
+            899,
+            746
+          ],
+          [
+            913,
+            145
+          ],
+          [
+            913,
+            746
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.449
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            223
+          ],
+          [
+            831,
+            310
+          ],
+          [
+            841,
+            223
+          ],
+          [
+            841,
+            310
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "衛生食物調査法",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            833,
+            577
+          ],
+          [
+            833,
+            605
+          ],
+          [
+            843,
+            577
+          ],
+          [
+            843,
+            605
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "九十六",
+        "isTextline": "true",
+        "confidence": 0.416
+      },
+      {
+        "boundingBox": [
+          [
+            810,
+            222
+          ],
+          [
+            810,
+            673
+          ],
+          [
+            825,
+            222
+          ],
+          [
+            825,
+            673
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "鴟肉又は比目魚の肉を糖身とし薯蕷を摺り燈蜜を混ぜ擂身にすりまぜ之",
+        "isTextline": "true",
+        "confidence": 0.728
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            165
+          ],
+          [
+            798,
+            219
+          ],
+          [
+            814,
+            165
+          ],
+          [
+            814,
+            219
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○春霞",
+        "isTextline": "true",
+        "confidence": 0.613
+      },
+      {
+        "boundingBox": [
+          [
+            788,
+            224
+          ],
+          [
+            788,
+            675
+          ],
+          [
+            804,
+            224
+          ],
+          [
+            804,
+            675
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "を二分し焼の腸又は青粉をすりまぜ偖、甑の下に布巾をしき其上に薄板を",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            767,
+            173
+          ],
+          [
+            767,
+            671
+          ],
+          [
+            782,
+            173
+          ],
+          [
+            782,
+            671
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "置き措身を上せ其次に青覇を入れ又其次に橋身を入れ三段にして尖面より落板を",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            724,
+            115
+          ],
+          [
+            724,
+            149
+          ],
+          [
+            737,
+            115
+          ],
+          [
+            737,
+            149
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "猪井のい",
+        "isTextline": "true",
+        "confidence": 0.544
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            114
+          ],
+          [
+            718,
+            146
+          ],
+          [
+            735,
+            114
+          ],
+          [
+            735,
+            146
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "神社の",
+        "isTextline": "true",
+        "confidence": 0.37
+      },
+      {
+        "boundingBox": [
+          [
+            745,
+            175
+          ],
+          [
+            745,
+            429
+          ],
+          [
+            759,
+            175
+          ],
+          [
+            759,
+            429
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "あて壓して下の布巾を折返し包みて蒸す。",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            713,
+            164
+          ],
+          [
+            713,
+            254
+          ],
+          [
+            730,
+            164
+          ],
+          [
+            730,
+            254
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "○蒲鉾玉川",
+        "isTextline": "true",
+        "confidence": 0.622
+      },
+      {
+        "boundingBox": [
+          [
+            724,
+            272
+          ],
+          [
+            724,
+            668
+          ],
+          [
+            739,
+            272
+          ],
+          [
+            739,
+            668
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "之も上の法の如く布巾薄板を甑の下にしき卵子の黄味を授きまぜ",
+        "isTextline": "true",
+        "confidence": 0.663
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            273
+          ],
+          [
+            703,
+            666
+          ],
+          [
+            718,
+            273
+          ],
+          [
+            718,
+            666
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "二分して一分は黄味に黒胡麻をまぜて薄板の上に厚く長方形に入",
+        "isTextline": "true",
+        "confidence": 0.635
+      },
+      {
+        "boundingBox": [
+          [
+            681,
+            171
+          ],
+          [
+            681,
+            670
+          ],
+          [
+            697,
+            171
+          ],
+          [
+            697,
+            670
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一れ蒸してやゝ固りたるとき黄味計を入れ肉蒸して固りたるとき又期照交りを入れ",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            175
+          ],
+          [
+            660,
+            507
+          ],
+          [
+            674,
+            175
+          ],
+          [
+            674,
+            507
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "方形四段と為し表面に薄板をしき布巾に包み蒸すなり",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            638,
+            176
+          ],
+          [
+            638,
+            670
+          ],
+          [
+            654,
+            176
+          ],
+          [
+            654,
+            670
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・",
+        "isTextline": "true",
+        "confidence": 0.665
+      },
+      {
+        "boundingBox": [
+          [
+            627,
+            164
+          ],
+          [
+            627,
+            254
+          ],
+          [
+            643,
+            164
+          ],
+          [
+            643,
+            254
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○鮫の渦卷",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            269
+          ],
+          [
+            618,
+            412
+          ],
+          [
+            630,
+            269
+          ],
+          [
+            630,
+            412
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "爲し皮にて卷きて蒸す",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            595,
+            161
+          ],
+          [
+            595,
+            618
+          ],
+          [
+            611,
+            161
+          ],
+          [
+            611,
+            618
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "○松前卷魚の擂身に鹽を入れ昆布にて卷き煠でゝ小口切にするなり",
+        "isTextline": "true",
+        "confidence": 0.759
+      },
+      {
+        "boundingBox": [
+          [
+            563,
+            163
+          ],
+          [
+            563,
+            253
+          ],
+          [
+            578,
+            163
+          ],
+          [
+            578,
+            253
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "○しんじよ",
+        "isTextline": "true",
+        "confidence": 0.641
+      },
+      {
+        "boundingBox": [
+          [
+            574,
+            269
+          ],
+          [
+            574,
+            669
+          ],
+          [
+            589,
+            269
+          ],
+          [
+            589,
+            669
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "夢嶺を雑りて卵の白味と魚の摺身とを撰まぜ鯊を入燈の出汁にて",
+        "isTextline": "true",
+        "confidence": 0.717
+      },
+      {
+        "boundingBox": [
+          [
+            553,
+            271
+          ],
+          [
+            553,
+            412
+          ],
+          [
+            565,
+            271
+          ],
+          [
+            565,
+            412
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "・延ばし皿などに入蒸す",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            531,
+            161
+          ],
+          [
+            531,
+            674
+          ],
+          [
+            547,
+            161
+          ],
+          [
+            547,
+            674
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "○はんべん魚の諸身に薔薇をすりて味琳と靴とを加へすりまぜ胡坂につけて",
+        "isTextline": "true",
+        "confidence": 0.683
+      },
+      {
+        "boundingBox": [
+          [
+            503,
+            184
+          ],
+          [
+            503,
+            238
+          ],
+          [
+            514,
+            184
+          ],
+          [
+            514,
+            238
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "蒸すなり",
+        "isTextline": "true",
+        "confidence": 0.626
+      },
+      {
+        "boundingBox": [
+          [
+            469,
+            169
+          ],
+          [
+            469,
+            223
+          ],
+          [
+            488,
+            169
+          ],
+          [
+            488,
+            223
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "○蒲鉾",
+        "isTextline": "true",
+        "confidence": 0.587
+      },
+      {
+        "boundingBox": [
+          [
+            478,
+            173
+          ],
+          [
+            478,
+            662
+          ],
+          [
+            495,
+            173
+          ],
+          [
+            495,
+            662
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "↓信軽何魚にても肉計取りて庖刀の背にて叩き擂鉢にてすり味淋の産切と過",
+        "isTextline": "true",
+        "confidence": 0.316
+      },
+      {
+        "boundingBox": [
+          [
+            476,
+            231
+          ],
+          [
+            476,
+            678
+          ],
+          [
+            492,
+            231
+          ],
+          [
+            492,
+            678
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "何魚にても肉計取りて庖刀の背にて叩き擂鉢にてすり味淋の煮切と魂を",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            456,
+            228
+          ],
+          [
+            456,
+            682
+          ],
+          [
+            472,
+            228
+          ],
+          [
+            472,
+            682
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "まぜ薄板に半月形につけて落すなり焼蒲鉢は蒸焼にして後焼釣にて種",
+        "isTextline": "true",
+        "confidence": 0.766
+      },
+      {
+        "boundingBox": [
+          [
+            434,
+            165
+          ],
+          [
+            434,
+            676
+          ],
+          [
+            451,
+            165
+          ],
+          [
+            451,
+            676
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "々焼形をつける、紅蒲鋳は食用紅を、すり身、に加ひねりて表面に附る市蒲鉾は尚",
+        "isTextline": "true",
+        "confidence": 0.757
+      },
+      {
+        "boundingBox": [
+          [
+            417,
+            179
+          ],
+          [
+            417,
+            320
+          ],
+          [
+            429,
+            179
+          ],
+          [
+            429,
+            320
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "粉又は鮑の青膓を用ふ",
+        "isTextline": "true",
+        "confidence": 0.729
+      },
+      {
+        "boundingBox": [
+          [
+            393,
+            290
+          ],
+          [
+            393,
+            674
+          ],
+          [
+            408,
+            290
+          ],
+          [
+            408,
+            674
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "薯漬湯煮し水気を去り裏連して砂糖と米粉を少し入れて青は換",
+        "isTextline": "true",
+        "confidence": 0.736
+      },
+      {
+        "boundingBox": [
+          [
+            385,
+            167
+          ],
+          [
+            385,
+            276
+          ],
+          [
+            400,
+            167
+          ],
+          [
+            400,
+            276
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "○宇治橋いも",
+        "isTextline": "true",
+        "confidence": 0.501
+      },
+      {
+        "boundingBox": [
+          [
+            370,
+            290
+          ],
+          [
+            370,
+            674
+          ],
+          [
+            386,
+            290
+          ],
+          [
+            386,
+            674
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "茶又は青粉赤は食用紅にて色を呑け青白赤と爾ねて甑の中に入",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            354,
+            182
+          ],
+          [
+            354,
+            251
+          ],
+          [
+            365,
+            182
+          ],
+          [
+            365,
+            251
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "れ蒸すなり",
+        "isTextline": "true",
+        "confidence": 0.715
+      },
+      {
+        "boundingBox": [
+          [
+            319,
+            255
+          ],
+          [
+            319,
+            397
+          ],
+          [
+            337,
+            255
+          ],
+          [
+            337,
+            397
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "二四調理雑集",
+        "isTextline": "true",
+        "confidence": 0.663
+      },
+      {
+        "boundingBox": [
+          [
+            284,
+            168
+          ],
+          [
+            284,
+            661
+          ],
+          [
+            302,
+            168
+          ],
+          [
+            302,
+            661
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "ことなり出器さゝる金柑を製と水と等分にして熟し一夜冷ましひた〳〵に",
+        "isTextline": "true",
+        "confidence": 0.549
+      },
+      {
+        "boundingBox": [
+          [
+            277,
+            166
+          ],
+          [
+            277,
+            258
+          ],
+          [
+            292,
+            166
+          ],
+          [
+            292,
+            258
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "○金柑鹽漬",
+        "isTextline": "true",
+        "confidence": 0.56
+      },
+      {
+        "boundingBox": [
+          [
+            266,
+            276
+          ],
+          [
+            266,
+            387
+          ],
+          [
+            278,
+            276
+          ],
+          [
+            278,
+            387
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "て憤る密封し置く",
+        "isTextline": "true",
+        "confidence": 0.731
+      },
+      {
+        "boundingBox": [
+          [
+            242,
+            162
+          ],
+          [
+            242,
+            665
+          ],
+          [
+            259,
+            162
+          ],
+          [
+            259,
+            665
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "○筍鹽漬唐辛を入れ筍一並べつゝ並べて其都度鹽をふり軽き壓石を上せる",
+        "isTextline": "true",
+        "confidence": 0.74
+      },
+      {
+        "boundingBox": [
+          [
+            220,
+            161
+          ],
+          [
+            220,
+            672
+          ],
+          [
+            238,
+            161
+          ],
+          [
+            238,
+            672
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "○杣子青法青松子に、落したる寒天をつけ灰をくるみ瓶に入れ日張して貯ふ用",
+        "isTextline": "true",
+        "confidence": 0.742
+      },
+      {
+        "boundingBox": [
+          [
+            204,
+            225
+          ],
+          [
+            204,
+            286
+          ],
+          [
+            214,
+            225
+          ],
+          [
+            214,
+            286
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "調理雑集",
+        "isTextline": "true",
+        "confidence": 0.734
+      },
+      {
+        "boundingBox": [
+          [
+            132,
+            31
+          ],
+          [
+            132,
+            731
+          ],
+          [
+            152,
+            31
+          ],
+          [
+            152,
+            731
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "一一一、、一、、、、、、、、、一、、九六、一九、一、、、一六、一六一、一六、一六、一九、一六、一九六、一六二",
+        "isTextline": "true",
+        "confidence": 0.53
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_061.jpg",
+    "img_name": "page_061.jpg"
+  }
+}

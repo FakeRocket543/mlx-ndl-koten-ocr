@@ -1,0 +1,1112 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            915,
+            174
+          ],
+          [
+            915,
+            737
+          ],
+          [
+            929,
+            174
+          ],
+          [
+            929,
+            737
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一日本にあつた。それは、そのことである。それである。それである。それである。これは、それである。それである。それである。",
+        "isTextline": "true",
+        "confidence": 0.35
+      },
+      {
+        "boundingBox": [
+          [
+            914,
+            58
+          ],
+          [
+            914,
+            661
+          ],
+          [
+            926,
+            58
+          ],
+          [
+            926,
+            661
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "第六條第二項條第第第六條第四條第二項條標ヲ以テ第二條條條ヲ掲載スルニシテ第條條項ノ條項ノ條項ノ條項ノ條項ノ條項第條項ノ條項條條項ノ條項第二條項ノ條項第條項條項第條條第第條項第第條項條條條第第條第條項項",
+        "isTextline": "true",
+        "confidence": 0.465
+      },
+      {
+        "boundingBox": [
+          [
+            880,
+            551
+          ],
+          [
+            880,
+            575
+          ],
+          [
+            889,
+            551
+          ],
+          [
+            889,
+            575
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "五四",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            850,
+            175
+          ],
+          [
+            850,
+            676
+          ],
+          [
+            868,
+            175
+          ],
+          [
+            868,
+            676
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "四、稻荷鰮、油鶏豆腐ヲ適度ニ味ヲ付ケテ煮、之ヲ半分ニ切リ切目ヨリ中ヘ庖丁ヲ入",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            824,
+            177
+          ],
+          [
+            824,
+            675
+          ],
+          [
+            843,
+            177
+          ],
+          [
+            843,
+            675
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "レテ三方ヲ殘シテ切リ開キ其中ニ五目鰭ヲ以テ帯ス",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            799,
+            179
+          ],
+          [
+            799,
+            678
+          ],
+          [
+            817,
+            179
+          ],
+          [
+            817,
+            678
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ルナリ其五日鰯ノ材料トシテハ刻ミ昆布、人参、蓮根、豆腐皮、牛蒡等何ニテモ可",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            176
+          ],
+          [
+            775,
+            450
+          ],
+          [
+            789,
+            176
+          ],
+          [
+            789,
+            450
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ナリ何レモ細ニ切リテ味濃ク煑付ヲナスヘシ",
+        "isTextline": "true",
+        "confidence": 0.896
+      },
+      {
+        "boundingBox": [
+          [
+            749,
+            258
+          ],
+          [
+            749,
+            355
+          ],
+          [
+            764,
+            258
+          ],
+          [
+            764,
+            355
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "乙蒸汽炊飯法",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            153
+          ],
+          [
+            722,
+            678
+          ],
+          [
+            740,
+            153
+          ],
+          [
+            740,
+            678
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "目下使用セラルル蒸汽炊爨具ハ大別二種ニ分ル即飯蒸罐及二重釜是ナリ孰レモ米ノ淘過",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            698,
+            149
+          ],
+          [
+            698,
+            355
+          ],
+          [
+            713,
+            149
+          ],
+          [
+            713,
+            355
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "方ハ普通ノ炊飯法ト異ナル所ナシ。",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            685,
+            301
+          ],
+          [
+            685,
+            347
+          ],
+          [
+            692,
+            301
+          ],
+          [
+            692,
+            347
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ハンジヤウカン",
+        "isTextline": "true",
+        "confidence": 0.479
+      },
+      {
+        "boundingBox": [
+          [
+            672,
+            258
+          ],
+          [
+            672,
+            342
+          ],
+          [
+            686,
+            258
+          ],
+          [
+            686,
+            342
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "其一飯蒸鰈",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            156
+          ],
+          [
+            659,
+            203
+          ],
+          [
+            666,
+            156
+          ],
+          [
+            666,
+            203
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ハンジヤサバコ",
+        "isTextline": "true",
+        "confidence": 0.562
+      },
+      {
+        "boundingBox": [
+          [
+            655,
+            606
+          ],
+          [
+            655,
+            669
+          ],
+          [
+            664,
+            606
+          ],
+          [
+            664,
+            669
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "面ト區トハ一",
+        "isTextline": "true",
+        "confidence": 0.678
+      },
+      {
+        "boundingBox": [
+          [
+            653,
+            288
+          ],
+          [
+            653,
+            364
+          ],
+          [
+            664,
+            288
+          ],
+          [
+            664,
+            364
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "<米三升ニ対シ二、",
+        "isTextline": "true",
+        "confidence": 0.673
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            153
+          ],
+          [
+            646,
+            291
+          ],
+          [
+            660,
+            153
+          ],
+          [
+            660,
+            291
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "飯蒸函ニ所要ノ米及水〔",
+        "isTextline": "true",
+        "confidence": 0.624
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            363
+          ],
+          [
+            646,
+            606
+          ],
+          [
+            661,
+            363
+          ],
+          [
+            661,
+            606
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": ")ヲ入レ蓋ヲナシテ權内所定ノ位置ニ配置",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            644,
+            602
+          ],
+          [
+            644,
+            671
+          ],
+          [
+            654,
+            602
+          ],
+          [
+            654,
+            671
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "上寸以上ノ間隔",
+        "isTextline": "true",
+        "confidence": 0.726
+      },
+      {
+        "boundingBox": [
+          [
+            642,
+            287
+          ],
+          [
+            642,
+            367
+          ],
+          [
+            653,
+            287
+          ],
+          [
+            653,
+            367
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "(升五、六合ノ割)",
+        "isTextline": "true",
+        "confidence": 0.711
+      },
+      {
+        "boundingBox": [
+          [
+            628,
+            156
+          ],
+          [
+            628,
+            185
+          ],
+          [
+            635,
+            156
+          ],
+          [
+            635,
+            185
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "アルヲ",
+        "isTextline": "true",
+        "confidence": 0.612
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            155
+          ],
+          [
+            618,
+            175
+          ],
+          [
+            627,
+            155
+          ],
+          [
+            627,
+            175
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "要ス",
+        "isTextline": "true",
+        "confidence": 0.566
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            156
+          ],
+          [
+            618,
+            183
+          ],
+          [
+            626,
+            156
+          ],
+          [
+            626,
+            183
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "要ス一",
+        "isTextline": "true",
+        "confidence": 0.371
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            163
+          ],
+          [
+            618,
+            671
+          ],
+          [
+            635,
+            163
+          ],
+          [
+            635,
+            671
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "(スヲ)シ扉ヲ固ク締メ付クヘシ然ル後先ツ飯蒸罐底部ノ掃水金ヲ開キ同時ニ罐上ノ嘴子ヲ",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            593,
+            156
+          ],
+          [
+            593,
+            672
+          ],
+          [
+            611,
+            156
+          ],
+          [
+            611,
+            672
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "開キ次ニ送汽傘ヲ少シク開キテ蒸汽ヲ送リ以テ鐵管内ニ停滯セル凝汽水及空氣ヲ拔キ去",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            155
+          ],
+          [
+            568,
+            671
+          ],
+          [
+            585,
+            155
+          ],
+          [
+            585,
+            671
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ルヘシ然ラサルトキハ罐内ニ送汽スル際蒸汽ト共ニ此水噴出スルヲ以テ飯蒸函内ノ飯ヲ",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            543,
+            154
+          ],
+          [
+            543,
+            675
+          ],
+          [
+            559,
+            154
+          ],
+          [
+            559,
+            675
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "不潔ニシ且ツ其蓋ヲ吹キ飛ハス説アリ又蒸汽ハ冷却セル物體ニ触接スルトキハ直チニ復",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            480,
+            156
+          ],
+          [
+            480,
+            677
+          ],
+          [
+            497,
+            156
+          ],
+          [
+            497,
+            677
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "水ス即チ冷却シアル飯蒸鑵ニ蒸汽ヲ送入シテ生スル凝汽水ノ量ハ頗ル多量ナルニ依リ若",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            454,
+            152
+          ],
+          [
+            454,
+            679
+          ],
+          [
+            472,
+            152
+          ],
+          [
+            472,
+            679
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "シ罐底ニアル排水念ノ開口ヲ忘ルトキハ難底ニ近キ飯蒸菌ハ為ニ水中ニ浸サルルニ至ル",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            428,
+            156
+          ],
+          [
+            428,
+            672
+          ],
+          [
+            446,
+            156
+          ],
+          [
+            446,
+            672
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "故ニ凝汽水ノ全ク抜キ去ラルルヲ俟チ徐々ニ蒸汽ヲ送入スヘシ若シ此時送汽金ヲ全開シ",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            402,
+            155
+          ],
+          [
+            402,
+            674
+          ],
+          [
+            419,
+            155
+          ],
+          [
+            419,
+            674
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "急激ニ送汽スルトキハ飯蒸函ノ蓋ハ之カ為吹キ飛ハサルルニ至ラン故ニ送汽ノ間口ハ成",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            379,
+            155
+          ],
+          [
+            379,
+            302
+          ],
+          [
+            392,
+            155
+          ],
+          [
+            392,
+            302
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "ルヘク徐々ニスルヲ要ス",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            351,
+            156
+          ],
+          [
+            351,
+            678
+          ],
+          [
+            367,
+            156
+          ],
+          [
+            367,
+            678
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "蒸汽送入間始後數分時ニシテ汽壓計ハ漸次上昇ス而シテ汽壓計ノ上昇ヲ見ルトキハ強底",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            159
+          ],
+          [
+            325,
+            674
+          ],
+          [
+            342,
+            159
+          ],
+          [
+            342,
+            674
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "ノ排水余ヲ閉鎖スヘシ、斯クシテ其指針約十五封度ノ課力ヲ示スニ至ラハ桑汽ノ送入算",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            299,
+            156
+          ],
+          [
+            299,
+            674
+          ],
+          [
+            317,
+            156
+          ],
+          [
+            317,
+            674
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "ヲ加減シテ其量ヲ制限シ以テ此ノ一定準力ヲ約十五分間保持スヘシ然ル後回汽算ヲ閉テ",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            274,
+            156
+          ],
+          [
+            274,
+            675
+          ],
+          [
+            292,
+            156
+          ],
+          [
+            292,
+            675
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "蒸汽ノ送入ヲ全ク停止シ次ニ飯蒸ノ震約十分間放置スルトキハ圧力ハ漸次低下シテ零零",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            257,
+            213
+          ],
+          [
+            257,
+            256
+          ],
+          [
+            267,
+            213
+          ],
+          [
+            267,
+            256
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "二十二",
+        "isTextline": "true",
+        "confidence": 0.661
+      },
+      {
+        "boundingBox": [
+          [
+            248,
+            155
+          ],
+          [
+            248,
+            211
+          ],
+          [
+            263,
+            155
+          ],
+          [
+            263,
+            211
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "度ニ達ス。",
+        "isTextline": "true",
+        "confidence": 0.594
+      },
+      {
+        "boundingBox": [
+          [
+            248,
+            166
+          ],
+          [
+            248,
+            679
+          ],
+          [
+            265,
+            166
+          ],
+          [
+            265,
+            679
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "ニ達ス(手態ニ於テ疑ヲ開キ能ヲ開キ徐々ニ潮ヲ引出サハ此時恰モ函内ノ米ハ熟飯シアル",
+        "isTextline": "true",
+        "confidence": 0.706
+      },
+      {
+        "boundingBox": [
+          [
+            246,
+            213
+          ],
+          [
+            246,
+            236
+          ],
+          [
+            256,
+            213
+          ],
+          [
+            256,
+            236
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "或ハ",
+        "isTextline": "true",
+        "confidence": 0.305
+      },
+      {
+        "boundingBox": [
+          [
+            246,
+            215
+          ],
+          [
+            246,
+            244
+          ],
+          [
+            255,
+            215
+          ],
+          [
+            255,
+            244
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "現ハル",
+        "isTextline": "true",
+        "confidence": 0.576
+      },
+      {
+        "boundingBox": [
+          [
+            223,
+            155
+          ],
+          [
+            223,
+            220
+          ],
+          [
+            236,
+            155
+          ],
+          [
+            236,
+            220
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "ヲ見ルヘシ",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            153
+          ],
+          [
+            195,
+            674
+          ],
+          [
+            213,
+            153
+          ],
+          [
+            213,
+            674
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "飯蒸罐ノ開閉ハ畿内ノ汽庫零封度ニ達シタル後ニアラテハ決シテ之ヲ為スヘカラス是レ",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            168,
+            153
+          ],
+          [
+            168,
+            676
+          ],
+          [
+            186,
+            153
+          ],
+          [
+            186,
+            676
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "火傷ノ害ヲ蒙ル虞アレハナリ故ニ若シ壓力低下セサルトキハ下部ノ排水金ヲ開キテ零封",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            147,
+            550
+          ],
+          [
+            147,
+            571
+          ],
+          [
+            158,
+            550
+          ],
+          [
+            158,
+            571
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "五五",
+        "isTextline": "true",
+        "confidence": 0.415
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_038.jpg",
+    "img_name": "page_038.jpg"
+  }
+}

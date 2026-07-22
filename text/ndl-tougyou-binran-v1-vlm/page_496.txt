@@ -1,0 +1,23 @@
+902
+鋼 材・厚板の土木に関する事典
+のを求めるには、R=d/2=1/√(Asinθ)²+cos²θを∂に割して積分しdは次の式で求められる。即ち
+b. 断面面積の場合
+c. 側面三角形の場合は
+A = d·cotφ
+P = √((bd)/3 + (2dcosαsecβ)) / cosγ - b/√(1+cos²θ) · tan⁻¹(b/dtanθ)
+R = A/P
+d=V_A/V_∂sinψcosγ
+b=d·cotφ-4dtanθ
+
+903
+第 四章・水表面計算用
+D=(A/2)V√(Asin²+1-cos⁴)/cos³ - b/(tanα) · tan⁻¹(b/dtanβ)
+d=V_A/V_∂sinψcosγ-4dtanθ
+
+b. 断面面積の場合
+c. 側面三角形の場合は
+A = d·cotφ
+P = √((bd)/3 + (2dcosαsecβ)) / cosγ - b/√(1+cos²θ) · tan⁻¹(b/dtanθ)
+R = A/P
+
+d=V_A/V_∂sinψcosγ-4dtanθ

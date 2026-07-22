@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3162,
+            652
+          ],
+          [
+            3162,
+            711
+          ],
+          [
+            3248,
+            652
+          ],
+          [
+            3248,
+            711
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(150)",
+        "isTextline": "true",
+        "confidence": 0.389
+      },
+      {
+        "boundingBox": [
+          [
+            3130,
+            1132
+          ],
+          [
+            3130,
+            1444
+          ],
+          [
+            3195,
+            1132
+          ],
+          [
+            3195,
+            1444
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "栗焼饅頭",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            2991,
+            741
+          ],
+          [
+            2991,
+            2577
+          ],
+          [
+            3067,
+            741
+          ],
+          [
+            3067,
+            2577
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白砂糖六拾匁二鶏卵大玉三個程三米利堅",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            2902,
+            791
+          ],
+          [
+            2902,
+            2191
+          ],
+          [
+            2964,
+            791
+          ],
+          [
+            2964,
+            2191
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "麺粉百匁外に蜜漬刻栗入中割白循玉と玉子黄身溶汁",
+        "isTextline": "true",
+        "confidence": 0.744
+      },
+      {
+        "boundingBox": [
+          [
+            2805,
+            723
+          ],
+          [
+            2805,
+            2567
+          ],
+          [
+            2875,
+            723
+          ],
+          [
+            2875,
+            2567
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "是は先づ鉢中に前記分量の塊を去り白砂糖を投じ次に玉子を割落し",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            2712,
+            725
+          ],
+          [
+            2712,
+            2550
+          ],
+          [
+            2784,
+            725
+          ],
+          [
+            2784,
+            2550
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "擂棒で充分擦交ぜ更に小麦粉を篩漉入れ杓子で能く練混ぜ合し堅目",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            2620,
+            705
+          ],
+          [
+            2620,
+            2563
+          ],
+          [
+            2692,
+            705
+          ],
+          [
+            2692,
+            2563
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "に捏ね麺粉上に揚げ周囲に粉を附け小さく切分け上皮とし兩指先て",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            2528,
+            716
+          ],
+          [
+            2528,
+            2551
+          ],
+          [
+            2599,
+            716
+          ],
+          [
+            2599,
+            2551
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "摘み薄く拡げ其中に栗入飴玉を指頭で徐々と押詰入れ底を寄せ括り",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2433,
+            710
+          ],
+          [
+            2433,
+            2561
+          ],
+          [
+            2508,
+            710
+          ],
+          [
+            2508,
+            2561
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "小判形と為し上面を押平め胡麻油を塗明し鉄板鍋上に少々宛間をあ",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2339,
+            733
+          ],
+          [
+            2339,
+            2551
+          ],
+          [
+            2412,
+            733
+          ],
+          [
+            2412,
+            2551
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "けて載せ列べ更に黄身汁を刷毛に附け上面に塗引き後高熱度の火蓋",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            2248,
+            739
+          ],
+          [
+            2248,
+            2549
+          ],
+          [
+            2321,
+            739
+          ],
+          [
+            2321,
+            2549
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "竈内に鍋を差込み入口に金蓋を為し暫時注意して焼き時々饅頭面を",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2155,
+            741
+          ],
+          [
+            2155,
+            2551
+          ],
+          [
+            2227,
+            741
+          ],
+          [
+            2227,
+            2551
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "見計り奥が焼色少々着きなは引出し鍋の前後を振換へ差込み薄焼色",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            1706,
+            758
+          ],
+          [
+            1706,
+            1600
+          ],
+          [
+            1768,
+            758
+          ],
+          [
+            1768,
+            1600
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "を附けて出し稍冷し取離すべし",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            1613,
+            783
+          ],
+          [
+            1613,
+            2574
+          ],
+          [
+            1688,
+            783
+          ],
+          [
+            1688,
+            2574
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "但し栗焔は中割餡を堅く煉り其揚際に蜜潰粟を刻み入れ煉合し下",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            1518,
+            805
+          ],
+          [
+            1518,
+            2083
+          ],
+          [
+            1587,
+            805
+          ],
+          [
+            1587,
+            2083
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ろし乾板面に取列べ冷し循玉を囲め置包むべし",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            1420,
+            800
+          ],
+          [
+            1420,
+            2565
+          ],
+          [
+            1497,
+            800
+          ],
+          [
+            1497,
+            2565
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "又黄身汁は玉子を割り蛋黄をのみ取分け稍水を加へ溶展べるなり",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            1275,
+            1130
+          ],
+          [
+            1275,
+            1605
+          ],
+          [
+            1347,
+            1130
+          ],
+          [
+            1347,
+            1605
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "大圓燒粕亭羅",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            1190,
+            660
+          ],
+          [
+            1190,
+            709
+          ],
+          [
+            1233,
+            660
+          ],
+          [
+            1233,
+            709
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "物{",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            1110,
+            659
+          ],
+          [
+            1110,
+            708
+          ],
+          [
+            1151,
+            659
+          ],
+          [
+            1151,
+            708
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "類",
+        "isTextline": "true",
+        "confidence": 0.481
+      },
+      {
+        "boundingBox": [
+          [
+            1027,
+            661
+          ],
+          [
+            1027,
+            711
+          ],
+          [
+            1069,
+            661
+          ],
+          [
+            1069,
+            711
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.411
+      },
+      {
+        "boundingBox": [
+          [
+            949,
+            660
+          ],
+          [
+            949,
+            711
+          ],
+          [
+            989,
+            660
+          ],
+          [
+            989,
+            711
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.3
+      },
+      {
+        "boundingBox": [
+          [
+            1137,
+            775
+          ],
+          [
+            1137,
+            2556
+          ],
+          [
+            1218,
+            775
+          ],
+          [
+            1218,
+            2556
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一其原料調合分量白砂糖卅匁上水飴拾五匁鶏卵五拾匁",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            1043,
+            817
+          ],
+          [
+            1043,
+            1425
+          ],
+          [
+            1103,
+            817
+          ],
+          [
+            1103,
+            1425
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "四米利堅麺粉三拾五匁",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            953,
+            758
+          ],
+          [
+            953,
+            2572
+          ],
+          [
+            1029,
+            758
+          ],
+          [
+            1029,
+            2572
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "是は深鍋か円底の小馬傑中に前記分量の篩分けし白砂糖を投し其中",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            862,
+            750
+          ],
+          [
+            862,
+            2562
+          ],
+          [
+            937,
+            750
+          ],
+          [
+            937,
+            2562
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "に玉子を割落し次に水飴を加へ弱火に当て鉄針金を折曲し、泡殖器か",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            767,
+            728
+          ],
+          [
+            767,
+            2577
+          ],
+          [
+            850,
+            728
+          ],
+          [
+            850,
+            2577
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "竹箸を五六本先を拡げる様為し握持ち徐々と絶へず鍋中の汁を掻交",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            672,
+            670
+          ],
+          [
+            672,
+            2577
+          ],
+          [
+            753,
+            670
+          ],
+          [
+            753,
+            2577
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "食せつゝ稍暖め火を去り尚廿分時内外手を止めず混合し泡を堅く立潴",
+        "isTextline": "true",
+        "confidence": 0.841
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_084.jpg",
+    "img_name": "page_084.jpg"
+  }
+}

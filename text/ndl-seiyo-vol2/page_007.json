@@ -1,0 +1,462 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2964,
+            265
+          ],
+          [
+            2964,
+            2252
+          ],
+          [
+            3011,
+            265
+          ],
+          [
+            3011,
+            2252
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            2120,
+            340
+          ],
+          [
+            2120,
+            375
+          ],
+          [
+            2278,
+            340
+          ],
+          [
+            2278,
+            375
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "同二十二年",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            2762,
+            940
+          ],
+          [
+            2762,
+            2197
+          ],
+          [
+            2850,
+            940
+          ],
+          [
+            2850,
+            2197
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "適宜ヲ塗リ焼クベシ又烹ルヿモアリ",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            2617,
+            864
+          ],
+          [
+            2617,
+            2439
+          ],
+          [
+            2716,
+            864
+          ],
+          [
+            2716,
+            2439
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○又塩漬ノ鮭ハ庖片ヲ以テ横ニ剪ルヿ数ケ所",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            2474,
+            913
+          ],
+          [
+            2474,
+            2412
+          ],
+          [
+            2568,
+            913
+          ],
+          [
+            2568,
+            2412
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一熱湯ヘ投シテ烹ルヿ西洋半時間湯ノ大ヒニ",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            2330,
+            918
+          ],
+          [
+            2330,
+            2430
+          ],
+          [
+            2426,
+            918
+          ],
+          [
+            2426,
+            2430
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "温味ヲ帯ルヲ待テ其湯ヲ去リ新湯ヲ加フ此",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            2184,
+            927
+          ],
+          [
+            2184,
+            2440
+          ],
+          [
+            2274,
+            927
+          ],
+          [
+            2274,
+            2440
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ノ如クスルヿ凡三次温味ノ淡ナルトキニ湯",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            2037,
+            916
+          ],
+          [
+            2037,
+            2440
+          ],
+          [
+            2136,
+            916
+          ],
+          [
+            2136,
+            2440
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "中ヲ出シ小菱粉一合ト牛酪大匙ニ三ツトヲ",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            1904,
+            918
+          ],
+          [
+            1904,
+            2423
+          ],
+          [
+            1994,
+            918
+          ],
+          [
+            1994,
+            2423
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "合セテ汁トナシタルモノヲ十分ニ澆クベシ",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            1466,
+            346
+          ],
+          [
+            1466,
+            381
+          ],
+          [
+            1614,
+            346
+          ],
+          [
+            1614,
+            381
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            1369,
+            845
+          ],
+          [
+            1369,
+            2450
+          ],
+          [
+            1466,
+            845
+          ],
+          [
+            1466,
+            2450
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○○海老ハ烹テ二片ニ割リ皿ヘ盛リ按ニ上ス此〕",
+        "isTextline": "true",
+        "confidence": 0.759
+      },
+      {
+        "boundingBox": [
+          [
+            1219,
+            948
+          ],
+          [
+            1219,
+            2436
+          ],
+          [
+            1322,
+            948
+          ],
+          [
+            1322,
+            2436
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ニ用ユル汁ハ芥子ヲ小一匙酸大一匙「サラデ」",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            1086,
+            932
+          ],
+          [
+            1086,
+            2449
+          ],
+          [
+            1181,
+            932
+          ],
+          [
+            1181,
+            2449
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "油大一匙砂糖小一匙此四品ヲ合セ能ク撹湿",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            968,
+            963
+          ],
+          [
+            968,
+            1168
+          ],
+          [
+            1008,
+            963
+          ],
+          [
+            1008,
+            1168
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "スヘシ",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            802,
+            870
+          ],
+          [
+            802,
+            2430
+          ],
+          [
+            898,
+            870
+          ],
+          [
+            898,
+            2430
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "の蟹ハ烹テ肉ヲ取リ甲ヲ殘シ置キ肉ヲ細末ニ",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            644,
+            914
+          ],
+          [
+            644,
+            2430
+          ],
+          [
+            748,
+            914
+          ],
+          [
+            748,
+            2430
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "剪リ牛酪小一匙小麥粉小一匙ト混加セシノ",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            511,
+            924
+          ],
+          [
+            511,
+            2459
+          ],
+          [
+            605,
+            924
+          ],
+          [
+            605,
+            2459
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "再ヒ其甲ヘ収メ「スタフ」ヘ入レテ焙クベシ食",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            394,
+            1164
+          ],
+          [
+            394,
+            1372
+          ],
+          [
+            443,
+            1164
+          ],
+          [
+            443,
+            1372
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.507
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_007.jpg",
+    "img_name": "page_007.jpg"
+  }
+}

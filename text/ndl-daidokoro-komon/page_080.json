@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            756,
+            156
+          ],
+          [
+            756,
+            173
+          ],
+          [
+            771,
+            156
+          ],
+          [
+            771,
+            173
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "薩",
+        "isTextline": "true",
+        "confidence": 0.339
+      },
+      {
+        "boundingBox": [
+          [
+            803,
+            156
+          ],
+          [
+            803,
+            172
+          ],
+          [
+            821,
+            156
+          ],
+          [
+            821,
+            172
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "150",
+        "isTextline": "true",
+        "confidence": 0.415
+      },
+      {
+        "boundingBox": [
+          [
+            705,
+            157
+          ],
+          [
+            705,
+            173
+          ],
+          [
+            720,
+            157
+          ],
+          [
+            720,
+            173
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.432
+      },
+      {
+        "boundingBox": [
+          [
+            654,
+            157
+          ],
+          [
+            654,
+            174
+          ],
+          [
+            669,
+            157
+          ],
+          [
+            669,
+            174
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "職",
+        "isTextline": "true",
+        "confidence": 0.489
+      },
+      {
+        "boundingBox": [
+          [
+            602,
+            156
+          ],
+          [
+            602,
+            173
+          ],
+          [
+            616,
+            156
+          ],
+          [
+            616,
+            173
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.392
+      },
+      {
+        "boundingBox": [
+          [
+            816,
+            205
+          ],
+          [
+            816,
+            649
+          ],
+          [
+            838,
+            205
+          ],
+          [
+            838,
+            649
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "礬を用ひます。桶なり甕なりに水を入れ、それに明礬を",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            782,
+            202
+          ],
+          [
+            782,
+            650
+          ],
+          [
+            807,
+            202
+          ],
+          [
+            807,
+            650
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "加へて一晩置きますと、どんなに濁つて居る水でも綺麗",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            749,
+            199
+          ],
+          [
+            749,
+            653
+          ],
+          [
+            773,
+            199
+          ],
+          [
+            773,
+            653
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "な水になり、汚濁はすべて桶とか甕とかの底へ沈んで仕",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            735,
+            371
+          ],
+          [
+            735,
+            606
+          ],
+          [
+            746,
+            371
+          ],
+          [
+            746,
+            606
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ほかじやうりゆうはふひやうけつせいじやうはふ",
+        "isTextline": "true",
+        "confidence": 0.402
+      },
+      {
+        "boundingBox": [
+          [
+            715,
+            200
+          ],
+          [
+            715,
+            655
+          ],
+          [
+            738,
+            200
+          ],
+          [
+            738,
+            655
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "舞ふのです。またこの外蒸溜法とか氷結淸淨法なども",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            682,
+            201
+          ],
+          [
+            682,
+            655
+          ],
+          [
+            704,
+            201
+          ],
+          [
+            704,
+            655
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ありますが、これ等はあまり家庭の實用に適しませんか",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            205
+          ],
+          [
+            646,
+            357
+          ],
+          [
+            665,
+            205
+          ],
+          [
+            665,
+            357
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ら省略いたします。",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            615,
+            217
+          ],
+          [
+            615,
+            654
+          ],
+          [
+            636,
+            217
+          ],
+          [
+            636,
+            654
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "また井戸の水などには、水道の水以上に黴菌が居るの",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            580,
+            205
+          ],
+          [
+            580,
+            652
+          ],
+          [
+            603,
+            205
+          ],
+          [
+            603,
+            652
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ですから、さう云ふ生の水を飲みますと、それ等の黴菌",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            546,
+            203
+          ],
+          [
+            546,
+            655
+          ],
+          [
+            570,
+            203
+          ],
+          [
+            570,
+            655
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "がお腹の中へ入りますから、胸テブスだの虎列刺だの赤",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            367,
+            160
+          ],
+          [
+            367,
+            178
+          ],
+          [
+            382,
+            160
+          ],
+          [
+            382,
+            178
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "磁",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            315,
+            161
+          ],
+          [
+            315,
+            179
+          ],
+          [
+            329,
+            161
+          ],
+          [
+            329,
+            179
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.409
+      },
+      {
+        "boundingBox": [
+          [
+            160,
+            159
+          ],
+          [
+            160,
+            176
+          ],
+          [
+            179,
+            159
+          ],
+          [
+            179,
+            176
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "181",
+        "isTextline": "true",
+        "confidence": 0.34
+      },
+      {
+        "boundingBox": [
+          [
+            211,
+            161
+          ],
+          [
+            211,
+            180
+          ],
+          [
+            225,
+            161
+          ],
+          [
+            225,
+            180
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "間",
+        "isTextline": "true",
+        "confidence": 0.33
+      },
+      {
+        "boundingBox": [
+          [
+            438,
+            383
+          ],
+          [
+            438,
+            422
+          ],
+          [
+            448,
+            383
+          ],
+          [
+            448,
+            422
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "びやうき",
+        "isTextline": "true",
+        "confidence": 0.303
+      },
+      {
+        "boundingBox": [
+          [
+            420,
+            201
+          ],
+          [
+            420,
+            648
+          ],
+          [
+            442,
+            201
+          ],
+          [
+            442,
+            648
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "痢だのと云ふ恐らしい病氣になることがありますから、",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            386,
+            204
+          ],
+          [
+            386,
+            657
+          ],
+          [
+            410,
+            204
+          ],
+          [
+            410,
+            657
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "是非共前に述べましたやうな濾過法か清淨法を行つてか",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            353,
+            210
+          ],
+          [
+            353,
+            654
+          ],
+          [
+            377,
+            210
+          ],
+          [
+            377,
+            654
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ら飮むやうにしなければなりません。さう云ふ水は飮む",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            318,
+            209
+          ],
+          [
+            318,
+            654
+          ],
+          [
+            341,
+            209
+          ],
+          [
+            341,
+            654
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ばかりでなく、茶碗でもお皿でも、すべての洗ひ物はこ",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            285,
+            205
+          ],
+          [
+            285,
+            660
+          ],
+          [
+            308,
+            205
+          ],
+          [
+            308,
+            660
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "の水でいたしたいものです。尚ほ清潔にしますには、沸",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            252,
+            209
+          ],
+          [
+            252,
+            657
+          ],
+          [
+            274,
+            209
+          ],
+          [
+            274,
+            657
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "立つたお湯で洗ひ物をすることです。何故なれば、茶碗",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            217,
+            207
+          ],
+          [
+            217,
+            657
+          ],
+          [
+            239,
+            207
+          ],
+          [
+            239,
+            657
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "だのお皿だのに黴菌が附いて居ることがあるのですか",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            184,
+            214
+          ],
+          [
+            184,
+            656
+          ],
+          [
+            205,
+            214
+          ],
+          [
+            205,
+            656
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ら、熱いお湯で洗ふやうにすれば最もも全であります。",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            224
+          ],
+          [
+            149,
+            654
+          ],
+          [
+            172,
+            224
+          ],
+          [
+            172,
+            654
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "生水を飲むのが身體に毒な位ですから、氷を食べるの",
+        "isTextline": "true",
+        "confidence": 0.846
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_080.jpg",
+    "img_name": "page_080.jpg"
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            823,
+            226
+          ],
+          [
+            823,
+            310
+          ],
+          [
+            833,
+            226
+          ],
+          [
+            833,
+            310
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "衛生食物調理法",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            825,
+            579
+          ],
+          [
+            825,
+            597
+          ],
+          [
+            833,
+            579
+          ],
+          [
+            833,
+            597
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "二十",
+        "isTextline": "true",
+        "confidence": 0.45
+      },
+      {
+        "boundingBox": [
+          [
+            801,
+            190
+          ],
+          [
+            801,
+            668
+          ],
+          [
+            818,
+            190
+          ],
+          [
+            818,
+            668
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "其池赤色素茜紅赤大根櫻子など「食用青」豆製青粉(食じたるもの)ズミ",
+        "isTextline": "true",
+        "confidence": 0.724
+      },
+      {
+        "boundingBox": [
+          [
+            787,
+            509
+          ],
+          [
+            787,
+            589
+          ],
+          [
+            795,
+            509
+          ],
+          [
+            795,
+            589
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "}寿竹と用ふる}",
+        "isTextline": "true",
+        "confidence": 0.463
+      },
+      {
+        "boundingBox": [
+          [
+            779,
+            508
+          ],
+          [
+            779,
+            596
+          ],
+          [
+            787,
+            508
+          ],
+          [
+            787,
+            596
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "女兒色謝なり",
+        "isTextline": "true",
+        "confidence": 0.303
+      },
+      {
+        "boundingBox": [
+          [
+            777,
+            186
+          ],
+          [
+            777,
+            674
+          ],
+          [
+            792,
+            186
+          ],
+          [
+            792,
+            674
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "と「インヂゴー」(印度亞)の混合物マラヒツトグリーン(答兒但者なり)と、オーラミン」",
+        "isTextline": "true",
+        "confidence": 0.763
+      },
+      {
+        "boundingBox": [
+          [
+            752,
+            190
+          ],
+          [
+            752,
+            674
+          ],
+          [
+            769,
+            190
+          ],
+          [
+            769,
+            674
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "及澱粉の混合物其他「ラクムス」も無害なり「食用黄」「オーラミン」(四五)に澱粉を混じ",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            728,
+            186
+          ],
+          [
+            728,
+            677
+          ],
+          [
+            745,
+            186
+          ],
+          [
+            745,
+            677
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "又は山梔子欝金粉「ズミ」葉梨の皮を煎じたるもの」其他黄色素には紅藍花番紅",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            706,
+            193
+          ],
+          [
+            706,
+            261
+          ],
+          [
+            718,
+            193
+          ],
+          [
+            718,
+            261
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "花などあり",
+        "isTextline": "true",
+        "confidence": 0.764
+      },
+      {
+        "boundingBox": [
+          [
+            680,
+            190
+          ],
+          [
+            680,
+            678
+          ],
+          [
+            696,
+            190
+          ],
+          [
+            696,
+            678
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "「緑色素、栽薐草黄薄を混合したるもの「褐色素」カラメール(桜桃)甘草「黒",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            658,
+            192
+          ],
+          [
+            658,
+            376
+          ],
+          [
+            670,
+            192
+          ],
+          [
+            670,
+            376
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "色素』シユコラート日本墨",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            629,
+            162
+          ],
+          [
+            629,
+            673
+          ],
+          [
+            648,
+            162
+          ],
+          [
+            648,
+            673
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "右の色素は何れも内務省令第一種第二種の有害物を含有せざる",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            601,
+            160
+          ],
+          [
+            601,
+            676
+          ],
+          [
+            619,
+            160
+          ],
+          [
+            619,
+            676
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "無害のものなり然れども其中に就てマラヒツトグリーンは時と",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            573,
+            167
+          ],
+          [
+            573,
+            562
+          ],
+          [
+            590,
+            167
+          ],
+          [
+            590,
+            562
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "して砒素、亞鉛を含むことあり砒素、亞鉛は毒物なり",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            531,
+            291
+          ],
+          [
+            531,
+            397
+          ],
+          [
+            550,
+            291
+          ],
+          [
+            550,
+            397
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "飲料水の事",
+        "isTextline": "true",
+        "confidence": 0.517
+      },
+      {
+        "boundingBox": [
+          [
+            530,
+            252
+          ],
+          [
+            530,
+            399
+          ],
+          [
+            548,
+            252
+          ],
+          [
+            548,
+            399
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "五飲料水の事",
+        "isTextline": "true",
+        "confidence": 0.618
+      },
+      {
+        "boundingBox": [
+          [
+            411,
+            113
+          ],
+          [
+            411,
+            149
+          ],
+          [
+            426,
+            113
+          ],
+          [
+            426,
+            149
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "大水と地",
+        "isTextline": "true",
+        "confidence": 0.382
+      },
+      {
+        "boundingBox": [
+          [
+            483,
+            167
+          ],
+          [
+            483,
+            664
+          ],
+          [
+            501,
+            167
+          ],
+          [
+            501,
+            664
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "水は飲食物中最必要のものにして凡そ食物中水を含まざるもの",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            456,
+            165
+          ],
+          [
+            456,
+            664
+          ],
+          [
+            476,
+            165
+          ],
+          [
+            476,
+            664
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "殆ど稀なり人體も其四分の三は水より成るものなり斯主要のも",
+        "isTextline": "true",
+        "confidence": 0.901
+      },
+      {
+        "boundingBox": [
+          [
+            430,
+            165
+          ],
+          [
+            430,
+            664
+          ],
+          [
+            449,
+            165
+          ],
+          [
+            449,
+            664
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "のなれども往々有害物を含むが故に常に注意を忘るべからず水",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            403,
+            167
+          ],
+          [
+            403,
+            664
+          ],
+          [
+            423,
+            167
+          ],
+          [
+            423,
+            664
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "に天水、地水、の二別あり天水は雨水、雪水、なり地水は山水、泉水、海水",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            375,
+            161
+          ],
+          [
+            375,
+            399
+          ],
+          [
+            392,
+            161
+          ],
+          [
+            392,
+            399
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "江水、河水、井水、沼水、池水、等なり、",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            164
+          ],
+          [
+            347,
+            662
+          ],
+          [
+            365,
+            164
+          ],
+          [
+            365,
+            662
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "雨水は通常酸性なれども又アルカリ性なることあり此水は急雨",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            163
+          ],
+          [
+            321,
+            664
+          ],
+          [
+            339,
+            163
+          ],
+          [
+            339,
+            664
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "又は人家稠密の地沼澤の邊などに降りたるものは不潔なり否ら",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            293,
+            161
+          ],
+          [
+            293,
+            669
+          ],
+          [
+            312,
+            161
+          ],
+          [
+            312,
+            669
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ざるものは純潔の飲水なり雪水も雨水に似たれども往々不",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            267,
+            159
+          ],
+          [
+            267,
+            670
+          ],
+          [
+            286,
+            159
+          ],
+          [
+            286,
+            670
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "潔物を含む山水、泉水、は湧出の塲所に由て異なれども先づは",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            239,
+            162
+          ],
+          [
+            239,
+            666
+          ],
+          [
+            259,
+            162
+          ],
+          [
+            259,
+            666
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "淸潔なり概して炭酸氣、炭酸石灰、などを含む海水は即潮汐な",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            158
+          ],
+          [
+            212,
+            669
+          ],
+          [
+            231,
+            158
+          ],
+          [
+            231,
+            669
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "り多くの固形分を含む江水、河水、は炭酸石灰などの鹽類を含",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            194,
+            224
+          ],
+          [
+            194,
+            281
+          ],
+          [
+            204,
+            224
+          ],
+          [
+            204,
+            281
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "飲料水の事",
+        "isTextline": "true",
+        "confidence": 0.656
+      },
+      {
+        "boundingBox": [
+          [
+            127,
+            122
+          ],
+          [
+            127,
+            713
+          ],
+          [
+            142,
+            122
+          ],
+          [
+            142,
+            713
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.342
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_023.jpg",
+    "img_name": "page_023.jpg"
+  }
+}

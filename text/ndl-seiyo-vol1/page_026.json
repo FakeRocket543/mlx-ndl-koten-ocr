@@ -1,0 +1,587 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2797,
+            1421
+          ],
+          [
+            2797,
+            2334
+          ],
+          [
+            2889,
+            1421
+          ],
+          [
+            2889,
+            2334
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "○生木實又乾木實ヲ盛テ案ニ上",
+        "isTextline": "true",
+        "confidence": 0.744
+      },
+      {
+        "boundingBox": [
+          [
+            2715,
+            755
+          ],
+          [
+            2715,
+            1210
+          ],
+          [
+            2782,
+            755
+          ],
+          [
+            2782,
+            1210
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "○銕ヲ以テ造リ",
+        "isTextline": "true",
+        "confidence": 0.642
+      },
+      {
+        "boundingBox": [
+          [
+            2690,
+            1469
+          ],
+          [
+            2690,
+            2331
+          ],
+          [
+            2770,
+            1469
+          ],
+          [
+            2770,
+            2331
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ス此載セタル品ニ由テ庖片肉刺ヲ用",
+        "isTextline": "true",
+        "confidence": 0.747
+      },
+      {
+        "boundingBox": [
+          [
+            2600,
+            811
+          ],
+          [
+            2600,
+            1197
+          ],
+          [
+            2687,
+            811
+          ],
+          [
+            2687,
+            1197
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "鍍金シタルモノニ",
+        "isTextline": "true",
+        "confidence": 0.556
+      },
+      {
+        "boundingBox": [
+          [
+            2586,
+            1477
+          ],
+          [
+            2586,
+            2343
+          ],
+          [
+            2671,
+            1477
+          ],
+          [
+            2671,
+            2343
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ユベキアリ又上ノ圖ノ如キ鋏ミヲ用ユルモアリ",
+        "isTextline": "true",
+        "confidence": 0.689
+      },
+      {
+        "boundingBox": [
+          [
+            2487,
+            819
+          ],
+          [
+            2487,
+            1199
+          ],
+          [
+            2576,
+            819
+          ],
+          [
+            2576,
+            1199
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "シテ木實ヲ狭ミ",
+        "isTextline": "true",
+        "confidence": 0.708
+      },
+      {
+        "boundingBox": [
+          [
+            2382,
+            815
+          ],
+          [
+            2382,
+            1196
+          ],
+          [
+            2457,
+            815
+          ],
+          [
+            2457,
+            1196
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "摧ク器ナリ下",
+        "isTextline": "true",
+        "confidence": 0.71
+      },
+      {
+        "boundingBox": [
+          [
+            2270,
+            821
+          ],
+          [
+            2270,
+            1204
+          ],
+          [
+            2358,
+            821
+          ],
+          [
+            2358,
+            1204
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "等ノ品ハ鉄又",
+        "isTextline": "true",
+        "confidence": 0.778
+      },
+      {
+        "boundingBox": [
+          [
+            2171,
+            838
+          ],
+          [
+            2171,
+            1130
+          ],
+          [
+            2242,
+            838
+          ],
+          [
+            2242,
+            1130
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ハ鎮ナミナリ",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            1408,
+            811
+          ],
+          [
+            1408,
+            2377
+          ],
+          [
+            1494,
+            811
+          ],
+          [
+            1494,
+            2377
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○水果ヲ盛ル噐ニシ○食ヲ終テ後圖ノ如キ青玻璃",
+        "isTextline": "true",
+        "confidence": 0.571
+      },
+      {
+        "boundingBox": [
+          [
+            1395,
+            814
+          ],
+          [
+            1395,
+            1272
+          ],
+          [
+            1486,
+            814
+          ],
+          [
+            1486,
+            1272
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○水果ヲ盛ル噐ニシ",
+        "isTextline": "true",
+        "confidence": 0.459
+      },
+      {
+        "boundingBox": [
+          [
+            1303,
+            827
+          ],
+          [
+            1303,
+            2366
+          ],
+          [
+            1387,
+            827
+          ],
+          [
+            1387,
+            2366
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "テ磁ヲ以テ造ル又紅玻璃等ヲ以テ造レルモノヘ",
+        "isTextline": "true",
+        "confidence": 0.535
+      },
+      {
+        "boundingBox": [
+          [
+            1290,
+            836
+          ],
+          [
+            1290,
+            1234
+          ],
+          [
+            1377,
+            836
+          ],
+          [
+            1377,
+            1234
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "テ滋ヲ以テ造ル",
+        "isTextline": "true",
+        "confidence": 0.515
+      },
+      {
+        "boundingBox": [
+          [
+            1206,
+            1554
+          ],
+          [
+            1206,
+            2363
+          ],
+          [
+            1281,
+            1554
+          ],
+          [
+            1281,
+            2363
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "水ヲ入楊枝ヲ浮ベテ案ニ",
+        "isTextline": "true",
+        "confidence": 0.622
+      },
+      {
+        "boundingBox": [
+          [
+            1093,
+            1569
+          ],
+          [
+            1093,
+            1851
+          ],
+          [
+            1175,
+            1569
+          ],
+          [
+            1175,
+            1851
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "上ス各人此",
+        "isTextline": "true",
+        "confidence": 0.611
+      },
+      {
+        "boundingBox": [
+          [
+            995,
+            1562
+          ],
+          [
+            995,
+            1839
+          ],
+          [
+            1057,
+            1562
+          ],
+          [
+            1057,
+            1839
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "レニテ唇ヲ",
+        "isTextline": "true",
+        "confidence": 0.551
+      },
+      {
+        "boundingBox": [
+          [
+            880,
+            1559
+          ],
+          [
+            880,
+            1852
+          ],
+          [
+            966,
+            1559
+          ],
+          [
+            966,
+            1852
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "洗ヒ指頭ヲ",
+        "isTextline": "true",
+        "confidence": 0.658
+      },
+      {
+        "boundingBox": [
+          [
+            864,
+            1681
+          ],
+          [
+            864,
+            1844
+          ],
+          [
+            904,
+            1681
+          ],
+          [
+            904,
+            1844
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "イビノサキ",
+        "isTextline": "true",
+        "confidence": 0.392
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            1558
+          ],
+          [
+            775,
+            2388
+          ],
+          [
+            846,
+            1558
+          ],
+          [
+            846,
+            2388
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "洗ヒテ曽テ膝ヘ懸ケタル木綿巾",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            678,
+            1569
+          ],
+          [
+            678,
+            2375
+          ],
+          [
+            751,
+            1569
+          ],
+          [
+            751,
+            2375
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ヲ以テ水分ヲ拭ヒ取リ楊枝ヲ取",
+        "isTextline": "true",
+        "confidence": 0.747
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            1568
+          ],
+          [
+            568,
+            2059
+          ],
+          [
+            639,
+            1568
+          ],
+          [
+            639,
+            2059
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "リテ用ニ當ツベシ",
+        "isTextline": "true",
+        "confidence": 0.73
+      },
+      {
+        "boundingBox": [
+          [
+            418,
+            1116
+          ],
+          [
+            418,
+            1334
+          ],
+          [
+            472,
+            1116
+          ],
+          [
+            472,
+            1334
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.561
+      },
+      {
+        "boundingBox": [
+          [
+            405,
+            1923
+          ],
+          [
+            405,
+            2144
+          ],
+          [
+            470,
+            1923
+          ],
+          [
+            470,
+            2144
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○十八",
+        "isTextline": "true",
+        "confidence": 0.394
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_026.jpg",
+    "img_name": "page_026.jpg"
+  }
+}

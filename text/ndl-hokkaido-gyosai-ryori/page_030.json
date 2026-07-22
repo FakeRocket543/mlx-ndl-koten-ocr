@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            849,
+            236
+          ],
+          [
+            849,
+            306
+          ],
+          [
+            861,
+            236
+          ],
+          [
+            861,
+            306
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "妹料理",
+        "isTextline": "true",
+        "confidence": 0.715
+      },
+      {
+        "boundingBox": [
+          [
+            844,
+            529
+          ],
+          [
+            844,
+            548
+          ],
+          [
+            856,
+            529
+          ],
+          [
+            856,
+            548
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "三〇",
+        "isTextline": "true",
+        "confidence": 0.479
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            202
+          ],
+          [
+            821,
+            652
+          ],
+          [
+            841,
+            202
+          ],
+          [
+            841,
+            652
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "水に漬けた稀を能く洗ひ、熱湯にしばらく漬け置いて、やがて引き上げて水を切",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            800,
+            204
+          ],
+          [
+            800,
+            647
+          ],
+          [
+            818,
+            204
+          ],
+          [
+            818,
+            647
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "り、椀に盛つたならば、出汁の葛筒を拵へおいてかける、そこへ山葵、生姜などを",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            546
+          ],
+          [
+            798,
+            646
+          ],
+          [
+            813,
+            546
+          ],
+          [
+            813,
+            646
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "”山葵、生姜などを",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            787,
+            203
+          ],
+          [
+            787,
+            257
+          ],
+          [
+            799,
+            203
+          ],
+          [
+            799,
+            257
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "一寸おく。",
+        "isTextline": "true",
+        "confidence": 0.71
+      },
+      {
+        "boundingBox": [
+          [
+            753,
+            276
+          ],
+          [
+            753,
+            403
+          ],
+          [
+            769,
+            276
+          ],
+          [
+            769,
+            403
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○同味噌あへ",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            719,
+            201
+          ],
+          [
+            719,
+            652
+          ],
+          [
+            739,
+            201
+          ],
+          [
+            739,
+            652
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "水に漬けた焔を能く洗つて水気を去り、辛子味噌であへるのである、辛子味噌は",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            199
+          ],
+          [
+            699,
+            591
+          ],
+          [
+            717,
+            199
+          ],
+          [
+            717,
+            591
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "前にある通り、白味噌に少量の砂糖を入れ、灰汁拔き辛子を用うこと。",
+        "isTextline": "true",
+        "confidence": 0.757
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            274
+          ],
+          [
+            670,
+            401
+          ],
+          [
+            688,
+            274
+          ],
+          [
+            688,
+            401
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○同擦子あへ",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            635,
+            195
+          ],
+          [
+            635,
+            650
+          ],
+          [
+            657,
+            195
+          ],
+          [
+            657,
+            650
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "前の通りにして錦を能く洗ひ。五分角位に切つて、擦子大根に醤油に珠礁を少々",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            617,
+            189
+          ],
+          [
+            617,
+            552
+          ],
+          [
+            636,
+            189
+          ],
+          [
+            636,
+            552
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "加へ、出來たならば、餅を能くあへて、上に花鰹を置けば上品。",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            587,
+            240
+          ],
+          [
+            587,
+            403
+          ],
+          [
+            606,
+            240
+          ],
+          [
+            606,
+            403
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "四、蟹(北海道螢)料理",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            560,
+            273
+          ],
+          [
+            560,
+            401
+          ],
+          [
+            577,
+            273
+          ],
+          [
+            577,
+            401
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○壁オムレツ",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            505,
+            112
+          ],
+          [
+            505,
+            723
+          ],
+          [
+            521,
+            112
+          ],
+          [
+            521,
+            723
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一六十六年一月二十一日、二月一日",
+        "isTextline": "true",
+        "confidence": 0.334
+      },
+      {
+        "boundingBox": [
+          [
+            464,
+            203
+          ],
+          [
+            464,
+            649
+          ],
+          [
+            482,
+            203
+          ],
+          [
+            482,
+            649
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "湯煮をした蟹の身を取り出し、小さく切つて玉子を一人前に二個を割り、牛乳二",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            442,
+            200
+          ],
+          [
+            442,
+            650
+          ],
+          [
+            460,
+            200
+          ],
+          [
+            460,
+            650
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "句を入れて、鹽、胡椒少し宛加へ、能くかきまぜてフライバンにラードを引き、鍋",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            422,
+            195
+          ],
+          [
+            422,
+            653
+          ],
+          [
+            441,
+            195
+          ],
+          [
+            441,
+            653
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "の能く焼けた時分を見計つて玉子を入れ、半焼の時に蟹の身を入れ、玉子を二つに",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            403,
+            193
+          ],
+          [
+            403,
+            551
+          ],
+          [
+            419,
+            193
+          ],
+          [
+            419,
+            551
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "折つて一度かへし、中の焼けきらぬうちに皿に盛つて出すことる",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            372,
+            278
+          ],
+          [
+            372,
+            404
+          ],
+          [
+            387,
+            278
+          ],
+          [
+            387,
+            404
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "○蟹フライ",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            340,
+            205
+          ],
+          [
+            340,
+            647
+          ],
+          [
+            356,
+            205
+          ],
+          [
+            356,
+            647
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "茹で上つた蟹の殻を割り、身を大きく取り出して其中へ庖丁を入れ、二つに開い",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            320,
+            202
+          ],
+          [
+            320,
+            645
+          ],
+          [
+            337,
+            202
+          ],
+          [
+            337,
+            645
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "て鹽胡椒を振りかけ、メリケン粉を塗ぶし、玉子の黄身を付け、パン粉で更にまぶ",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            299,
+            195
+          ],
+          [
+            299,
+            617
+          ],
+          [
+            315,
+            195
+          ],
+          [
+            315,
+            617
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "し、ラードで以て紅色の付く迄揚げて皿に盛り、ワースを添へて出すこと。",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            268,
+            276
+          ],
+          [
+            268,
+            407
+          ],
+          [
+            286,
+            276
+          ],
+          [
+            286,
+            407
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "○蟹酢の物",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            236,
+            201
+          ],
+          [
+            236,
+            650
+          ],
+          [
+            253,
+            201
+          ],
+          [
+            253,
+            650
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "類を前の通りに湯煮をして身を取り出しおき、独活を薄く切り、水に漬けて灰汁",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            197
+          ],
+          [
+            216,
+            652
+          ],
+          [
+            233,
+            197
+          ],
+          [
+            233,
+            652
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "を取き、生姜を滲に切りてこれも水に漬け、取り出して盤の身を小さくし、皿に盛",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            197,
+            196
+          ],
+          [
+            197,
+            561
+          ],
+          [
+            211,
+            196
+          ],
+          [
+            211,
+            561
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "つて、上に水を擦つた獨活と生姜とを置き、三杯酢を掛けて出す。",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            177,
+            235
+          ],
+          [
+            177,
+            304
+          ],
+          [
+            187,
+            235
+          ],
+          [
+            187,
+            304
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "盤料経",
+        "isTextline": "true",
+        "confidence": 0.725
+      },
+      {
+        "boundingBox": [
+          [
+            174,
+            527
+          ],
+          [
+            174,
+            545
+          ],
+          [
+            185,
+            527
+          ],
+          [
+            185,
+            545
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "二",
+        "isTextline": "true",
+        "confidence": 0.359
+      },
+      {
+        "boundingBox": [
+          [
+            131,
+            93
+          ],
+          [
+            131,
+            642
+          ],
+          [
+            143,
+            93
+          ],
+          [
+            143,
+            642
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "第四十一年一月二十一年一十四日十同年十一年十一年十一年十一年十一日",
+        "isTextline": "true",
+        "confidence": 0.437
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_030.jpg",
+    "img_name": "page_030.jpg"
+  }
+}

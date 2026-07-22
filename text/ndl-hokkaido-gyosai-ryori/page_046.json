@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            868,
+            91
+          ],
+          [
+            868,
+            730
+          ],
+          [
+            891,
+            91
+          ],
+          [
+            891,
+            730
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一十一年十一年十一年十一年十一日",
+        "isTextline": "true",
+        "confidence": 0.603
+      },
+      {
+        "boundingBox": [
+          [
+            826,
+            243
+          ],
+          [
+            826,
+            313
+          ],
+          [
+            838,
+            243
+          ],
+          [
+            838,
+            313
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "チカ科理",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            537
+          ],
+          [
+            819,
+            557
+          ],
+          [
+            829,
+            537
+          ],
+          [
+            829,
+            557
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "六二",
+        "isTextline": "true",
+        "confidence": 0.443
+      },
+      {
+        "boundingBox": [
+          [
+            796,
+            203
+          ],
+          [
+            796,
+            656
+          ],
+          [
+            816,
+            203
+          ],
+          [
+            816,
+            656
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "である、生姜は前にあつた通りにして、汁計りを味噌に入れて、砂糖を適宜に合ど",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            774,
+            204
+          ],
+          [
+            774,
+            658
+          ],
+          [
+            796,
+            204
+          ],
+          [
+            796,
+            658
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "てよい、味噌を付ける骨の方を下にして焼き、少し焼けたなら、そこで味噌を付け",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            759,
+            202
+          ],
+          [
+            759,
+            437
+          ],
+          [
+            775,
+            202
+          ],
+          [
+            775,
+            437
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "て一寸炙り、裏返して能く焼く焼く焼く焼く焼く焼く焼く焼く焼く焼く焼く焼くのである。",
+        "isTextline": "true",
+        "confidence": 0.702
+      },
+      {
+        "boundingBox": [
+          [
+            725,
+            281
+          ],
+          [
+            725,
+            414
+          ],
+          [
+            743,
+            281
+          ],
+          [
+            743,
+            414
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○チカの吸物",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            688,
+            198
+          ],
+          [
+            688,
+            661
+          ],
+          [
+            711,
+            198
+          ],
+          [
+            711,
+            661
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "吸物はチカの大きな分を頭を落し、頭を明け、能く流つて三枚におろし、尾丈は",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            668,
+            199
+          ],
+          [
+            668,
+            656
+          ],
+          [
+            691,
+            199
+          ],
+          [
+            691,
+            656
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "骨を少しつけて残し、その外は皆骨を取り、両方の身を結んで墜をあて、一時間得",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            647,
+            198
+          ],
+          [
+            647,
+            657
+          ],
+          [
+            670,
+            198
+          ],
+          [
+            670,
+            657
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "おいて一旦湯煮をして椀に入れ、あしらひには薄く折いだ筍を二枚位か、又は松茸",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            626,
+            200
+          ],
+          [
+            626,
+            654
+          ],
+          [
+            650,
+            200
+          ],
+          [
+            650,
+            654
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "を薄く切つたのを二枚かゞ尤も適合し、吸口は木の芽ならば上等である、木の外か",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            201
+          ],
+          [
+            612,
+            421
+          ],
+          [
+            628,
+            201
+          ],
+          [
+            628,
+            421
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ない時には線生姜か三つ葉位が宜しい。",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            579,
+            280
+          ],
+          [
+            579,
+            418
+          ],
+          [
+            596,
+            280
+          ],
+          [
+            596,
+            418
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○チカの胡麻蒸",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            542,
+            206
+          ],
+          [
+            542,
+            656
+          ],
+          [
+            564,
+            206
+          ],
+          [
+            564,
+            656
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "子力を能く洗ひ、鹽をして二時間程おいてからその鹽を洗ひ落し、莢笹の簾の上",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            521,
+            202
+          ],
+          [
+            521,
+            651
+          ],
+          [
+            543,
+            202
+          ],
+          [
+            543,
+            651
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "に並べ、黒胡麻を煎つて上にバラ〳〵と振りかけ、十分間程蒸して口取り又は。混合",
+        "isTextline": "true",
+        "confidence": 0.71
+      },
+      {
+        "boundingBox": [
+          [
+            498,
+            27
+          ],
+          [
+            498,
+            683
+          ],
+          [
+            519,
+            27
+          ],
+          [
+            519,
+            683
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一此度通遠国重要所長崎嘉蕃百五十七軒",
+        "isTextline": "true",
+        "confidence": 0.381
+      },
+      {
+        "boundingBox": [
+          [
+            466,
+            195
+          ],
+          [
+            466,
+            301
+          ],
+          [
+            480,
+            195
+          ],
+          [
+            480,
+            301
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "の所に用ひて善い。",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            433,
+            276
+          ],
+          [
+            433,
+            409
+          ],
+          [
+            449,
+            276
+          ],
+          [
+            449,
+            409
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○チカの昆布巻",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            402,
+            196
+          ],
+          [
+            402,
+            650
+          ],
+          [
+            419,
+            196
+          ],
+          [
+            419,
+            650
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "チカを其檣焼いて青夜昆布か又は利尻昆布などを、水に三時間ほどつけておき、",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            381,
+            193
+          ],
+          [
+            381,
+            652
+          ],
+          [
+            399,
+            193
+          ],
+          [
+            399,
+            652
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "やがて水から上げて程よく切つてチカを卷き、干瓢で二つ巻いてくゝり、二時間宿",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            360,
+            189
+          ],
+          [
+            360,
+            655
+          ],
+          [
+            378,
+            189
+          ],
+          [
+            378,
+            655
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "湯煮して、昆布の軟かになつたならば、汁も減つて来る、そこへ醤油と砂糖とを入",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            340,
+            198
+          ],
+          [
+            340,
+            313
+          ],
+          [
+            353,
+            198
+          ],
+          [
+            353,
+            313
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "れて味をもれば宜い。",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            276
+          ],
+          [
+            309,
+            403
+          ],
+          [
+            322,
+            276
+          ],
+          [
+            322,
+            403
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○チカイのフライ",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            277,
+            196
+          ],
+          [
+            277,
+            659
+          ],
+          [
+            294,
+            196
+          ],
+          [
+            294,
+            659
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "チカを其儘図をして一時間程おいて翼の少しきいた時、一旦洗ひ、布巾で水気を",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            255,
+            199
+          ],
+          [
+            255,
+            651
+          ],
+          [
+            272,
+            199
+          ],
+          [
+            272,
+            651
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ふき取り、メリケン粉を眞適なくつけて、玉子の黄身許りへ水を少し入れてかきま",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            234,
+            194
+          ],
+          [
+            234,
+            528
+          ],
+          [
+            249,
+            194
+          ],
+          [
+            249,
+            528
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "ぜ、これへつけてバン粉を塗ぶし、ヘツトで揚げると好い。",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            213,
+            200
+          ],
+          [
+            213,
+            586
+          ],
+          [
+            228,
+            200
+          ],
+          [
+            228,
+            586
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "其の外鹽焼き、鮓、煮付けて包菜などにしても中々好いものである。",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            170,
+            234
+          ],
+          [
+            170,
+            305
+          ],
+          [
+            181,
+            234
+          ],
+          [
+            181,
+            305
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "鳥賊料理",
+        "isTextline": "true",
+        "confidence": 0.638
+      },
+      {
+        "boundingBox": [
+          [
+            172,
+            530
+          ],
+          [
+            172,
+            553
+          ],
+          [
+            185,
+            530
+          ],
+          [
+            185,
+            553
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "六三",
+        "isTextline": "true",
+        "confidence": 0.447
+      },
+      {
+        "boundingBox": [
+          [
+            130,
+            87
+          ],
+          [
+            130,
+            608
+          ],
+          [
+            141,
+            87
+          ],
+          [
+            141,
+            608
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "議院には同時代にて一、七九、、一六、、九六一一、一、、、、、、、、、、一一、九六",
+        "isTextline": "true",
+        "confidence": 0.384
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_046.jpg",
+    "img_name": "page_046.jpg"
+  }
+}

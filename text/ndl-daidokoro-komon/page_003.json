@@ -1,0 +1,362 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            845,
+            180
+          ],
+          [
+            845,
+            405
+          ],
+          [
+            862,
+            180
+          ],
+          [
+            862,
+            405
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "と申すの外はございません。",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            806,
+            188
+          ],
+          [
+            806,
+            607
+          ],
+          [
+            828,
+            188
+          ],
+          [
+            828,
+            607
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一家の衛生、一家の衛生、一家の經濟、其大半は臺所にある事か",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            767,
+            179
+          ],
+          [
+            767,
+            603
+          ],
+          [
+            789,
+            179
+          ],
+          [
+            789,
+            603
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ら致しますると、臺所は實に一家の中樞機關で、一日",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            729,
+            182
+          ],
+          [
+            729,
+            529
+          ],
+          [
+            748,
+            182
+          ],
+          [
+            748,
+            529
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "も閑却することの出來ぬところであります。",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            690,
+            186
+          ],
+          [
+            690,
+            606
+          ],
+          [
+            711,
+            186
+          ],
+          [
+            711,
+            606
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "今日では各女學校に於きましても、家庭と申すこと",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            650,
+            176
+          ],
+          [
+            650,
+            605
+          ],
+          [
+            673,
+            176
+          ],
+          [
+            673,
+            605
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "に重きを置くと同時に、此臺所則ち庖厨に留意する",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            614,
+            179
+          ],
+          [
+            614,
+            601
+          ],
+          [
+            635,
+            179
+          ],
+          [
+            635,
+            601
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "やうになりまして、各種の料理法は更なり、洗濯法、掃",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            179
+          ],
+          [
+            388,
+            608
+          ],
+          [
+            409,
+            179
+          ],
+          [
+            409,
+            608
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "除法なども研究されることになつて居りますが、此臺",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            351,
+            180
+          ],
+          [
+            351,
+            604
+          ],
+          [
+            372,
+            180
+          ],
+          [
+            372,
+            604
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "所學間ばかりは、理論のみで研究し得られぬ事が多う",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            313,
+            181
+          ],
+          [
+            313,
+            606
+          ],
+          [
+            334,
+            181
+          ],
+          [
+            334,
+            606
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ございますので、著者は一々實地に就いて研究した結",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            270,
+            177
+          ],
+          [
+            270,
+            609
+          ],
+          [
+            294,
+            177
+          ],
+          [
+            294,
+            609
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "果を此書に列ねて、一般婦人方日常の御參考に供しや",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            234,
+            177
+          ],
+          [
+            234,
+            611
+          ],
+          [
+            257,
+            177
+          ],
+          [
+            257,
+            611
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "うと思ひ聊か不適とは存じましたが、『臺所顧問』と題",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            181
+          ],
+          [
+            196,
+            601
+          ],
+          [
+            219,
+            181
+          ],
+          [
+            219,
+            601
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "して出版することに致しました。此書によりまして、",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            157,
+            179
+          ],
+          [
+            157,
+            609
+          ],
+          [
+            181,
+            179
+          ],
+          [
+            181,
+            609
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "尠くとも、臺所一部の改善、若くはお料理の一端に資",
+        "isTextline": "true",
+        "confidence": 0.817
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_003.jpg",
+    "img_name": "page_003.jpg"
+  }
+}

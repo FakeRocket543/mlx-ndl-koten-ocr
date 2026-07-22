@@ -1,0 +1,862 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            907,
+            78
+          ],
+          [
+            907,
+            731
+          ],
+          [
+            922,
+            78
+          ],
+          [
+            922,
+            731
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "大体の一人を一度の大きない。その後には、国際であるが、それということを見ている。それば、これを見てある。それである。彼の内容をしている。それである。",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            847,
+            161
+          ],
+          [
+            847,
+            527
+          ],
+          [
+            863,
+            161
+          ],
+          [
+            863,
+            527
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "邊ト海鰻並ト鯛鮮魚ト鯔一",
+        "isTextline": "true",
+        "confidence": 0.561
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            162
+          ],
+          [
+            822,
+            522
+          ],
+          [
+            838,
+            162
+          ],
+          [
+            838,
+            522
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "娘ト烏賊錆ト鰺餌ト雖",
+        "isTextline": "true",
+        "confidence": 0.676
+      },
+      {
+        "boundingBox": [
+          [
+            797,
+            157
+          ],
+          [
+            797,
+            523
+          ],
+          [
+            812,
+            157
+          ],
+          [
+            812,
+            523
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "鯉ト蛸鐙ト學鰹蒲鉾ト半斤",
+        "isTextline": "true",
+        "confidence": 0.659
+      },
+      {
+        "boundingBox": [
+          [
+            772,
+            168
+          ],
+          [
+            772,
+            248
+          ],
+          [
+            785,
+            168
+          ],
+          [
+            785,
+            248
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "百合根ト山芋",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            163
+          ],
+          [
+            771,
+            523
+          ],
+          [
+            786,
+            163
+          ],
+          [
+            786,
+            523
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "百合根ト山芋大根ト蕪菁胡椒ト蕃椒",
+        "isTextline": "true",
+        "confidence": 0.605
+      },
+      {
+        "boundingBox": [
+          [
+            875,
+            562
+          ],
+          [
+            875,
+            575
+          ],
+          [
+            887,
+            562
+          ],
+          [
+            887,
+            575
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "二",
+        "isTextline": "true",
+        "confidence": 0.428
+      },
+      {
+        "boundingBox": [
+          [
+            746,
+            168
+          ],
+          [
+            746,
+            251
+          ],
+          [
+            759,
+            168
+          ],
+          [
+            759,
+            251
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "焼豆腐ト豆腐",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            155
+          ],
+          [
+            718,
+            671
+          ],
+          [
+            736,
+            155
+          ],
+          [
+            736,
+            671
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "総テ同一味ノモノハ姦悪ヲ招キ易シ故ニ其取合セハ通常警味吻ニハ甘味物、膏痕物ニハ",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            692,
+            155
+          ],
+          [
+            692,
+            673
+          ],
+          [
+            710,
+            155
+          ],
+          [
+            710,
+            673
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "淡白物、肉類ニハ野菜類、汁物ニハ固形物、硬キ物ニハ軟キ物又陰ノモノニハ海ノ",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            665,
+            149
+          ],
+          [
+            665,
+            677
+          ],
+          [
+            684,
+            149
+          ],
+          [
+            684,
+            677
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "モノト云フ如ク勉メテ性ノ異ナルモノヲ撰フヲ可トス例之ハ大豆ト昆布、若布ト筍トヲ",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            640,
+            154
+          ],
+          [
+            640,
+            651
+          ],
+          [
+            658,
+            154
+          ],
+          [
+            658,
+            651
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "煮馬齢薯甘藷ハ油又ハバターニテ焙キ脂肪気ノモノハ酢氣ノモノト取合スルカ如シ",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            614,
+            150
+          ],
+          [
+            614,
+            663
+          ],
+          [
+            632,
+            150
+          ],
+          [
+            632,
+            663
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "盛方ニ就テハ可成器ノ中央ニ配置シ其ノ縁ニ汁又ハ飯粒等ノ附著セサル様心掛クヘシ",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            223
+          ],
+          [
+            586,
+            365
+          ],
+          [
+            602,
+            223
+          ],
+          [
+            602,
+            365
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "第三節食ノ習慣",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            562,
+            152
+          ],
+          [
+            562,
+            676
+          ],
+          [
+            578,
+            152
+          ],
+          [
+            578,
+            676
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "食ハ土地ニ依リ人ニ依リ各習慣ヲ異ニス故ニ遽ニ之ヲ變セントスルハ宜シカラス漸ヲ追",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            153
+          ],
+          [
+            537,
+            288
+          ],
+          [
+            552,
+            153
+          ],
+          [
+            552,
+            288
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ヒテ其慣性ヲ養フヘシ",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            516,
+            29
+          ],
+          [
+            516,
+            69
+          ],
+          [
+            526,
+            29
+          ],
+          [
+            526,
+            69
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.509
+      },
+      {
+        "boundingBox": [
+          [
+            515,
+            715
+          ],
+          [
+            515,
+            744
+          ],
+          [
+            527,
+            715
+          ],
+          [
+            527,
+            744
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "四絃",
+        "isTextline": "true",
+        "confidence": 0.409
+      },
+      {
+        "boundingBox": [
+          [
+            503,
+            67
+          ],
+          [
+            503,
+            716
+          ],
+          [
+            519,
+            67
+          ],
+          [
+            519,
+            716
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "(22212).昭和26.119).昭和465)1196.19.19.19.19.19.19.19.19.19.19.19.19.19.19.196.19.6.19.19.19.19.19.196",
+        "isTextline": "true",
+        "confidence": 0.522
+      },
+      {
+        "boundingBox": [
+          [
+            463,
+            220
+          ],
+          [
+            463,
+            449
+          ],
+          [
+            482,
+            220
+          ],
+          [
+            482,
+            449
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "第四節炊事用材料ノ取扱方",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            440,
+            153
+          ],
+          [
+            440,
+            563
+          ],
+          [
+            457,
+            153
+          ],
+          [
+            457,
+            563
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "調理ニ用ヰル食品薪炭並ニ水ノ取扱ニ就テ左ニ二三ノ要件ヲ示スヘシ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            415,
+            -14
+          ],
+          [
+            415,
+            531
+          ],
+          [
+            433,
+            -14
+          ],
+          [
+            433,
+            531
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.338
+      },
+      {
+        "boundingBox": [
+          [
+            413,
+            163
+          ],
+          [
+            413,
+            673
+          ],
+          [
+            431,
+            163
+          ],
+          [
+            431,
+            673
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "一、水ニハ軟水ト硬水トアリ軟水トハ窯類ヲ含ムコト少ナキモノヲ云ヒ硬水ハ其",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            387,
+            170
+          ],
+          [
+            387,
+            668
+          ],
+          [
+            406,
+            170
+          ],
+          [
+            406,
+            668
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "多キモノヲ云フ硬水ニテ食物ヲ煮又ハ茶ヲ煎スル時ハ煮エ難クシテ味悪シ之ニ反シ",
+        "isTextline": "true",
+        "confidence": 0.903
+      },
+      {
+        "boundingBox": [
+          [
+            361,
+            172
+          ],
+          [
+            361,
+            671
+          ],
+          [
+            379,
+            172
+          ],
+          [
+            379,
+            671
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "テ新水ハ最モ討理ニ適スルヲ以テ経済上陽カラサル益アリ若シ調理ノ際軟水ヲ得始",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            340,
+            175
+          ],
+          [
+            340,
+            386
+          ],
+          [
+            354,
+            175
+          ],
+          [
+            354,
+            386
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "キ時ハ食用曹達ヲ入レテ使用スヘシ",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            311,
+            168
+          ],
+          [
+            311,
+            667
+          ],
+          [
+            329,
+            168
+          ],
+          [
+            329,
+            667
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "一、總テ食品ハ調理ニ先チ一々之ヲ秤量シテ過不及ナキコトニ注意スヘシ斯クスルト",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            287,
+            173
+          ],
+          [
+            287,
+            494
+          ],
+          [
+            303,
+            173
+          ],
+          [
+            303,
+            494
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "キハ味ニ不同ナク時間ヲ徒費セス仕損シ等ノ憂少ナシ",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            259,
+            158
+          ],
+          [
+            259,
+            668
+          ],
+          [
+            279,
+            158
+          ],
+          [
+            279,
+            668
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "三、時間ノ節用ハ軍隊炊爨ニ於テ殊ニ緊要ナリ彼ノ熟流法、摺鉢ニテ摺リ潰ス法或ハ",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            232,
+            169
+          ],
+          [
+            232,
+            665
+          ],
+          [
+            253,
+            169
+          ],
+          [
+            253,
+            665
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "叩キテ潰ス法ノ如キ肉換器械ヲ應用シ得ルモノハ可成之ニ據ルヘシ此器械ハ味噌ヲ",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            171
+          ],
+          [
+            212,
+            346
+          ],
+          [
+            226,
+            171
+          ],
+          [
+            226,
+            346
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "挽キ消ス等ニハ最モ適當ナリ",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            181,
+            163
+          ],
+          [
+            181,
+            666
+          ],
+          [
+            200,
+            163
+          ],
+          [
+            200,
+            666
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "四、廢発物ヲ生シタル時如何ニ之ヲ利用スヘキカハ其材料ニ依リ同カラサルモ例之ハ",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            154,
+            159
+          ],
+          [
+            154,
+            672
+          ],
+          [
+            174,
+            159
+          ],
+          [
+            174,
+            672
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "魚鳥ノ骨等ハ煮出汁ノ原料又ハ味噌汁ノ味付トナシ其肉ノ切屑ハ汁ノ実ニ混和スル",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            132,
+            552
+          ],
+          [
+            132,
+            564
+          ],
+          [
+            143,
+            552
+          ],
+          [
+            143,
+            564
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "同一一",
+        "isTextline": "true",
+        "confidence": 0.383
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_010.jpg",
+    "img_name": "page_010.jpg"
+  }
+}

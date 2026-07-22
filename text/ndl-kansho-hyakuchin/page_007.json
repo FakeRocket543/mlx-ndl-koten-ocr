@@ -1,0 +1,987 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            882,
+            37
+          ],
+          [
+            882,
+            675
+          ],
+          [
+            900,
+            37
+          ],
+          [
+            900,
+            675
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.47
+      },
+      {
+        "boundingBox": [
+          [
+            877,
+            134
+          ],
+          [
+            877,
+            692
+          ],
+          [
+            897,
+            134
+          ],
+          [
+            897,
+            692
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            868,
+            139
+          ],
+          [
+            868,
+            679
+          ],
+          [
+            886,
+            139
+          ],
+          [
+            886,
+            679
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            834,
+            146
+          ],
+          [
+            834,
+            639
+          ],
+          [
+            858,
+            146
+          ],
+          [
+            858,
+            639
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "位にならべ置またいもを一遍監又爾いもと幾重もしきて竹篠にておさへ圧を批能の",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            825,
+            146
+          ],
+          [
+            825,
+            314
+          ],
+          [
+            838,
+            146
+          ],
+          [
+            838,
+            314
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "よふに切て大鉢に盛るなり",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            139
+          ],
+          [
+            798,
+            641
+          ],
+          [
+            820,
+            139
+          ],
+          [
+            820,
+            641
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "養部いも区分大きなるいもを生にて剥ぎつと湯点し刻其上へ飯を二分程の厚さにむ",
+        "isTextline": "true",
+        "confidence": 0.719
+      },
+      {
+        "boundingBox": [
+          [
+            779,
+            143
+          ],
+          [
+            779,
+            645
+          ],
+          [
+            800,
+            143
+          ],
+          [
+            800,
+            645
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "らなく一面に置○蒸発の湯尾備流しを紅藍染音効染院金梁三色にして担穢とりよろ",
+        "isTextline": "true",
+        "confidence": 0.716
+      },
+      {
+        "boundingBox": [
+          [
+            762,
+            148
+          ],
+          [
+            762,
+            525
+          ],
+          [
+            781,
+            148
+          ],
+          [
+            781,
+            525
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "しく置ならべ小口より卷布帛につゝみ緊とかためて小口切にす",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            740,
+            131
+          ],
+          [
+            740,
+            637
+          ],
+          [
+            762,
+            131
+          ],
+          [
+            762,
+            637
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "義難卵懐いもむしいもを隠尼篩遺しにして養金の粉にて染鶏卵の黄子の大さにまる",
+        "isTextline": "true",
+        "confidence": 0.686
+      },
+      {
+        "boundingBox": [
+          [
+            720,
+            145
+          ],
+          [
+            720,
+            641
+          ],
+          [
+            740,
+            145
+          ],
+          [
+            740,
+            641
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "め○汁の精稔葛のごとく烹きて蔀の桶の粉を堅く溲上をまきて蒸小口切りとするな",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            135
+          ],
+          [
+            703,
+            182
+          ],
+          [
+            710,
+            135
+          ],
+          [
+            710,
+            182
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "みなべし",
+        "isTextline": "true",
+        "confidence": 0.361
+      },
+      {
+        "boundingBox": [
+          [
+            681,
+            140
+          ],
+          [
+            681,
+            640
+          ],
+          [
+            704,
+            140
+          ],
+          [
+            704,
+            640
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "蜜津津伊予いも柏釜のごとく蜜柑の類をとり漁いも百日粳米醬砂糖各三十匁連合",
+        "isTextline": "true",
+        "confidence": 0.772
+      },
+      {
+        "boundingBox": [
+          [
+            662,
+            142
+          ],
+          [
+            662,
+            637
+          ],
+          [
+            684,
+            142
+          ],
+          [
+            684,
+            637
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "せ蜜柑の中へ入稲醤油にて烹際乾にして切て造ふ○丸盞五本廻りよりはさみ糸にて",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            142
+          ],
+          [
+            646,
+            454
+          ],
+          [
+            666,
+            142
+          ],
+          [
+            666,
+            454
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "括り小口切にするもよし○",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            620,
+            135
+          ],
+          [
+            620,
+            637
+          ],
+          [
+            645,
+            135
+          ],
+          [
+            645,
+            637
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "シユブンいも「イ」諸篩にてふるひ糊の如くに烹き堅め",
+        "isTextline": "true",
+        "confidence": 0.761
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            143
+          ],
+          [
+            612,
+            294
+          ],
+          [
+            625,
+            143
+          ],
+          [
+            625,
+            294
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "も菓子にも好次第つかふ",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            126
+          ],
+          [
+            586,
+            626
+          ],
+          [
+            606,
+            126
+          ],
+          [
+            606,
+            626
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "〻水引いも生にて竪に片て細く切り中をくゝりて焙炉にかけるなり手ぎは第一なり",
+        "isTextline": "true",
+        "confidence": 0.764
+      },
+      {
+        "boundingBox": [
+          [
+            566,
+            130
+          ],
+          [
+            566,
+            626
+          ],
+          [
+            588,
+            130
+          ],
+          [
+            588,
+            626
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "打込いも生にてをろし石砂糖とまぜ合せ竹のつヽ中へ小口を懸とくヽりむして竹を",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            553,
+            140
+          ],
+          [
+            553,
+            347
+          ],
+          [
+            569,
+            140
+          ],
+          [
+            569,
+            347
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "わり中のみをいだし菓子につかふ",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            504,
+            667
+          ],
+          [
+            504,
+            714
+          ],
+          [
+            512,
+            667
+          ],
+          [
+            512,
+            714
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一四月二日",
+        "isTextline": "true",
+        "confidence": 0.367
+      },
+      {
+        "boundingBox": [
+          [
+            485,
+            120
+          ],
+          [
+            485,
+            676
+          ],
+          [
+            499,
+            120
+          ],
+          [
+            499,
+            676
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一一一一九一、一九、一九、一九六、一九、一九、一九、一九、一九、一九、一九、一九、一九、一九、一九、一九九一九",
+        "isTextline": "true",
+        "confidence": 0.449
+      },
+      {
+        "boundingBox": [
+          [
+            438,
+            250
+          ],
+          [
+            438,
+            340
+          ],
+          [
+            446,
+            250
+          ],
+          [
+            446,
+            340
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "同断断同三十七",
+        "isTextline": "true",
+        "confidence": 0.377
+      },
+      {
+        "boundingBox": [
+          [
+            425,
+            128
+          ],
+          [
+            425,
+            633
+          ],
+          [
+            441,
+            128
+          ],
+          [
+            441,
+            633
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "瘡頸汁いも生にて擦し裏詰と等分にすりまぜ味噌汁をよくたきて冷し脱これにて展",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            410,
+            137
+          ],
+          [
+            410,
+            339
+          ],
+          [
+            421,
+            137
+          ],
+          [
+            421,
+            339
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "遣ふなり青苔末をひとより入る",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            389,
+            133
+          ],
+          [
+            389,
+            482
+          ],
+          [
+            402,
+            133
+          ],
+          [
+            402,
+            482
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "いも冷物生にて左の貌など軽火静に切みづにひやしてよし",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            369,
+            136
+          ],
+          [
+            369,
+            628
+          ],
+          [
+            385,
+            136
+          ],
+          [
+            385,
+            628
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "鶏卵捌いも蒸いもを蒸馬馬竿籃にて濾し組にて色をつけ白礬を少し入て交あわせ漆の",
+        "isTextline": "true",
+        "confidence": 0.787
+      },
+      {
+        "boundingBox": [
+          [
+            348,
+            138
+          ],
+          [
+            348,
+            630
+          ],
+          [
+            365,
+            138
+          ],
+          [
+            365,
+            630
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "ごとく取○干二いもお絹を水にてとき稀葛のごとく烹き冷し置是にていもの精の末",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            329,
+            140
+          ],
+          [
+            329,
+            629
+          ],
+          [
+            345,
+            140
+          ],
+          [
+            345,
+            629
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "をだんどのごとく溲一分後に展し有の紅染の棒のいもを卷きざつと蒸して冷し小口",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            313,
+            142
+          ],
+          [
+            313,
+            225
+          ],
+          [
+            324,
+            142
+          ],
+          [
+            324,
+            225
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "切とするなり",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            310,
+            142
+          ],
+          [
+            310,
+            219
+          ],
+          [
+            320,
+            142
+          ],
+          [
+            320,
+            219
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "もとすくなく",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            292,
+            133
+          ],
+          [
+            292,
+            630
+          ],
+          [
+            307,
+            133
+          ],
+          [
+            307,
+            630
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "三種取合いもいも、菓子、慈姑、三色等分におろし蒸熟てよろしくとるなり調理は好",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            274,
+            148
+          ],
+          [
+            274,
+            187
+          ],
+          [
+            286,
+            148
+          ],
+          [
+            286,
+            187
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "しだい",
+        "isTextline": "true",
+        "confidence": 0.712
+      },
+      {
+        "boundingBox": [
+          [
+            254,
+            132
+          ],
+          [
+            254,
+            498
+          ],
+          [
+            267,
+            132
+          ],
+          [
+            267,
+            498
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "煤出しいも短冊形にきり油にてあげから〳〵となるを度とす",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            234,
+            133
+          ],
+          [
+            234,
+            640
+          ],
+          [
+            251,
+            133
+          ],
+          [
+            251,
+            640
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "新割媒出しいも生にて一寸五分方厚さ七分ぞどにきり油にてあげ釜茶園に入生醤油",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            138
+          ],
+          [
+            216,
+            532
+          ],
+          [
+            231,
+            138
+          ],
+          [
+            231,
+            532
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "かけおろし蘿蔔上おきにていだす又山葵みその収みそもよろし",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            138
+          ],
+          [
+            196,
+            626
+          ],
+          [
+            212,
+            138
+          ],
+          [
+            212,
+            626
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "ハンペアいも十二いもの靴を水にてうすくとき葛湯の如くたき冷し置○生の部をお",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            177,
+            135
+          ],
+          [
+            177,
+            638
+          ],
+          [
+            194,
+            135
+          ],
+          [
+            194,
+            638
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "ろし豆腐と生麩を少しづヽ入れ有の精の烹きたる汁にて糊のごとく溲合せ蓋茶はん一",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            158,
+            142
+          ],
+          [
+            158,
+            510
+          ],
+          [
+            174,
+            142
+          ],
+          [
+            174,
+            510
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "にいれ茶わん共に落し葛籠かけ又は山葵味噌をかけたるもよし",
+        "isTextline": "true",
+        "confidence": 0.716
+      },
+      {
+        "boundingBox": [
+          [
+            138,
+            127
+          ],
+          [
+            138,
+            534
+          ],
+          [
+            154,
+            127
+          ],
+          [
+            154,
+            534
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "結まき松露生にてをろし松露を中へいれ丸めむして吸物につかふ",
+        "isTextline": "true",
+        "confidence": 0.788
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 731,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/kansho-hyakuchin/page_007.jpg",
+    "img_name": "page_007.jpg"
+  }
+}

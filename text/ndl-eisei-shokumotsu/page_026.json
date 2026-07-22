@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            883,
+            150
+          ],
+          [
+            883,
+            733
+          ],
+          [
+            896,
+            150
+          ],
+          [
+            896,
+            733
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・",
+        "isTextline": "true",
+        "confidence": 0.444
+      },
+      {
+        "boundingBox": [
+          [
+            880,
+            27
+          ],
+          [
+            880,
+            623
+          ],
+          [
+            894,
+            27
+          ],
+          [
+            894,
+            623
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.456
+      },
+      {
+        "boundingBox": [
+          [
+            758,
+            107
+          ],
+          [
+            758,
+            144
+          ],
+          [
+            773,
+            107
+          ],
+          [
+            773,
+            144
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "欧水と礪",
+        "isTextline": "true",
+        "confidence": 0.445
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            216
+          ],
+          [
+            819,
+            303
+          ],
+          [
+            828,
+            216
+          ],
+          [
+            828,
+            303
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "衛生食物調理法",
+        "isTextline": "true",
+        "confidence": 0.744
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            576
+          ],
+          [
+            821,
+            605
+          ],
+          [
+            832,
+            576
+          ],
+          [
+            832,
+            605
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "二十六",
+        "isTextline": "true",
+        "confidence": 0.391
+      },
+      {
+        "boundingBox": [
+          [
+            793,
+            155
+          ],
+          [
+            793,
+            666
+          ],
+          [
+            814,
+            155
+          ],
+          [
+            814,
+            666
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "水に軟水、硬水、と云ふことあり之れ調理に主要なる件なり軟水と",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            161
+          ],
+          [
+            765,
+            666
+          ],
+          [
+            785,
+            161
+          ],
+          [
+            785,
+            666
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "は石灰鹽類を含む少きものを云ひ硬水とは多くふくむものを云",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            737,
+            158
+          ],
+          [
+            737,
+            666
+          ],
+          [
+            758,
+            158
+          ],
+          [
+            758,
+            666
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ふなり硬水は硫酸石灰、即硫酸カルキ等を多量に含みて味、清凉な",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            709,
+            159
+          ],
+          [
+            709,
+            663
+          ],
+          [
+            730,
+            159
+          ],
+          [
+            730,
+            663
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "れども食物を炎又は茶を煎するときは食は炎へ難く茶は味あし",
+        "isTextline": "true",
+        "confidence": 0.91
+      },
+      {
+        "boundingBox": [
+          [
+            682,
+            159
+          ],
+          [
+            682,
+            664
+          ],
+          [
+            702,
+            159
+          ],
+          [
+            702,
+            664
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "し又汚物の洗濯に用るも硬水は垢脱し難し往昔より婦女は日向",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            655,
+            159
+          ],
+          [
+            655,
+            665
+          ],
+          [
+            675,
+            159
+          ],
+          [
+            675,
+            665
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "水などゝ稱ひて漸く日に晒し置き石灰塩類の沈澱を待ちて洗濯",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            627,
+            159
+          ],
+          [
+            627,
+            666
+          ],
+          [
+            647,
+            159
+          ],
+          [
+            647,
+            666
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "し來りしは此理なり又沸騰すれば軟水となれども冷却すれば再",
+        "isTextline": "true",
+        "confidence": 0.911
+      },
+      {
+        "boundingBox": [
+          [
+            600,
+            158
+          ],
+          [
+            600,
+            664
+          ],
+          [
+            620,
+            158
+          ],
+          [
+            620,
+            664
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "び硬水となる也此軟硬を檢せんには石鹸を溶し見るべし硬水に",
+        "isTextline": "true",
+        "confidence": 0.913
+      },
+      {
+        "boundingBox": [
+          [
+            571,
+            154
+          ],
+          [
+            571,
+            664
+          ],
+          [
+            592,
+            154
+          ],
+          [
+            592,
+            664
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "は溶け雑し軟水は洗濯、曝露、蒸炎、染彩等に適し石鹸は過半溶解し",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            544,
+            155
+          ],
+          [
+            544,
+            666
+          ],
+          [
+            565,
+            155
+          ],
+          [
+            565,
+            666
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "染彩、曝帛、は能く艶色を爲し茶は能く浸出し豆類肉類、肉類、は速に軟化",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            520,
+            159
+          ],
+          [
+            520,
+            267
+          ],
+          [
+            531,
+            159
+          ],
+          [
+            531,
+            267
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "するものなり",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            467,
+            247
+          ],
+          [
+            467,
+            394
+          ],
+          [
+            482,
+            247
+          ],
+          [
+            482,
+            394
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "六中毒物の事",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            429,
+            158
+          ],
+          [
+            429,
+            665
+          ],
+          [
+            447,
+            158
+          ],
+          [
+            447,
+            665
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "飮食物の調理上最も注意すべきものは中毒物なり其二つ三つを",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            382,
+            108
+          ],
+          [
+            382,
+            119
+          ],
+          [
+            393,
+            108
+          ],
+          [
+            393,
+            119
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "畢竟",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            108
+          ],
+          [
+            388,
+            142
+          ],
+          [
+            398,
+            108
+          ],
+          [
+            398,
+            142
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "魚類の中",
+        "isTextline": "true",
+        "confidence": 0.577
+      },
+      {
+        "boundingBox": [
+          [
+            405,
+            158
+          ],
+          [
+            405,
+            231
+          ],
+          [
+            420,
+            158
+          ],
+          [
+            420,
+            231
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "擧ぐれば",
+        "isTextline": "true",
+        "confidence": 0.719
+      },
+      {
+        "boundingBox": [
+          [
+            374,
+            154
+          ],
+          [
+            374,
+            669
+          ],
+          [
+            394,
+            154
+          ],
+          [
+            394,
+            669
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "魚類には「ふぐ」と云ふ一種の有毒物を含む魚あり食ふべからず其",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            157
+          ],
+          [
+            347,
+            665
+          ],
+          [
+            367,
+            157
+          ],
+          [
+            367,
+            665
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "外青魚、織、鮭、鮪なども變敗するときは烈しき毒を生ずるものなり",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            320,
+            157
+          ],
+          [
+            320,
+            663
+          ],
+          [
+            340,
+            157
+          ],
+          [
+            340,
+            663
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "此毒は如何なる物質の分解なるやは未だ判明せざれども毒に中",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            292,
+            157
+          ],
+          [
+            292,
+            664
+          ],
+          [
+            313,
+            157
+          ],
+          [
+            313,
+            664
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "れば顛面は赤くなり頭痛眩暈して動気高ぶり皮膚に穿麻疹と云",
+        "isTextline": "true",
+        "confidence": 0.91
+      },
+      {
+        "boundingBox": [
+          [
+            265,
+            152
+          ],
+          [
+            265,
+            669
+          ],
+          [
+            285,
+            152
+          ],
+          [
+            285,
+            669
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "ふものを發することあり俗に之を(醉)と云ふ去りながら発敗せん",
+        "isTextline": "true",
+        "confidence": 0.911
+      },
+      {
+        "boundingBox": [
+          [
+            237,
+            154
+          ],
+          [
+            237,
+            662
+          ],
+          [
+            257,
+            154
+          ],
+          [
+            257,
+            662
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "とする即生の悪いと云位なれば能く炎又は強き階などを注けて",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            210,
+            154
+          ],
+          [
+            210,
+            662
+          ],
+          [
+            231,
+            154
+          ],
+          [
+            231,
+            662
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "用れば良し獣肉中毒の原因は化學的の毒なりと云ふ此毒は公徴",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            192,
+            216
+          ],
+          [
+            192,
+            277
+          ],
+          [
+            202,
+            216
+          ],
+          [
+            202,
+            277
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "中世特の事",
+        "isTextline": "true",
+        "confidence": 0.717
+      },
+      {
+        "boundingBox": [
+          [
+            126,
+            33
+          ],
+          [
+            126,
+            705
+          ],
+          [
+            143,
+            33
+          ],
+          [
+            143,
+            705
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.372
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_026.jpg",
+    "img_name": "page_026.jpg"
+  }
+}

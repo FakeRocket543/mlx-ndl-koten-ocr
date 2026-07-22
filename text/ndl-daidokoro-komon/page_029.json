@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            814,
+            139
+          ],
+          [
+            814,
+            155
+          ],
+          [
+            828,
+            139
+          ],
+          [
+            828,
+            155
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "↓",
+        "isTextline": "true",
+        "confidence": 0.39
+      },
+      {
+        "boundingBox": [
+          [
+            763,
+            141
+          ],
+          [
+            763,
+            157
+          ],
+          [
+            777,
+            141
+          ],
+          [
+            777,
+            157
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.429
+      },
+      {
+        "boundingBox": [
+          [
+            712,
+            142
+          ],
+          [
+            712,
+            158
+          ],
+          [
+            726,
+            142
+          ],
+          [
+            726,
+            158
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.332
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            143
+          ],
+          [
+            659,
+            161
+          ],
+          [
+            674,
+            143
+          ],
+          [
+            674,
+            161
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.349
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            190
+          ],
+          [
+            822,
+            484
+          ],
+          [
+            846,
+            190
+          ],
+          [
+            846,
+            484
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "も使へる誠に便利なものであります。",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            788,
+            191
+          ],
+          [
+            788,
+            634
+          ],
+          [
+            818,
+            191
+          ],
+          [
+            818,
+            634
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "〔動笊〕魚を煮ます時に、ぢかに煮ますと焦げつき気ひ",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            756,
+            189
+          ],
+          [
+            756,
+            629
+          ],
+          [
+            782,
+            189
+          ],
+          [
+            782,
+            629
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ものですが、この敷筑を敷きますと决して焦げ附いたり",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            191
+          ],
+          [
+            722,
+            628
+          ],
+          [
+            750,
+            191
+          ],
+          [
+            750,
+            628
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "崩れたりする憂がありません。若しまたこの筆が無かつ",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            687,
+            188
+          ],
+          [
+            687,
+            631
+          ],
+          [
+            718,
+            188
+          ],
+          [
+            718,
+            631
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "た時には、竹の皮を細く裂いてそれを十文字に銅の底へ",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            190
+          ],
+          [
+            652,
+            379
+          ],
+          [
+            674,
+            190
+          ],
+          [
+            674,
+            379
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "敷いても宜しいのです。",
+        "isTextline": "true",
+        "confidence": 0.763
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            195
+          ],
+          [
+            618,
+            631
+          ],
+          [
+            649,
+            195
+          ],
+          [
+            649,
+            631
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "〔小楊枝の消毒〕食後に小楊枝を使はない人は殆んど無",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            587,
+            193
+          ],
+          [
+            587,
+            630
+          ],
+          [
+            613,
+            193
+          ],
+          [
+            613,
+            630
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "いでせうが、あれはよく〳〵考へて見ますと、實際氣味",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            552,
+            192
+          ],
+          [
+            552,
+            631
+          ],
+          [
+            580,
+            192
+          ],
+          [
+            580,
+            631
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "の惡いものです。大底の人は袋から直ぐ楊子箱へ出して",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            487,
+            94
+          ],
+          [
+            487,
+            682
+          ],
+          [
+            502,
+            94
+          ],
+          [
+            502,
+            682
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "一〇、、、、、、、、、、、、、、、、、、、、〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、、、、、、、、〇〇、〇〇、〇〇〇〇、〇〇〇〇、〇〇、〇〇、〇〇〇、〇〇、〇〇〇、〇〇〇、〇〇、〇〇、〇〇、",
+        "isTextline": "true",
+        "confidence": 0.546
+      },
+      {
+        "boundingBox": [
+          [
+            432,
+            189
+          ],
+          [
+            432,
+            625
+          ],
+          [
+            452,
+            189
+          ],
+          [
+            452,
+            625
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "その儘使ふのですが、それを拵へる元を糺せば、器械で",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            399,
+            183
+          ],
+          [
+            399,
+            630
+          ],
+          [
+            419,
+            183
+          ],
+          [
+            419,
+            630
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "削るのならば兎も角、大概は手で削つたものです。そし",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            381,
+            140
+          ],
+          [
+            381,
+            157
+          ],
+          [
+            396,
+            140
+          ],
+          [
+            396,
+            157
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "図",
+        "isTextline": "true",
+        "confidence": 0.371
+      },
+      {
+        "boundingBox": [
+          [
+            364,
+            185
+          ],
+          [
+            364,
+            628
+          ],
+          [
+            385,
+            185
+          ],
+          [
+            385,
+            628
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "て楊枝などを削る人は、どうせ清潔な手の人は無し。病",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            141
+          ],
+          [
+            330,
+            156
+          ],
+          [
+            345,
+            141
+          ],
+          [
+            345,
+            156
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.353
+      },
+      {
+        "boundingBox": [
+          [
+            348,
+            433
+          ],
+          [
+            348,
+            451
+          ],
+          [
+            357,
+            433
+          ],
+          [
+            357,
+            451
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "六日",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            183
+          ],
+          [
+            330,
+            628
+          ],
+          [
+            350,
+            183
+          ],
+          [
+            350,
+            628
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "人や皮膚病なども多いだらうと思ふのです。そんな人の",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            278,
+            140
+          ],
+          [
+            278,
+            157
+          ],
+          [
+            293,
+            140
+          ],
+          [
+            293,
+            157
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.374
+      },
+      {
+        "boundingBox": [
+          [
+            225,
+            140
+          ],
+          [
+            225,
+            157
+          ],
+          [
+            240,
+            140
+          ],
+          [
+            240,
+            157
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "間",
+        "isTextline": "true",
+        "confidence": 0.358
+      },
+      {
+        "boundingBox": [
+          [
+            174,
+            140
+          ],
+          [
+            174,
+            155
+          ],
+          [
+            188,
+            140
+          ],
+          [
+            188,
+            155
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一〇",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            181
+          ],
+          [
+            297,
+            629
+          ],
+          [
+            317,
+            181
+          ],
+          [
+            317,
+            629
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "手で削られたり持たれたりしたものを、その儘口へ入ま",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            264,
+            180
+          ],
+          [
+            264,
+            630
+          ],
+          [
+            284,
+            180
+          ],
+          [
+            284,
+            630
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "すのは、隨分氣味の悪い話です。第一どんな微菌や、毒",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            248,
+            310
+          ],
+          [
+            248,
+            322
+          ],
+          [
+            257,
+            310
+          ],
+          [
+            257,
+            322
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "□",
+        "isTextline": "true",
+        "confidence": 0.369
+      },
+      {
+        "boundingBox": [
+          [
+            228,
+            182
+          ],
+          [
+            228,
+            631
+          ],
+          [
+            248,
+            182
+          ],
+          [
+            248,
+            631
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "なものがついて居るか知れないのですから、よく〳〵注",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            197,
+            187
+          ],
+          [
+            197,
+            392
+          ],
+          [
+            214,
+            187
+          ],
+          [
+            214,
+            392
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "意しなければなりません。",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            162,
+            204
+          ],
+          [
+            162,
+            619
+          ],
+          [
+            181,
+            204
+          ],
+          [
+            181,
+            619
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "それで先づ、それを消毒しますには、小楊枝を小さい",
+        "isTextline": "true",
+        "confidence": 0.821
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_029.jpg",
+    "img_name": "page_029.jpg"
+  }
+}

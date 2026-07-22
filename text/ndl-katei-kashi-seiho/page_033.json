@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2326,
+            648
+          ],
+          [
+            2326,
+            690
+          ],
+          [
+            2364,
+            648
+          ],
+          [
+            2364,
+            690
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.352
+      },
+      {
+        "boundingBox": [
+          [
+            3056,
+            792
+          ],
+          [
+            3056,
+            2545
+          ],
+          [
+            3127,
+            792
+          ],
+          [
+            3127,
+            2545
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "せる鉢内に投し、平手で揉潰し其中に赤豆、白小豆何れにても乾餾粉",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            2963,
+            803
+          ],
+          [
+            2963,
+            2543
+          ],
+          [
+            3036,
+            803
+          ],
+          [
+            3036,
+            2543
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "拾三匁と片栗粉四匁を篩漉込み能く混ぜ合してから盃内に詰入れ",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            2870,
+            780
+          ],
+          [
+            2870,
+            2564
+          ],
+          [
+            2944,
+            780
+          ],
+          [
+            2944,
+            2564
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "る様尚浮種は鉢中に塊のない白砂糖拾五匁と浮粉拾五匁微塵粉拾",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            2778,
+            791
+          ],
+          [
+            2778,
+            2549
+          ],
+          [
+            2850,
+            791
+          ],
+          [
+            2850,
+            2549
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "五匁を投じ混ぜ合し其中に、佛裳薯の皮を剥き去り山葵擦金で五匁",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2683,
+            780
+          ],
+          [
+            2683,
+            2562
+          ],
+          [
+            2757,
+            780
+          ],
+          [
+            2757,
+            2562
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "程擦下し薯液に糖粉を徐々と折返し採混ぜ堅く捏ね固め板上に揚",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            2593,
+            791
+          ],
+          [
+            2593,
+            2550
+          ],
+          [
+            2663,
+            791
+          ],
+          [
+            2663,
+            2550
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "げ麺棒て一分均一位で大きく展べ擴げ直に小さき梅櫻輪型て押拔",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2501,
+            777
+          ],
+          [
+            2501,
+            2562
+          ],
+          [
+            2571,
+            777
+          ],
+          [
+            2571,
+            2562
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "取り一両日間乾固し後金網上に載せ强火にかざし絶へず振り動し",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            2411,
+            807
+          ],
+          [
+            2411,
+            1408
+          ],
+          [
+            2464,
+            807
+          ],
+          [
+            2464,
+            1408
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "つゝ熱膨脹し作るなり",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            2272,
+            1126
+          ],
+          [
+            2272,
+            1204
+          ],
+          [
+            2339,
+            1126
+          ],
+          [
+            2339,
+            1204
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.722
+      },
+      {
+        "boundingBox": [
+          [
+            2129,
+            743
+          ],
+          [
+            2129,
+            2548
+          ],
+          [
+            2203,
+            743
+          ],
+          [
+            2203,
+            2548
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "是は餅黍を以て隋圓形に焼いた種を例の如く焼種屋より求め葭上に",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            2037,
+            747
+          ],
+          [
+            2037,
+            2549
+          ],
+          [
+            2109,
+            747
+          ],
+          [
+            2109,
+            2549
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "列べ弱熱の遠火にかざして暖め乾燥し置き次に小鍋中に白擦蜜糖を",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            1789,
+            755
+          ],
+          [
+            1789,
+            2560
+          ],
+          [
+            1862,
+            755
+          ],
+          [
+            1862,
+            2560
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "投じ弱火に掛け箆先で掻交ぜつゝ溶き暖めて清水少許滴し延べ刷毛",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            1697,
+            758
+          ],
+          [
+            1697,
+            2567
+          ],
+          [
+            1773,
+            758
+          ],
+          [
+            1773,
+            2567
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "先に浸して前の種の片面に厚く平に撫引き其上に青苔海粉を散々と",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            1607,
+            750
+          ],
+          [
+            1607,
+            2574
+          ],
+          [
+            1679,
+            750
+          ],
+          [
+            1679,
+            2574
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "振掛け稍冷し蜜を固め尚片面にも前同様に蜜を塗附け其蜜の乾かぬ",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            1516,
+            744
+          ],
+          [
+            1516,
+            2571
+          ],
+          [
+            1589,
+            744
+          ],
+          [
+            1589,
+            2571
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "内に手早く海苔粉を摘み落し附け板上に列べ乾固し後其上面へ龜甲",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            1459,
+            668
+          ],
+          [
+            1459,
+            711
+          ],
+          [
+            1495,
+            668
+          ],
+          [
+            1495,
+            711
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "種",
+        "isTextline": "true",
+        "confidence": 0.302
+      },
+      {
+        "boundingBox": [
+          [
+            1395,
+            667
+          ],
+          [
+            1395,
+            714
+          ],
+          [
+            1437,
+            667
+          ],
+          [
+            1437,
+            714
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.35
+      },
+      {
+        "boundingBox": [
+          [
+            1422,
+            733
+          ],
+          [
+            1422,
+            2585
+          ],
+          [
+            1496,
+            733
+          ],
+          [
+            1496,
+            2585
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "形の焼印を炭火で赤く焼き熱して押し薄く焼目を着け飾り作り用ゆ",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            1281,
+            667
+          ],
+          [
+            1281,
+            719
+          ],
+          [
+            1319,
+            667
+          ],
+          [
+            1319,
+            719
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "密",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            1336,
+            775
+          ],
+          [
+            1336,
+            884
+          ],
+          [
+            1369,
+            775
+          ],
+          [
+            1369,
+            884
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "なり",
+        "isTextline": "true",
+        "confidence": 0.524
+      },
+      {
+        "boundingBox": [
+          [
+            1053,
+            668
+          ],
+          [
+            1053,
+            715
+          ],
+          [
+            1091,
+            668
+          ],
+          [
+            1091,
+            715
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            666
+          ],
+          [
+            765,
+            720
+          ],
+          [
+            835,
+            666
+          ],
+          [
+            835,
+            720
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "(49)",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            585,
+            1841
+          ],
+          [
+            585,
+            2093
+          ],
+          [
+            613,
+            1841
+          ],
+          [
+            613,
+            2093
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "してはなく",
+        "isTextline": "true",
+        "confidence": 0.429
+      },
+      {
+        "boundingBox": [
+          [
+            559,
+            1713
+          ],
+          [
+            559,
+            2109
+          ],
+          [
+            588,
+            1713
+          ],
+          [
+            588,
+            2109
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.47
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_033.jpg",
+    "img_name": "page_033.jpg"
+  }
+}

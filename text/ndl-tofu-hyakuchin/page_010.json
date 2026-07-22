@@ -1,0 +1,1087 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3011,
+            521
+          ],
+          [
+            3011,
+            598
+          ],
+          [
+            3042,
+            521
+          ],
+          [
+            3042,
+            598
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "六十",
+        "isTextline": "true",
+        "confidence": 0.394
+      },
+      {
+        "boundingBox": [
+          [
+            2734,
+            521
+          ],
+          [
+            2734,
+            593
+          ],
+          [
+            2769,
+            521
+          ],
+          [
+            2769,
+            593
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "六十",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            2668,
+            521
+          ],
+          [
+            2668,
+            592
+          ],
+          [
+            2692,
+            521
+          ],
+          [
+            2692,
+            592
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "六十",
+        "isTextline": "true",
+        "confidence": 0.316
+      },
+      {
+        "boundingBox": [
+          [
+            2594,
+            520
+          ],
+          [
+            2594,
+            596
+          ],
+          [
+            2627,
+            520
+          ],
+          [
+            2627,
+            596
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "六十",
+        "isTextline": "true",
+        "confidence": 0.341
+      },
+      {
+        "boundingBox": [
+          [
+            3104,
+            688
+          ],
+          [
+            3104,
+            2447
+          ],
+          [
+            3167,
+            688
+          ],
+          [
+            3167,
+            2447
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ふ浪華にて湯やつこといふ菽乳の調和において最第一品たるべし○古法は消水に",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            3044,
+            687
+          ],
+          [
+            3044,
+            1431
+          ],
+          [
+            3092,
+            687
+          ],
+          [
+            3092,
+            1431
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "て烹るとあれども葛湯にはしかす",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            2975,
+            641
+          ],
+          [
+            2975,
+            2485
+          ],
+          [
+            3038,
+            641
+          ],
+          [
+            3038,
+            2485
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "青海とうふ絹ごしのすくひ豆腐を葛湯にて烹調よくし○別に生の煮かへし醤油をこ",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            2899,
+            678
+          ],
+          [
+            2899,
+            2466
+          ],
+          [
+            2961,
+            678
+          ],
+          [
+            2961,
+            2466
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "しらへをき出しさまに碗中へさし醤油にして青海苔を焙にかけいかにもよく細末し",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            2835,
+            683
+          ],
+          [
+            2835,
+            1424
+          ],
+          [
+            2885,
+            683
+          ],
+          [
+            2885,
+            1424
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ふるひにかけたるをぱつとをく也",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            2759,
+            627
+          ],
+          [
+            2759,
+            1796
+          ],
+          [
+            2814,
+            627
+          ],
+          [
+            2814,
+            1796
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "豆乳軟とうふよきほとにとりみの紙に包み瀹する也",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            2698,
+            645
+          ],
+          [
+            2698,
+            793
+          ],
+          [
+            2740,
+            645
+          ],
+          [
+            2740,
+            793
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "炙豆腐",
+        "isTextline": "true",
+        "confidence": 0.702
+      },
+      {
+        "boundingBox": [
+          [
+            2637,
+            646
+          ],
+          [
+            2637,
+            904
+          ],
+          [
+            2678,
+            646
+          ],
+          [
+            2678,
+            904
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "油煠とうふ",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            2613,
+            646
+          ],
+          [
+            2613,
+            725
+          ],
+          [
+            2641,
+            646
+          ],
+          [
+            2641,
+            725
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "おはろ",
+        "isTextline": "true",
+        "confidence": 0.461
+      },
+      {
+        "boundingBox": [
+          [
+            2564,
+            644
+          ],
+          [
+            2564,
+            847
+          ],
+          [
+            2608,
+            644
+          ],
+          [
+            2608,
+            847
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "軟と聞ふ",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            2486,
+            643
+          ],
+          [
+            2486,
+            891
+          ],
+          [
+            2535,
+            643
+          ],
+          [
+            2535,
+            891
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "絹ごし豆腐",
+        "isTextline": "true",
+        "confidence": 0.698
+      },
+      {
+        "boundingBox": [
+          [
+            2419,
+            636
+          ],
+          [
+            2419,
+            848
+          ],
+          [
+            2465,
+            636
+          ],
+          [
+            2465,
+            848
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "油煠田樂",
+        "isTextline": "true",
+        "confidence": 0.536
+      },
+      {
+        "boundingBox": [
+          [
+            2362,
+            520
+          ],
+          [
+            2362,
+            590
+          ],
+          [
+            2389,
+            520
+          ],
+          [
+            2389,
+            590
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "六十",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            2349,
+            643
+          ],
+          [
+            2349,
+            794
+          ],
+          [
+            2389,
+            643
+          ],
+          [
+            2389,
+            794
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "玳瑁環",
+        "isTextline": "true",
+        "confidence": 0.472
+      },
+      {
+        "boundingBox": [
+          [
+            2289,
+            641
+          ],
+          [
+            2289,
+            796
+          ],
+          [
+            2328,
+            641
+          ],
+          [
+            2328,
+            796
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "青菽乳",
+        "isTextline": "true",
+        "confidence": 0.545
+      },
+      {
+        "boundingBox": [
+          [
+            2196,
+            520
+          ],
+          [
+            2196,
+            584
+          ],
+          [
+            2232,
+            520
+          ],
+          [
+            2232,
+            584
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "七十",
+        "isTextline": "true",
+        "confidence": 0.399
+      },
+      {
+        "boundingBox": [
+          [
+            2218,
+            639
+          ],
+          [
+            2218,
+            889
+          ],
+          [
+            2261,
+            639
+          ],
+          [
+            2261,
+            889
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "やつこ豆腐",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            2166,
+            785
+          ],
+          [
+            2166,
+            987
+          ],
+          [
+            2208,
+            785
+          ],
+          [
+            2208,
+            987
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "祇園とう",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            2136,
+            643
+          ],
+          [
+            2136,
+            795
+          ],
+          [
+            2183,
+            643
+          ],
+          [
+            2183,
+            795
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "葛田樂一",
+        "isTextline": "true",
+        "confidence": 0.658
+      },
+      {
+        "boundingBox": [
+          [
+            2118,
+            792
+          ],
+          [
+            2118,
+            927
+          ],
+          [
+            2155,
+            792
+          ],
+          [
+            2155,
+            927
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ふなり",
+        "isTextline": "true",
+        "confidence": 0.693
+      },
+      {
+        "boundingBox": [
+          [
+            2066,
+            635
+          ],
+          [
+            2066,
+            1183
+          ],
+          [
+            2112,
+            635
+          ],
+          [
+            2112,
+            1183
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "赤みそのしき味噌とうふ",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            1540,
+            522
+          ],
+          [
+            1540,
+            592
+          ],
+          [
+            1580,
+            522
+          ],
+          [
+            1580,
+            592
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "七十",
+        "isTextline": "true",
+        "confidence": 0.347
+      },
+      {
+        "boundingBox": [
+          [
+            1599,
+            665
+          ],
+          [
+            1599,
+            2085
+          ],
+          [
+            1662,
+            665
+          ],
+          [
+            1662,
+            2085
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "○四十三以下は通常物にて衆人のよく知る品なれば調理を略せり",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            1523,
+            651
+          ],
+          [
+            1523,
+            2470
+          ],
+          [
+            1595,
+            651
+          ],
+          [
+            1595,
+            2470
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "鷄卵様とうふをよく水をしぼり葛粉をつなぎに入れよくすり少しかためて胡蘿匐の",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            1448,
+            670
+          ],
+          [
+            1448,
+            2464
+          ],
+          [
+            1512,
+            670
+          ],
+          [
+            1512,
+            2464
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "しんのなきよろしきを丸むきにしいかにもよく和らかに烹て右のすり豆腐にてまき",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            1377,
+            679
+          ],
+          [
+            1377,
+            1766
+          ],
+          [
+            1434,
+            679
+          ],
+          [
+            1434,
+            1766
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "包み又竹のかわにてまきく、り瀹して小口切にす",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            1312,
+            693
+          ],
+          [
+            1312,
+            1555
+          ],
+          [
+            1362,
+            693
+          ],
+          [
+            1362,
+            1555
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "○胡蘿匐のかわりに甘藷を用ゆるもよし",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            1245,
+            644
+          ],
+          [
+            1245,
+            2491
+          ],
+          [
+            1316,
+            644
+          ],
+          [
+            1316,
+            2491
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "鞍馬とうふ豆腐壹挺二ツ切ぐらいにして油にて煠げ皮をむきとりて丸く造り濡して",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            1170,
+            653
+          ],
+          [
+            1170,
+            2467
+          ],
+          [
+            1242,
+            653
+          ],
+          [
+            1242,
+            2467
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "梅巒あり罌粟にても胡麻にてもふる○又酒と稀醤油にて烹てすり秦椒をくもよろし",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            1097,
+            656
+          ],
+          [
+            1097,
+            2469
+          ],
+          [
+            1165,
+            656
+          ],
+          [
+            1165,
+            2469
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "茶れい菽乳大平鍋の底へ竹葉を密と布ならべ其上へ豆腐壹挺五ツ切ぐらいにしたる",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            1023,
+            670
+          ],
+          [
+            1023,
+            2470
+          ],
+          [
+            1092,
+            670
+          ],
+          [
+            1092,
+            2470
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "を亦びつしりとならべ其上へふくさ味噌を厚くしき又竹葉を布とうふをしきみそを",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            955,
+            690
+          ],
+          [
+            955,
+            2470
+          ],
+          [
+            1018,
+            690
+          ],
+          [
+            1018,
+            2470
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "かくの如く二遍にても三べんにてもして半日あまり烹る也○平茶甌へ盛りすり秦椒",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            899,
+            695
+          ],
+          [
+            899,
+            1466
+          ],
+          [
+            944,
+            695
+          ],
+          [
+            944,
+            1466
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "ふる又竹葉しきながら盛るもよろし",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            823,
+            684
+          ],
+          [
+            823,
+            2472
+          ],
+          [
+            892,
+            684
+          ],
+          [
+            892,
+            2472
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "▲またふくさ味噌にて終日烹てみそをはらひ其のちいかやうとも調味すべきを草の",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            693
+          ],
+          [
+            747,
+            1139
+          ],
+          [
+            796,
+            693
+          ],
+          [
+            796,
+            1139
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "茶れいとうふといふ",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            688,
+            526
+          ],
+          [
+            688,
+            607
+          ],
+          [
+            733,
+            526
+          ],
+          [
+            733,
+            607
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "七十",
+        "isTextline": "true",
+        "confidence": 0.401
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            604
+          ],
+          [
+            674,
+            2496
+          ],
+          [
+            743,
+            604
+          ],
+          [
+            743,
+            2496
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "石燒とうふもと石にてやくを略して驚子を用る也炭火を武し墓子に油を少し入れよ",
+        "isTextline": "true",
+        "confidence": 0.808
+      },
+      {
+        "boundingBox": [
+          [
+            602,
+            668
+          ],
+          [
+            602,
+            2461
+          ],
+          [
+            667,
+            668
+          ],
+          [
+            667,
+            2461
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "くぬりまはし但し油をひくといふよりは饒くする也豆腐を壹寸方あつさ三分あまり",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            544,
+            687
+          ],
+          [
+            544,
+            2462
+          ],
+          [
+            607,
+            687
+          ],
+          [
+            607,
+            2462
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "に切りて鍋べおちよとをけばおどりうごくを直きに鶏卵七にてうちかへして直ぐに",
+        "isTextline": "true",
+        "confidence": 0.81
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3769,
+    "img_height": 2988,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/tofu-hyakuchin/page_010.jpg",
+    "img_name": "page_010.jpg"
+  }
+}

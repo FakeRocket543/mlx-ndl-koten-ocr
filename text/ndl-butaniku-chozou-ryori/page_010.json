@@ -1,0 +1,712 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            833,
+            205
+          ],
+          [
+            833,
+            651
+          ],
+          [
+            852,
+            205
+          ],
+          [
+            852,
+            651
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "下に切り囲らき西足の股部を厚さ一寸五分位の輪切りと為し胴部は厚さ二寸巾",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            208
+          ],
+          [
+            809,
+            648
+          ],
+          [
+            827,
+            208
+          ],
+          [
+            827,
+            648
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "三寸長さ七寸位に切断して肉片の中央には竪に一線の切れ目を入れ、脊骨の如",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            787,
+            -7
+          ],
+          [
+            787,
+            631
+          ],
+          [
+            806,
+            -7
+          ],
+          [
+            806,
+            631
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            785,
+            210
+          ],
+          [
+            785,
+            648
+          ],
+          [
+            802,
+            210
+          ],
+          [
+            802,
+            648
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "き大なる骨は成るべく取り除き頭は頭に料理法あれば眼球と脳漿とを抜き取",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            209
+          ],
+          [
+            761,
+            486
+          ],
+          [
+            777,
+            209
+          ],
+          [
+            777,
+            486
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "り、又た四足は膝より以下二つに切り置くべし。",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            180
+          ],
+          [
+            674,
+            193
+          ],
+          [
+            684,
+            180
+          ],
+          [
+            684,
+            193
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "騎",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            655,
+            180
+          ],
+          [
+            655,
+            193
+          ],
+          [
+            666,
+            180
+          ],
+          [
+            666,
+            193
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "理",
+        "isTextline": "true",
+        "confidence": 0.36
+      },
+      {
+        "boundingBox": [
+          [
+            637,
+            181
+          ],
+          [
+            637,
+            190
+          ],
+          [
+            647,
+            181
+          ],
+          [
+            647,
+            190
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.308
+      },
+      {
+        "boundingBox": [
+          [
+            733,
+            291
+          ],
+          [
+            733,
+            391
+          ],
+          [
+            750,
+            291
+          ],
+          [
+            750,
+            391
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "第三貯蔵法",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            707,
+            208
+          ],
+          [
+            707,
+            648
+          ],
+          [
+            726,
+            208
+          ],
+          [
+            726,
+            648
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "豚肉は、鹽療法によりて、能く久しきに貯へ得るのみならず、亦實に一種の風",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            685,
+            210
+          ],
+          [
+            685,
+            647
+          ],
+          [
+            702,
+            210
+          ],
+          [
+            702,
+            647
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "味をこれによりて増加せしめ、其調理として、いよ〳〵甘美佳良のものたらし",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            661,
+            211
+          ],
+          [
+            661,
+            294
+          ],
+          [
+            674,
+            211
+          ],
+          [
+            674,
+            294
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "むるものなり。",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            636,
+            212
+          ],
+          [
+            636,
+            653
+          ],
+          [
+            654,
+            212
+          ],
+          [
+            654,
+            653
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "されば之か舶來品たるハム、ベーコン等は、一斤の價格一囲以上の高債にし",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            613,
+            206
+          ],
+          [
+            613,
+            656
+          ],
+          [
+            631,
+            206
+          ],
+          [
+            631,
+            656
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "て、ロースと雖も市中の生肉は、常に一斤四十錢前後なるにも調はらず、三倍",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            590,
+            209
+          ],
+          [
+            590,
+            384
+          ],
+          [
+            603,
+            209
+          ],
+          [
+            603,
+            384
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "以上の價格を保てるものなり。",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            564,
+            214
+          ],
+          [
+            564,
+            648
+          ],
+          [
+            582,
+            214
+          ],
+          [
+            582,
+            648
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "然かして特り其高価を保てものみならず、其需要、実に供給に倍するほどの",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            425,
+            201
+          ],
+          [
+            425,
+            641
+          ],
+          [
+            442,
+            201
+          ],
+          [
+            442,
+            641
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "勢力なり、これ我国の風俗、奢移に傾きしかためなりとはいへ、其將來の發展",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            401,
+            203
+          ],
+          [
+            401,
+            637
+          ],
+          [
+            418,
+            203
+          ],
+          [
+            418,
+            637
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "と、亦其鹽蘿肉が美味佳良なる事を容易に了解し得ると同時に、亦我國人の食",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            378,
+            201
+          ],
+          [
+            378,
+            473
+          ],
+          [
+            393,
+            201
+          ],
+          [
+            393,
+            473
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "味と嗜好とによく一致することを知るに足らむ。",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            353,
+            207
+          ],
+          [
+            353,
+            640
+          ],
+          [
+            370,
+            207
+          ],
+          [
+            370,
+            640
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "されど、これを購入して其食膳に上せん事は、現在の宮の程度に於ては、到",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            329,
+            199
+          ],
+          [
+            329,
+            644
+          ],
+          [
+            347,
+            199
+          ],
+          [
+            347,
+            644
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "底我國の農家に出來得べき事にもあらす。たゞ養族者のみは、幸にも手づから",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            305,
+            198
+          ],
+          [
+            305,
+            638
+          ],
+          [
+            322,
+            198
+          ],
+          [
+            322,
+            638
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "之を製しおきて、心のまに〳〵之が美薬を賞美し得べし、然かも其製法、敢て",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            282,
+            193
+          ],
+          [
+            282,
+            643
+          ],
+          [
+            299,
+            193
+          ],
+          [
+            299,
+            643
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "秘伝あるにもあらず、秘法の存するものにもあらず。且亦困難なるものにもあ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            257,
+            199
+          ],
+          [
+            257,
+            637
+          ],
+          [
+            274,
+            199
+          ],
+          [
+            274,
+            637
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "らざれば、手数を要するものにもあらす。其製法は簡單にして、其発用は勘か",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            233,
+            195
+          ],
+          [
+            233,
+            642
+          ],
+          [
+            250,
+            195
+          ],
+          [
+            250,
+            642
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "なり。加念ならず其熟練、亦民年月と要するものにもあらざるなり。乞ふ先つ",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            211,
+            201
+          ],
+          [
+            211,
+            406
+          ],
+          [
+            226,
+            201
+          ],
+          [
+            226,
+            406
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "左に述ふる二法に就て之と見られよ。",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            185,
+            207
+          ],
+          [
+            185,
+            472
+          ],
+          [
+            201,
+            207
+          ],
+          [
+            201,
+            472
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "其一は墮豚にして、其一は屈肉即ち驢劣なり。",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            159,
+            200
+          ],
+          [
+            159,
+            635
+          ],
+          [
+            175,
+            200
+          ],
+          [
+            175,
+            635
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "單に鹽滅せしものを鹽豚し洋各にスパイ…………と云い、更に之を燻煙して製",
+        "isTextline": "true",
+        "confidence": 0.609
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_010.jpg",
+    "img_name": "page_010.jpg"
+  }
+}

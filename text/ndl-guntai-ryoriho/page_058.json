@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            890,
+            548
+          ],
+          [
+            890,
+            569
+          ],
+          [
+            901,
+            548
+          ],
+          [
+            901,
+            569
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "九四",
+        "isTextline": "true",
+        "confidence": 0.321
+      },
+      {
+        "boundingBox": [
+          [
+            858,
+            59
+          ],
+          [
+            858,
+            256
+          ],
+          [
+            872,
+            59
+          ],
+          [
+            872,
+            256
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "水菜ニ辛子苦油",
+        "isTextline": "true",
+        "confidence": 0.363
+      },
+      {
+        "boundingBox": [
+          [
+            858,
+            163
+          ],
+          [
+            858,
+            260
+          ],
+          [
+            873,
+            163
+          ],
+          [
+            873,
+            260
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "水菜に辛子醤油",
+        "isTextline": "true",
+        "confidence": 0.461
+      },
+      {
+        "boundingBox": [
+          [
+            832,
+            60
+          ],
+          [
+            832,
+            245
+          ],
+          [
+            845,
+            60
+          ],
+          [
+            845,
+            245
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "蓮芋ニ三杯酢",
+        "isTextline": "true",
+        "confidence": 0.381
+      },
+      {
+        "boundingBox": [
+          [
+            832,
+            167
+          ],
+          [
+            832,
+            248
+          ],
+          [
+            848,
+            167
+          ],
+          [
+            848,
+            248
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "蓮芋ニ三杯酢",
+        "isTextline": "true",
+        "confidence": 0.543
+      },
+      {
+        "boundingBox": [
+          [
+            806,
+            164
+          ],
+          [
+            806,
+            313
+          ],
+          [
+            822,
+            164
+          ],
+          [
+            822,
+            313
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "牛蒡に胡麻酢及山椒醤油",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            163
+          ],
+          [
+            781,
+            262
+          ],
+          [
+            796,
+            163
+          ],
+          [
+            796,
+            262
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "菠薐草に淡醤油",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            757,
+            243
+          ],
+          [
+            757,
+            341
+          ],
+          [
+            772,
+            243
+          ],
+          [
+            772,
+            341
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "其十二・巻・物",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            732,
+            155
+          ],
+          [
+            732,
+            676
+          ],
+          [
+            751,
+            155
+          ],
+          [
+            751,
+            676
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "テンカ味噌、味噌百匁、砂糖六十匁大豆一合庫ノ實一合ノ割合ニテ作ルナリ先ツ鍋ニ胡",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            706,
+            151
+          ],
+          [
+            706,
+            675
+          ],
+          [
+            728,
+            151
+          ],
+          [
+            728,
+            675
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "麻油ヲ二勺程入レ其糞へ立チタル時木口切ニシタル牛蒡ヲ入レテ炒リ次ニ炒リタル大豆",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            680,
+            145
+          ],
+          [
+            680,
+            672
+          ],
+          [
+            701,
+            145
+          ],
+          [
+            701,
+            672
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ト麻ノ資トヲ加ヘテ更ニ能ク炒リ付ケ其レニ酒一合煮出汁一合砂糖全量ノ半ハヲ入シテ",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            653,
+            148
+          ],
+          [
+            653,
+            641
+          ],
+          [
+            675,
+            148
+          ],
+          [
+            675,
+            641
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "暫時煮タル後味噌ヲ加ヘ残リ半部ノ砂糖ヲ入レ一時間程火上ニテ煉リ揚クルナリ",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            628,
+            145
+          ],
+          [
+            628,
+            674
+          ],
+          [
+            650,
+            145
+          ],
+          [
+            650,
+            674
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "金山寺味噌、大豆一升ヲ炒リテ皮ヲ取リ挽臼ニテ割リ細キモノト粗キモノト篩ヒ分ケケ",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            603,
+            154
+          ],
+          [
+            603,
+            671
+          ],
+          [
+            624,
+            154
+          ],
+          [
+            624,
+            671
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ク研キ上ケタル大麥一升ヲ粗キ方ニ混セ蒸籠ニテ蒸シテ後細キモノニ和シ室ニ入レテ麹ト",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            578,
+            156
+          ],
+          [
+            578,
+            673
+          ],
+          [
+            599,
+            156
+          ],
+          [
+            599,
+            673
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ナシ別ニ茄子、白瓜及生姜、紫蘇等ヲ適度ニ切リタルモノ一升ニ鹽四合ノ割合ニテ一晝",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            551,
+            148
+          ],
+          [
+            551,
+            672
+          ],
+          [
+            573,
+            148
+          ],
+          [
+            573,
+            672
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "夜桶ニ浸ケ重石ヲ置キ翌朝其潰物ヲ右ノ麹ニ混セ三十日乃至八十日間程経ル時ハ熟シテ",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            477,
+            153
+          ],
+          [
+            477,
+            668
+          ],
+          [
+            494,
+            153
+          ],
+          [
+            494,
+            668
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "食シ得ヘシ之ニ多分ノ甘味ヲ加フルニハ飴ヲ入レ辛味ヲ添フルニハ生姜ヲ多ク加フヘシ",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            451,
+            152
+          ],
+          [
+            451,
+            671
+          ],
+          [
+            469,
+            152
+          ],
+          [
+            469,
+            671
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "捕子味噌、味噌ヲ摺リ又ハ挽キ潰シ砂糖ヲ加ヘ之ニ好ク熟シタル袖子ノ皮ヲ細ク叩キ又",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            425,
+            153
+          ],
+          [
+            425,
+            672
+          ],
+          [
+            443,
+            153
+          ],
+          [
+            443,
+            672
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "其実ノ絞リ汁ヲモ混和シテ能ク潰シ之ヲ別ニ稲付ノ部分ヲ切リテ其実ヲ抜キ出シタル中",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            399,
+            153
+          ],
+          [
+            399,
+            668
+          ],
+          [
+            417,
+            153
+          ],
+          [
+            417,
+            668
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ニ詰メ込ミ切リ放シタル稽付ヲ蓋トナシテ火ニ掛ケ温ム又之ニ炒リ胡麻ヲ加フルトキハ",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            376,
+            150
+          ],
+          [
+            376,
+            205
+          ],
+          [
+            389,
+            150
+          ],
+          [
+            389,
+            205
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "味美ナリ",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            349,
+            242
+          ],
+          [
+            349,
+            326
+          ],
+          [
+            363,
+            242
+          ],
+          [
+            363,
+            326
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "其十三漬物",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            320,
+            151
+          ],
+          [
+            320,
+            674
+          ],
+          [
+            338,
+            151
+          ],
+          [
+            338,
+            674
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "漬物ニハ味噌漬、粕漬、糖漬、麹漬、鹽漬等アリ是等ハ可成二、三種ノ取リ合セヲナス",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            298,
+            152
+          ],
+          [
+            298,
+            217
+          ],
+          [
+            310,
+            152
+          ],
+          [
+            310,
+            217
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ヲ宜シトス",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            145
+          ],
+          [
+            271,
+            457
+          ],
+          [
+            285,
+            145
+          ],
+          [
+            285,
+            457
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "今漬物ノ普通ナルモノニ就テ其作方ヲ左ニ示スヘシ",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            246,
+            167
+          ],
+          [
+            246,
+            233
+          ],
+          [
+            260,
+            167
+          ],
+          [
+            260,
+            233
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一、澤庵漬",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            219,
+            169
+          ],
+          [
+            219,
+            675
+          ],
+          [
+            236,
+            169
+          ],
+          [
+            236,
+            675
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "乾方生大根ハ二週乃至三週間日乾ヲナシ夜ハ取リ入レ蓆ニテ覆ヒ置ク可シ此ノ如",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            193,
+            172
+          ],
+          [
+            193,
+            581
+          ],
+          [
+            210,
+            172
+          ],
+          [
+            210,
+            581
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "クシテ大根ノ小衆ノ生シテシナ〳〵トナリタル頃ニ漬クルモノトス",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            166,
+            173
+          ],
+          [
+            166,
+            674
+          ],
+          [
+            185,
+            173
+          ],
+          [
+            185,
+            674
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "糠ト大根トノ割合小糠ハ使用前ニ小米ノ混ヲ居ラサルヤウ好ク篩ニ掛クヘシ而シ",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            146,
+            549
+          ],
+          [
+            146,
+            570
+          ],
+          [
+            157,
+            549
+          ],
+          [
+            157,
+            570
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "九五",
+        "isTextline": "true",
+        "confidence": 0.306
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_058.jpg",
+    "img_name": "page_058.jpg"
+  }
+}

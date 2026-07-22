@@ -1,0 +1,412 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2813,
+            854
+          ],
+          [
+            2813,
+            2423
+          ],
+          [
+            2929,
+            854
+          ],
+          [
+            2929,
+            2423
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "⑧の隠元豆豌豆・薯蘇馬鈴薯等ヲ以テ製スルニハ",
+        "isTextline": "true",
+        "confidence": 0.715
+      },
+      {
+        "boundingBox": [
+          [
+            2665,
+            953
+          ],
+          [
+            2665,
+            2434
+          ],
+          [
+            2778,
+            953
+          ],
+          [
+            2778,
+            2434
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "能ク烹テ研細シ布巾ヲ以テ漸淳ヲ濾シ飲ム",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            2524,
+            965
+          ],
+          [
+            2524,
+            2443
+          ],
+          [
+            2625,
+            965
+          ],
+          [
+            2625,
+            2443
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ニ適當ナル度ヲ注意シテ牛羹鶏羹ノ類ヲ以",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            2384,
+            952
+          ],
+          [
+            2384,
+            2440
+          ],
+          [
+            2481,
+            952
+          ],
+          [
+            2481,
+            2440
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "テ解キ又復火ニ上セテ烹ルヿ小時間ナルヘ",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            2270,
+            975
+          ],
+          [
+            2270,
+            1019
+          ],
+          [
+            2321,
+            975
+          ],
+          [
+            2321,
+            1019
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "シ",
+        "isTextline": "true",
+        "confidence": 0.445
+      },
+      {
+        "boundingBox": [
+          [
+            2131,
+            847
+          ],
+          [
+            2131,
+            2445
+          ],
+          [
+            2236,
+            847
+          ],
+          [
+            2236,
+            2445
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "◎②羹ノ実ハ蠣、麩麺、温純、鶏卵焼テ細ク剪タルモノ",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            1957,
+            932
+          ],
+          [
+            1957,
+            2447
+          ],
+          [
+            2062,
+            932
+          ],
+          [
+            2062,
+            2447
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "霰ノ如ク剪タルヲ焼餅牛酪ニテ煎タルモノ",
+        "isTextline": "true",
+        "confidence": 0.739
+      },
+      {
+        "boundingBox": [
+          [
+            1366,
+            946
+          ],
+          [
+            1366,
+            2436
+          ],
+          [
+            1470,
+            946
+          ],
+          [
+            1470,
+            2436
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "花形ニ作シタル人参又ハ飯麦飯ヲ用ユルー",
+        "isTextline": "true",
+        "confidence": 0.779
+      },
+      {
+        "boundingBox": [
+          [
+            1222,
+            937
+          ],
+          [
+            1222,
+            2468
+          ],
+          [
+            1327,
+            937
+          ],
+          [
+            1327,
+            2468
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "モアリ其汁ニ従テ斟酌ズヘシ実ハ少キヲ良",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            1097,
+            952
+          ],
+          [
+            1097,
+            1672
+          ],
+          [
+            1161,
+            952
+          ],
+          [
+            1161,
+            1672
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "トンテ多キヲ喜バス",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            941,
+            1126
+          ],
+          [
+            941,
+            1283
+          ],
+          [
+            1015,
+            1126
+          ],
+          [
+            1015,
+            1283
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "魚類",
+        "isTextline": "true",
+        "confidence": 0.779
+      },
+      {
+        "boundingBox": [
+          [
+            797,
+            887
+          ],
+          [
+            797,
+            2470
+          ],
+          [
+            896,
+            887
+          ],
+          [
+            896,
+            2470
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "㊆魚ノ油煮ハ世俗「テンプヲ」ト云鯛、鮮、鯉、鰻、鯉其",
+        "isTextline": "true",
+        "confidence": 0.754
+      },
+      {
+        "boundingBox": [
+          [
+            647,
+            937
+          ],
+          [
+            647,
+            2446
+          ],
+          [
+            752,
+            937
+          ],
+          [
+            752,
+            2446
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一侘赤色ヲ帶ビタル小魚又白魚ノ如キ淡味ノ",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            511,
+            939
+          ],
+          [
+            511,
+            2446
+          ],
+          [
+            607,
+            939
+          ],
+          [
+            607,
+            2446
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "魚ヲ用ユ料理法ハ鱗ヲ去リ膓胃等ヲ取リ除",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            385,
+            1166
+          ],
+          [
+            385,
+            1367
+          ],
+          [
+            442,
+            1166
+          ],
+          [
+            442,
+            1367
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            360,
+            203
+          ],
+          [
+            360,
+            1480
+          ],
+          [
+            412,
+            203
+          ],
+          [
+            412,
+            1480
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.402
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_004.jpg",
+    "img_name": "page_004.jpg"
+  }
+}

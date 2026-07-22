@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            899,
+            36
+          ],
+          [
+            899,
+            612
+          ],
+          [
+            912,
+            36
+          ],
+          [
+            912,
+            612
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.331
+      },
+      {
+        "boundingBox": [
+          [
+            837,
+            229
+          ],
+          [
+            837,
+            316
+          ],
+          [
+            847,
+            229
+          ],
+          [
+            847,
+            316
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "衛生食物調理法",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            808,
+            165
+          ],
+          [
+            808,
+            680
+          ],
+          [
+            828,
+            165
+          ],
+          [
+            828,
+            680
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "もしゝて覚へ置くこそ肝要なれ又時間の経済とは聊かの調理に",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            119
+          ],
+          [
+            761,
+            159
+          ],
+          [
+            776,
+            119
+          ],
+          [
+            776,
+            159
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "時間の遅",
+        "isTextline": "true",
+        "confidence": 0.407
+      },
+      {
+        "boundingBox": [
+          [
+            780,
+            167
+          ],
+          [
+            780,
+            675
+          ],
+          [
+            800,
+            167
+          ],
+          [
+            800,
+            675
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "長き時間を費し鍋の三つも四つも火に上せ騒ぎ立るはいと可笑",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            753,
+            168
+          ],
+          [
+            753,
+            675
+          ],
+          [
+            772,
+            168
+          ],
+          [
+            772,
+            675
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "し徒に薪炭を空費するのみならず已に煮上げたる食物も再び温",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            724,
+            169
+          ],
+          [
+            724,
+            673
+          ],
+          [
+            744,
+            169
+          ],
+          [
+            744,
+            673
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "めたりなどして愈々時間を費すことも多からん先約束の客あり",
+        "isTextline": "true",
+        "confidence": 0.906
+      },
+      {
+        "boundingBox": [
+          [
+            698,
+            167
+          ],
+          [
+            698,
+            673
+          ],
+          [
+            717,
+            167
+          ],
+          [
+            717,
+            673
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "て調理せんには其日入用の食物を目のあたりに並べ置き皿には",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            671,
+            166
+          ],
+          [
+            671,
+            672
+          ],
+          [
+            691,
+            166
+          ],
+          [
+            691,
+            672
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "何、吸物には何と記し置きたる書付を見て考ひ寄物の如き時間を",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            161
+          ],
+          [
+            643,
+            678
+          ],
+          [
+            663,
+            161
+          ],
+          [
+            663,
+            678
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "要するものは第一着とし一所に湯煮して差支なきものは一括し",
+        "isTextline": "true",
+        "confidence": 0.908
+      },
+      {
+        "boundingBox": [
+          [
+            615,
+            162
+          ],
+          [
+            615,
+            677
+          ],
+          [
+            635,
+            162
+          ],
+          [
+            635,
+            677
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "て沸湯に入れ早く軟くなるものより順序に引上げて味付くべき",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            588,
+            166
+          ],
+          [
+            588,
+            670
+          ],
+          [
+            608,
+            166
+          ],
+          [
+            608,
+            670
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ものは味を付け和えべきものは和え汁と爲すものは汁を拵へて",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            559,
+            165
+          ],
+          [
+            559,
+            671
+          ],
+          [
+            579,
+            165
+          ],
+          [
+            579,
+            671
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "注け出す焼魚は五尾七尾と焼けるがまゝ蒸籠を仕立置きて此中",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            532,
+            160
+          ],
+          [
+            532,
+            677
+          ],
+          [
+            551,
+            160
+          ],
+          [
+            551,
+            677
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "に入れ置けば冷へることなし斯く順序を正しくすれば温きもの",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            497,
+            167
+          ],
+          [
+            497,
+            672
+          ],
+          [
+            516,
+            167
+          ],
+          [
+            516,
+            672
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "を客に角め味も美なるべし故に順序を正くするは時間の経済な",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            470,
+            166
+          ],
+          [
+            470,
+            673
+          ],
+          [
+            490,
+            166
+          ],
+          [
+            490,
+            673
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "り偖又時間を惜むとて煮るべきものを半熟とし洗ふべきものを",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            442,
+            164
+          ],
+          [
+            442,
+            672
+          ],
+          [
+            462,
+            164
+          ],
+          [
+            462,
+            672
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "疎畧に洗ふときは大害を起すものなれば魚肉獣鳥肉などば特に",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            415,
+            166
+          ],
+          [
+            415,
+            671
+          ],
+          [
+            435,
+            166
+          ],
+          [
+            435,
+            671
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "能く発熱すべし又野菜類は一葉一葉叮嚀に洗ひて用ふべし漬物",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            387,
+            166
+          ],
+          [
+            387,
+            670
+          ],
+          [
+            407,
+            166
+          ],
+          [
+            407,
+            670
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "と爲すには葉の根の間をもよく〳〵洗ひ清めて尚幾度も清水に",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            360,
+            164
+          ],
+          [
+            360,
+            670
+          ],
+          [
+            379,
+            164
+          ],
+          [
+            379,
+            670
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "て清むるを良とす其故は野菜を培ふ衰便には蝸虫十二指膓虫な",
+        "isTextline": "true",
+        "confidence": 0.901
+      },
+      {
+        "boundingBox": [
+          [
+            331,
+            159
+          ],
+          [
+            331,
+            677
+          ],
+          [
+            351,
+            159
+          ],
+          [
+            351,
+            677
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ど云ふ虫の卵子附若し肉類には気虫と云ふ胎虫など宿りゐて此",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            305,
+            162
+          ],
+          [
+            305,
+            529
+          ],
+          [
+            323,
+            162
+          ],
+          [
+            323,
+            529
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "野菜と肉より人間の口へ入るものなればなり",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            282,
+            111
+          ],
+          [
+            282,
+            148
+          ],
+          [
+            293,
+            111
+          ],
+          [
+            293,
+            148
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "「偉虫の害",
+        "isTextline": "true",
+        "confidence": 0.463
+      },
+      {
+        "boundingBox": [
+          [
+            276,
+            159
+          ],
+          [
+            276,
+            677
+          ],
+          [
+            295,
+            159
+          ],
+          [
+            295,
+            677
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "絛虫と云ふ虫は平たく長き虫にて三種あり即ち有鈎絛虫無鈎條",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            248,
+            160
+          ],
+          [
+            248,
+            675
+          ],
+          [
+            268,
+            160
+          ],
+          [
+            268,
+            675
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "虫、広節裂頭虫なり有鈎絛虫は豚の體肉にて發育し内臓、筋肉など",
+        "isTextline": "true",
+        "confidence": 0.896
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            164
+          ],
+          [
+            221,
+            669
+          ],
+          [
+            240,
+            164
+          ],
+          [
+            240,
+            669
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "に其胞虫あり三年より六年の壽命を保つ無鈎絛虫は牛肉の中に",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            203,
+            219
+          ],
+          [
+            203,
+            372
+          ],
+          [
+            214,
+            219
+          ],
+          [
+            214,
+            372
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "眞理に就て金と鈔圖の經濟",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            202,
+            580
+          ],
+          [
+            202,
+            599
+          ],
+          [
+            212,
+            580
+          ],
+          [
+            212,
+            599
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "十五",
+        "isTextline": "true",
+        "confidence": 0.341
+      },
+      {
+        "boundingBox": [
+          [
+            130,
+            27
+          ],
+          [
+            130,
+            735
+          ],
+          [
+            148,
+            27
+          ],
+          [
+            148,
+            735
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.446
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_020.jpg",
+    "img_name": "page_020.jpg"
+  }
+}

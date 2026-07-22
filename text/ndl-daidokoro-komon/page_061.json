@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            749,
+            147
+          ],
+          [
+            749,
+            165
+          ],
+          [
+            764,
+            147
+          ],
+          [
+            764,
+            165
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "□",
+        "isTextline": "true",
+        "confidence": 0.442
+      },
+      {
+        "boundingBox": [
+          [
+            797,
+            147
+          ],
+          [
+            797,
+            164
+          ],
+          [
+            816,
+            147
+          ],
+          [
+            816,
+            164
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "112",
+        "isTextline": "true",
+        "confidence": 0.352
+      },
+      {
+        "boundingBox": [
+          [
+            698,
+            148
+          ],
+          [
+            698,
+            165
+          ],
+          [
+            712,
+            148
+          ],
+          [
+            712,
+            165
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.42
+      },
+      {
+        "boundingBox": [
+          [
+            644,
+            148
+          ],
+          [
+            644,
+            165
+          ],
+          [
+            659,
+            148
+          ],
+          [
+            659,
+            165
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顕",
+        "isTextline": "true",
+        "confidence": 0.405
+      },
+      {
+        "boundingBox": [
+          [
+            594,
+            150
+          ],
+          [
+            594,
+            164
+          ],
+          [
+            606,
+            150
+          ],
+          [
+            606,
+            164
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "間",
+        "isTextline": "true",
+        "confidence": 0.423
+      },
+      {
+        "boundingBox": [
+          [
+            807,
+            194
+          ],
+          [
+            807,
+            632
+          ],
+          [
+            828,
+            194
+          ],
+          [
+            828,
+            632
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "たお米を、一旦蒸籠へあけて、お赤飯と同じやうに蒸すの",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            772,
+            193
+          ],
+          [
+            772,
+            634
+          ],
+          [
+            795,
+            193
+          ],
+          [
+            795,
+            634
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "です。お赤飯はホドを打つと云つて、途中で水を振りか",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            739,
+            190
+          ],
+          [
+            739,
+            638
+          ],
+          [
+            761,
+            190
+          ],
+          [
+            761,
+            638
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ける人もありますが、これは一ト晩中水に漬けてあるの",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            705,
+            194
+          ],
+          [
+            705,
+            628
+          ],
+          [
+            726,
+            194
+          ],
+          [
+            726,
+            628
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ですから、その必要はないのです。よく蒸せた時分に、",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            193
+          ],
+          [
+            670,
+            641
+          ],
+          [
+            691,
+            193
+          ],
+          [
+            691,
+            641
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "そのお米を桶へあけて、沸立つたお湯をビタ〳〵よりも",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            634,
+            191
+          ],
+          [
+            634,
+            640
+          ],
+          [
+            658,
+            191
+          ],
+          [
+            658,
+            640
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "少し多い位に注いで蓋をして置くのですが、約三十分も",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            602,
+            191
+          ],
+          [
+            602,
+            643
+          ],
+          [
+            624,
+            191
+          ],
+          [
+            624,
+            643
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "経ちますと、お米がお湯を吸つて大層大きく膨れて來ま",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            195
+          ],
+          [
+            568,
+            637
+          ],
+          [
+            587,
+            195
+          ],
+          [
+            587,
+            637
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "す。それを今一度蒸籠へ入れて蒸しますと、それは〳〵",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            534,
+            190
+          ],
+          [
+            534,
+            634
+          ],
+          [
+            554,
+            190
+          ],
+          [
+            554,
+            634
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "大きく膨らんで、非常に味の善い御飯が出來上ります。",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            436,
+            207
+          ],
+          [
+            436,
+            635
+          ],
+          [
+            459,
+            207
+          ],
+          [
+            459,
+            635
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "それからこの御飯の便利なことには、朝一度蒸してお",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            381,
+            148
+          ],
+          [
+            381,
+            165
+          ],
+          [
+            395,
+            148
+          ],
+          [
+            395,
+            165
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "□□",
+        "isTextline": "true",
+        "confidence": 0.47
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            150
+          ],
+          [
+            330,
+            166
+          ],
+          [
+            344,
+            150
+          ],
+          [
+            344,
+            166
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.346
+      },
+      {
+        "boundingBox": [
+          [
+            401,
+            195
+          ],
+          [
+            401,
+            643
+          ],
+          [
+            426,
+            195
+          ],
+          [
+            426,
+            643
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "湯に漬けて置きますと、お晝の時に食べるだけ出して蒸",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            368,
+            194
+          ],
+          [
+            368,
+            640
+          ],
+          [
+            391,
+            194
+          ],
+          [
+            391,
+            640
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "せますし、また晩の時にも必要なだけ蒸せるのですから、",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            336,
+            200
+          ],
+          [
+            336,
+            636
+          ],
+          [
+            359,
+            200
+          ],
+          [
+            359,
+            636
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "三度々々温かい御飯が頂ける譯です。また二度蒸しをし",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            301,
+            200
+          ],
+          [
+            301,
+            639
+          ],
+          [
+            323,
+            200
+          ],
+          [
+            323,
+            639
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "て、眞個の御飯にして置きますと、並の御飯よりも、餘",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            277,
+            150
+          ],
+          [
+            277,
+            167
+          ],
+          [
+            292,
+            150
+          ],
+          [
+            292,
+            167
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            280,
+            144
+          ],
+          [
+            280,
+            240
+          ],
+          [
+            293,
+            144
+          ],
+          [
+            293,
+            240
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "いほきなが",
+        "isTextline": "true",
+        "confidence": 0.311
+      },
+      {
+        "boundingBox": [
+          [
+            283,
+            200
+          ],
+          [
+            283,
+            247
+          ],
+          [
+            292,
+            200
+          ],
+          [
+            292,
+            247
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ほかなが",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            267,
+            198
+          ],
+          [
+            267,
+            333
+          ],
+          [
+            284,
+            198
+          ],
+          [
+            284,
+            333
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "程長く持ちます。",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            215
+          ],
+          [
+            235,
+            640
+          ],
+          [
+            257,
+            215
+          ],
+          [
+            257,
+            640
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一日の中に、お客様が幾度もあつて、その度毎に御飯",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            201,
+            202
+          ],
+          [
+            201,
+            637
+          ],
+          [
+            223,
+            202
+          ],
+          [
+            223,
+            637
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "を出さなければならないやうな場合には、一々炊いて出",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            183,
+            250
+          ],
+          [
+            183,
+            292
+          ],
+          [
+            194,
+            250
+          ],
+          [
+            194,
+            292
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "めんだう",
+        "isTextline": "true",
+        "confidence": 0.34
+      },
+      {
+        "boundingBox": [
+          [
+            174,
+            149
+          ],
+          [
+            174,
+            166
+          ],
+          [
+            195,
+            149
+          ],
+          [
+            195,
+            166
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "113",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            166,
+            193
+          ],
+          [
+            166,
+            641
+          ],
+          [
+            191,
+            193
+          ],
+          [
+            191,
+            641
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "すのも面倒ですから、この御飯の蒸し下地を拵へて置い",
+        "isTextline": "true",
+        "confidence": 0.86
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_061.jpg",
+    "img_name": "page_061.jpg"
+  }
+}

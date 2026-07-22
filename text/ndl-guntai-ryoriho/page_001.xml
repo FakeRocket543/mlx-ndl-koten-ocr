@@ -1,0 +1,12 @@
+<OCRDATASET>
+<PAGE IMAGENAME="page_001.jpg" WIDTH="1024" HEIGHT="787">
+  <LINE TYPE="本文" X="478" Y="91" WIDTH="8" HEIGHT="79" CONF="0.473" ORDER="0" STRING="十月に引替被上候以上" />
+  <LINE TYPE="本文" X="468" Y="92" WIDTH="9" HEIGHT="77" CONF="0.540" ORDER="1" STRING="二十二日本所" />
+  <LINE TYPE="本文" X="413" Y="78" WIDTH="10" HEIGHT="90" CONF="0.381" ORDER="2" STRING="一同七月一日" />
+  <LINE TYPE="本文" X="474" Y="452" WIDTH="20" HEIGHT="249" CONF="0.402" ORDER="3" STRING="同十二月一日" />
+  <LINE TYPE="本文" X="316" Y="141" WIDTH="19" HEIGHT="107" CONF="0.650" ORDER="4" STRING="・陸軍省檢閲濟" />
+  <LINE TYPE="本文" X="278" Y="154" WIDTH="28" HEIGHT="283" CONF="0.700" ORDER="5" STRING="軍隊料理法" />
+  <LINE TYPE="本文" X="79" Y="69" WIDTH="22" HEIGHT="629" CONF="0.498" ORDER="7" STRING="一一一、、九、、、、、、、一九一、一九六、一九六、一九九一、五六、七九、七六、七六、七九、" />
+  </PAGE>
+
+</OCRDATASET>

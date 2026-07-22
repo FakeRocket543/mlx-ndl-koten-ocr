@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3177,
+            766
+          ],
+          [
+            3177,
+            2560
+          ],
+          [
+            3258,
+            766
+          ],
+          [
+            3258,
+            2560
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "先づ鉢内に前記分量の塊ない白砂糖を投じ其中に玉子を割落し杓子",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            3084,
+            783
+          ],
+          [
+            3084,
+            2568
+          ],
+          [
+            3165,
+            783
+          ],
+          [
+            3165,
+            2568
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "て充分擦潰し交ぜ後小麦粉を篩漉入れ徐々と練混ぜ合し更に水数滴",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            2989,
+            756
+          ],
+          [
+            2989,
+            2577
+          ],
+          [
+            3073,
+            756
+          ],
+          [
+            3073,
+            2577
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "注ぎ加へ流動體に延べて種液を拵へ置き今度は火鉢に炭火を充分貯",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2902,
+            769
+          ],
+          [
+            2902,
+            2558
+          ],
+          [
+            2979,
+            769
+          ],
+          [
+            2979,
+            2558
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "け込み上に薄く灰を被せ椽に鐵棒を二本渡し其上に鐡か銅の板鍋を",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2750,
+            694
+          ],
+          [
+            2750,
+            740
+          ],
+          [
+            2791,
+            694
+          ],
+          [
+            2791,
+            740
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            2807,
+            752
+          ],
+          [
+            2807,
+            2572
+          ],
+          [
+            2886,
+            752
+          ],
+          [
+            2886,
+            2572
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "載せ能く焼熱して胡麻油を少々塗布して鍋面に生半紙を敷き紙上に",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            2714,
+            756
+          ],
+          [
+            2714,
+            2561
+          ],
+          [
+            2796,
+            756
+          ],
+          [
+            2796,
+            2561
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "前の種液を匙て掬ひ壹分厚身位て周圍を三分程宛内端にて紙全面に",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            2565,
+            690
+          ],
+          [
+            2565,
+            737
+          ],
+          [
+            2611,
+            690
+          ],
+          [
+            2611,
+            737
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.368
+      },
+      {
+        "boundingBox": [
+          [
+            2657,
+            694
+          ],
+          [
+            2657,
+            735
+          ],
+          [
+            2696,
+            694
+          ],
+          [
+            2696,
+            735
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "子",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            2620,
+            756
+          ],
+          [
+            2620,
+            2559
+          ],
+          [
+            2702,
+            756
+          ],
+          [
+            2702,
+            2559
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "流し拡げ暫時注意して焼色を着けて裏返し鳥渡焼きて揚げ濡布上に",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            2527,
+            750
+          ],
+          [
+            2527,
+            2567
+          ],
+          [
+            2609,
+            750
+          ],
+          [
+            2609,
+            2567
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "列べ紙面に温湯を塗り湿して紙を剥き其面を下敷とし上に中割赤豆",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            2438,
+            766
+          ],
+          [
+            2438,
+            2551
+          ],
+          [
+            2519,
+            766
+          ],
+          [
+            2519,
+            2551
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "鉛を二分厚身均一位て全體に張合し手元より上向に捲込み後焼鍋面",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            2340,
+            759
+          ],
+          [
+            2340,
+            2561
+          ],
+          [
+            2428,
+            759
+          ],
+          [
+            2428,
+            2561
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "に轉ばしつゝ上皮を柔やかにし布に包み三角形に摘みて格好を附け",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            2256,
+            778
+          ],
+          [
+            2256,
+            2207
+          ],
+          [
+            2330,
+            778
+          ],
+          [
+            2330,
+            2207
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "置き二三時経たる後木口切に濡庖丁で斷ち落し用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            2165,
+            850
+          ],
+          [
+            2165,
+            1849
+          ],
+          [
+            2215,
+            850
+          ],
+          [
+            2215,
+            1849
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "いるのである。これは、原稿であるもの",
+        "isTextline": "true",
+        "confidence": 0.512
+      },
+      {
+        "boundingBox": [
+          [
+            1774,
+            748
+          ],
+          [
+            1774,
+            2518
+          ],
+          [
+            1840,
+            748
+          ],
+          [
+            1840,
+            2518
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "退職の區分が、第二十五月十五日、既ち、秋に至るに至るが、其の事",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            1740,
+            1125
+          ],
+          [
+            1740,
+            1286
+          ],
+          [
+            1811,
+            1125
+          ],
+          [
+            1811,
+            1286
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "音衣",
+        "isTextline": "true",
+        "confidence": 0.531
+      },
+      {
+        "boundingBox": [
+          [
+            1693,
+            754
+          ],
+          [
+            1693,
+            2513
+          ],
+          [
+            1752,
+            754
+          ],
+          [
+            1752,
+            2513
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "日本部ノテ議題ノ産額ヲ水田吏二年間ヲ入ニ依日到来前日銀三十五日",
+        "isTextline": "true",
+        "confidence": 0.745
+      },
+      {
+        "boundingBox": [
+          [
+            1592,
+            734
+          ],
+          [
+            1592,
+            2541
+          ],
+          [
+            1671,
+            734
+          ],
+          [
+            1671,
+            2541
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "一是は前記雲霞用の生種を匙て掬ひ銅板鍋を焼熱し胡麻油を鳥渡塗り",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            1502,
+            753
+          ],
+          [
+            1502,
+            2525
+          ],
+          [
+            1579,
+            753
+          ],
+          [
+            1579,
+            2525
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "し鍋面へ漸く小判状に展べ流し焼色を附け其上に再び種液を塗重ね",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            1027,
+            660
+          ],
+          [
+            1027,
+            724
+          ],
+          [
+            1588,
+            660
+          ],
+          [
+            1588,
+            724
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "製製造製類製製製製製製製製製製製製製製造製造製製製製製造",
+        "isTextline": "true",
+        "confidence": 0.439
+      },
+      {
+        "boundingBox": [
+          [
+            1413,
+            730
+          ],
+          [
+            1413,
+            2530
+          ],
+          [
+            1485,
+            730
+          ],
+          [
+            1485,
+            2530
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "て裏返し薄焼色着きなば上面の中央に味噌個王と載せ折曲け合して",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            1299,
+            745
+          ],
+          [
+            1299,
+            1314
+          ],
+          [
+            1421,
+            745
+          ],
+          [
+            1421,
+            1314
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "夏卷中華狀と爲すなり",
+        "isTextline": "true",
+        "confidence": 0.441
+      },
+      {
+        "boundingBox": [
+          [
+            1326,
+            743
+          ],
+          [
+            1326,
+            1352
+          ],
+          [
+            1381,
+            743
+          ],
+          [
+            1381,
+            1352
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "裏卷中華狀と爲すなり",
+        "isTextline": "true",
+        "confidence": 0.66
+      },
+      {
+        "boundingBox": [
+          [
+            1233,
+            737
+          ],
+          [
+            1233,
+            2524
+          ],
+          [
+            1305,
+            737
+          ],
+          [
+            1305,
+            2524
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "一注意、新挽種、微塵粉等の如き菓子種類は淺草區三間町桝屋へ注文すべ",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            1141,
+            756
+          ],
+          [
+            1141,
+            2049
+          ],
+          [
+            1204,
+            756
+          ],
+          [
+            1204,
+            2049
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "し同商店は最も確実にして且つ手広き製造家なり",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            1044,
+            675
+          ],
+          [
+            1044,
+            2034
+          ],
+          [
+            1099,
+            675
+          ],
+          [
+            1099,
+            2034
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "法令第四百五年四月四十四條約五十五日報告書記号ス",
+        "isTextline": "true",
+        "confidence": 0.64
+      },
+      {
+        "boundingBox": [
+          [
+            951,
+            707
+          ],
+          [
+            951,
+            2315
+          ],
+          [
+            1012,
+            707
+          ],
+          [
+            1012,
+            2315
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "*法律を施したること者を失ひて其外には其の如きものは、其",
+        "isTextline": "true",
+        "confidence": 0.635
+      },
+      {
+        "boundingBox": [
+          [
+            805,
+            1016
+          ],
+          [
+            805,
+            2012
+          ],
+          [
+            871,
+            1016
+          ],
+          [
+            871,
+            2012
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "同十四十四年三月四日",
+        "isTextline": "true",
+        "confidence": 0.47
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            662
+          ],
+          [
+            765,
+            717
+          ],
+          [
+            849,
+            662
+          ],
+          [
+            849,
+            717
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "(257)",
+        "isTextline": "true",
+        "confidence": 0.333
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_137.jpg",
+    "img_name": "page_137.jpg"
+  }
+}

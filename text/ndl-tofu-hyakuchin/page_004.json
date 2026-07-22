@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2997,
+            639
+          ],
+          [
+            2997,
+            1499
+          ],
+          [
+            3055,
+            639
+          ],
+          [
+            3055,
+            1499
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "第九十二藕根とうふ十六丁",
+        "isTextline": "true",
+        "confidence": 0.679
+      },
+      {
+        "boundingBox": [
+          [
+            2937,
+            641
+          ],
+          [
+            2937,
+            1502
+          ],
+          [
+            2987,
+            641
+          ],
+          [
+            2987,
+            1502
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "第九十三なじみ豆腐仝丁",
+        "isTextline": "true",
+        "confidence": 0.674
+      },
+      {
+        "boundingBox": [
+          [
+            2868,
+            645
+          ],
+          [
+            2868,
+            1507
+          ],
+          [
+            2925,
+            645
+          ],
+          [
+            2925,
+            1507
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "第九十四苞とうふ仝丁",
+        "isTextline": "true",
+        "confidence": 0.689
+      },
+      {
+        "boundingBox": [
+          [
+            2786,
+            647
+          ],
+          [
+            2786,
+            1510
+          ],
+          [
+            2848,
+            647
+          ],
+          [
+            2848,
+            1510
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "第九十五具うどん豆腐十七丁",
+        "isTextline": "true",
+        "confidence": 0.749
+      },
+      {
+        "boundingBox": [
+          [
+            2715,
+            653
+          ],
+          [
+            2715,
+            1505
+          ],
+          [
+            2773,
+            653
+          ],
+          [
+            2773,
+            1505
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "第九十六油煠ながし仝丁",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            2643,
+            652
+          ],
+          [
+            2643,
+            1514
+          ],
+          [
+            2700,
+            652
+          ],
+          [
+            2700,
+            1514
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "第九十七うづみ豆腐仝丁",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            2581,
+            651
+          ],
+          [
+            2581,
+            1514
+          ],
+          [
+            2631,
+            651
+          ],
+          [
+            2631,
+            1514
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "第九十八銭料と云ふ十八丁",
+        "isTextline": "true",
+        "confidence": 0.679
+      },
+      {
+        "boundingBox": [
+          [
+            2512,
+            651
+          ],
+          [
+            2512,
+            1518
+          ],
+          [
+            2569,
+            651
+          ],
+          [
+            2569,
+            1518
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "第九十九礫でんがく仝丁",
+        "isTextline": "true",
+        "confidence": 0.708
+      },
+      {
+        "boundingBox": [
+          [
+            2432,
+            647
+          ],
+          [
+            2432,
+            1531
+          ],
+          [
+            2493,
+            647
+          ],
+          [
+            2493,
+            1531
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "第四十三浦飯全丁",
+        "isTextline": "true",
+        "confidence": 0.551
+      },
+      {
+        "boundingBox": [
+          [
+            1545,
+            645
+          ],
+          [
+            1545,
+            743
+          ],
+          [
+            1579,
+            645
+          ],
+          [
+            1579,
+            743
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "手輕",
+        "isTextline": "true",
+        "confidence": 0.683
+      },
+      {
+        "boundingBox": [
+          [
+            1504,
+            637
+          ],
+          [
+            1504,
+            741
+          ],
+          [
+            1538,
+            637
+          ],
+          [
+            1538,
+            741
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "料理",
+        "isTextline": "true",
+        "confidence": 0.67
+      },
+      {
+        "boundingBox": [
+          [
+            1513,
+            757
+          ],
+          [
+            1513,
+            1106
+          ],
+          [
+            1578,
+            757
+          ],
+          [
+            1578,
+            1106
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "豆腐百珍",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            1455,
+            1553
+          ],
+          [
+            1455,
+            2342
+          ],
+          [
+            1507,
+            1553
+          ],
+          [
+            1507,
+            2342
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "大阪淮南狂道人輯",
+        "isTextline": "true",
+        "confidence": 0.645
+      },
+      {
+        "boundingBox": [
+          [
+            1362,
+            640
+          ],
+          [
+            1362,
+            2463
+          ],
+          [
+            1429,
+            640
+          ],
+          [
+            1429,
+            2463
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "命砂豆腐能く豆腐の水を絞能すり鷄卵のしろみをつなぎに入れ板にのばし其上産ぬ",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            1290,
+            653
+          ],
+          [
+            1290,
+            2476
+          ],
+          [
+            1352,
+            653
+          ],
+          [
+            1352,
+            2476
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "き鶏卵の黄を細かに碎きまきて砂子の如くに成しよく押へ蒸して小角に切るなり",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            1216,
+            648
+          ],
+          [
+            1216,
+            2477
+          ],
+          [
+            1280,
+            648
+          ],
+          [
+            1280,
+            2477
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "おし豆腐豆腐布に包み板を斜にして並べ載潰ぬ程の壓石をかけ能水氣を絞去り生醤",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            1161,
+            681
+          ],
+          [
+            1161,
+            1436
+          ],
+          [
+            1206,
+            681
+          ],
+          [
+            1206,
+            1436
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "油と酒を等分にし煮染小口切とす",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            1089,
+            624
+          ],
+          [
+            1089,
+            2475
+          ],
+          [
+            1154,
+            624
+          ],
+          [
+            1154,
+            2475
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "鑛石豆腐能く豆腐の水を絞掴崩是に油を用ひず酒と醤油にて炒つけ山椒の粉を入",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            1016,
+            692
+          ],
+          [
+            1016,
+            892
+          ],
+          [
+            1064,
+            692
+          ],
+          [
+            1064,
+            892
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "れるなり",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            938,
+            632
+          ],
+          [
+            938,
+            2482
+          ],
+          [
+            998,
+            632
+          ],
+          [
+            998,
+            2482
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "白玉豆腐薯蕷をよくすり豆腐の水をしぼりたる物と等分に混和せよくすりまぜて丸",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            868,
+            679
+          ],
+          [
+            868,
+            1481
+          ],
+          [
+            919,
+            679
+          ],
+          [
+            919,
+            1481
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "く取美濃紙に包みて湯にて烹るなり",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            800,
+            645
+          ],
+          [
+            800,
+            2479
+          ],
+          [
+            862,
+            645
+          ],
+          [
+            862,
+            2479
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "結びとうふ豆腐を細く切り醋に浸て適宜に結べし而して結びたるを水へ入れ醋気を",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            736,
+            695
+          ],
+          [
+            736,
+            845
+          ],
+          [
+            785,
+            695
+          ],
+          [
+            785,
+            845
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "去なり",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            654,
+            647
+          ],
+          [
+            654,
+            2496
+          ],
+          [
+            721,
+            647
+          ],
+          [
+            721,
+            2496
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "霰豆腐よく豆腐の水を壓絞り小角に切り笊籬に入てふりまはし角をとりて油にてさ",
+        "isTextline": "true",
+        "confidence": 0.779
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            668
+          ],
+          [
+            586,
+            2139
+          ],
+          [
+            643,
+            668
+          ],
+          [
+            643,
+            2139
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "つと煠るなり調味好しだひ○是の少し大きなるを松露とうふといふ",
+        "isTextline": "true",
+        "confidence": 0.667
+      },
+      {
+        "boundingBox": [
+          [
+            511,
+            659
+          ],
+          [
+            511,
+            2489
+          ],
+          [
+            573,
+            659
+          ],
+          [
+            573,
+            2489
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "木の芽田樂温湯を大盤に入れ切るも串にさすも其湯の中にてするなり柔かなる豆",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            448,
+            655
+          ],
+          [
+            448,
+            2499
+          ],
+          [
+            505,
+            655
+          ],
+          [
+            505,
+            2499
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "腐にても少しも落るなどの憂へ無し湯よりひき上げ直ぐに火にかけ燒くなり○味噌",
+        "isTextline": "true",
+        "confidence": 0.765
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3769,
+    "img_height": 2988,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/tofu-hyakuchin/page_004.jpg",
+    "img_name": "page_004.jpg"
+  }
+}

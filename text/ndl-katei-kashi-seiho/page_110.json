@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3382,
+            318
+          ],
+          [
+            3382,
+            2547
+          ],
+          [
+            3434,
+            318
+          ],
+          [
+            3434,
+            2547
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.401
+      },
+      {
+        "boundingBox": [
+          [
+            3138,
+            641
+          ],
+          [
+            3138,
+            695
+          ],
+          [
+            3220,
+            641
+          ],
+          [
+            3220,
+            695
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "(202〕",
+        "isTextline": "true",
+        "confidence": 0.385
+      },
+      {
+        "boundingBox": [
+          [
+            3156,
+            716
+          ],
+          [
+            3156,
+            2516
+          ],
+          [
+            3229,
+            716
+          ],
+          [
+            3229,
+            2516
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "尚上面に櫻花の燒印を熱して押附け模様を飾るもよく又銅か鐵鍋上",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            3060,
+            735
+          ],
+          [
+            3060,
+            2521
+          ],
+          [
+            3133,
+            735
+          ],
+          [
+            3133,
+            2521
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "に金製の櫻花型を載せ火鉢の貯火上に掛け能く熱燒し兩者に胡麻油",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            2970,
+            736
+          ],
+          [
+            2970,
+            2525
+          ],
+          [
+            3039,
+            736
+          ],
+          [
+            3039,
+            2525
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "を塗り布き、型上に饅頭面を載せ上から平板で押しつゝ焼目を着けて",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            2898,
+            731
+          ],
+          [
+            2898,
+            1874
+          ],
+          [
+            2950,
+            731
+          ],
+          [
+            2950,
+            1874
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "揚げ型を取去る様為し意匠を施すもよろし",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            2748,
+            1113
+          ],
+          [
+            2748,
+            1422
+          ],
+          [
+            2811,
+            1113
+          ],
+          [
+            2811,
+            1422
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "葉桜捲葛",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2609,
+            732
+          ],
+          [
+            2609,
+            2539
+          ],
+          [
+            2681,
+            732
+          ],
+          [
+            2681,
+            2539
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一其膜皮調合分量一上等葛五勺二清水壹合五勺三塊なき白砂",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            2521,
+            774
+          ],
+          [
+            2521,
+            2095
+          ],
+          [
+            2583,
+            774
+          ],
+          [
+            2583,
+            2095
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一糖又は薄蜜何れにても五勺、外に並餡玉と櫻の青櫻",
+        "isTextline": "true",
+        "confidence": 0.759
+      },
+      {
+        "boundingBox": [
+          [
+            2430,
+            714
+          ],
+          [
+            2430,
+            2534
+          ],
+          [
+            2500,
+            714
+          ],
+          [
+            2500,
+            2534
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "是は先づ鉢内に前記分量の葛粉を投じ次に清水を少々づゝ注ぎ平手",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            2336,
+            720
+          ],
+          [
+            2336,
+            2519
+          ],
+          [
+            2407,
+            720
+          ],
+          [
+            2407,
+            2519
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "で能く塊を潰し溶き解し其中に白糖か薄蜜を加へ交ぜ合して別鍋に",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            2241,
+            723
+          ],
+          [
+            2241,
+            2517
+          ],
+          [
+            2313,
+            723
+          ],
+          [
+            2313,
+            2517
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "毛篩を当て篩込み塵芥糟を除き去り其漉液を五勺程小鉢に取除け置",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            2148,
+            728
+          ],
+          [
+            2148,
+            2521
+          ],
+          [
+            2217,
+            728
+          ],
+          [
+            2217,
+            2521
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "き次に鍋を沸騰せる釜上か強火に掛け杓子で絶へず掻廻つゝ煉り返",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            1457,
+            631
+          ],
+          [
+            1457,
+            688
+          ],
+          [
+            1490,
+            631
+          ],
+          [
+            1490,
+            688
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "半潰",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            1706,
+            725
+          ],
+          [
+            1706,
+            2521
+          ],
+          [
+            1784,
+            725
+          ],
+          [
+            1784,
+            2521
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "し姫糊の如く白き半化へりにして下ろし擦交ぜてから其中に取除け",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            1613,
+            710
+          ],
+          [
+            1613,
+            2538
+          ],
+          [
+            1693,
+            710
+          ],
+          [
+            1693,
+            2538
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ある葛汁を注ぎ徐々と攪拌して混合し直に杓子上に箆で掬ひ揚げ其",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            1520,
+            723
+          ],
+          [
+            1520,
+            2521
+          ],
+          [
+            1600,
+            723
+          ],
+          [
+            1600,
+            2521
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "箆先て圓形に切取りて左の濡掌に載せ眞中に小判状の傾玉を入れ左",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            1428,
+            726
+          ],
+          [
+            1428,
+            2517
+          ],
+          [
+            1505,
+            726
+          ],
+          [
+            1505,
+            2517
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "掌を上下に廻し葛を搖り展べ折曲げ柏餅の如く合し絞目を軽く叩き",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            1359,
+            635
+          ],
+          [
+            1359,
+            686
+          ],
+          [
+            1394,
+            635
+          ],
+          [
+            1394,
+            686
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "薬",
+        "isTextline": "true",
+        "confidence": 0.311
+      },
+      {
+        "boundingBox": [
+          [
+            1265,
+            636
+          ],
+          [
+            1265,
+            686
+          ],
+          [
+            1301,
+            636
+          ],
+          [
+            1301,
+            686
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "子",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            1173,
+            636
+          ],
+          [
+            1173,
+            685
+          ],
+          [
+            1210,
+            636
+          ],
+          [
+            1210,
+            685
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "類",
+        "isTextline": "true",
+        "confidence": 0.347
+      },
+      {
+        "boundingBox": [
+          [
+            1078,
+            639
+          ],
+          [
+            1078,
+            684
+          ],
+          [
+            1118,
+            639
+          ],
+          [
+            1118,
+            684
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.352
+      },
+      {
+        "boundingBox": [
+          [
+            1331,
+            728
+          ],
+          [
+            1331,
+            2525
+          ],
+          [
+            1410,
+            728
+          ],
+          [
+            1410,
+            2525
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "附合し例の濡布を敷入れた、輪蒸籠内に列べ詰め充分沸騰せる飯焚釜",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            1238,
+            728
+          ],
+          [
+            1238,
+            2527
+          ],
+          [
+            1318,
+            728
+          ],
+          [
+            1318,
+            2527
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "掾に蒸籠裏を掛け上蓋を載せ暫時注意して蒸通し葛色が變し、中の循",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            1145,
+            717
+          ],
+          [
+            1145,
+            2539
+          ],
+          [
+            1228,
+            717
+          ],
+          [
+            1228,
+            2539
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "が見へる様成るを良き程度と見定めて釜を外づし其儘暫く冷し固め",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            1053,
+            709
+          ],
+          [
+            1053,
+            2537
+          ],
+          [
+            1131,
+            709
+          ],
+          [
+            1131,
+            2537
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "更に濡布上に裏込して熱気を去り後水で洗ひ清潔にした櫻葉上に載",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            989,
+            640
+          ],
+          [
+            989,
+            683
+          ],
+          [
+            1023,
+            640
+          ],
+          [
+            1023,
+            683
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.386
+      },
+      {
+        "boundingBox": [
+          [
+            964,
+            731
+          ],
+          [
+            964,
+            1523
+          ],
+          [
+            1025,
+            731
+          ],
+          [
+            1025,
+            1523
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "せ折返し捲き包みて用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            871,
+            770
+          ],
+          [
+            871,
+            2230
+          ],
+          [
+            938,
+            770
+          ],
+          [
+            938,
+            2230
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "但し此者の上皮と傾玉の標準は五分宛位にて為すなり",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            675,
+            634
+          ],
+          [
+            675,
+            695
+          ],
+          [
+            759,
+            634
+          ],
+          [
+            759,
+            695
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "(203)",
+        "isTextline": "true",
+        "confidence": 0.401
+      },
+      {
+        "boundingBox": [
+          [
+            724,
+            1118
+          ],
+          [
+            724,
+            1428
+          ],
+          [
+            794,
+            1118
+          ],
+          [
+            794,
+            1428
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "黄味饅頭",
+        "isTextline": "true",
+        "confidence": 0.859
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_110.jpg",
+    "img_name": "page_110.jpg"
+  }
+}

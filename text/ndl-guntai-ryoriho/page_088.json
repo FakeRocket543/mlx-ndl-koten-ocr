@@ -1,0 +1,1687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            921,
+            158
+          ],
+          [
+            921,
+            721
+          ],
+          [
+            932,
+            158
+          ],
+          [
+            932,
+            721
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.348
+      },
+      {
+        "boundingBox": [
+          [
+            830,
+            84
+          ],
+          [
+            830,
+            433
+          ],
+          [
+            840,
+            84
+          ],
+          [
+            840,
+            433
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.366
+      },
+      {
+        "boundingBox": [
+          [
+            878,
+            193
+          ],
+          [
+            878,
+            393
+          ],
+          [
+            892,
+            193
+          ],
+          [
+            892,
+            393
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "第九郎團長男爵大島久直閣下",
+        "isTextline": "true",
+        "confidence": 0.64
+      },
+      {
+        "boundingBox": [
+          [
+            865,
+            191
+          ],
+          [
+            865,
+            399
+          ],
+          [
+            878,
+            191
+          ],
+          [
+            878,
+            399
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "歩兵第六旅團長一戸兵衞閣下",
+        "isTextline": "true",
+        "confidence": 0.668
+      },
+      {
+        "boundingBox": [
+          [
+            862,
+            193
+          ],
+          [
+            862,
+            397
+          ],
+          [
+            874,
+            193
+          ],
+          [
+            874,
+            397
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "遊長百六拾四歩一戸下",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            852,
+            195
+          ],
+          [
+            852,
+            417
+          ],
+          [
+            865,
+            195
+          ],
+          [
+            865,
+            417
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "第九師團參謀長須永武義殿序",
+        "isTextline": "true",
+        "confidence": 0.638
+      },
+      {
+        "boundingBox": [
+          [
+            840,
+            193
+          ],
+          [
+            840,
+            422
+          ],
+          [
+            853,
+            193
+          ],
+          [
+            853,
+            422
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "本派本願寺軍隊布教使佐藤嚴英師述",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            830,
+            195
+          ],
+          [
+            830,
+            479
+          ],
+          [
+            840,
+            195
+          ],
+          [
+            840,
+            479
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "(",
+        "isTextline": "true",
+        "confidence": 0.545
+      },
+      {
+        "boundingBox": [
+          [
+            872,
+            404
+          ],
+          [
+            872,
+            432
+          ],
+          [
+            885,
+            404
+          ],
+          [
+            885,
+            432
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "題字",
+        "isTextline": "true",
+        "confidence": 0.698
+      },
+      {
+        "boundingBox": [
+          [
+            860,
+            454
+          ],
+          [
+            860,
+            577
+          ],
+          [
+            873,
+            454
+          ],
+          [
+            873,
+            577
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "(精神教育の好資料)",
+        "isTextline": "true",
+        "confidence": 0.679
+      },
+      {
+        "boundingBox": [
+          [
+            800,
+            77
+          ],
+          [
+            800,
+            442
+          ],
+          [
+            818,
+            77
+          ],
+          [
+            818,
+            442
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "胸中の金仙花",
+        "isTextline": "true",
+        "confidence": 0.401
+      },
+      {
+        "boundingBox": [
+          [
+            815,
+            500
+          ],
+          [
+            815,
+            662
+          ],
+          [
+            829,
+            500
+          ],
+          [
+            829,
+            662
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "全定価金六拾錢",
+        "isTextline": "true",
+        "confidence": 0.513
+      },
+      {
+        "boundingBox": [
+          [
+            799,
+            221
+          ],
+          [
+            799,
+            441
+          ],
+          [
+            817,
+            221
+          ],
+          [
+            817,
+            441
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "胸中の金仙花",
+        "isTextline": "true",
+        "confidence": 0.459
+      },
+      {
+        "boundingBox": [
+          [
+            790,
+            499
+          ],
+          [
+            790,
+            664
+          ],
+          [
+            804,
+            499
+          ],
+          [
+            804,
+            664
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "冊郵税金六錢",
+        "isTextline": "true",
+        "confidence": 0.507
+      },
+      {
+        "boundingBox": [
+          [
+            768,
+            233
+          ],
+          [
+            768,
+            548
+          ],
+          [
+            782,
+            233
+          ],
+          [
+            782,
+            548
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "雲の卷理想篇。月の卷護國篇。花の卷人物篇",
+        "isTextline": "true",
+        "confidence": 0.681
+      },
+      {
+        "boundingBox": [
+          [
+            750,
+            195
+          ],
+          [
+            750,
+            394
+          ],
+          [
+            761,
+            195
+          ],
+          [
+            761,
+            394
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "第九師團長大島中將",
+        "isTextline": "true",
+        "confidence": 0.563
+      },
+      {
+        "boundingBox": [
+          [
+            737,
+            193
+          ],
+          [
+            737,
+            427
+          ],
+          [
+            749,
+            193
+          ],
+          [
+            749,
+            427
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "歩兵第六旅團長一戸少將同七七一",
+        "isTextline": "true",
+        "confidence": 0.619
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            404
+          ],
+          [
+            744,
+            430
+          ],
+          [
+            756,
+            404
+          ],
+          [
+            756,
+            430
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "題字",
+        "isTextline": "true",
+        "confidence": 0.57
+      },
+      {
+        "boundingBox": [
+          [
+            724,
+            192
+          ],
+          [
+            724,
+            437
+          ],
+          [
+            737,
+            192
+          ],
+          [
+            737,
+            437
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "野戰砲兵第三聯隊長林中佐書簡一",
+        "isTextline": "true",
+        "confidence": 0.661
+      },
+      {
+        "boundingBox": [
+          [
+            716,
+            72
+          ],
+          [
+            716,
+            448
+          ],
+          [
+            733,
+            72
+          ],
+          [
+            733,
+            448
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "同同二十一年",
+        "isTextline": "true",
+        "confidence": 0.415
+      },
+      {
+        "boundingBox": [
+          [
+            712,
+            205
+          ],
+          [
+            712,
+            441
+          ],
+          [
+            734,
+            205
+          ],
+          [
+            734,
+            441
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "・派本願寺有教會會長赤松連城師序文",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            710,
+            190
+          ],
+          [
+            710,
+            437
+          ],
+          [
+            724,
+            190
+          ],
+          [
+            724,
+            437
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "本派本願寺布教會會長赤松連城師序文",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            195
+          ],
+          [
+            699,
+            290
+          ],
+          [
+            711,
+            195
+          ],
+          [
+            711,
+            290
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "佐藤嚴英著",
+        "isTextline": "true",
+        "confidence": 0.627
+      },
+      {
+        "boundingBox": [
+          [
+            690,
+            201
+          ],
+          [
+            690,
+            481
+          ],
+          [
+            698,
+            201
+          ],
+          [
+            698,
+            481
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "(11.112..19.2.10.10.10.10.10.10.10.14.14.14.14.10.14.14.14.14.19.19.19.19.19.19.10.19.10.19.10.11",
+        "isTextline": "true",
+        "confidence": 0.428
+      },
+      {
+        "boundingBox": [
+          [
+            688,
+            113
+          ],
+          [
+            688,
+            413
+          ],
+          [
+            699,
+            113
+          ],
+          [
+            699,
+            413
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            81
+          ],
+          [
+            659,
+            457
+          ],
+          [
+            678,
+            81
+          ],
+          [
+            678,
+            457
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "武士道",
+        "isTextline": "true",
+        "confidence": 0.45
+      },
+      {
+        "boundingBox": [
+          [
+            668,
+            217
+          ],
+          [
+            668,
+            676
+          ],
+          [
+            685,
+            217
+          ],
+          [
+            685,
+            676
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "御神代七定價金參拾錢",
+        "isTextline": "true",
+        "confidence": 0.459
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            186
+          ],
+          [
+            659,
+            444
+          ],
+          [
+            677,
+            186
+          ],
+          [
+            677,
+            444
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "武士道",
+        "isTextline": "true",
+        "confidence": 0.425
+      },
+      {
+        "boundingBox": [
+          [
+            658,
+            418
+          ],
+          [
+            658,
+            438
+          ],
+          [
+            678,
+            418
+          ],
+          [
+            678,
+            438
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "道",
+        "isTextline": "true",
+        "confidence": 0.414
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            499
+          ],
+          [
+            652,
+            664
+          ],
+          [
+            665,
+            499
+          ],
+          [
+            665,
+            664
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "郵税金四錢",
+        "isTextline": "true",
+        "confidence": 0.512
+      },
+      {
+        "boundingBox": [
+          [
+            628,
+            194
+          ],
+          [
+            628,
+            290
+          ],
+          [
+            640,
+            194
+          ],
+          [
+            640,
+            290
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "雲外散史著",
+        "isTextline": "true",
+        "confidence": 0.566
+      },
+      {
+        "boundingBox": [
+          [
+            617,
+            198
+          ],
+          [
+            617,
+            480
+          ],
+          [
+            627,
+            198
+          ],
+          [
+            627,
+            480
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "一一二、九一、、、、九一、九九、一九、一九、一九、七七、一九、七一、一一、一九、七九、七七、一九、七七、一九、七一、七一、七二、一九一、七六、一九一、一七、一九、一九、一九、一九、一九、一一二",
+        "isTextline": "true",
+        "confidence": 0.545
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            68
+          ],
+          [
+            586,
+            463
+          ],
+          [
+            605,
+            68
+          ],
+          [
+            605,
+            463
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "武勇的國民ノ前途一",
+        "isTextline": "true",
+        "confidence": 0.397
+      },
+      {
+        "boundingBox": [
+          [
+            593,
+            210
+          ],
+          [
+            593,
+            674
+          ],
+          [
+            613,
+            210
+          ],
+          [
+            613,
+            674
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "武房内國民ノ前余定價金參拾錢",
+        "isTextline": "true",
+        "confidence": 0.479
+      },
+      {
+        "boundingBox": [
+          [
+            587,
+            220
+          ],
+          [
+            587,
+            454
+          ],
+          [
+            606,
+            220
+          ],
+          [
+            606,
+            454
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "武勇的國民ノ前途",
+        "isTextline": "true",
+        "confidence": 0.6
+      },
+      {
+        "boundingBox": [
+          [
+            580,
+            219
+          ],
+          [
+            580,
+            673
+          ],
+          [
+            596,
+            219
+          ],
+          [
+            596,
+            673
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "武勇自三",
+        "isTextline": "true",
+        "confidence": 0.506
+      },
+      {
+        "boundingBox": [
+          [
+            462,
+            191
+          ],
+          [
+            462,
+            290
+          ],
+          [
+            475,
+            191
+          ],
+          [
+            475,
+            290
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "小林編輯部編",
+        "isTextline": "true",
+        "confidence": 0.62
+      },
+      {
+        "boundingBox": [
+          [
+            448,
+            193
+          ],
+          [
+            448,
+            479
+          ],
+          [
+            459,
+            193
+          ],
+          [
+            459,
+            479
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "十九十二日夜の時代の時代の時代に",
+        "isTextline": "true",
+        "confidence": 0.353
+      },
+      {
+        "boundingBox": [
+          [
+            418,
+            51
+          ],
+          [
+            418,
+            468
+          ],
+          [
+            439,
+            51
+          ],
+          [
+            439,
+            468
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "同郡郡就職案内",
+        "isTextline": "true",
+        "confidence": 0.305
+      },
+      {
+        "boundingBox": [
+          [
+            427,
+            495
+          ],
+          [
+            427,
+            660
+          ],
+          [
+            442,
+            495
+          ],
+          [
+            442,
+            660
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "定価金参拾錢",
+        "isTextline": "true",
+        "confidence": 0.578
+      },
+      {
+        "boundingBox": [
+          [
+            418,
+            202
+          ],
+          [
+            418,
+            438
+          ],
+          [
+            438,
+            202
+          ],
+          [
+            438,
+            438
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "同村田田田田田村",
+        "isTextline": "true",
+        "confidence": 0.402
+      },
+      {
+        "boundingBox": [
+          [
+            407,
+            494
+          ],
+          [
+            407,
+            660
+          ],
+          [
+            422,
+            494
+          ],
+          [
+            422,
+            660
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "郵税金四錢",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            369,
+            14
+          ],
+          [
+            369,
+            324
+          ],
+          [
+            381,
+            14
+          ],
+          [
+            381,
+            324
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "才兵少騎三浦治殿一",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            381,
+            191
+          ],
+          [
+            381,
+            351
+          ],
+          [
+            395,
+            191
+          ],
+          [
+            395,
+            351
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "騎兵少佐澤田家雄殿校閲",
+        "isTextline": "true",
+        "confidence": 0.516
+      },
+      {
+        "boundingBox": [
+          [
+            370,
+            186
+          ],
+          [
+            370,
+            338
+          ],
+          [
+            382,
+            186
+          ],
+          [
+            382,
+            338
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "歩兵少尉三浦治殿編",
+        "isTextline": "true",
+        "confidence": 0.639
+      },
+      {
+        "boundingBox": [
+          [
+            356,
+            187
+          ],
+          [
+            356,
+            472
+          ],
+          [
+            367,
+            187
+          ],
+          [
+            367,
+            472
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "大阪大阪市町",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            19
+          ],
+          [
+            326,
+            439
+          ],
+          [
+            343,
+            19
+          ],
+          [
+            343,
+            439
+          ]
+        ],
+        "id": 46,
+        "isVertical": "true",
+        "text": "知道齡者の顧問",
+        "isTextline": "true",
+        "confidence": 0.374
+      },
+      {
+        "boundingBox": [
+          [
+            333,
+            493
+          ],
+          [
+            333,
+            657
+          ],
+          [
+            348,
+            493
+          ],
+          [
+            348,
+            657
+          ]
+        ],
+        "id": 47,
+        "isVertical": "true",
+        "text": "定價金拾錢",
+        "isTextline": "true",
+        "confidence": 0.545
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            204
+          ],
+          [
+            325,
+            442
+          ],
+          [
+            344,
+            204
+          ],
+          [
+            344,
+            442
+          ]
+        ],
+        "id": 48,
+        "isVertical": "true",
+        "text": "城道齢者の顧問",
+        "isTextline": "true",
+        "confidence": 0.486
+      },
+      {
+        "boundingBox": [
+          [
+            317,
+            198
+          ],
+          [
+            317,
+            672
+          ],
+          [
+            333,
+            198
+          ],
+          [
+            333,
+            672
+          ]
+        ],
+        "id": 49,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.339
+      },
+      {
+        "boundingBox": [
+          [
+            314,
+            492
+          ],
+          [
+            314,
+            658
+          ],
+          [
+            329,
+            492
+          ],
+          [
+            329,
+            658
+          ]
+        ],
+        "id": 50,
+        "isVertical": "true",
+        "text": "郵税金貳錢",
+        "isTextline": "true",
+        "confidence": 0.552
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            186
+          ],
+          [
+            290,
+            319
+          ],
+          [
+            302,
+            186
+          ],
+          [
+            302,
+            319
+          ]
+        ],
+        "id": 51,
+        "isVertical": "true",
+        "text": "尾方副官殿校閲",
+        "isTextline": "true",
+        "confidence": 0.602
+      },
+      {
+        "boundingBox": [
+          [
+            277,
+            186
+          ],
+          [
+            277,
+            311
+          ],
+          [
+            287,
+            186
+          ],
+          [
+            287,
+            311
+          ]
+        ],
+        "id": 52,
+        "isVertical": "true",
+        "text": "小村籍勅韶韶",
+        "isTextline": "true",
+        "confidence": 0.619
+      },
+      {
+        "boundingBox": [
+          [
+            262,
+            190
+          ],
+          [
+            262,
+            472
+          ],
+          [
+            273,
+            190
+          ],
+          [
+            273,
+            472
+          ]
+        ],
+        "id": 53,
+        "isVertical": "true",
+        "text": "(",
+        "isTextline": "true",
+        "confidence": 0.561
+      },
+      {
+        "boundingBox": [
+          [
+            233,
+            73
+          ],
+          [
+            233,
+            439
+          ],
+          [
+            253,
+            73
+          ],
+          [
+            253,
+            439
+          ]
+        ],
+        "id": 54,
+        "isVertical": "true",
+        "text": "一在郷軍人心得",
+        "isTextline": "true",
+        "confidence": 0.414
+      },
+      {
+        "boundingBox": [
+          [
+            242,
+            490
+          ],
+          [
+            242,
+            657
+          ],
+          [
+            257,
+            490
+          ],
+          [
+            257,
+            657
+          ]
+        ],
+        "id": 55,
+        "isVertical": "true",
+        "text": "定價金參錢",
+        "isTextline": "true",
+        "confidence": 0.517
+      },
+      {
+        "boundingBox": [
+          [
+            233,
+            203
+          ],
+          [
+            233,
+            438
+          ],
+          [
+            252,
+            203
+          ],
+          [
+            252,
+            438
+          ]
+        ],
+        "id": 56,
+        "isVertical": "true",
+        "text": "調査郷軍人心得",
+        "isTextline": "true",
+        "confidence": 0.506
+      },
+      {
+        "boundingBox": [
+          [
+            223,
+            490
+          ],
+          [
+            223,
+            656
+          ],
+          [
+            237,
+            490
+          ],
+          [
+            237,
+            656
+          ]
+        ],
+        "id": 57,
+        "isVertical": "true",
+        "text": "郵税金貳錢",
+        "isTextline": "true",
+        "confidence": 0.57
+      },
+      {
+        "boundingBox": [
+          [
+            198,
+            78
+          ],
+          [
+            198,
+            458
+          ],
+          [
+            211,
+            78
+          ],
+          [
+            211,
+            458
+          ]
+        ],
+        "id": 58,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.332
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            190
+          ],
+          [
+            196,
+            469
+          ],
+          [
+            210,
+            190
+          ],
+          [
+            210,
+            469
+          ]
+        ],
+        "id": 59,
+        "isVertical": "true",
+        "text": "一同二十一日",
+        "isTextline": "true",
+        "confidence": 0.518
+      },
+      {
+        "boundingBox": [
+          [
+            167,
+            -8
+          ],
+          [
+            167,
+            444
+          ],
+          [
+            186,
+            -8
+          ],
+          [
+            186,
+            444
+          ]
+        ],
+        "id": 60,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.431
+      },
+      {
+        "boundingBox": [
+          [
+            182,
+            490
+          ],
+          [
+            182,
+            656
+          ],
+          [
+            198,
+            490
+          ],
+          [
+            198,
+            656
+          ]
+        ],
+        "id": 61,
+        "isVertical": "true",
+        "text": "定價金貳拾五錢",
+        "isTextline": "true",
+        "confidence": 0.552
+      },
+      {
+        "boundingBox": [
+          [
+            167,
+            210
+          ],
+          [
+            167,
+            430
+          ],
+          [
+            187,
+            210
+          ],
+          [
+            187,
+            430
+          ]
+        ],
+        "id": 62,
+        "isVertical": "true",
+        "text": "露西亞軍情態",
+        "isTextline": "true",
+        "confidence": 0.591
+      },
+      {
+        "boundingBox": [
+          [
+            164,
+            491
+          ],
+          [
+            164,
+            608
+          ],
+          [
+            179,
+            491
+          ],
+          [
+            179,
+            608
+          ]
+        ],
+        "id": 63,
+        "isVertical": "true",
+        "text": "全國郵送料ヲ要セス",
+        "isTextline": "true",
+        "confidence": 0.508
+      },
+      {
+        "boundingBox": [
+          [
+            182,
+            557
+          ],
+          [
+            182,
+            658
+          ],
+          [
+            197,
+            557
+          ],
+          [
+            197,
+            658
+          ]
+        ],
+        "id": 64,
+        "isVertical": "true",
+        "text": "金貳拾五錢",
+        "isTextline": "true",
+        "confidence": 0.314
+      },
+      {
+        "boundingBox": [
+          [
+            150,
+            489
+          ],
+          [
+            150,
+            637
+          ],
+          [
+            164,
+            489
+          ],
+          [
+            164,
+            637
+          ]
+        ],
+        "id": 65,
+        "isVertical": "true",
+        "text": "露西亞全図一葉ヲ附セリ",
+        "isTextline": "true",
+        "confidence": 0.562
+      },
+      {
+        "boundingBox": [
+          [
+            117,
+            69
+          ],
+          [
+            117,
+            111
+          ],
+          [
+            127,
+            69
+          ],
+          [
+            127,
+            111
+          ]
+        ],
+        "id": 66,
+        "isVertical": "true",
+        "text": "伊藤博吉",
+        "isTextline": "true",
+        "confidence": 0.394
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_088.jpg",
+    "img_name": "page_088.jpg"
+  }
+}

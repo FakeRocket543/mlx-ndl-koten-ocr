@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            651,
+            142
+          ],
+          [
+            651,
+            158
+          ],
+          [
+            666,
+            142
+          ],
+          [
+            666,
+            158
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.414
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            141
+          ],
+          [
+            703,
+            157
+          ],
+          [
+            717,
+            141
+          ],
+          [
+            717,
+            157
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.466
+      },
+      {
+        "boundingBox": [
+          [
+            755,
+            139
+          ],
+          [
+            755,
+            155
+          ],
+          [
+            770,
+            139
+          ],
+          [
+            770,
+            155
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "径",
+        "isTextline": "true",
+        "confidence": 0.458
+      },
+      {
+        "boundingBox": [
+          [
+            807,
+            140
+          ],
+          [
+            807,
+            154
+          ],
+          [
+            822,
+            140
+          ],
+          [
+            822,
+            154
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "36",
+        "isTextline": "true",
+        "confidence": 0.386
+      },
+      {
+        "boundingBox": [
+          [
+            599,
+            143
+          ],
+          [
+            599,
+            162
+          ],
+          [
+            613,
+            143
+          ],
+          [
+            613,
+            162
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.321
+      },
+      {
+        "boundingBox": [
+          [
+            815,
+            190
+          ],
+          [
+            815,
+            634
+          ],
+          [
+            843,
+            190
+          ],
+          [
+            843,
+            634
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "は薩摩芋を煮ると取れます。または、黒砂糖を一二斤入",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            189
+          ],
+          [
+            781,
+            634
+          ],
+          [
+            807,
+            189
+          ],
+          [
+            807,
+            634
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "れて長く煮ても宜しいし、また小豆を幾度も煮てもよい",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            190
+          ],
+          [
+            747,
+            254
+          ],
+          [
+            766,
+            190
+          ],
+          [
+            766,
+            254
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "のです。",
+        "isTextline": "true",
+        "confidence": 0.635
+      },
+      {
+        "boundingBox": [
+          [
+            714,
+            189
+          ],
+          [
+            714,
+            637
+          ],
+          [
+            740,
+            189
+          ],
+          [
+            740,
+            637
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "〔鍋類の手置き〕鉄鋼は前に述べた釜の通りでよいので",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            680,
+            185
+          ],
+          [
+            680,
+            640
+          ],
+          [
+            707,
+            185
+          ],
+          [
+            707,
+            640
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "すが、瀬戸引鍋の手置きは、殊に注意をしなければなり",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            185
+          ],
+          [
+            646,
+            641
+          ],
+          [
+            674,
+            185
+          ],
+          [
+            674,
+            641
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ません。瀬戸引鍋の新らしい中は、強い火に掛けて物を",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            189
+          ],
+          [
+            612,
+            638
+          ],
+          [
+            639,
+            189
+          ],
+          [
+            639,
+            638
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "煮ますと、直ぐに弱りますから、新らしい中は、弱い火",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            579,
+            192
+          ],
+          [
+            579,
+            638
+          ],
+          [
+            605,
+            192
+          ],
+          [
+            605,
+            638
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "で追々に使ひ込まねばなりません。また煮物が底に焦げ",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            545,
+            193
+          ],
+          [
+            545,
+            636
+          ],
+          [
+            569,
+            193
+          ],
+          [
+            569,
+            636
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ついて落ちない時には、成るべく早く玉子の殻を粉にし",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            482,
+            78
+          ],
+          [
+            482,
+            636
+          ],
+          [
+            495,
+            78
+          ],
+          [
+            495,
+            636
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一一一、、一一、、、一、、一、、、一一、一、、一一、一九、一九、一六、一九、一、、一九、一九、一九、一九、一、、",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            342,
+            136
+          ],
+          [
+            342,
+            155
+          ],
+          [
+            359,
+            136
+          ],
+          [
+            359,
+            155
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "十一",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            291,
+            137
+          ],
+          [
+            291,
+            154
+          ],
+          [
+            306,
+            137
+          ],
+          [
+            306,
+            154
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.323
+      },
+      {
+        "boundingBox": [
+          [
+            239,
+            137
+          ],
+          [
+            239,
+            155
+          ],
+          [
+            255,
+            137
+          ],
+          [
+            255,
+            155
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "頭",
+        "isTextline": "true",
+        "confidence": 0.459
+      },
+      {
+        "boundingBox": [
+          [
+            400,
+            185
+          ],
+          [
+            400,
+            629
+          ],
+          [
+            422,
+            185
+          ],
+          [
+            422,
+            629
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "て擦るか、さもなければ鍋へ水を張つて、炭酸曹達を澤",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            366,
+            182
+          ],
+          [
+            366,
+            628
+          ],
+          [
+            386,
+            182
+          ],
+          [
+            386,
+            628
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "山入れ、暫らく沸騰させ、その中へ石鹸を入れ、先きに",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            331,
+            179
+          ],
+          [
+            331,
+            628
+          ],
+          [
+            354,
+            179
+          ],
+          [
+            354,
+            628
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "布片を巻きたる棒を以てよく洗へば、大概は取れます。",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            179
+          ],
+          [
+            297,
+            632
+          ],
+          [
+            320,
+            179
+          ],
+          [
+            320,
+            632
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "併し古くなつたり、ひどく焦げついたものは、落すこと",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            265,
+            182
+          ],
+          [
+            265,
+            633
+          ],
+          [
+            285,
+            182
+          ],
+          [
+            285,
+            633
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "が出来ませんから、よく新らしい中に注意しなければな",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            232,
+            188
+          ],
+          [
+            232,
+            269
+          ],
+          [
+            248,
+            188
+          ],
+          [
+            248,
+            269
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "りません。",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            197,
+            189
+          ],
+          [
+            197,
+            631
+          ],
+          [
+            219,
+            189
+          ],
+          [
+            219,
+            631
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "アルミニユーム鍋〕の焦げ付や錆を落すには、ソポー",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            163,
+            188
+          ],
+          [
+            163,
+            631
+          ],
+          [
+            185,
+            188
+          ],
+          [
+            185,
+            631
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "リヲかホワイテンを買つて、それで靜かに磨くのが宜し",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            130,
+            184
+          ],
+          [
+            130,
+            631
+          ],
+          [
+            152,
+            184
+          ],
+          [
+            152,
+            631
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "い。一體この鍋を使用するには、深く注意をして、焼き",
+        "isTextline": "true",
+        "confidence": 0.781
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_023.jpg",
+    "img_name": "page_023.jpg"
+  }
+}

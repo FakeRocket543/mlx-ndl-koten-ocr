@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3139,
+            723
+          ],
+          [
+            3139,
+            2572
+          ],
+          [
+            3214,
+            723
+          ],
+          [
+            3214,
+            2572
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "で掬ひ入れ其中に白並循玉を詰め更に朦領を載せ均し軽く掌で押詰",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            3048,
+            774
+          ],
+          [
+            3048,
+            2578
+          ],
+          [
+            3120,
+            774
+          ],
+          [
+            3120,
+            2578
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "め椽を叩き揺り中身を浮かし裏返し抜出し板上に列べ後擦蜜を小鍋",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            2957,
+            752
+          ],
+          [
+            2957,
+            2578
+          ],
+          [
+            3033,
+            752
+          ],
+          [
+            3033,
+            2578
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一に取分け弱火で暖めつゝ溶き解し清水を少許垂し入れ延べ毛足長き",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            2865,
+            711
+          ],
+          [
+            2865,
+            2595
+          ],
+          [
+            2933,
+            711
+          ],
+          [
+            2933,
+            2595
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "取刷毛に浸し上面に輕く塗引き蜜粒を附着し暫時冷し固めてから用ゆ",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            2794,
+            693
+          ],
+          [
+            2794,
+            746
+          ],
+          [
+            2834,
+            693
+          ],
+          [
+            2834,
+            746
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "庭",
+        "isTextline": "true",
+        "confidence": 0.341
+      },
+      {
+        "boundingBox": [
+          [
+            2786,
+            712
+          ],
+          [
+            2786,
+            921
+          ],
+          [
+            2838,
+            712
+          ],
+          [
+            2838,
+            921
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "述べし",
+        "isTextline": "true",
+        "confidence": 0.634
+      },
+      {
+        "boundingBox": [
+          [
+            2703,
+            695
+          ],
+          [
+            2703,
+            750
+          ],
+          [
+            2745,
+            695
+          ],
+          [
+            2745,
+            750
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "某{",
+        "isTextline": "true",
+        "confidence": 0.448
+      },
+      {
+        "boundingBox": [
+          [
+            2613,
+            692
+          ],
+          [
+            2613,
+            742
+          ],
+          [
+            2653,
+            692
+          ],
+          [
+            2653,
+            742
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "子",
+        "isTextline": "true",
+        "confidence": 0.428
+      },
+      {
+        "boundingBox": [
+          [
+            2643,
+            1169
+          ],
+          [
+            2643,
+            1395
+          ],
+          [
+            2706,
+            1169
+          ],
+          [
+            2706,
+            1395
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "姫百合",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            2523,
+            689
+          ],
+          [
+            2523,
+            741
+          ],
+          [
+            2565,
+            689
+          ],
+          [
+            2565,
+            741
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "製作",
+        "isTextline": "true",
+        "confidence": 0.353
+      },
+      {
+        "boundingBox": [
+          [
+            2499,
+            740
+          ],
+          [
+            2499,
+            2587
+          ],
+          [
+            2569,
+            740
+          ],
+          [
+            2569,
+            2587
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "是は薄紅地煉切餡種を上皮とし中に小倉並飴玉を押詰入れ小さき圓",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            2403,
+            763
+          ],
+          [
+            2403,
+            2566
+          ],
+          [
+            2472,
+            763
+          ],
+          [
+            2472,
+            2566
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "形と為し後其周囲に蜜浸百合根を一片づゝ附け列べ容易に落ちぬ様",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            2319,
+            772
+          ],
+          [
+            2319,
+            1267
+          ],
+          [
+            2371,
+            772
+          ],
+          [
+            2371,
+            1267
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "附け飾り用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            2220,
+            807
+          ],
+          [
+            2220,
+            2582
+          ],
+          [
+            2289,
+            807
+          ],
+          [
+            2289,
+            2582
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "但し蜜漬百合根は生百根を清水で能く洗ひ土気を洗落し壹夜水に",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            2129,
+            804
+          ],
+          [
+            2129,
+            2579
+          ],
+          [
+            2200,
+            804
+          ],
+          [
+            2200,
+            2579
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "浸し悪水を拔き後其儘土鍋に投し清永を加へ七輪強火に掛け煑沸",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            1772,
+            830
+          ],
+          [
+            1772,
+            2554
+          ],
+          [
+            1842,
+            830
+          ],
+          [
+            1842,
+            2554
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "し柔かく茹揚げ兼て煮浴かしある薄蜜中に入れビシヤ〳〵浸し二",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            1681,
+            813
+          ],
+          [
+            1681,
+            2577
+          ],
+          [
+            1753,
+            813
+          ],
+          [
+            1753,
+            2577
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "三時間経たれば其蜜のみを鍋に取り烈火に当て煮返し稍濃く煮詰",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            1589,
+            816
+          ],
+          [
+            1589,
+            2580
+          ],
+          [
+            1663,
+            816
+          ],
+          [
+            1663,
+            2580
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "め其中に百合根を投じ杓子で静に掻廻しつゝ雑と煑沸し火を去り",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            1495,
+            820
+          ],
+          [
+            1495,
+            2574
+          ],
+          [
+            1568,
+            820
+          ],
+          [
+            1568,
+            2574
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "桶か鉢に注ぎあけ蜜を良く吸收せしめ置き用ゆる時は金網上に揚",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            1406,
+            825
+          ],
+          [
+            1406,
+            2227
+          ],
+          [
+            1469,
+            825
+          ],
+          [
+            1469,
+            2227
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "げ蜜を能く滴し一片づゝ取離して附ける様為すべし",
+        "isTextline": "true",
+        "confidence": 0.903
+      },
+      {
+        "boundingBox": [
+          [
+            1312,
+            683
+          ],
+          [
+            1312,
+            737
+          ],
+          [
+            1358,
+            683
+          ],
+          [
+            1358,
+            737
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "塩{",
+        "isTextline": "true",
+        "confidence": 0.367
+      },
+      {
+        "boundingBox": [
+          [
+            1219,
+            686
+          ],
+          [
+            1219,
+            740
+          ],
+          [
+            1266,
+            686
+          ],
+          [
+            1266,
+            740
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "類{",
+        "isTextline": "true",
+        "confidence": 0.372
+      },
+      {
+        "boundingBox": [
+          [
+            1271,
+            1157
+          ],
+          [
+            1271,
+            1399
+          ],
+          [
+            1352,
+            1157
+          ],
+          [
+            1352,
+            1399
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "玉椿",
+        "isTextline": "true",
+        "confidence": 0.78
+      },
+      {
+        "boundingBox": [
+          [
+            1126,
+            771
+          ],
+          [
+            1126,
+            2562
+          ],
+          [
+            1200,
+            771
+          ],
+          [
+            1200,
+            2562
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "是は白煉切飴種を囲く切分け其上に紅色煉切飴を張附け合し濕掌で",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            1035,
+            750
+          ],
+          [
+            1035,
+            2585
+          ],
+          [
+            1108,
+            750
+          ],
+          [
+            1108,
+            2585
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "一薄く押延べ其中に御膳鯔玉を徐々指先で押詰入れ底を寄せ括り合し",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            943,
+            772
+          ],
+          [
+            943,
+            2553
+          ],
+          [
+            1013,
+            772
+          ],
+          [
+            1013,
+            2553
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "腰高き圓形と為し其上面の眞中に皮剥の胡桃を載せ附け更に寒天糖",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            848,
+            743
+          ],
+          [
+            848,
+            2541
+          ],
+          [
+            917,
+            743
+          ],
+          [
+            917,
+            2541
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "汁を刷毛で塗引き漆塗板上に列べ冷し固めてから取離し用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            754,
+            679
+          ],
+          [
+            754,
+            2574
+          ],
+          [
+            822,
+            679
+          ],
+          [
+            822,
+            2574
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "但し皮剥胡桃は先づ生胡桃を暖かき温熱湯中に暫時浸し水膨し後",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            514,
+            1185
+          ],
+          [
+            514,
+            1510
+          ],
+          [
+            567,
+            1185
+          ],
+          [
+            567,
+            1510
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.448
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_057.jpg",
+    "img_name": "page_057.jpg"
+  }
+}

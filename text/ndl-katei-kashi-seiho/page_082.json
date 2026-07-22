@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3411,
+            361
+          ],
+          [
+            3411,
+            2521
+          ],
+          [
+            3460,
+            361
+          ],
+          [
+            3460,
+            2521
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一一一一一一一一一一一一一、一一、一一、一一一一一一、一九、一一、一一、一一一一九、一九、一九、一一一一",
+        "isTextline": "true",
+        "confidence": 0.36
+      },
+      {
+        "boundingBox": [
+          [
+            3136,
+            738
+          ],
+          [
+            3136,
+            2545
+          ],
+          [
+            3211,
+            738
+          ],
+          [
+            3211,
+            2545
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "飴を入れ尚暫時攪拌しつゝ煉り試みに煮汁を掬ひ垂し加減を見計り",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            3042,
+            733
+          ],
+          [
+            3042,
+            2570
+          ],
+          [
+            3116,
+            733
+          ],
+          [
+            3116,
+            2570
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "火を去り一寸混ぜ冷し直に例の漆塗重箱中に流し込み其儘半日程平",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            2947,
+            743
+          ],
+          [
+            2947,
+            2551
+          ],
+          [
+            3022,
+            743
+          ],
+          [
+            3022,
+            2551
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "な處に列べ風に曝し充分冷し凝結し後板上に取出し庖丁を濕し適宜",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            2859,
+            726
+          ],
+          [
+            2859,
+            1427
+          ],
+          [
+            2920,
+            726
+          ],
+          [
+            2920,
+            1427
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "に押切り斷離し用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            2767,
+            829
+          ],
+          [
+            2767,
+            2535
+          ],
+          [
+            2837,
+            829
+          ],
+          [
+            2837,
+            2535
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "但し漉肉は花無果の充分柔かく成熟せるを撰み直に上皮を剥き去",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            2674,
+            816
+          ],
+          [
+            2674,
+            2217
+          ],
+          [
+            2735,
+            816
+          ],
+          [
+            2735,
+            2217
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "り毛篩裏漉上に揚げ杓子で擦潰し漉出し拵へるなり",
+        "isTextline": "true",
+        "confidence": 0.911
+      },
+      {
+        "boundingBox": [
+          [
+            2525,
+            1137
+          ],
+          [
+            2525,
+            1371
+          ],
+          [
+            2595,
+            1137
+          ],
+          [
+            2595,
+            1371
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "苺羊羹",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            2396,
+            735
+          ],
+          [
+            2396,
+            2522
+          ],
+          [
+            2467,
+            735
+          ],
+          [
+            2467,
+            2522
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白寒天半本二粗目糖八十匁三清水一合",
+        "isTextline": "true",
+        "confidence": 0.709
+      },
+      {
+        "boundingBox": [
+          [
+            2304,
+            819
+          ],
+          [
+            2304,
+            1728
+          ],
+          [
+            2365,
+            819
+          ],
+          [
+            2365,
+            1728
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "四苺潰肉七十匁五上水飴十五匁",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            2211,
+            773
+          ],
+          [
+            2211,
+            2558
+          ],
+          [
+            2287,
+            773
+          ],
+          [
+            2287,
+            2558
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "是も同じく寒天を半目程柔かく水潰して水膨し後其水分を握絞去し",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            2114,
+            739
+          ],
+          [
+            2114,
+            2569
+          ],
+          [
+            2189,
+            739
+          ],
+          [
+            2189,
+            2569
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "琺瑯鍋中に細かく千切り入れ前述の清水を加へ七輪強火に載せ充分",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            1698,
+            760
+          ],
+          [
+            1698,
+            2543
+          ],
+          [
+            1768,
+            760
+          ],
+          [
+            1768,
+            2543
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "煮崩し吹上りなば砂糖を投じ交ぜつゝ溶き沸騰を待つて直に煮汁を",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            1607,
+            735
+          ],
+          [
+            1607,
+            2568
+          ],
+          [
+            1677,
+            735
+          ],
+          [
+            1677,
+            2568
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "別器に毛篩を当がい漉出し糟を除け以前の鍋に移しあけ再び烈火に一",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            1516,
+            745
+          ],
+          [
+            1516,
+            2546
+          ],
+          [
+            1585,
+            745
+          ],
+          [
+            1585,
+            2546
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "掛け煮沸し次に苺潰肉を投じ杓子で間断なく徐々と掻交ぜ煉合し濃",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            1423,
+            718
+          ],
+          [
+            1423,
+            2562
+          ],
+          [
+            1494,
+            718
+          ],
+          [
+            1494,
+            2562
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "く煮詰め更に水飴を入れ尚暫時煉返し試みに煮汁を掬ひ垂し加減を",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            1331,
+            745
+          ],
+          [
+            1331,
+            2550
+          ],
+          [
+            1402,
+            745
+          ],
+          [
+            1402,
+            2550
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "見計り火を去り雑と交ぜ冷し直に例の漆塗重箱内に注ぎ込み風通し",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            1238,
+            737
+          ],
+          [
+            1238,
+            2564
+          ],
+          [
+            1307,
+            737
+          ],
+          [
+            1307,
+            2564
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "宜き平の處に列べ半日程冷し凝結め後板上に揚げ濡庖丁を以て程良",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            1149,
+            757
+          ],
+          [
+            1149,
+            1359
+          ],
+          [
+            1202,
+            757
+          ],
+          [
+            1202,
+            1359
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "く押切り斷ち用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            1026,
+            661
+          ],
+          [
+            1026,
+            729
+          ],
+          [
+            1073,
+            661
+          ],
+          [
+            1073,
+            729
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "製{",
+        "isTextline": "true",
+        "confidence": 0.314
+      },
+      {
+        "boundingBox": [
+          [
+            957,
+            660
+          ],
+          [
+            957,
+            727
+          ],
+          [
+            1005,
+            660
+          ],
+          [
+            1005,
+            727
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "法{",
+        "isTextline": "true",
+        "confidence": 0.311
+      },
+      {
+        "boundingBox": [
+          [
+            1052,
+            803
+          ],
+          [
+            1052,
+            2386
+          ],
+          [
+            1118,
+            803
+          ],
+          [
+            1118,
+            2386
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "但し潰肉は苺を洗ひ箒を取り鉢に入れ擦潰し其儘用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            905,
+            1136
+          ],
+          [
+            905,
+            1367
+          ],
+          [
+            979,
+            1136
+          ],
+          [
+            979,
+            1367
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "桃肉羹",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            760
+          ],
+          [
+            771,
+            2510
+          ],
+          [
+            844,
+            760
+          ],
+          [
+            844,
+            2510
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白寒天半本二粗目糖八拾匁三清水壹合",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            675,
+            733
+          ],
+          [
+            675,
+            2561
+          ],
+          [
+            749,
+            733
+          ],
+          [
+            749,
+            2561
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "四桃漉肉八拾五匁五上水飴廿匁但し濾肉は生桃を柔かく茹て裏",
+        "isTextline": "true",
+        "confidence": 0.813
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_082.jpg",
+    "img_name": "page_082.jpg"
+  }
+}

@@ -1,0 +1,35 @@
+```html
+<html><body>
+<p>Brix</p> 
+ <table border="1">
+  <tr>
+   <td></td>
+   <th colspan="">850</th>
+   <th colspan="">86.2</th>
+   <th colspan="">870.</th>
+   <th colspan="">893</th>
+   <th colspan=""></th>
+  </tr> 
+  <tbody>
+   <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+   </tr>
+   
+   <!-- Row -->
+   <tr><th rowspan="10">423</th><td>-5.6</td><td>879.</td><td>52.5</td><td>52.4</td><td></td><td>52.4</td><td>52.4</td><td>51.3</td><td>-0.6</td><td>879.</td><td>52.5</td><td>52.4</td><td></td><td>52.4</td><td>52.4</td><td>51.3</td><th rowspan="10">-6.0</th><td>-879.</td><td>52.5</td><td>52.4</td></tr>
+   <tr><td>+ 2</td><td>.557</td><td>33.3</td><td>610</td><td>-879.</td><td>52.4</td><th rowspan="1">-5.6</th></tr>
+   <tr><td>+ 3</td><td>.558</td><td>33.3</td><td>0.1</td><td>-97.</td><td>24</td><td rowspan="1">-5.6</th></tr>
+   <tr><td>+ 4</td><td>.558</td><td>33.3</td><td>0.1</td><td>-97.</td><td>24</td><td rowspan="1">-5.6</th></tr>
+   <tr><td>+ 5</td><td>.558</td><td>33.3</td><td>0.1</td><td>-97.</td><td>24</td><td rowspan="1">-5.6</th></tr>
+   <tr><td>+ 6</td><td>.558</td><td>33.3</td><td>0.1</td><td>-97.</td><td>24</td><td rowspan="1">-5.6</th></tr>
+   <tr><td>+ 7</td><td>.558</td><td>33.3</td><td>0.1</td><td>-97.</td><td>24</td><td rowspan="1">-5.6</th></tr>
+   <tr><td>+ 8</td><td>.558</td><td>33.3</td><td>0.1</td><td>-97.</td><td>24</td><td rowspan="1">-5.6</th></tr>
+   <tr><td>+ 9</td><td>.558</td><td>33.3</td><td>0.1</td><td>-97.</td><td>24</td><td rowspan="1">-5.6</th></tr>
+   <tr><th colspan="">+ 10</th><td>.580</td><td>33.3</td><td>0.1</td><td>-97.</td><td>24</td><td rowspan="1">-6.0</th></tr>
+   <tr><td>+ 11</td><td>.581</td><td>33.3</td><td>0.1</td><td>-97.</td><td>24</td><td rowspan="1">-6.0</th></tr>
+   <tr><td>+ 12</td><td>.58

@@ -1,0 +1,41 @@
+<OCRDATASET>
+<PAGE IMAGENAME="page_009.jpg" WIDTH="1024" HEIGHT="855">
+  <LINE TYPE="本文" X="861" Y="588" WIDTH="15" HEIGHT="30" CONF="0.387" ORDER="0" STRING="十二" />
+  <LINE TYPE="本文" X="826" Y="221" WIDTH="14" HEIGHT="66" CONF="0.546" ORDER="2" STRING="あま酢" />
+  <LINE TYPE="本文" X="798" Y="197" WIDTH="18" HEIGHT="522" CONF="0.724" ORDER="3" STRING="○鮭のひづきすご大こんおろしくりせうが" />
+  <LINE TYPE="本文" X="768" Y="197" WIDTH="21" HEIGHT="523" CONF="0.826" ORDER="4" STRING="○なまこ赤がいはら〻ごおろし大根せうが" />
+  <LINE TYPE="本文" X="740" Y="199" WIDTH="20" HEIGHT="522" CONF="0.819" ORDER="5" STRING="○ふかざめ(ゆで〻)めうがのことうがらしすみ" />
+  <LINE TYPE="本文" X="710" Y="202" WIDTH="13" HEIGHT="15" CONF="0.605" ORDER="6" STRING="そ" />
+  <LINE TYPE="本文" X="681" Y="198" WIDTH="18" HEIGHT="464" CONF="0.783" ORDER="7" STRING="○みるくい松だけ(さきて)たではせうが" />
+  <LINE TYPE="本文" X="651" Y="153" WIDTH="14" HEIGHT="136" CONF="0.733" ORDER="8" STRING="九月なます皿" />
+  <LINE TYPE="本文" X="622" Y="196" WIDTH="17" HEIGHT="425" CONF="0.592" ORDER="9" STRING="○いなだくらげ大根せんわさび酢" />
+  <LINE TYPE="本文" X="594" Y="198" WIDTH="18" HEIGHT="478" CONF="0.555" ORDER="11" STRING="○はすのねよこせんはまぐりせうがみそ" />
+  <LINE TYPE="本文" X="593" Y="-8" WIDTH="18" HEIGHT="586" CONF="0.320" ORDER="12" STRING="一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇" />
+  <LINE TYPE="本文" X="565" Y="195" WIDTH="19" HEIGHT="581" CONF="0.583" ORDER="14" STRING="○さよりやきかいくらげ大根せんたで志" />
+  <LINE TYPE="本文" X="562" Y="-8" WIDTH="19" HEIGHT="636" CONF="0.333" ORDER="15" STRING="一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇" />
+  <LINE TYPE="本文" X="535" Y="227" WIDTH="13" HEIGHT="16" CONF="0.551" ORDER="16" STRING="そ" />
+  <LINE TYPE="本文" X="508" Y="193" WIDTH="15" HEIGHT="443" CONF="0.391" ORDER="17" STRING="○するめいかはすいもたですゑそ" />
+  <LINE TYPE="本文" X="506" Y="-17" WIDTH="17" HEIGHT="693" CONF="0.401" ORDER="19" STRING="一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇" />
+  <LINE TYPE="本文" X="492" Y="192" WIDTH="15" HEIGHT="658" CONF="0.393" ORDER="20" STRING="ることであります。この中である。それは、それである。それである。それである。" />
+  <LINE TYPE="本文" X="490" Y="-8" WIDTH="15" HEIGHT="630" CONF="0.383" ORDER="21" STRING="一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇" />
+  <LINE TYPE="本文" X="502" Y="769" WIDTH="10" HEIGHT="86" CONF="0.362" ORDER="22" STRING="一一、、、、、、、、、、、、、、、、、、、、、、、、、、〇" />
+  <LINE TYPE="本文" X="469" Y="199" WIDTH="17" HEIGHT="321" CONF="0.447" ORDER="23" STRING="○いせゑびむして)せうが袖" />
+  <LINE TYPE="本文" X="439" Y="159" WIDTH="13" HEIGHT="135" CONF="0.740" ORDER="25" STRING="十月なます皿" />
+  <LINE TYPE="本文" X="410" Y="201" WIDTH="18" HEIGHT="529" CONF="0.715" ORDER="26" STRING="○しらすぼしわさびもやしせうが三ば" />
+  <LINE TYPE="本文" X="381" Y="230" WIDTH="14" HEIGHT="38" CONF="0.606" ORDER="27" STRING="いず" />
+  <LINE TYPE="本文" X="350" Y="204" WIDTH="18" HEIGHT="362" CONF="0.644" ORDER="29" STRING="○すりいもなま海苔せうがせん" />
+  <LINE TYPE="本文" X="343" Y="-1" WIDTH="19" HEIGHT="576" CONF="0.335" ORDER="30" STRING="一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇" />
+  <LINE TYPE="本文" X="320" Y="209" WIDTH="18" HEIGHT="359" CONF="0.539" ORDER="31" STRING="○赤にしよめがはぎせうが柚" />
+  <LINE TYPE="本文" X="291" Y="-12" WIDTH="17" HEIGHT="578" CONF="0.572" ORDER="33" STRING="一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇" />
+  <LINE TYPE="本文" X="263" Y="19" WIDTH="18" HEIGHT="581" CONF="0.348" ORDER="35" STRING="○やきがらしかこひ釣の川麩ねりまゝ" />
+  <LINE TYPE="本文" X="263" Y="204" WIDTH="20" HEIGHT="507" CONF="0.813" ORDER="36" STRING="○やきがらしかこひ釣の川鯨ねりま大根うまに" />
+  <LINE TYPE="本文" X="234" Y="55" WIDTH="15" HEIGHT="265" CONF="0.573" ORDER="37" STRING="十一月なます皿" />
+  <LINE TYPE="本文" X="204" Y="205" WIDTH="16" HEIGHT="463" CONF="0.648" ORDER="39" STRING="○やきふな大こんはしらくりせうが" />
+  <LINE TYPE="本文" X="175" Y="205" WIDTH="18" HEIGHT="504" CONF="0.740" ORDER="40" STRING="○なまこたいうすみきくらげせうがせり" />
+  <LINE TYPE="本文" X="173" Y="1" WIDTH="19" HEIGHT="666" CONF="0.373" ORDER="41" STRING="○○なまこたいうすみきくらけせうが" />
+  <LINE TYPE="本文" X="147" Y="211" WIDTH="16" HEIGHT="394" CONF="0.604" ORDER="42" STRING="○ぷりほそみねぎとうがらしみそ" />
+  <LINE TYPE="本文" X="145" Y="4" WIDTH="19" HEIGHT="670" CONF="0.395" ORDER="44" STRING="○ぶりほそみねぎとうがらしみそ" />
+  <LINE TYPE="本文" X="119" Y="598" WIDTH="16" HEIGHT="32" CONF="0.496" ORDER="45" STRING="十三" />
+  </PAGE>
+
+</OCRDATASET>

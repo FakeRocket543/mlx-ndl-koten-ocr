@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            930,
+            61
+          ],
+          [
+            930,
+            120
+          ],
+          [
+            936,
+            61
+          ],
+          [
+            936,
+            120
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.367
+      },
+      {
+        "boundingBox": [
+          [
+            883,
+            591
+          ],
+          [
+            883,
+            645
+          ],
+          [
+            899,
+            591
+          ],
+          [
+            899,
+            645
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "三十一",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            852,
+            183
+          ],
+          [
+            852,
+            715
+          ],
+          [
+            871,
+            183
+          ],
+          [
+            871,
+            715
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "妙なり又柑子の苦きうちはかくするもよしあるひはみ",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            182
+          ],
+          [
+            822,
+            717
+          ],
+          [
+            842,
+            182
+          ],
+          [
+            842,
+            717
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "りんさとうにて煮つめるもあれどかたちくずれてべと〳〵",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            793,
+            176
+          ],
+          [
+            793,
+            725
+          ],
+          [
+            813,
+            176
+          ],
+          [
+            813,
+            725
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "としてよろしからず生植の方はるかにまされり鉢にも",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            183
+          ],
+          [
+            765,
+            606
+          ],
+          [
+            782,
+            183
+          ],
+          [
+            782,
+            606
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "りてより上にやき盤をすこしふりかくべし",
+        "isTextline": "true",
+        "confidence": 0.704
+      },
+      {
+        "boundingBox": [
+          [
+            736,
+            157
+          ],
+          [
+            736,
+            404
+          ],
+          [
+            752,
+            157
+          ],
+          [
+            752,
+            404
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "……………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            704,
+            184
+          ],
+          [
+            704,
+            716
+          ],
+          [
+            725,
+            184
+          ],
+          [
+            725,
+            716
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "こぶまきのふなしらやきの時魚の目へ胡麻の油をはし",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            183
+          ],
+          [
+            673,
+            718
+          ],
+          [
+            694,
+            183
+          ],
+          [
+            694,
+            718
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "につけてすこしづゝさせば骨やわらかになるなり又山",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            645,
+            185
+          ],
+          [
+            645,
+            720
+          ],
+          [
+            665,
+            185
+          ],
+          [
+            665,
+            720
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "査子の粉を入て煮れば大鮒にてもほねなきがどとし齒",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            619,
+            186
+          ],
+          [
+            619,
+            293
+          ],
+          [
+            633,
+            186
+          ],
+          [
+            633,
+            293
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "にさわらず",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            585,
+            182
+          ],
+          [
+            585,
+            721
+          ],
+          [
+            605,
+            182
+          ],
+          [
+            605,
+            721
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "にしんはとかくしぶ味のあるものなりまづ白水に五六",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            556,
+            187
+          ],
+          [
+            556,
+            717
+          ],
+          [
+            575,
+            187
+          ],
+          [
+            575,
+            717
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "日ほどつけおきよくあらひゆでる時に鉄の火ばしを赤",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            526,
+            185
+          ],
+          [
+            526,
+            720
+          ],
+          [
+            545,
+            185
+          ],
+          [
+            545,
+            720
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "くやきてなべの中へじうといはすればしぶみのぬける",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            484,
+            189
+          ],
+          [
+            484,
+            274
+          ],
+          [
+            498,
+            189
+          ],
+          [
+            498,
+            274
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "と妙なり",
+        "isTextline": "true",
+        "confidence": 0.74
+      },
+      {
+        "boundingBox": [
+          [
+            463,
+            186
+          ],
+          [
+            463,
+            209
+          ],
+          [
+            476,
+            186
+          ],
+          [
+            476,
+            209
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "せせせ",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            450,
+            188
+          ],
+          [
+            450,
+            725
+          ],
+          [
+            468,
+            188
+          ],
+          [
+            468,
+            725
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "鐵はやきて二三日かざぼしをしてよくからしてよりに",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            422,
+            182
+          ],
+          [
+            422,
+            547
+          ],
+          [
+            439,
+            182
+          ],
+          [
+            439,
+            547
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ればほねのやわらかになるものなり",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            394,
+            162
+          ],
+          [
+            394,
+            275
+          ],
+          [
+            409,
+            162
+          ],
+          [
+            409,
+            275
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "じんだ味噌",
+        "isTextline": "true",
+        "confidence": 0.744
+      },
+      {
+        "boundingBox": [
+          [
+            401,
+            298
+          ],
+          [
+            401,
+            500
+          ],
+          [
+            416,
+            298
+          ],
+          [
+            416,
+            500
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "菜みそなりしらあへ",
+        "isTextline": "true",
+        "confidence": 0.747
+      },
+      {
+        "boundingBox": [
+          [
+            386,
+            298
+          ],
+          [
+            386,
+            502
+          ],
+          [
+            400,
+            298
+          ],
+          [
+            400,
+            502
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "などにつかふもよし",
+        "isTextline": "true",
+        "confidence": 0.757
+      },
+      {
+        "boundingBox": [
+          [
+            378,
+            189
+          ],
+          [
+            378,
+            231
+          ],
+          [
+            386,
+            189
+          ],
+          [
+            386,
+            231
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "しろさめ",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            360,
+            188
+          ],
+          [
+            360,
+            727
+          ],
+          [
+            379,
+            188
+          ],
+          [
+            379,
+            727
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "白豆をざつと煮てあつきうちに雷盆にてよく摺て醤油",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            184
+          ],
+          [
+            330,
+            725
+          ],
+          [
+            352,
+            184
+          ],
+          [
+            352,
+            725
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "をすこしづゝ入て塩梅すべし其風味胡桃の如し諺にい",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            301,
+            190
+          ],
+          [
+            301,
+            719
+          ],
+          [
+            322,
+            190
+          ],
+          [
+            322,
+            719
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ふ隣のじんだみそといふは此事なり東京にては誰もせ",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            191
+          ],
+          [
+            271,
+            718
+          ],
+          [
+            291,
+            191
+          ],
+          [
+            291,
+            718
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "ぬとなれど下戸の菜には至極妙なりしかしながら久し",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            241,
+            187
+          ],
+          [
+            241,
+            725
+          ],
+          [
+            262,
+            187
+          ],
+          [
+            262,
+            725
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "くは蓄がたし味噌豆など煮る節にはかならず製し試む",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            215,
+            192
+          ],
+          [
+            215,
+            228
+          ],
+          [
+            229,
+            192
+          ],
+          [
+            229,
+            228
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "べし",
+        "isTextline": "true",
+        "confidence": 0.618
+      },
+      {
+        "boundingBox": [
+          [
+            185,
+            166
+          ],
+          [
+            185,
+            301
+          ],
+          [
+            200,
+            166
+          ],
+          [
+            200,
+            301
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "味噌早造の法・",
+        "isTextline": "true",
+        "confidence": 0.758
+      },
+      {
+        "boundingBox": [
+          [
+            152,
+            185
+          ],
+          [
+            152,
+            726
+          ],
+          [
+            172,
+            185
+          ],
+          [
+            172,
+            726
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "大豆壹斗米をとぐごとくにたびじ洗ひ流して水ひた",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            123,
+            596
+          ],
+          [
+            123,
+            640
+          ],
+          [
+            139,
+            596
+          ],
+          [
+            139,
+            640
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "三十一",
+        "isTextline": "true",
+        "confidence": 0.405
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 855,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/fuji-chinkyaku-hocho/page_018.jpg",
+    "img_name": "page_018.jpg"
+  }
+}

@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            861,
+            88
+          ],
+          [
+            861,
+            684
+          ],
+          [
+            877,
+            88
+          ],
+          [
+            877,
+            684
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.401
+      },
+      {
+        "boundingBox": [
+          [
+            828,
+            225
+          ],
+          [
+            828,
+            297
+          ],
+          [
+            838,
+            225
+          ],
+          [
+            838,
+            297
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "洋菓子",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            806,
+            188
+          ],
+          [
+            806,
+            244
+          ],
+          [
+            817,
+            188
+          ],
+          [
+            817,
+            244
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "のである。",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            523
+          ],
+          [
+            821,
+            552
+          ],
+          [
+            833,
+            523
+          ],
+          [
+            833,
+            552
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "二五〇",
+        "isTextline": "true",
+        "confidence": 0.629
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            265
+          ],
+          [
+            771,
+            397
+          ],
+          [
+            785,
+            265
+          ],
+          [
+            785,
+            397
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○トーナツ",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            736,
+            191
+          ],
+          [
+            736,
+            642
+          ],
+          [
+            756,
+            191
+          ],
+          [
+            756,
+            642
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "牛絹十匁を鍋に入れ、火にかけて解き、五合の小麥粉を擂り混ぜ、食鹽とパン粉と",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            715,
+            184
+          ],
+          [
+            715,
+            644
+          ],
+          [
+            735,
+            184
+          ],
+          [
+            735,
+            644
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "を小匙に一巻づゝ加へ、其中へ密柑丁幾二匙を加へて、硬く捏ね合せ、板の上で三",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            694,
+            182
+          ],
+          [
+            694,
+            644
+          ],
+          [
+            714,
+            182
+          ],
+          [
+            714,
+            644
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "分程の厚さに棒で延し、多さ三寸、幅三分位に切り結んで、裳の形に作り、別に深",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            180
+          ],
+          [
+            674,
+            621
+          ],
+          [
+            693,
+            180
+          ],
+          [
+            693,
+            621
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "き鍋に、牛脂一片を煮溶き、十分消立つたを其中へ入れて、揚げるのである。",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            644,
+            261
+          ],
+          [
+            644,
+            409
+          ],
+          [
+            661,
+            261
+          ],
+          [
+            661,
+            409
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○カツプカスタルト",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            181
+          ],
+          [
+            609,
+            643
+          ],
+          [
+            631,
+            181
+          ],
+          [
+            631,
+            643
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "砂糖二十匁に少量の陳皮(密柑の皮)を加へ。牛乳三合を混ぜて煮、別に鶏卵五個",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            182
+          ],
+          [
+            589,
+            639
+          ],
+          [
+            609,
+            182
+          ],
+          [
+            609,
+            639
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "を鉢の中に割りて入れ、よく攪拌して右の煮た牛乳を流入れ、これを攪拌してから",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            567,
+            180
+          ],
+          [
+            567,
+            640
+          ],
+          [
+            587,
+            180
+          ],
+          [
+            587,
+            640
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "再び漉し、小茶碗に注ぎ分けて、平な餅の中に列べ、熱湯を茶碗の半ばまで注ぎ込",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            549,
+            176
+          ],
+          [
+            549,
+            500
+          ],
+          [
+            566,
+            176
+          ],
+          [
+            566,
+            500
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "み、火の上或は爐中にて、十四五分間炙つたものである。",
+        "isTextline": "true",
+        "confidence": 0.691
+      },
+      {
+        "boundingBox": [
+          [
+            437,
+            258
+          ],
+          [
+            437,
+            391
+          ],
+          [
+            453,
+            258
+          ],
+          [
+            453,
+            391
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "○リベス",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            405,
+            182
+          ],
+          [
+            405,
+            636
+          ],
+          [
+            422,
+            182
+          ],
+          [
+            422,
+            636
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "小麥粉一斤、砂糖バター、リベス、各々半斤、牛乳一合五勺、及東炭酸曹達と酒石",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            384,
+            180
+          ],
+          [
+            384,
+            636
+          ],
+          [
+            401,
+            180
+          ],
+          [
+            401,
+            636
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "酸との少量を混和せ、又、鶏卵二相を入れて、よく捜ね合せて、後ち、板の上にの",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            362,
+            176
+          ],
+          [
+            362,
+            641
+          ],
+          [
+            380,
+            176
+          ],
+          [
+            380,
+            641
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ゼ、棒で延ばし、適宜の腰型で差し抜き、これをバター或は牛脂を引きて、火上に",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            342,
+            179
+          ],
+          [
+            342,
+            525
+          ],
+          [
+            357,
+            179
+          ],
+          [
+            357,
+            525
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "かけた鐵板の上に列べ、弱火にて一時間程焼いたものである。",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            259
+          ],
+          [
+            309,
+            396
+          ],
+          [
+            324,
+            259
+          ],
+          [
+            324,
+            396
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "○シヱリー、ケーキ",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            275,
+            182
+          ],
+          [
+            275,
+            641
+          ],
+          [
+            292,
+            182
+          ],
+          [
+            292,
+            641
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "鶏卵六個を割り、蛋白、蛋黄とを分け、他の器に大匙に六杯の砂糖を入れ、され",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            254,
+            183
+          ],
+          [
+            254,
+            639
+          ],
+          [
+            271,
+            183
+          ],
+          [
+            271,
+            639
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "に大匙に三杯のバターを加へ、又、大匙に六杯の牛乳を少しづゝ注ぎ、其中へ蛋黄",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            233,
+            180
+          ],
+          [
+            233,
+            639
+          ],
+          [
+            250,
+            180
+          ],
+          [
+            250,
+            639
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "一個づゝを入れ、更に蛋白のよく泡立たものを入そこへメリゲン粉を大匙に十二杯",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            181
+          ],
+          [
+            212,
+            638
+          ],
+          [
+            229,
+            181
+          ],
+          [
+            229,
+            638
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "と、ベーキング粉を茶匙に二杯とを加へて、三四滴のパニヱルを貼じ、よく混和せ",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            191,
+            181
+          ],
+          [
+            191,
+            638
+          ],
+          [
+            209,
+            181
+          ],
+          [
+            209,
+            638
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "て、軽く捏ね、ブリキ製の圓形のテンパン三枚に分けて焼き、焼き上つたら、テンパ",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            169,
+            175
+          ],
+          [
+            169,
+            645
+          ],
+          [
+            187,
+            175
+          ],
+          [
+            187,
+            645
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "ンから取出し、板の上に紙をしいて、其上に載せ置き、上に林橋のジヱリーを塗り",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            219
+          ],
+          [
+            149,
+            287
+          ],
+          [
+            159,
+            219
+          ],
+          [
+            159,
+            287
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "千葉作",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            151,
+            518
+          ],
+          [
+            151,
+            546
+          ],
+          [
+            162,
+            518
+          ],
+          [
+            162,
+            546
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "二五一",
+        "isTextline": "true",
+        "confidence": 0.454
+      },
+      {
+        "boundingBox": [
+          [
+            99,
+            92
+          ],
+          [
+            99,
+            707
+          ],
+          [
+            115,
+            92
+          ],
+          [
+            115,
+            707
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.524
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_134.jpg",
+    "img_name": "page_134.jpg"
+  }
+}

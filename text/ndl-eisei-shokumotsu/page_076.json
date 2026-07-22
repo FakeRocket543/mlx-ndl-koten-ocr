@@ -1,0 +1,662 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            839,
+            218
+          ],
+          [
+            839,
+            306
+          ],
+          [
+            849,
+            218
+          ],
+          [
+            849,
+            306
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "傅染生食物調班法",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            814,
+            159
+          ],
+          [
+            814,
+            270
+          ],
+          [
+            829,
+            159
+          ],
+          [
+            829,
+            270
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "的作用と云ふ",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            841,
+            579
+          ],
+          [
+            841,
+            614
+          ],
+          [
+            851,
+            579
+          ],
+          [
+            851,
+            614
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "百二十六",
+        "isTextline": "true",
+        "confidence": 0.43
+      },
+      {
+        "boundingBox": [
+          [
+            786,
+            153
+          ],
+          [
+            786,
+            670
+          ],
+          [
+            805,
+            153
+          ],
+          [
+            805,
+            670
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○器械的作用之は食物口内に入れば歯にて咀嚼し舌にて熱助し",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            759,
+            161
+          ],
+          [
+            759,
+            668
+          ],
+          [
+            779,
+            161
+          ],
+          [
+            779,
+            668
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "て唾液を混じ口肉筋肉の働きにて食道より胃の中に送るなり胃",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            732,
+            160
+          ],
+          [
+            732,
+            667
+          ],
+          [
+            751,
+            160
+          ],
+          [
+            751,
+            667
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "は己れの蠕動に山て食物を運轉し胃液と云ものを混和して麋粥",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            705,
+            158
+          ],
+          [
+            705,
+            667
+          ],
+          [
+            723,
+            158
+          ],
+          [
+            723,
+            667
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "の状となし膓も己れの漏動作用に出て消化吸収の後其滓分を肛",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            678,
+            156
+          ],
+          [
+            678,
+            268
+          ],
+          [
+            692,
+            156
+          ],
+          [
+            692,
+            268
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "門より排除す",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            649,
+            156
+          ],
+          [
+            649,
+            668
+          ],
+          [
+            667,
+            156
+          ],
+          [
+            667,
+            668
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "化學的作用之は消化液の働を云ふ消化液とは唾液、胃液。膽汁、膵",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            622,
+            157
+          ],
+          [
+            622,
+            342
+          ],
+          [
+            638,
+            157
+          ],
+          [
+            638,
+            342
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "液、膓液、などを云ふなり",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            593,
+            159
+          ],
+          [
+            593,
+            667
+          ],
+          [
+            612,
+            159
+          ],
+          [
+            612,
+            667
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "唾液と云ふは口内のつばきにて之はアルカリ反應とて赤き試験",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            565,
+            162
+          ],
+          [
+            565,
+            665
+          ],
+          [
+            584,
+            162
+          ],
+          [
+            584,
+            665
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "紙を青くする性をもちたる液なり其作用は澱粉を消化すれども",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            539,
+            159
+          ],
+          [
+            539,
+            666
+          ],
+          [
+            556,
+            159
+          ],
+          [
+            556,
+            666
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "卵白脂肪などは消化せず胃液とは胃の諺より出る液にて酸性と",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            489,
+            158
+          ],
+          [
+            489,
+            667
+          ],
+          [
+            508,
+            158
+          ],
+          [
+            508,
+            667
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "て青き試験紙を赤く変ずる性あり之は蛋白を消化すれども角質、",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            461,
+            158
+          ],
+          [
+            461,
+            666
+          ],
+          [
+            481,
+            158
+          ],
+          [
+            481,
+            666
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "含水炭素、脂肪植物繊維素は消化せず然れども植物の熱素は溶解",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            434,
+            157
+          ],
+          [
+            434,
+            665
+          ],
+          [
+            454,
+            157
+          ],
+          [
+            454,
+            665
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "せらる膽汁とは俗に（きも）と云ふものゝ中に在る苦き液なりこれ",
+        "isTextline": "true",
+        "confidence": 0.907
+      },
+      {
+        "boundingBox": [
+          [
+            407,
+            158
+          ],
+          [
+            407,
+            664
+          ],
+          [
+            426,
+            158
+          ],
+          [
+            426,
+            664
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "は胆肪の一部を孔様に爲し霧の蠕動を起さしめ防腐の用を為す",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            158
+          ],
+          [
+            380,
+            663
+          ],
+          [
+            399,
+            158
+          ],
+          [
+            399,
+            663
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "なり膵液とは腔と云ふ襞腑より出る液にてアルカリ些なり之は",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            351,
+            152
+          ],
+          [
+            351,
+            663
+          ],
+          [
+            371,
+            152
+          ],
+          [
+            371,
+            663
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "有要の消化液にて蛋白質澱粉脂肪などを消化するなり腐液はア",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            324,
+            154
+          ],
+          [
+            324,
+            665
+          ],
+          [
+            343,
+            154
+          ],
+          [
+            343,
+            665
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ルカリ性にして食物の吸収を容易ならしむ消化作用に至ては明",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            298,
+            155
+          ],
+          [
+            298,
+            229
+          ],
+          [
+            313,
+            155
+          ],
+          [
+            313,
+            229
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "瞭ならず",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            269,
+            154
+          ],
+          [
+            269,
+            662
+          ],
+          [
+            287,
+            154
+          ],
+          [
+            287,
+            662
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "胃は常に空虚なれども食物の入るときは之を消化させる所の液",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            241,
+            157
+          ],
+          [
+            241,
+            664
+          ],
+          [
+            261,
+            157
+          ],
+          [
+            261,
+            664
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "を分泌す此液は鹽酸及ペプシネと云ふ消化の主成分を含むなり",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            215,
+            157
+          ],
+          [
+            215,
+            664
+          ],
+          [
+            233,
+            157
+          ],
+          [
+            233,
+            664
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "此液の分泌は食物の種類刺戟の度、神經の感動などに由て差異あ",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            210
+          ],
+          [
+            196,
+            327
+          ],
+          [
+            206,
+            210
+          ],
+          [
+            206,
+            327
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "食物の消化吸收の事",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            574
+          ],
+          [
+            196,
+            611
+          ],
+          [
+            206,
+            574
+          ],
+          [
+            206,
+            611
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "百二十七",
+        "isTextline": "true",
+        "confidence": 0.354
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_076.jpg",
+    "img_name": "page_076.jpg"
+  }
+}

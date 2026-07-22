@@ -1,0 +1,362 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2769,
+            1024
+          ],
+          [
+            2769,
+            1152
+          ],
+          [
+            2822,
+            1024
+          ],
+          [
+            2822,
+            1152
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "用ユ",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            2596,
+            1072
+          ],
+          [
+            2596,
+            2514
+          ],
+          [
+            2686,
+            1072
+          ],
+          [
+            2686,
+            2514
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "豕肉ハ繊維中ニ小虫逗在セリ大サ「一ストレ",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            2457,
+            1074
+          ],
+          [
+            2457,
+            2511
+          ],
+          [
+            2549,
+            1074
+          ],
+          [
+            2549,
+            2511
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ート」四分ノ一或ハ六分ノ一アリ其名ヲ「ト",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            2315,
+            1078
+          ],
+          [
+            2315,
+            2509
+          ],
+          [
+            2405,
+            1078
+          ],
+          [
+            2405,
+            2509
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ルキ子ン」ト云是獨逸ノ大医「キンス」ノ發見",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            2162,
+            1071
+          ],
+          [
+            2162,
+            2517
+          ],
+          [
+            2262,
+            1071
+          ],
+          [
+            2262,
+            2517
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "セル所ナリ人之ヲ食スレハ屡麻質状ノ痛",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            2027,
+            1074
+          ],
+          [
+            2027,
+            2498
+          ],
+          [
+            2112,
+            1074
+          ],
+          [
+            2112,
+            2498
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ヲ發スト云ヘリ謹テ豕肉ハ食スベカラス",
+        "isTextline": "true",
+        "confidence": 0.743
+      },
+      {
+        "boundingBox": [
+          [
+            1890,
+            1163
+          ],
+          [
+            1890,
+            1322
+          ],
+          [
+            1974,
+            1163
+          ],
+          [
+            1974,
+            1322
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "野菜",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            1432,
+            969
+          ],
+          [
+            1432,
+            2534
+          ],
+          [
+            1528,
+            969
+          ],
+          [
+            1528,
+            2534
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○馬鈴薯ハ皮ヲ去ラズシテ焙キ食按ニ上ス庖",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            1292,
+            1016
+          ],
+          [
+            1292,
+            2507
+          ],
+          [
+            1383,
+            1016
+          ],
+          [
+            1383,
+            2507
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "庁ヲ以テ皮ヲ去リ牛酪又ハ塩ヲ副テ食フベ",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            1165,
+            1042
+          ],
+          [
+            1165,
+            1086
+          ],
+          [
+            1216,
+            1042
+          ],
+          [
+            1216,
+            1086
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "シ",
+        "isTextline": "true",
+        "confidence": 0.487
+      },
+      {
+        "boundingBox": [
+          [
+            997,
+            968
+          ],
+          [
+            997,
+            2544
+          ],
+          [
+            1090,
+            968
+          ],
+          [
+            1090,
+            2544
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○皮ヲ去リテ煮水分ヲ能ク駆テ塩ヲ入レ其器",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            859,
+            1012
+          ],
+          [
+            859,
+            2531
+          ],
+          [
+            958,
+            1012
+          ],
+          [
+            958,
+            2531
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ヲ振テ塩ヲシテ薯ニ附着セシメ又火ニ上セ",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            721,
+            1044
+          ],
+          [
+            721,
+            1512
+          ],
+          [
+            789,
+            1044
+          ],
+          [
+            789,
+            1512
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ルヿ暫時ナリ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            565,
+            965
+          ],
+          [
+            565,
+            2553
+          ],
+          [
+            659,
+            965
+          ],
+          [
+            659,
+            2553
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○又皮ヲ去リ牛脂ヲ以テ煮ルヿアリ此時ハ葉",
+        "isTextline": "true",
+        "confidence": 0.816
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_017.jpg",
+    "img_name": "page_017.jpg"
+  }
+}

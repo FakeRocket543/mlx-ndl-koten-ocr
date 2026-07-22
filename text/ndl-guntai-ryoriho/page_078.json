@@ -1,0 +1,587 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            900,
+            53
+          ],
+          [
+            900,
+            577
+          ],
+          [
+            912,
+            53
+          ],
+          [
+            912,
+            577
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "作業者のものものである。それだ。そのものである。それなものである。それたものである。",
+        "isTextline": "true",
+        "confidence": 0.377
+      },
+      {
+        "boundingBox": [
+          [
+            860,
+            547
+          ],
+          [
+            860,
+            577
+          ],
+          [
+            872,
+            547
+          ],
+          [
+            872,
+            577
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一二四",
+        "isTextline": "true",
+        "confidence": 0.312
+      },
+      {
+        "boundingBox": [
+          [
+            834,
+            156
+          ],
+          [
+            834,
+            570
+          ],
+          [
+            850,
+            156
+          ],
+          [
+            850,
+            570
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "間湯煑ヲ為シテ柔カナラシメ然ル後一般調理ノ要領ニ従ヒ使用スヘシ",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            249
+          ],
+          [
+            809,
+            358
+          ],
+          [
+            823,
+            249
+          ],
+          [
+            823,
+            358
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "其四、醤油エキス",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            782,
+            156
+          ],
+          [
+            782,
+            678
+          ],
+          [
+            798,
+            156
+          ],
+          [
+            798,
+            678
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "醤油ユキスハ其百匁(即一罐)ヲ水五合ニ溶ス時ハ普通醤油ト同濃度ニ戻ルヲ以テ其使用",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            756,
+            155
+          ],
+          [
+            756,
+            678
+          ],
+          [
+            773,
+            155
+          ],
+          [
+            773,
+            678
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "分量ハ普通ノ醤油ニ異ナル所ナシ但シ調理ノ種類ニ從ヒ單ニ其塊ヲ溶クニ足ルヘキ少許",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            732,
+            154
+          ],
+          [
+            732,
+            382
+          ],
+          [
+            746,
+            154
+          ],
+          [
+            746,
+            382
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ノ水ニ延ハシ適宜ニ鹽梅スルモ可ナリ",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            706,
+            248
+          ],
+          [
+            706,
+            331
+          ],
+          [
+            720,
+            248
+          ],
+          [
+            720,
+            331
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "其五、壓搾茶",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            680,
+            152
+          ],
+          [
+            680,
+            687
+          ],
+          [
+            696,
+            152
+          ],
+          [
+            696,
+            687
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "壓搾茶ヲ用ヰルニハ初メ炙リテ細カク碎キ布嚢ニ入レ次ニ湯ノ煮立ツヲ待チテ之ニ投入",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            655,
+            154
+          ],
+          [
+            655,
+            483
+          ],
+          [
+            670,
+            154
+          ],
+          [
+            670,
+            483
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "スルヲ可トス冷水ヨリ茶ヲ入レ煑ル時ハ其味宜シカラス",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            444,
+            195
+          ],
+          [
+            444,
+            375
+          ],
+          [
+            463,
+            195
+          ],
+          [
+            463,
+            375
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "第六章食品撰擇標準",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            212
+          ],
+          [
+            409,
+            339
+          ],
+          [
+            427,
+            212
+          ],
+          [
+            427,
+            339
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "第一節米穀類",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            379,
+            234
+          ],
+          [
+            379,
+            320
+          ],
+          [
+            394,
+            234
+          ],
+          [
+            394,
+            320
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "其一、精米",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            141
+          ],
+          [
+            355,
+            342
+          ],
+          [
+            370,
+            141
+          ],
+          [
+            370,
+            342
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "精米は次の諸點に就き撰擇すへし",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            324,
+            155
+          ],
+          [
+            324,
+            663
+          ],
+          [
+            344,
+            155
+          ],
+          [
+            344,
+            663
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "1乾燥充分ニシテ前歯ニテ之ヲ噛ムニカチ〳〵ト音ノスル程度ニ硬固ナルヲ良トス",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            152
+          ],
+          [
+            297,
+            669
+          ],
+          [
+            317,
+            152
+          ],
+          [
+            317,
+            669
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "2重量、可成多キヲ可トス乾燥充分ナル米ニテ一斗重量三貫八百匁以上ナルモノハ",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            277,
+            166
+          ],
+          [
+            277,
+            342
+          ],
+          [
+            292,
+            166
+          ],
+          [
+            292,
+            342
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "中位以上ノモノト見テ可ナリ",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            248,
+            154
+          ],
+          [
+            248,
+            638
+          ],
+          [
+            267,
+            154
+          ],
+          [
+            267,
+            638
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "3粒形、粒子燃肥ニシテ丸味ヲ帶ヒ縦筋淺ク大小ノ度一様ニ揃ヒタルヲ可トス",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            222,
+            155
+          ],
+          [
+            222,
+            668
+          ],
+          [
+            241,
+            155
+          ],
+          [
+            241,
+            668
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "4色澤、可成透明ニシテ光澤アルヲ可トス俗ニ腹白ト稱スル白部ノアル米ハ其質脆",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            161
+          ],
+          [
+            196,
+            666
+          ],
+          [
+            216,
+            161
+          ],
+          [
+            216,
+            666
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "クシテ碎ケ易ク飯トナスモ其味宜シカラス又青米、赤米及碎米等ヲ混スルハ劣等品",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            179,
+            166
+          ],
+          [
+            179,
+            219
+          ],
+          [
+            190,
+            166
+          ],
+          [
+            190,
+            219
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ナリトス",
+        "isTextline": "true",
+        "confidence": 0.704
+      },
+      {
+        "boundingBox": [
+          [
+            146,
+            149
+          ],
+          [
+            146,
+            593
+          ],
+          [
+            164,
+            149
+          ],
+          [
+            164,
+            593
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "5調製、精撰丁寧ニシテ粃、籾、稗、土砂、塵埃等ヲ混セサルヲ可トス",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            123,
+            530
+          ],
+          [
+            123,
+            559
+          ],
+          [
+            134,
+            530
+          ],
+          [
+            134,
+            559
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "一三五",
+        "isTextline": "true",
+        "confidence": 0.469
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_078.jpg",
+    "img_name": "page_078.jpg"
+  }
+}

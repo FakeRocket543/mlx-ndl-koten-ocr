@@ -1,0 +1,62 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            895,
+            65
+          ],
+          [
+            895,
+            702
+          ],
+          [
+            916,
+            65
+          ],
+          [
+            916,
+            702
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(19",
+        "isTextline": "true",
+        "confidence": 0.656
+      },
+      {
+        "boundingBox": [
+          [
+            875,
+            63
+          ],
+          [
+            875,
+            705
+          ],
+          [
+            894,
+            63
+          ],
+          [
+            894,
+            705
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一一一一一、一、一一、一、一、一、一、、、、、、、、、、一",
+        "isTextline": "true",
+        "confidence": 0.531
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_032.jpg",
+    "img_name": "page_032.jpg"
+  }
+}

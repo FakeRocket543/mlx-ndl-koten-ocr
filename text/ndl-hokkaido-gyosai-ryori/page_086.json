@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            866,
+            88
+          ],
+          [
+            866,
+            652
+          ],
+          [
+            879,
+            88
+          ],
+          [
+            879,
+            652
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一二六一一一一一二一、、一一一一九一、一九一一九、一一一、、九一、、九九一、一九一九一、一九一、九九一",
+        "isTextline": "true",
+        "confidence": 0.449
+      },
+      {
+        "boundingBox": [
+          [
+            864,
+            139
+          ],
+          [
+            864,
+            760
+          ],
+          [
+            876,
+            139
+          ],
+          [
+            876,
+            760
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一一一一一一一、、、、、、、九六、一九六、一九六、一六、一六、一六、一六、一六、六六、一六、六六、六六、一六、一六",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            826,
+            216
+          ],
+          [
+            826,
+            286
+          ],
+          [
+            837,
+            216
+          ],
+          [
+            837,
+            286
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "野原料理",
+        "isTextline": "true",
+        "confidence": 0.766
+      },
+      {
+        "boundingBox": [
+          [
+            824,
+            517
+          ],
+          [
+            824,
+            545
+          ],
+          [
+            836,
+            517
+          ],
+          [
+            836,
+            545
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一四二",
+        "isTextline": "true",
+        "confidence": 0.453
+      },
+      {
+        "boundingBox": [
+          [
+            790,
+            259
+          ],
+          [
+            790,
+            393
+          ],
+          [
+            805,
+            259
+          ],
+          [
+            805,
+            393
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○燒きポテート",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            758,
+            179
+          ],
+          [
+            758,
+            642
+          ],
+          [
+            775,
+            179
+          ],
+          [
+            775,
+            642
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "薯を洗ひ、皮を剥いて一旦水に浸しおき、やがて引き上げて湯煮をし、柔かにな",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            737,
+            177
+          ],
+          [
+            737,
+            636
+          ],
+          [
+            754,
+            177
+          ],
+          [
+            754,
+            636
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "つたならば取り上げて擂鉢に入れ、漬ぶして砂糖と塩とを加へ、更に丸めて玉子幾",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            716,
+            173
+          ],
+          [
+            716,
+            641
+          ],
+          [
+            733,
+            173
+          ],
+          [
+            733,
+            641
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "鍋に油を吸いて其中へ入れ、焼目のつく程に焼いて薄平いもので裏返し、裏をも焼",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            179
+          ],
+          [
+            699,
+            324
+          ],
+          [
+            711,
+            179
+          ],
+          [
+            711,
+            324
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "いて皿に盛つて出すこと。",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            666,
+            260
+          ],
+          [
+            666,
+            390
+          ],
+          [
+            680,
+            260
+          ],
+          [
+            680,
+            390
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○ポテート流し物",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            634,
+            184
+          ],
+          [
+            634,
+            475
+          ],
+          [
+            650,
+            184
+          ],
+          [
+            650,
+            475
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一五百目、砂糖百目、砂糖百目、水四合、鹽三匁。",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            174
+          ],
+          [
+            612,
+            641
+          ],
+          [
+            629,
+            174
+          ],
+          [
+            629,
+            641
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "薯の皮を凝き、見合はして庖丁をして湯煮をし、擂鉢に入れて能く漬ぶし、寒天は",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            591,
+            175
+          ],
+          [
+            591,
+            637
+          ],
+          [
+            607,
+            175
+          ],
+          [
+            607,
+            637
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "曩にあつた通り水に漬けておき、焼て水を搾り、四合の水で鍋に解かし、能く解け",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            570,
+            177
+          ],
+          [
+            570,
+            635
+          ],
+          [
+            587,
+            177
+          ],
+          [
+            587,
+            635
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "たならば、砂糖を入れて一寸煮立て、潰し薯の中へ移し込む、初め少し入れて能く",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            549,
+            172
+          ],
+          [
+            549,
+            642
+          ],
+          [
+            566,
+            172
+          ],
+          [
+            566,
+            642
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "混ぜ、後には皆一度に入れて薯が解けたならば鍋に裏漉を受けて漉し込み、塩を加",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            529,
+            180
+          ],
+          [
+            529,
+            635
+          ],
+          [
+            545,
+            180
+          ],
+          [
+            545,
+            635
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "へて木杓子で、善く擦り、獄業画の長さ六寸に巾四寸深さ一寸四分位のものへ流し",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            450,
+            180
+          ],
+          [
+            450,
+            636
+          ],
+          [
+            468,
+            180
+          ],
+          [
+            468,
+            636
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "こみ、冷えたらば、四方をナイツでぐるりを離し、眞具板の上に、トンと叩き出し",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            430,
+            177
+          ],
+          [
+            430,
+            385
+          ],
+          [
+            444,
+            177
+          ],
+          [
+            444,
+            385
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "て適宜に切り、口取の取合せにする。",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            398,
+            260
+          ],
+          [
+            398,
+            393
+          ],
+          [
+            413,
+            260
+          ],
+          [
+            413,
+            393
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "○茶巾ポテーを",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            367,
+            183
+          ],
+          [
+            367,
+            636
+          ],
+          [
+            383,
+            183
+          ],
+          [
+            383,
+            636
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "右の如うに湯煮をして熱いうちに裏漉にし、擂鉢の中へ入れて鹽少々、砂糖少量",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            346,
+            180
+          ],
+          [
+            346,
+            637
+          ],
+          [
+            362,
+            180
+          ],
+          [
+            362,
+            637
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "を合せ、其内少しを取つて引茶を入れて青色にし、他の分を白布巾の中へ丸めて入",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            324,
+            175
+          ],
+          [
+            324,
+            641
+          ],
+          [
+            342,
+            175
+          ],
+          [
+            342,
+            641
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "れ、上の方へ引茶の粉を半面程つけて、布巾を指先でしぼり、少々捩じ押へて布巾",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            304,
+            179
+          ],
+          [
+            304,
+            630
+          ],
+          [
+            321,
+            179
+          ],
+          [
+            321,
+            630
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "を離すのである、色は赤ならば食紅を少し入れれば好い、精進料理には妙である。",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            272,
+            261
+          ],
+          [
+            272,
+            391
+          ],
+          [
+            288,
+            261
+          ],
+          [
+            288,
+            391
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "○馬鈴薯コロツケ",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            241,
+            178
+          ],
+          [
+            241,
+            635
+          ],
+          [
+            257,
+            178
+          ],
+          [
+            257,
+            635
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "分量、馬鈴薯中物十個、牛肉四十匁、パン粉大匙に二杯、鷄卵二個、メリケン粉",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            220,
+            177
+          ],
+          [
+            220,
+            300
+          ],
+          [
+            234,
+            177
+          ],
+          [
+            234,
+            300
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "少し、鹽胡椒少づつ。",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            199,
+            179
+          ],
+          [
+            199,
+            640
+          ],
+          [
+            215,
+            179
+          ],
+          [
+            215,
+            640
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "先づ芋の皮を剃、同じ大ききに切り、湯煮をしたならば、裏漉にかけ、牛肉を",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            178,
+            181
+          ],
+          [
+            178,
+            632
+          ],
+          [
+            194,
+            181
+          ],
+          [
+            194,
+            632
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "薄く切り、フライバンにバターを入れ炭に架け、牛肉を煎つて、爼の上に揚け、小",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            159,
+            217
+          ],
+          [
+            159,
+            285
+          ],
+          [
+            168,
+            217
+          ],
+          [
+            168,
+            285
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "野菜料理",
+        "isTextline": "true",
+        "confidence": 0.749
+      },
+      {
+        "boundingBox": [
+          [
+            158,
+            516
+          ],
+          [
+            158,
+            544
+          ],
+          [
+            169,
+            516
+          ],
+          [
+            169,
+            544
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "一四三",
+        "isTextline": "true",
+        "confidence": 0.573
+      },
+      {
+        "boundingBox": [
+          [
+            118,
+            86
+          ],
+          [
+            118,
+            721
+          ],
+          [
+            135,
+            86
+          ],
+          [
+            135,
+            721
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "同十一番組合同",
+        "isTextline": "true",
+        "confidence": 0.566
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_086.jpg",
+    "img_name": "page_086.jpg"
+  }
+}

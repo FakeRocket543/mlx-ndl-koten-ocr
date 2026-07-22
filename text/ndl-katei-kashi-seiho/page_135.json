@@ -1,0 +1,812 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3167,
+            666
+          ],
+          [
+            3167,
+            719
+          ],
+          [
+            3251,
+            666
+          ],
+          [
+            3251,
+            719
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(252)",
+        "isTextline": "true",
+        "confidence": 0.303
+      },
+      {
+        "boundingBox": [
+          [
+            3165,
+            729
+          ],
+          [
+            3165,
+            2542
+          ],
+          [
+            3247,
+            729
+          ],
+          [
+            3247,
+            2542
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一其膜皮調合分量一白砂糖卅匁上水飴九匁三食料紅汁数滴",
+        "isTextline": "true",
+        "confidence": 0.742
+      },
+      {
+        "boundingBox": [
+          [
+            3078,
+            794
+          ],
+          [
+            3078,
+            2185
+          ],
+          [
+            3152,
+            794
+          ],
+          [
+            3152,
+            2185
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "上粳粉參拾匁、外に緑豆並餡棒用意す寸法は前同様)",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            2981,
+            712
+          ],
+          [
+            2981,
+            2563
+          ],
+          [
+            3063,
+            712
+          ],
+          [
+            3063,
+            2563
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "是も前と同じく針内に記述量の塊なき白糖を投じ其中に水飴と上皮",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            2890,
+            717
+          ],
+          [
+            2890,
+            2529
+          ],
+          [
+            2971,
+            717
+          ],
+          [
+            2971,
+            2529
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "剰の佛掌薯類を拾匁程擦下し擦棒で充分擦交ぜ次に紅汁を少許満し",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            2800,
+            712
+          ],
+          [
+            2800,
+            2523
+          ],
+          [
+            2882,
+            712
+          ],
+          [
+            2882,
+            2523
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "薄紅に着色し更に上粳粉を加へ手頭で徐々と揉込みつゝ静に折返し",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            2705,
+            721
+          ],
+          [
+            2705,
+            2525
+          ],
+          [
+            2788,
+            721
+          ],
+          [
+            2788,
+            2525
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "混ぜて堅目に搾ぬ集結して浮粉を稍撒布いた平板上に揚げ折交ぜ円",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            2614,
+            725
+          ],
+          [
+            2614,
+            2520
+          ],
+          [
+            2696,
+            725
+          ],
+          [
+            2696,
+            2520
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "め其種面を麺棒で前後兩側と順次に押轉ばし展べ三分厚身平均位て",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            2523,
+            718
+          ],
+          [
+            2523,
+            2536
+          ],
+          [
+            2606,
+            718
+          ],
+          [
+            2606,
+            2536
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "大きく角状に擴げてから幅三寸長さ五寸宛に切分けて横に列べ其種",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            2428,
+            716
+          ],
+          [
+            2428,
+            2542
+          ],
+          [
+            2514,
+            716
+          ],
+          [
+            2514,
+            2542
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "上の手元に直径一寸円で長さ五寸の繰豆個棒を載せ種皮を上向に捲",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            2333,
+            737
+          ],
+          [
+            2333,
+            2517
+          ],
+          [
+            2422,
+            737
+          ],
+          [
+            2422,
+            2517
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "揚げて転がして餡を包み、隠し緻目を摘み附合し鳥渡撚出し囲身を正",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            2241,
+            719
+          ],
+          [
+            2241,
+            2531
+          ],
+          [
+            2329,
+            719
+          ],
+          [
+            2329,
+            2531
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "し其兩側を薄板二枚で挾み持ちて蒸籠内に「濡布を敷いた>運び入れ上",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            2149,
+            719
+          ],
+          [
+            2149,
+            2523
+          ],
+          [
+            2232,
+            719
+          ],
+          [
+            2232,
+            2523
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "に蓋を被せ直に充分沸騰せる飯釜椽に輪蒸籠底と組合せ掛け拾分時",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            1708,
+            749
+          ],
+          [
+            1708,
+            2569
+          ],
+          [
+            1788,
+            749
+          ],
+          [
+            1788,
+            2569
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "内外注意して能く蒸膨脹して程を計り釜より下し濡手で蒸物を軽く",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            1617,
+            763
+          ],
+          [
+            1617,
+            2565
+          ],
+          [
+            1696,
+            763
+          ],
+          [
+            1696,
+            2565
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "握り取り胡麻油附の簀上に列べ手早く熱き内に上面の一皮を(底皮は",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            1525,
+            759
+          ],
+          [
+            1525,
+            2575
+          ],
+          [
+            1609,
+            759
+          ],
+          [
+            1609,
+            2575
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "除け>指先て摘み剥き離して暫時冷し後庖丁を濕して木口切に五分宛",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            1435,
+            690
+          ],
+          [
+            1435,
+            738
+          ],
+          [
+            1474,
+            690
+          ],
+          [
+            1474,
+            738
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "情",
+        "isTextline": "true",
+        "confidence": 0.386
+      },
+      {
+        "boundingBox": [
+          [
+            1438,
+            786
+          ],
+          [
+            1438,
+            1671
+          ],
+          [
+            1495,
+            786
+          ],
+          [
+            1495,
+            1671
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "に断離して器物に盛飾り用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            1368,
+            690
+          ],
+          [
+            1368,
+            737
+          ],
+          [
+            1412,
+            690
+          ],
+          [
+            1412,
+            737
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.405
+      },
+      {
+        "boundingBox": [
+          [
+            1310,
+            693
+          ],
+          [
+            1310,
+            740
+          ],
+          [
+            1345,
+            693
+          ],
+          [
+            1345,
+            740
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "生",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            1250,
+            692
+          ],
+          [
+            1250,
+            738
+          ],
+          [
+            1285,
+            692
+          ],
+          [
+            1285,
+            738
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.379
+      },
+      {
+        "boundingBox": [
+          [
+            1185,
+            693
+          ],
+          [
+            1185,
+            737
+          ],
+          [
+            1219,
+            693
+          ],
+          [
+            1219,
+            737
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "子",
+        "isTextline": "true",
+        "confidence": 0.356
+      },
+      {
+        "boundingBox": [
+          [
+            1116,
+            692
+          ],
+          [
+            1116,
+            738
+          ],
+          [
+            1158,
+            692
+          ],
+          [
+            1158,
+            738
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "類",
+        "isTextline": "true",
+        "confidence": 0.35
+      },
+      {
+        "boundingBox": [
+          [
+            1046,
+            694
+          ],
+          [
+            1046,
+            741
+          ],
+          [
+            1084,
+            694
+          ],
+          [
+            1084,
+            741
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.357
+      },
+      {
+        "boundingBox": [
+          [
+            976,
+            691
+          ],
+          [
+            976,
+            740
+          ],
+          [
+            1014,
+            691
+          ],
+          [
+            1014,
+            740
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            1301,
+            1156
+          ],
+          [
+            1301,
+            1463
+          ],
+          [
+            1365,
+            1156
+          ],
+          [
+            1365,
+            1463
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "更紗朧卷",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            1160,
+            803
+          ],
+          [
+            1160,
+            2558
+          ],
+          [
+            1238,
+            803
+          ],
+          [
+            1238,
+            2558
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "一其腹皮調合分量一白砂糖世匁二上水飴九匁三佛掌薯液拾匁",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            1067,
+            810
+          ],
+          [
+            1067,
+            2550
+          ],
+          [
+            1145,
+            810
+          ],
+          [
+            1145,
+            2550
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "位四上粳粉參拾匁五梅酢漬の乾紫蘇少許、外に紅餡棒を用意す",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            976,
+            793
+          ],
+          [
+            976,
+            2557
+          ],
+          [
+            1052,
+            793
+          ],
+          [
+            1052,
+            2557
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "先づ前と同じく乾鉢内に記述量の塊なき白砂糖と水飴を投じ其中に",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            882,
+            779
+          ],
+          [
+            882,
+            2562
+          ],
+          [
+            961,
+            779
+          ],
+          [
+            961,
+            2562
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "上皮剣の佛掌薯を山葵擦で下ろし入れ、擂棒で充分擦混ぜ其次に上糠",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            792,
+            775
+          ],
+          [
+            792,
+            2563
+          ],
+          [
+            869,
+            775
+          ],
+          [
+            869,
+            2563
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "粉を加へ徐々と揉込み堅目に捏ね集結し更に乾紫蘇を少許揉解し雑",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            734
+          ],
+          [
+            699,
+            2561
+          ],
+          [
+            778,
+            734
+          ],
+          [
+            778,
+            2561
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "と折混ぜて浮粉を少々撒布した平板上に揚げ圓め其上面を麺棒を以",
+        "isTextline": "true",
+        "confidence": 0.845
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_135.jpg",
+    "img_name": "page_135.jpg"
+  }
+}

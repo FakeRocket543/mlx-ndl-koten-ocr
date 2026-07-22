@@ -1,0 +1,387 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            496,
+            779
+          ],
+          [
+            496,
+            856
+          ],
+          [
+            508,
+            779
+          ],
+          [
+            508,
+            856
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "監督局長野",
+        "isTextline": "true",
+        "confidence": 0.404
+      },
+      {
+        "boundingBox": [
+          [
+            411,
+            132
+          ],
+          [
+            411,
+            245
+          ],
+          [
+            432,
+            132
+          ],
+          [
+            432,
+            245
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "これは恐入り",
+        "isTextline": "true",
+        "confidence": 0.468
+      },
+      {
+        "boundingBox": [
+          [
+            385,
+            152
+          ],
+          [
+            385,
+            264
+          ],
+          [
+            404,
+            152
+          ],
+          [
+            404,
+            264
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ました即座の",
+        "isTextline": "true",
+        "confidence": 0.503
+      },
+      {
+        "boundingBox": [
+          [
+            360,
+            210
+          ],
+          [
+            360,
+            282
+          ],
+          [
+            374,
+            210
+          ],
+          [
+            374,
+            282
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "扨てぎは",
+        "isTextline": "true",
+        "confidence": 0.417
+      },
+      {
+        "boundingBox": [
+          [
+            362,
+            566
+          ],
+          [
+            362,
+            604
+          ],
+          [
+            371,
+            566
+          ],
+          [
+            371,
+            604
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "こんにお",
+        "isTextline": "true",
+        "confidence": 0.392
+      },
+      {
+        "boundingBox": [
+          [
+            344,
+            560
+          ],
+          [
+            344,
+            705
+          ],
+          [
+            362,
+            560
+          ],
+          [
+            362,
+            705
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "一今日はあひにく",
+        "isTextline": "true",
+        "confidence": 0.531
+      },
+      {
+        "boundingBox": [
+          [
+            316,
+            584
+          ],
+          [
+            316,
+            661
+          ],
+          [
+            336,
+            584
+          ],
+          [
+            336,
+            661
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "無人にて",
+        "isTextline": "true",
+        "confidence": 0.605
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            580
+          ],
+          [
+            290,
+            690
+          ],
+          [
+            308,
+            580
+          ],
+          [
+            308,
+            690
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ほんの有合品",
+        "isTextline": "true",
+        "confidence": 0.497
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            596
+          ],
+          [
+            263,
+            651
+          ],
+          [
+            279,
+            596
+          ],
+          [
+            279,
+            651
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "どうぞ",
+        "isTextline": "true",
+        "confidence": 0.448
+      },
+      {
+        "boundingBox": [
+          [
+            245,
+            616
+          ],
+          [
+            245,
+            689
+          ],
+          [
+            262,
+            616
+          ],
+          [
+            262,
+            689
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "おはしを",
+        "isTextline": "true",
+        "confidence": 0.46
+      },
+      {
+        "boundingBox": [
+          [
+            227,
+            598
+          ],
+          [
+            227,
+            648
+          ],
+          [
+            241,
+            598
+          ],
+          [
+            241,
+            648
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "おとり",
+        "isTextline": "true",
+        "confidence": 0.6
+      },
+      {
+        "boundingBox": [
+          [
+            218,
+            651
+          ],
+          [
+            218,
+            708
+          ],
+          [
+            235,
+            651
+          ],
+          [
+            235,
+            708
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "下され",
+        "isTextline": "true",
+        "confidence": 0.468
+      },
+      {
+        "boundingBox": [
+          [
+            175,
+            502
+          ],
+          [
+            175,
+            535
+          ],
+          [
+            204,
+            502
+          ],
+          [
+            204,
+            535
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "全",
+        "isTextline": "true",
+        "confidence": 0.354
+      },
+      {
+        "boundingBox": [
+          [
+            168,
+            140
+          ],
+          [
+            168,
+            399
+          ],
+          [
+            203,
+            140
+          ],
+          [
+            203,
+            399
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "不時珍客即席庖",
+        "isTextline": "true",
+        "confidence": 0.502
+      },
+      {
+        "boundingBox": [
+          [
+            123,
+            227
+          ],
+          [
+            123,
+            487
+          ],
+          [
+            151,
+            227
+          ],
+          [
+            151,
+            487
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "日用惣菜まないた",
+        "isTextline": "true",
+        "confidence": 0.645
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 855,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/fuji-chinkyaku-hocho/page_001.jpg",
+    "img_name": "page_001.jpg"
+  }
+}

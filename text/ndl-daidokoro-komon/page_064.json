@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            758,
+            156
+          ],
+          [
+            758,
+            173
+          ],
+          [
+            773,
+            156
+          ],
+          [
+            773,
+            173
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "権",
+        "isTextline": "true",
+        "confidence": 0.358
+      },
+      {
+        "boundingBox": [
+          [
+            707,
+            155
+          ],
+          [
+            707,
+            173
+          ],
+          [
+            722,
+            155
+          ],
+          [
+            722,
+            173
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.424
+      },
+      {
+        "boundingBox": [
+          [
+            654,
+            155
+          ],
+          [
+            654,
+            173
+          ],
+          [
+            669,
+            155
+          ],
+          [
+            669,
+            173
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.366
+      },
+      {
+        "boundingBox": [
+          [
+            602,
+            154
+          ],
+          [
+            602,
+            171
+          ],
+          [
+            617,
+            154
+          ],
+          [
+            617,
+            171
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.386
+      },
+      {
+        "boundingBox": [
+          [
+            812,
+            215
+          ],
+          [
+            812,
+            652
+          ],
+          [
+            832,
+            215
+          ],
+          [
+            832,
+            652
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "それから鯖などを焼きます時は、バターを附けて焼さ",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            205
+          ],
+          [
+            778,
+            649
+          ],
+          [
+            799,
+            205
+          ],
+          [
+            799,
+            649
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ますと美味しく食べられます。尤もバターを附けますと",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            745,
+            202
+          ],
+          [
+            745,
+            650
+          ],
+          [
+            765,
+            202
+          ],
+          [
+            765,
+            650
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "火が燃え出しますが、その時には鹽を摘んで火の中へ振",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            712,
+            201
+          ],
+          [
+            712,
+            650
+          ],
+          [
+            733,
+            201
+          ],
+          [
+            733,
+            650
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "りまけば、直ぐ止まつてしまひます。これは何の魚を焼",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            678,
+            199
+          ],
+          [
+            678,
+            639
+          ],
+          [
+            699,
+            199
+          ],
+          [
+            699,
+            639
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "きます時でも、脂が落ちて火が燃え出しました時には、",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            197
+          ],
+          [
+            643,
+            648
+          ],
+          [
+            665,
+            197
+          ],
+          [
+            665,
+            648
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "斯う云ふ風に塩を振りまけば必ず火は消えてしまひま",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            616,
+            204
+          ],
+          [
+            616,
+            231
+          ],
+          [
+            632,
+            204
+          ],
+          [
+            632,
+            231
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "す。",
+        "isTextline": "true",
+        "confidence": 0.757
+      },
+      {
+        "boundingBox": [
+          [
+            579,
+            217
+          ],
+          [
+            579,
+            641
+          ],
+          [
+            598,
+            217
+          ],
+          [
+            598,
+            641
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "また前のバターを附けますのは、たゞ上へ載せるので",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            546,
+            200
+          ],
+          [
+            546,
+            647
+          ],
+          [
+            564,
+            200
+          ],
+          [
+            564,
+            647
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "はなく、魚の背中へ庖丁で電光形に切り目をつけて、そ",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            488,
+            104
+          ],
+          [
+            488,
+            688
+          ],
+          [
+            502,
+            104
+          ],
+          [
+            502,
+            688
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "の方を以ても、それである。それではない。それである。それである。それはない。それは、それがない。",
+        "isTextline": "true",
+        "confidence": 0.483
+      },
+      {
+        "boundingBox": [
+          [
+            367,
+            152
+          ],
+          [
+            367,
+            169
+          ],
+          [
+            382,
+            152
+          ],
+          [
+            382,
+            169
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "図",
+        "isTextline": "true",
+        "confidence": 0.359
+      },
+      {
+        "boundingBox": [
+          [
+            317,
+            152
+          ],
+          [
+            317,
+            169
+          ],
+          [
+            331,
+            152
+          ],
+          [
+            331,
+            169
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            422,
+            200
+          ],
+          [
+            422,
+            635
+          ],
+          [
+            443,
+            200
+          ],
+          [
+            443,
+            635
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "の中へパターを塗り込みませんとよく浸み込みません。",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            201
+          ],
+          [
+            388,
+            642
+          ],
+          [
+            410,
+            201
+          ],
+          [
+            410,
+            642
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "このバターをつけて燒きますと、それは〳〵美味しく食",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            353,
+            198
+          ],
+          [
+            353,
+            644
+          ],
+          [
+            376,
+            198
+          ],
+          [
+            376,
+            644
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "べられます。一體白い身の魚は塩焼よりも味噌漬よりも",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            199
+          ],
+          [
+            321,
+            644
+          ],
+          [
+            344,
+            199
+          ],
+          [
+            344,
+            644
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "バターで焼くのが一番美味しいものです。特にその中で",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            287,
+            199
+          ],
+          [
+            287,
+            646
+          ],
+          [
+            310,
+            199
+          ],
+          [
+            310,
+            646
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "も鯛や鯖や鰺や、その外イボ鯛などは大變味が出て來ま",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            255,
+            196
+          ],
+          [
+            255,
+            646
+          ],
+          [
+            276,
+            196
+          ],
+          [
+            276,
+            646
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "す。またムツネと云つて五六月頃に出ます鮭の小さいの",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            197
+          ],
+          [
+            221,
+            648
+          ],
+          [
+            243,
+            197
+          ],
+          [
+            243,
+            648
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "は、何にしても美味しくありませんが、バターで焼きま",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            187,
+            200
+          ],
+          [
+            187,
+            495
+          ],
+          [
+            207,
+            200
+          ],
+          [
+            207,
+            495
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "すと美味しく食べることが出來ます。",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            154,
+            210
+          ],
+          [
+            154,
+            647
+          ],
+          [
+            176,
+            210
+          ],
+          [
+            176,
+            647
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "また焼きます時の火は、弱火ですと魚の眞の味が皆な",
+        "isTextline": "true",
+        "confidence": 0.834
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_064.jpg",
+    "img_name": "page_064.jpg"
+  }
+}

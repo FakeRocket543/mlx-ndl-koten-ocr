@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2484,
+            937
+          ],
+          [
+            2484,
+            1009
+          ],
+          [
+            2554,
+            937
+          ],
+          [
+            2554,
+            1009
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "午",
+        "isTextline": "true",
+        "confidence": 0.514
+      },
+      {
+        "boundingBox": [
+          [
+            2327,
+            939
+          ],
+          [
+            2327,
+            1022
+          ],
+          [
+            2418,
+            939
+          ],
+          [
+            2418,
+            1022
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "銅",
+        "isTextline": "true",
+        "confidence": 0.495
+      },
+      {
+        "boundingBox": [
+          [
+            2850,
+            1151
+          ],
+          [
+            2850,
+            1312
+          ],
+          [
+            2923,
+            1151
+          ],
+          [
+            2923,
+            1312
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "○マン",
+        "isTextline": "true",
+        "confidence": 0.389
+      },
+      {
+        "boundingBox": [
+          [
+            2927,
+            1596
+          ],
+          [
+            2927,
+            1737
+          ],
+          [
+            2966,
+            1596
+          ],
+          [
+            2966,
+            1737
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "キュフラク",
+        "isTextline": "true",
+        "confidence": 0.497
+      },
+      {
+        "boundingBox": [
+          [
+            2861,
+            1600
+          ],
+          [
+            2861,
+            1773
+          ],
+          [
+            2922,
+            1600
+          ],
+          [
+            2922,
+            1773
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "牛酪",
+        "isTextline": "true",
+        "confidence": 0.592
+      },
+      {
+        "boundingBox": [
+          [
+            2696,
+            1149
+          ],
+          [
+            2696,
+            1307
+          ],
+          [
+            2769,
+            1149
+          ],
+          [
+            2769,
+            1307
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○蛎",
+        "isTextline": "true",
+        "confidence": 0.397
+      },
+      {
+        "boundingBox": [
+          [
+            2695,
+            1238
+          ],
+          [
+            2695,
+            1306
+          ],
+          [
+            2770,
+            1238
+          ],
+          [
+            2770,
+            1306
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "防",
+        "isTextline": "true",
+        "confidence": 0.377
+      },
+      {
+        "boundingBox": [
+          [
+            2562,
+            1148
+          ],
+          [
+            2562,
+            1571
+          ],
+          [
+            2639,
+            1148
+          ],
+          [
+            2639,
+            1571
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○脂煮ノ魚",
+        "isTextline": "true",
+        "confidence": 0.579
+      },
+      {
+        "boundingBox": [
+          [
+            2422,
+            1239
+          ],
+          [
+            2422,
+            1686
+          ],
+          [
+            2498,
+            1239
+          ],
+          [
+            2498,
+            1686
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "雑部ノ中ノ魚",
+        "isTextline": "true",
+        "confidence": 0.681
+      },
+      {
+        "boundingBox": [
+          [
+            2266,
+            1262
+          ],
+          [
+            2266,
+            1406
+          ],
+          [
+            2340,
+            1262
+          ],
+          [
+            2340,
+            1406
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "焼肉",
+        "isTextline": "true",
+        "confidence": 0.559
+      },
+      {
+        "boundingBox": [
+          [
+            2125,
+            1247
+          ],
+          [
+            2125,
+            1842
+          ],
+          [
+            2213,
+            1247
+          ],
+          [
+            2213,
+            1842
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "野菜ノ部中二三品",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            1973,
+            1192
+          ],
+          [
+            1973,
+            2000
+          ],
+          [
+            2073,
+            1192
+          ],
+          [
+            2073,
+            2000
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "・「カヒー」又茶牛乳砂糖",
+        "isTextline": "true",
+        "confidence": 0.648
+      },
+      {
+        "boundingBox": [
+          [
+            1046,
+            940
+          ],
+          [
+            1046,
+            1013
+          ],
+          [
+            1152,
+            940
+          ],
+          [
+            1152,
+            1013
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "乙",
+        "isTextline": "true",
+        "confidence": 0.492
+      },
+      {
+        "boundingBox": [
+          [
+            887,
+            940
+          ],
+          [
+            887,
+            1029
+          ],
+          [
+            998,
+            940
+          ],
+          [
+            998,
+            1029
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "喰",
+        "isTextline": "true",
+        "confidence": 0.605
+      },
+      {
+        "boundingBox": [
+          [
+            1420,
+            1261
+          ],
+          [
+            1420,
+            1348
+          ],
+          [
+            1498,
+            1261
+          ],
+          [
+            1498,
+            1348
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "マン",
+        "isTextline": "true",
+        "confidence": 0.536
+      },
+      {
+        "boundingBox": [
+          [
+            1418,
+            1697
+          ],
+          [
+            1418,
+            1854
+          ],
+          [
+            1495,
+            1697
+          ],
+          [
+            1495,
+            1854
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "牛酪",
+        "isTextline": "true",
+        "confidence": 0.511
+      },
+      {
+        "boundingBox": [
+          [
+            1310,
+            1261
+          ],
+          [
+            1310,
+            2066
+          ],
+          [
+            1375,
+            1261
+          ],
+          [
+            1375,
+            2066
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "羹汁一品",
+        "isTextline": "true",
+        "confidence": 0.579
+      },
+      {
+        "boundingBox": [
+          [
+            1308,
+            1274
+          ],
+          [
+            1308,
+            1442
+          ],
+          [
+            1388,
+            1274
+          ],
+          [
+            1388,
+            1442
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "羹汁",
+        "isTextline": "true",
+        "confidence": 0.524
+      },
+      {
+        "boundingBox": [
+          [
+            1206,
+            1276
+          ],
+          [
+            1206,
+            1438
+          ],
+          [
+            1276,
+            1276
+          ],
+          [
+            1276,
+            1438
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "煮魚",
+        "isTextline": "true",
+        "confidence": 0.455
+      },
+      {
+        "boundingBox": [
+          [
+            1205,
+            1265
+          ],
+          [
+            1205,
+            2073
+          ],
+          [
+            1272,
+            1265
+          ],
+          [
+            1272,
+            2073
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "煮魚一品",
+        "isTextline": "true",
+        "confidence": 0.607
+      },
+      {
+        "boundingBox": [
+          [
+            1096,
+            1278
+          ],
+          [
+            1096,
+            2047
+          ],
+          [
+            1161,
+            1278
+          ],
+          [
+            1161,
+            2047
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "雜ノ部ノ中ヨリ一品",
+        "isTextline": "true",
+        "confidence": 0.624
+      },
+      {
+        "boundingBox": [
+          [
+            1089,
+            1284
+          ],
+          [
+            1089,
+            1471
+          ],
+          [
+            1168,
+            1284
+          ],
+          [
+            1168,
+            1471
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "雜ノ部",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            976,
+            1266
+          ],
+          [
+            976,
+            2047
+          ],
+          [
+            1050,
+            1266
+          ],
+          [
+            1050,
+            2047
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "烹肉或ハ焼肉一品",
+        "isTextline": "true",
+        "confidence": 0.664
+      },
+      {
+        "boundingBox": [
+          [
+            878,
+            1272
+          ],
+          [
+            878,
+            2058
+          ],
+          [
+            944,
+            1272
+          ],
+          [
+            944,
+            2058
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "焙肉一品",
+        "isTextline": "true",
+        "confidence": 0.621
+      },
+      {
+        "boundingBox": [
+          [
+            868,
+            1286
+          ],
+          [
+            868,
+            1432
+          ],
+          [
+            937,
+            1286
+          ],
+          [
+            937,
+            1432
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "焙肉",
+        "isTextline": "true",
+        "confidence": 0.459
+      },
+      {
+        "boundingBox": [
+          [
+            764,
+            1268
+          ],
+          [
+            764,
+            2064
+          ],
+          [
+            834,
+            1268
+          ],
+          [
+            834,
+            2064
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "野菜ノ部ヨリ三品",
+        "isTextline": "true",
+        "confidence": 0.676
+      },
+      {
+        "boundingBox": [
+          [
+            653,
+            1288
+          ],
+          [
+            653,
+            1441
+          ],
+          [
+            727,
+            1288
+          ],
+          [
+            727,
+            1441
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.633
+      },
+      {
+        "boundingBox": [
+          [
+            545,
+            1276
+          ],
+          [
+            545,
+            1739
+          ],
+          [
+            611,
+            1276
+          ],
+          [
+            611,
+            1739
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "「カヒー」茶牛乳",
+        "isTextline": "true",
+        "confidence": 0.73
+      },
+      {
+        "boundingBox": [
+          [
+            399,
+            1153
+          ],
+          [
+            399,
+            1382
+          ],
+          [
+            462,
+            1153
+          ],
+          [
+            462,
+            1382
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.411
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_028.jpg",
+    "img_name": "page_028.jpg"
+  }
+}

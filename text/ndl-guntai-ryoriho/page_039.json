@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            880,
+            531
+          ],
+          [
+            880,
+            553
+          ],
+          [
+            890,
+            531
+          ],
+          [
+            890,
+            553
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "五六",
+        "isTextline": "true",
+        "confidence": 0.504
+      },
+      {
+        "boundingBox": [
+          [
+            855,
+            133
+          ],
+          [
+            855,
+            660
+          ],
+          [
+            871,
+            133
+          ],
+          [
+            871,
+            660
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "度ニ低下セシムルヲ要ス、飯蒸滊ヲ取リ到シタル後ハ樹ハ再ヒ罐内ニ收メテ閉扉シ罐底",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            830,
+            138
+          ],
+          [
+            830,
+            361
+          ],
+          [
+            844,
+            138
+          ],
+          [
+            844,
+            361
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "にある排水算を僅かに開口し置くへし",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            803,
+            139
+          ],
+          [
+            803,
+            648
+          ],
+          [
+            820,
+            139
+          ],
+          [
+            820,
+            648
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "以上ハ新築兵營備附ノ飯蒸能ニ就テ説キタルモノナリ其他ノ飯殘籬ニ在リテモ概ネ之ニ",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            134
+          ],
+          [
+            781,
+            230
+          ],
+          [
+            793,
+            134
+          ],
+          [
+            793,
+            230
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "準スルモノトス",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            753,
+            241
+          ],
+          [
+            753,
+            324
+          ],
+          [
+            767,
+            241
+          ],
+          [
+            767,
+            324
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "其二二重釜",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            725,
+            11
+          ],
+          [
+            725,
+            404
+          ],
+          [
+            742,
+            11
+          ],
+          [
+            742,
+            404
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "二重釜ニ於ケル炊飯法ハ普通ノ炊候値法ニ準ス・",
+        "isTextline": "true",
+        "confidence": 0.357
+      },
+      {
+        "boundingBox": [
+          [
+            725,
+            137
+          ],
+          [
+            725,
+            646
+          ],
+          [
+            742,
+            137
+          ],
+          [
+            742,
+            646
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "二重釜ニ於ケル炊飯法ハ普通ノ炊飯法ニ準スルモノトス但シ送汽可能ク凝汽水ヲ排出ス",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            700,
+            130
+          ],
+          [
+            700,
+            631
+          ],
+          [
+            716,
+            130
+          ],
+          [
+            716,
+            631
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ルコト及汽壓計ニ依リ蒸汽ノ送入ヲ加減スルコト等ノ注意ハ飯蒸港ニ準スルヲ要ス",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            676,
+            240
+          ],
+          [
+            676,
+            335
+          ],
+          [
+            689,
+            240
+          ],
+          [
+            689,
+            335
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "丙飯ノ防腐法",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            648,
+            138
+          ],
+          [
+            648,
+            652
+          ],
+          [
+            666,
+            138
+          ],
+          [
+            666,
+            652
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "販ノ腐敗ハ気温ノ高低ニ由ル外飯米精白ノ精類水ノ良否及燃材ノ硬軟等ニ依リ一様ナラ",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            626,
+            138
+          ],
+          [
+            626,
+            149
+          ],
+          [
+            637,
+            138
+          ],
+          [
+            637,
+            149
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ス",
+        "isTextline": "true",
+        "confidence": 0.613
+      },
+      {
+        "boundingBox": [
+          [
+            598,
+            131
+          ],
+          [
+            598,
+            384
+          ],
+          [
+            612,
+            131
+          ],
+          [
+            612,
+            384
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "防腐法ノ簡易ナルモノヲ挙クレハ次ノ如シ",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            571,
+            142
+          ],
+          [
+            571,
+            425
+          ],
+          [
+            587,
+            142
+          ],
+          [
+            587,
+            425
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "1、米一斗ニ付食酢一合ヲ加へテ煮炊スルコト",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            547,
+            139
+          ],
+          [
+            547,
+            479
+          ],
+          [
+            563,
+            139
+          ],
+          [
+            563,
+            479
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "2、米一斗ニ付適當大ノ梅干十個ヲ加ヘテ煑炊スルコト",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            468,
+            148
+          ],
+          [
+            468,
+            659
+          ],
+          [
+            486,
+            148
+          ],
+          [
+            486,
+            659
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "3、分配置其他食器ノ蓋要及内面ニ生スル露ヲ拭ヒ取リ露ノ生セサルニ至リテ蓋ヲ密",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            444,
+            175
+          ],
+          [
+            444,
+            254
+          ],
+          [
+            457,
+            175
+          ],
+          [
+            457,
+            254
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "閉シ置クコト",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            417,
+            145
+          ],
+          [
+            417,
+            649
+          ],
+          [
+            434,
+            145
+          ],
+          [
+            434,
+            649
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "4、分配横其他食器ニ移シタル後其他ノ上ニ前記2ト同量ノ割合ヲ以テ梅干ヲ乘セ置",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            393,
+            163
+          ],
+          [
+            393,
+            201
+          ],
+          [
+            403,
+            163
+          ],
+          [
+            403,
+            201
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "クコト",
+        "isTextline": "true",
+        "confidence": 0.73
+      },
+      {
+        "boundingBox": [
+          [
+            351,
+            203
+          ],
+          [
+            351,
+            328
+          ],
+          [
+            369,
+            203
+          ],
+          [
+            369,
+            328
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "第二節副食",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            315,
+            224
+          ],
+          [
+            315,
+            362
+          ],
+          [
+            328,
+            224
+          ],
+          [
+            328,
+            362
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "其一煮出汁ノ拵へ方",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            289,
+            135
+          ],
+          [
+            289,
+            645
+          ],
+          [
+            305,
+            135
+          ],
+          [
+            305,
+            645
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "麦出汁ハ酒味品中最モ必要ナルモノニシテ鰹節、煮干魚昆布或ハ椎茸、乾風等ヲ用ヰル",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            266,
+            138
+          ],
+          [
+            266,
+            187
+          ],
+          [
+            276,
+            138
+          ],
+          [
+            276,
+            187
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "モノトス",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            237,
+            242
+          ],
+          [
+            237,
+            337
+          ],
+          [
+            253,
+            242
+          ],
+          [
+            253,
+            337
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一鰹節煮出汁",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            210,
+            132
+          ],
+          [
+            210,
+            650
+          ],
+          [
+            228,
+            132
+          ],
+          [
+            228,
+            650
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "鰹節ヲ子引湯(熱湯ト微温湯トノ中間)ニ五分間程浸シ好ク擦リ洗ヒ、布ニテ水気ヲ拭ヒ",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            183,
+            130
+          ],
+          [
+            183,
+            656
+          ],
+          [
+            201,
+            130
+          ],
+          [
+            201,
+            656
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "直ニ鉋ニテ薄ク長ク削リ水鹸節六十匁ニ水一升ノ割合ヲ鍋ニ入レ煮ニ立ツヲ待チテ鰹",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            157,
+            132
+          ],
+          [
+            157,
+            648
+          ],
+          [
+            175,
+            132
+          ],
+          [
+            175,
+            648
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "節ヲ投シ蓋ヲ為サスシテ更ニ沸騰セシメ泡ノ浮キ揚リタルヲ掬ヒ来テテ即時ニ鍋ヲ卸シ",
+        "isTextline": "true",
+        "confidence": 0.814
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_039.jpg",
+    "img_name": "page_039.jpg"
+  }
+}

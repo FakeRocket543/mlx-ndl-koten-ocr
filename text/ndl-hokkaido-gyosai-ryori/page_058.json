@@ -1,0 +1,812 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            857,
+            232
+          ],
+          [
+            857,
+            303
+          ],
+          [
+            868,
+            232
+          ],
+          [
+            868,
+            303
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "牛内料理",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            853,
+            531
+          ],
+          [
+            853,
+            552
+          ],
+          [
+            864,
+            531
+          ],
+          [
+            864,
+            552
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "八六",
+        "isTextline": "true",
+        "confidence": 0.618
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            192
+          ],
+          [
+            831,
+            647
+          ],
+          [
+            846,
+            192
+          ],
+          [
+            846,
+            647
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "たゝいて、塩と関ぶとソースで味をして前の茶碗に入れ、その上を又芋で落をし",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            191
+          ],
+          [
+            809,
+            652
+          ],
+          [
+            826,
+            191
+          ],
+          [
+            826,
+            652
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "て、蒸器に入れ、三十分間斗も蒸し、それを重に移し、上にトマトソースをかけて",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            790,
+            188
+          ],
+          [
+            790,
+            464
+          ],
+          [
+            804,
+            188
+          ],
+          [
+            804,
+            464
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "出す、トマトソースは後童「メース」の部にある。",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            758,
+            274
+          ],
+          [
+            758,
+            403
+          ],
+          [
+            772,
+            274
+          ],
+          [
+            772,
+            403
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○マカロニミート",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            724,
+            191
+          ],
+          [
+            724,
+            647
+          ],
+          [
+            742,
+            191
+          ],
+          [
+            742,
+            647
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "分量茶碗一個にマカロニ一本、牛肉百目、藁ル匙に八分目、パター大匙に一杯、",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            702,
+            189
+          ],
+          [
+            702,
+            643
+          ],
+          [
+            720,
+            189
+          ],
+          [
+            720,
+            643
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "鶏卵二個、胡合少し、ソース小匙に一杯、メリケン粉火匙に一杯半、スープ一合、",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            685,
+            192
+          ],
+          [
+            685,
+            248
+          ],
+          [
+            697,
+            192
+          ],
+          [
+            697,
+            248
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "牛乳八勺、",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            661,
+            191
+          ],
+          [
+            661,
+            646
+          ],
+          [
+            677,
+            191
+          ],
+          [
+            677,
+            646
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "先づマカロニを洗ひ、長いまゝなるべく、折ないやうに圖茹でにして、笊にあげ",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            640,
+            187
+          ],
+          [
+            640,
+            646
+          ],
+          [
+            656,
+            187
+          ],
+          [
+            656,
+            646
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "置き、牛肉をバターでいため、烈かくたゝき、塩、胡椒、鶏卵を入れて混合せ、飯",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            189
+          ],
+          [
+            618,
+            647
+          ],
+          [
+            635,
+            189
+          ],
+          [
+            635,
+            647
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "茶碗の中ヘバターを塗り、マカロニンそこからぐる〳〵恙ながら入れ、その中へ牛",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            597,
+            184
+          ],
+          [
+            597,
+            650
+          ],
+          [
+            614,
+            184
+          ],
+          [
+            614,
+            650
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "のたゝいたのを入れ、蒸器の中へ入れて三十分間斗り蒸し、その内に、フライ鍋",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            576,
+            188
+          ],
+          [
+            576,
+            647
+          ],
+          [
+            593,
+            188
+          ],
+          [
+            593,
+            647
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "にバターを入れ、火に架け、とかしてメリケン粉を入れ、よく攪拌して、牛乳を少",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            555,
+            188
+          ],
+          [
+            555,
+            646
+          ],
+          [
+            571,
+            188
+          ],
+          [
+            571,
+            646
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "しづゝ入に、又スーゾも入れ、鹽、胡椒で味をして、鍋を下し、その間にむせたる",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            503,
+            19
+          ],
+          [
+            503,
+            659
+          ],
+          [
+            520,
+            19
+          ],
+          [
+            520,
+            659
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ハ大地ニシテ其レハ此上ニテハ此ノ如何ナシト云フト云フト云フ",
+        "isTextline": "true",
+        "confidence": 0.33
+      },
+      {
+        "boundingBox": [
+          [
+            463,
+            187
+          ],
+          [
+            463,
+            455
+          ],
+          [
+            477,
+            187
+          ],
+          [
+            477,
+            455
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "塩を出し、皿に移し、上にかけて出すのである。",
+        "isTextline": "true",
+        "confidence": 0.758
+      },
+      {
+        "boundingBox": [
+          [
+            429,
+            264
+          ],
+          [
+            429,
+            413
+          ],
+          [
+            445,
+            264
+          ],
+          [
+            445,
+            413
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○ライスコロツケー",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            398,
+            193
+          ],
+          [
+            398,
+            649
+          ],
+          [
+            415,
+            193
+          ],
+          [
+            415,
+            649
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "分量、米一合、水三合、牛肉六七十匁、バタ小匙に一杯、鹽胡銀少しづゝでよい。",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            376,
+            191
+          ],
+          [
+            376,
+            647
+          ],
+          [
+            394,
+            191
+          ],
+          [
+            394,
+            647
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "先づ白米をよく洗つて笊にあけ、これを鍋に水と共に入れ、網の様に煑て、鹽と",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            356,
+            188
+          ],
+          [
+            356,
+            645
+          ],
+          [
+            372,
+            188
+          ],
+          [
+            372,
+            645
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "胡椒とを入れ、混合せて置く、それから牛肉を薄く切り、バターていため、乞れを",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            336,
+            185
+          ],
+          [
+            336,
+            648
+          ],
+          [
+            352,
+            185
+          ],
+          [
+            352,
+            648
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "小さくこま〴〵にたゝき鹽、刧椒にソースで味を附けて、二錢銅賃位に丸くして、",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            314,
+            186
+          ],
+          [
+            314,
+            646
+          ],
+          [
+            330,
+            186
+          ],
+          [
+            330,
+            646
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "前の粥のさめたのを以つて、肉を包み、メリケン粉によくまぶし、鶏卵の蜜黄をよ",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            292,
+            188
+          ],
+          [
+            292,
+            645
+          ],
+          [
+            308,
+            188
+          ],
+          [
+            308,
+            645
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "く解いて肉につけ、又パン紛をきぶし、又蛋黄をつけ、パン粉をまぶし、前のフラ",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            187
+          ],
+          [
+            271,
+            645
+          ],
+          [
+            288,
+            187
+          ],
+          [
+            288,
+            645
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ンの如くヘツトで揚げ、洋紙の上にあげて、皿に盛り、さやゑんどうボテート位を",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            251,
+            182
+          ],
+          [
+            251,
+            421
+          ],
+          [
+            265,
+            182
+          ],
+          [
+            265,
+            421
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "やはり油で揚げて、附合せにするがよい。",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            219,
+            263
+          ],
+          [
+            219,
+            504
+          ],
+          [
+            236,
+            263
+          ],
+          [
+            236,
+            504
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "○ハートフライ－－",
+        "isTextline": "true",
+        "confidence": 0.728
+      },
+      {
+        "boundingBox": [
+          [
+            186,
+            191
+          ],
+          [
+            186,
+            647
+          ],
+          [
+            203,
+            191
+          ],
+          [
+            203,
+            647
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "牛の心臓を横に薄く切つて水につけて二時間も置き、其内水を三四度も取りかへ」",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            167,
+            221
+          ],
+          [
+            167,
+            290
+          ],
+          [
+            177,
+            221
+          ],
+          [
+            177,
+            290
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "牛肉料理",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            165,
+            520
+          ],
+          [
+            165,
+            541
+          ],
+          [
+            177,
+            520
+          ],
+          [
+            177,
+            541
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "八七",
+        "isTextline": "true",
+        "confidence": 0.465
+      },
+      {
+        "boundingBox": [
+          [
+            127,
+            67
+          ],
+          [
+            127,
+            662
+          ],
+          [
+            141,
+            67
+          ],
+          [
+            141,
+            662
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.339
+      },
+      {
+        "boundingBox": [
+          [
+            123,
+            78
+          ],
+          [
+            123,
+            723
+          ],
+          [
+            139,
+            78
+          ],
+          [
+            139,
+            723
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "一同二十一冊",
+        "isTextline": "true",
+        "confidence": 0.486
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_058.jpg",
+    "img_name": "page_058.jpg"
+  }
+}

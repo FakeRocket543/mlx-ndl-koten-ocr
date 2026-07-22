@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            827,
+            224
+          ],
+          [
+            827,
+            312
+          ],
+          [
+            837,
+            224
+          ],
+          [
+            837,
+            312
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "衛生食物課税法",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            803,
+            164
+          ],
+          [
+            803,
+            528
+          ],
+          [
+            820,
+            164
+          ],
+          [
+            820,
+            528
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "生體が肉又は人體中に産出するに由るなりと",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            829,
+            579
+          ],
+          [
+            829,
+            609
+          ],
+          [
+            839,
+            579
+          ],
+          [
+            839,
+            609
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "二十八",
+        "isTextline": "true",
+        "confidence": 0.404
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            161
+          ],
+          [
+            775,
+            676
+          ],
+          [
+            796,
+            161
+          ],
+          [
+            796,
+            676
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "生壊及盤は夏日は変敗し易し能く注意せざれば中毒すべし八月",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            166
+          ],
+          [
+            747,
+            668
+          ],
+          [
+            767,
+            166
+          ],
+          [
+            767,
+            668
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "は産卵期にして月夜に産卵すべしと此期に食すれば中毒を起す",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            719,
+            168
+          ],
+          [
+            719,
+            668
+          ],
+          [
+            739,
+            168
+          ],
+          [
+            739,
+            668
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "と云ふ説あり俗に八月えびは食ふべからずと蠣も亦産卵期は中",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            692,
+            166
+          ],
+          [
+            692,
+            330
+          ],
+          [
+            708,
+            166
+          ],
+          [
+            708,
+            330
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "毒すると云ふ説あり",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            672,
+            114
+          ],
+          [
+            672,
+            153
+          ],
+          [
+            682,
+            114
+          ],
+          [
+            682,
+            153
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一箇點の中",
+        "isTextline": "true",
+        "confidence": 0.44
+      },
+      {
+        "boundingBox": [
+          [
+            663,
+            164
+          ],
+          [
+            663,
+            667
+          ],
+          [
+            682,
+            164
+          ],
+          [
+            682,
+            667
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "菌類菌は往々中毒するもの多き故に能く知れわたりたるも",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            636,
+            159
+          ],
+          [
+            636,
+            673
+          ],
+          [
+            656,
+            159
+          ],
+          [
+            656,
+            673
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "のゝ外は食せざるを良とす又喩ひ知れ渡りたる菌にても虫の附",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            610,
+            167
+          ],
+          [
+            610,
+            456
+          ],
+          [
+            626,
+            167
+          ],
+          [
+            626,
+            456
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "着すること多ければ能く洗て煮べし",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            581,
+            164
+          ],
+          [
+            581,
+            671
+          ],
+          [
+            601,
+            164
+          ],
+          [
+            601,
+            671
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "菌には窒素と云ふ成分を多量に含めども蛋白質と云ふ滋養分と",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            553,
+            161
+          ],
+          [
+            553,
+            676
+          ],
+          [
+            574,
+            161
+          ],
+          [
+            574,
+            676
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "なりて存するにあらず故に滋養品と云んよりは寧ろ香味料と云",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            526,
+            170
+          ],
+          [
+            526,
+            667
+          ],
+          [
+            547,
+            170
+          ],
+          [
+            547,
+            667
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ふべし英國の「ヘントレー」氏は鑑別法を記せり即ち食して宜き菌",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            468,
+            162
+          ],
+          [
+            468,
+            681
+          ],
+          [
+            487,
+            162
+          ],
+          [
+            487,
+            681
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "類は大氣新鮮に乾きたる地に生じたるもの色白きか又",
+        "isTextline": "true",
+        "confidence": 0.808
+      },
+      {
+        "boundingBox": [
+          [
+            441,
+            170
+          ],
+          [
+            441,
+            672
+          ],
+          [
+            460,
+            170
+          ],
+          [
+            460,
+            672
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "は褐色を帯るもの體、緻密にして脆きもの裂きて空氣に曝す",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            415,
+            166
+          ],
+          [
+            415,
+            675
+          ],
+          [
+            434,
+            166
+          ],
+          [
+            434,
+            675
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "も色變ぜざるもの出汁は水様なるもの香氣の宜きもの",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            387,
+            165
+          ],
+          [
+            387,
+            678
+          ],
+          [
+            406,
+            165
+          ],
+          [
+            406,
+            678
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "辛苦又は澁味のなきもの等なり以上無害の菌なれども続て菌類",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            360,
+            166
+          ],
+          [
+            360,
+            679
+          ],
+          [
+            380,
+            166
+          ],
+          [
+            380,
+            679
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "は多量の水分を含が故に忽ち變敗して無害なる「ヒヨリン」と云ふ",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            333,
+            167
+          ],
+          [
+            333,
+            672
+          ],
+          [
+            352,
+            167
+          ],
+          [
+            352,
+            672
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "成分も有害の「ノイリン」と云ふ成分に變化するものなりと有",
+        "isTextline": "true",
+        "confidence": 0.721
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            172
+          ],
+          [
+            306,
+            656
+          ],
+          [
+            325,
+            172
+          ],
+          [
+            325,
+            656
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "毒菌は濕地又は森林に簇生したるもの色の美しきもの",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            279,
+            169
+          ],
+          [
+            279,
+            668
+          ],
+          [
+            297,
+            169
+          ],
+          [
+            297,
+            668
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "汁液多くして柔かにしな〳〵したるもの裂て空氣に曝せば",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            251,
+            163
+          ],
+          [
+            251,
+            681
+          ],
+          [
+            269,
+            163
+          ],
+          [
+            269,
+            681
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "藍色、緑色、褐色、などに變ずるもの惡臭あるもの辛苦酸鍼",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            225,
+            168
+          ],
+          [
+            225,
+            385
+          ],
+          [
+            240,
+            168
+          ],
+          [
+            240,
+            385
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "又は澁味あるものなどなり",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            120
+          ],
+          [
+            195,
+            149
+          ],
+          [
+            206,
+            120
+          ],
+          [
+            206,
+            149
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "無害所、",
+        "isTextline": "true",
+        "confidence": 0.408
+      },
+      {
+        "boundingBox": [
+          [
+            198,
+            166
+          ],
+          [
+            198,
+            691
+          ],
+          [
+            212,
+            166
+          ],
+          [
+            212,
+            691
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "無害の菌類はマツタケハツタケシイタケセウ",
+        "isTextline": "true",
+        "confidence": 0.537
+      },
+      {
+        "boundingBox": [
+          [
+            177,
+            225
+          ],
+          [
+            177,
+            288
+          ],
+          [
+            186,
+            225
+          ],
+          [
+            186,
+            288
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "中毒物の事",
+        "isTextline": "true",
+        "confidence": 0.715
+      },
+      {
+        "boundingBox": [
+          [
+            178,
+            580
+          ],
+          [
+            178,
+            610
+          ],
+          [
+            187,
+            580
+          ],
+          [
+            187,
+            610
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "二十九",
+        "isTextline": "true",
+        "confidence": 0.349
+      },
+      {
+        "boundingBox": [
+          [
+            112,
+            40
+          ],
+          [
+            112,
+            729
+          ],
+          [
+            130,
+            40
+          ],
+          [
+            130,
+            729
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.479
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_027.jpg",
+    "img_name": "page_027.jpg"
+  }
+}

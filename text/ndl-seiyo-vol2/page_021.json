@@ -1,0 +1,587 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2955,
+            308
+          ],
+          [
+            2955,
+            2347
+          ],
+          [
+            3003,
+            308
+          ],
+          [
+            3003,
+            2347
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}}",
+        "isTextline": "true",
+        "confidence": 0.507
+      },
+      {
+        "boundingBox": [
+          [
+            2770,
+            1007
+          ],
+          [
+            2770,
+            1298
+          ],
+          [
+            2854,
+            1007
+          ],
+          [
+            2854,
+            1298
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "食フヘシ",
+        "isTextline": "true",
+        "confidence": 0.726
+      },
+      {
+        "boundingBox": [
+          [
+            2621,
+            1163
+          ],
+          [
+            2621,
+            1323
+          ],
+          [
+            2709,
+            1163
+          ],
+          [
+            2709,
+            1323
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "雑類",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            2478,
+            941
+          ],
+          [
+            2478,
+            2500
+          ],
+          [
+            2574,
+            941
+          ],
+          [
+            2574,
+            2500
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○馬鈴薯ヲ以テ俗ニ云「ガンモドキ」ノ如キモノ",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            2332,
+            1001
+          ],
+          [
+            2332,
+            2512
+          ],
+          [
+            2436,
+            1001
+          ],
+          [
+            2436,
+            2512
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ヲ製スル法アリ大ナル馬鈴薯十箇ヲ研リ生",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            2183,
+            993
+          ],
+          [
+            2183,
+            2509
+          ],
+          [
+            2288,
+            993
+          ],
+          [
+            2288,
+            2509
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "牛肉半斤ヲ細末ニシテ之ニ交ゼ我ガ菓子ノ",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            2034,
+            991
+          ],
+          [
+            2034,
+            2506
+          ],
+          [
+            2146,
+            991
+          ],
+          [
+            2146,
+            2506
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "一唐饅頭様ニ容クリ小麥粉ヲ着セ第一衣トナ",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            1899,
+            1008
+          ],
+          [
+            1899,
+            2504
+          ],
+          [
+            2007,
+            1008
+          ],
+          [
+            2007,
+            2504
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "シ鶏卵黄ヲ着セテ第二衣トナシ焙菱粉ヲ着",
+        "isTextline": "true",
+        "confidence": 0.787
+      },
+      {
+        "boundingBox": [
+          [
+            1868,
+            1095
+          ],
+          [
+            1868,
+            1278
+          ],
+          [
+            1905,
+            1095
+          ],
+          [
+            1905,
+            1278
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "タマゴノキミ",
+        "isTextline": "true",
+        "confidence": 0.407
+      },
+      {
+        "boundingBox": [
+          [
+            1485,
+            1031
+          ],
+          [
+            1485,
+            2449
+          ],
+          [
+            1583,
+            1031
+          ],
+          [
+            1583,
+            2449
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "セテ第三衣トナシテ牛脂ヲ以テ煮ルナリ",
+        "isTextline": "true",
+        "confidence": 0.738
+      },
+      {
+        "boundingBox": [
+          [
+            1344,
+            956
+          ],
+          [
+            1344,
+            2497
+          ],
+          [
+            1440,
+            956
+          ],
+          [
+            1440,
+            2497
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○馬鈴薯ヲ煮テ研タルモノヲ以テ牛肉ヲ煮テ",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            1198,
+            993
+          ],
+          [
+            1198,
+            2507
+          ],
+          [
+            1291,
+            993
+          ],
+          [
+            1291,
+            2507
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "細ニ切タルモノヲ包ミ前ニ云如キ形チヲ拵",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            1102,
+            1176
+          ],
+          [
+            1102,
+            1568
+          ],
+          [
+            1164,
+            1176
+          ],
+          [
+            1164,
+            1568
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "此形ハ地紙又ハ花",
+        "isTextline": "true",
+        "confidence": 0.708
+      },
+      {
+        "boundingBox": [
+          [
+            1072,
+            1024
+          ],
+          [
+            1072,
+            1172
+          ],
+          [
+            1128,
+            1024
+          ],
+          [
+            1128,
+            1172
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ヘテ",
+        "isTextline": "true",
+        "confidence": 0.51
+      },
+      {
+        "boundingBox": [
+          [
+            1057,
+            977
+          ],
+          [
+            1057,
+            2523
+          ],
+          [
+            1162,
+            977
+          ],
+          [
+            1162,
+            2523
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ヘテ此形ハ地紙又ハ花鶏卵黄ヲ塗リ遠ク文火ニ炙",
+        "isTextline": "true",
+        "confidence": 0.648
+      },
+      {
+        "boundingBox": [
+          [
+            1040,
+            1174
+          ],
+          [
+            1040,
+            1522
+          ],
+          [
+            1098,
+            1174
+          ],
+          [
+            1098,
+            1522
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "形等好ミニ任ス",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            1028,
+            1577
+          ],
+          [
+            1028,
+            1768
+          ],
+          [
+            1067,
+            1577
+          ],
+          [
+            1067,
+            1768
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "タマコノキミ",
+        "isTextline": "true",
+        "confidence": 0.504
+      },
+      {
+        "boundingBox": [
+          [
+            1033,
+            2203
+          ],
+          [
+            1033,
+            2365
+          ],
+          [
+            1065,
+            2203
+          ],
+          [
+            1065,
+            2365
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ヤハ二カキヒ",
+        "isTextline": "true",
+        "confidence": 0.308
+      },
+      {
+        "boundingBox": [
+          [
+            929,
+            1020
+          ],
+          [
+            929,
+            1317
+          ],
+          [
+            992,
+            1020
+          ],
+          [
+            992,
+            1317
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ブルベン",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            895
+          ],
+          [
+            765,
+            2512
+          ],
+          [
+            861,
+            895
+          ],
+          [
+            861,
+            2512
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "○牛肉ノ切リ煮ハ生牛内ノ良ナル部分半斤ヲ",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            622,
+            1011
+          ],
+          [
+            622,
+            2490
+          ],
+          [
+            716,
+            1011
+          ],
+          [
+            716,
+            2490
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "細ニ剪リ赤茄子ノ汁大六匙ヲ以テ煎ルベシ",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            486,
+            1203
+          ],
+          [
+            486,
+            1425
+          ],
+          [
+            548,
+            1203
+          ],
+          [
+            548,
+            1425
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.537
+      },
+      {
+        "boundingBox": [
+          [
+            467,
+            1191
+          ],
+          [
+            467,
+            2267
+          ],
+          [
+            520,
+            1191
+          ],
+          [
+            520,
+            2267
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "弓{",
+        "isTextline": "true",
+        "confidence": 0.465
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_021.jpg",
+    "img_name": "page_021.jpg"
+  }
+}

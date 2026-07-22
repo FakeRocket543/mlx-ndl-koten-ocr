@@ -1,0 +1,837 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3132,
+            669
+          ],
+          [
+            3132,
+            729
+          ],
+          [
+            3218,
+            669
+          ],
+          [
+            3218,
+            729
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(24b)",
+        "isTextline": "true",
+        "confidence": 0.341
+      },
+      {
+        "boundingBox": [
+          [
+            3155,
+            743
+          ],
+          [
+            3155,
+            2559
+          ],
+          [
+            3225,
+            743
+          ],
+          [
+            3225,
+            2559
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "出来る故必ず薄板類二枚で両側を挟み持運びて列べ入れ蒸籠縁にも",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            3059,
+            768
+          ],
+          [
+            3059,
+            2568
+          ],
+          [
+            3131,
+            768
+          ],
+          [
+            3131,
+            2568
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "乾布をピンと引張り其上に蓋を載せてから充分沸騰せる飯釜の強湯",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            2966,
+            748
+          ],
+          [
+            2966,
+            2557
+          ],
+          [
+            3037,
+            748
+          ],
+          [
+            3037,
+            2557
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "気上に掛け雑と三四分時間位蒸膨脹して釜を去り布や蓋を除け暫時",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            2875,
+            711
+          ],
+          [
+            2875,
+            2573
+          ],
+          [
+            2944,
+            711
+          ],
+          [
+            2944,
+            2573
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "二冷し固めて、平板上に取列べ庖丁を濕し木口より五分位宛に引切り離",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            2794,
+            763
+          ],
+          [
+            2794,
+            1129
+          ],
+          [
+            2843,
+            763
+          ],
+          [
+            2843,
+            1129
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "して用ゆなり",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            2690,
+            801
+          ],
+          [
+            2690,
+            2566
+          ],
+          [
+            2762,
+            801
+          ],
+          [
+            2762,
+            2566
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "但し黄色飴は鍋に白並餡五十匁投じ欝金粉少々と水数滴注ぎて烈",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            2598,
+            820
+          ],
+          [
+            2598,
+            2547
+          ],
+          [
+            2666,
+            820
+          ],
+          [
+            2666,
+            2547
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "火に掛け杓子で絶へず攪交ぜつゝ堅目に煉返して乾板上に取出し",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            2506,
+            824
+          ],
+          [
+            2506,
+            1913
+          ],
+          [
+            2565,
+            824
+          ],
+          [
+            2565,
+            1913
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "能く冷し揉合し後撚延べ棒状に為すべし",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            2429,
+            672
+          ],
+          [
+            2429,
+            722
+          ],
+          [
+            2468,
+            672
+          ],
+          [
+            2468,
+            722
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.363
+      },
+      {
+        "boundingBox": [
+          [
+            2370,
+            1142
+          ],
+          [
+            2370,
+            1530
+          ],
+          [
+            2432,
+            1142
+          ],
+          [
+            2432,
+            1530
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "鷄卵捲時雨",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            2220,
+            766
+          ],
+          [
+            2220,
+            2570
+          ],
+          [
+            2296,
+            766
+          ],
+          [
+            2296,
+            2570
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一其原料調合分量白並餡九拾匁粉分少々二新挽数種六",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            2134,
+            803
+          ],
+          [
+            2134,
+            2092
+          ],
+          [
+            2200,
+            803
+          ],
+          [
+            2200,
+            2092
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一匁四上粳粉二匁、外に棹形の茹鷄卵棒を用意す",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            1772,
+            737
+          ],
+          [
+            1772,
+            2566
+          ],
+          [
+            1849,
+            737
+          ],
+          [
+            1849,
+            2566
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "是は中部の乾いた鉢中に前記分量の堅煉の白餡を投じ次に欝金粉少",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            1677,
+            743
+          ],
+          [
+            1677,
+            2563
+          ],
+          [
+            1753,
+            743
+          ],
+          [
+            1753,
+            2563
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "々交ぜて薄く着色し後新挽熱種と粳粉を加へ充分揉交ぜて前と同じ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            1588,
+            751
+          ],
+          [
+            1588,
+            2551
+          ],
+          [
+            1661,
+            751
+          ],
+          [
+            1661,
+            2551
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "く簾上に半紙を敷いて其紙面に混合箔を例の膝漉篩で漉落し箸にて",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            1504,
+            665
+          ],
+          [
+            1504,
+            710
+          ],
+          [
+            1543,
+            665
+          ],
+          [
+            1543,
+            710
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "精",
+        "isTextline": "true",
+        "confidence": 0.358
+      },
+      {
+        "boundingBox": [
+          [
+            1440,
+            665
+          ],
+          [
+            1440,
+            710
+          ],
+          [
+            1479,
+            665
+          ],
+          [
+            1479,
+            710
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.426
+      },
+      {
+        "boundingBox": [
+          [
+            1380,
+            669
+          ],
+          [
+            1380,
+            708
+          ],
+          [
+            1414,
+            669
+          ],
+          [
+            1414,
+            708
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "生",
+        "isTextline": "true",
+        "confidence": 0.462
+      },
+      {
+        "boundingBox": [
+          [
+            1315,
+            666
+          ],
+          [
+            1315,
+            708
+          ],
+          [
+            1352,
+            666
+          ],
+          [
+            1352,
+            708
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "菓",
+        "isTextline": "true",
+        "confidence": 0.443
+      },
+      {
+        "boundingBox": [
+          [
+            1496,
+            749
+          ],
+          [
+            1496,
+            2545
+          ],
+          [
+            1572,
+            749
+          ],
+          [
+            1572,
+            2545
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "二寸厚身、幅三寸位。長さ六寸程に擴げ均し其手元上に鶏卵棒を載せ下",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            1406,
+            727
+          ],
+          [
+            1406,
+            2559
+          ],
+          [
+            1483,
+            727
+          ],
+          [
+            1483,
+            2559
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "敷の簾と紙を兩掌で摘みてぐるりと捲くり揚げて中軸を壹杯に包み",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            1312,
+            746
+          ],
+          [
+            1312,
+            2548
+          ],
+          [
+            1389,
+            746
+          ],
+          [
+            1389,
+            2548
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "被せ鳥渡握締めて兩横側を薄板二枚で挟み持ち乾布を敷いた蒸籠内",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            1253,
+            666
+          ],
+          [
+            1253,
+            708
+          ],
+          [
+            1286,
+            666
+          ],
+          [
+            1286,
+            708
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "子",
+        "isTextline": "true",
+        "confidence": 0.41
+      },
+      {
+        "boundingBox": [
+          [
+            1186,
+            666
+          ],
+          [
+            1186,
+            708
+          ],
+          [
+            1224,
+            666
+          ],
+          [
+            1224,
+            708
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "類",
+        "isTextline": "true",
+        "confidence": 0.4
+      },
+      {
+        "boundingBox": [
+          [
+            1113,
+            663
+          ],
+          [
+            1113,
+            709
+          ],
+          [
+            1150,
+            663
+          ],
+          [
+            1150,
+            709
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "製製",
+        "isTextline": "true",
+        "confidence": 0.435
+      },
+      {
+        "boundingBox": [
+          [
+            1047,
+            663
+          ],
+          [
+            1047,
+            711
+          ],
+          [
+            1083,
+            663
+          ],
+          [
+            1083,
+            711
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            1222,
+            728
+          ],
+          [
+            1222,
+            2561
+          ],
+          [
+            1294,
+            728
+          ],
+          [
+            1294,
+            2561
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "に列べ入れ上に乾布を直線と張り其上に布が緩まぬ様に蓋を載せ直",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            1128,
+            742
+          ],
+          [
+            1128,
+            2545
+          ],
+          [
+            1200,
+            742
+          ],
+          [
+            1200,
+            2545
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "に充分沸騰せる熱湯釜椽に輪蒸籠裏を組合せ暫時注意して雑と蒸膨",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            1041,
+            731
+          ],
+          [
+            1041,
+            2540
+          ],
+          [
+            1111,
+            731
+          ],
+          [
+            1111,
+            2540
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "脹して釜より下し布や蓋を除け其まゝ能く冷し固めて後簀上に取列",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            945,
+            736
+          ],
+          [
+            945,
+            2538
+          ],
+          [
+            1021,
+            736
+          ],
+          [
+            1021,
+            2538
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "べ濡庖丁を以て五分宛程に切離して其切口を上向に為し菓子鉢に盛",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            858,
+            754
+          ],
+          [
+            858,
+            1365
+          ],
+          [
+            914,
+            754
+          ],
+          [
+            914,
+            1365
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "飾る様にして用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            673
+          ],
+          [
+            761,
+            2535
+          ],
+          [
+            829,
+            673
+          ],
+          [
+            829,
+            2535
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "對但し玉子棒の製法は壹棹に四個宛位の割合を以て鷄卵を煮覆し充",
+        "isTextline": "true",
+        "confidence": 0.778
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_129.jpg",
+    "img_name": "page_129.jpg"
+  }
+}

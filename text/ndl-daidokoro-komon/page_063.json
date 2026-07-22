@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            817,
+            201
+          ],
+          [
+            817,
+            646
+          ],
+          [
+            836,
+            201
+          ],
+          [
+            836,
+            646
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "或はそれ等の注意を充分に心得て置く必要があります。",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            159
+          ],
+          [
+            761,
+            175
+          ],
+          [
+            776,
+            159
+          ],
+          [
+            776,
+            175
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "箱",
+        "isTextline": "true",
+        "confidence": 0.356
+      },
+      {
+        "boundingBox": [
+          [
+            710,
+            158
+          ],
+          [
+            710,
+            175
+          ],
+          [
+            724,
+            158
+          ],
+          [
+            724,
+            175
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.389
+      },
+      {
+        "boundingBox": [
+          [
+            658,
+            158
+          ],
+          [
+            658,
+            173
+          ],
+          [
+            673,
+            158
+          ],
+          [
+            673,
+            173
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.405
+      },
+      {
+        "boundingBox": [
+          [
+            607,
+            157
+          ],
+          [
+            607,
+            173
+          ],
+          [
+            619,
+            157
+          ],
+          [
+            619,
+            173
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            784,
+            212
+          ],
+          [
+            784,
+            599
+          ],
+          [
+            803,
+            212
+          ],
+          [
+            803,
+            599
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "いまその最も主なる注意事項をあげて見ますれば、",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            748,
+            213
+          ],
+          [
+            748,
+            649
+          ],
+          [
+            769,
+            213
+          ],
+          [
+            769,
+            649
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "魚類を買ひます時には、その魚の種類の何たるを問は",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            731,
+            588
+          ],
+          [
+            731,
+            643
+          ],
+          [
+            740,
+            588
+          ],
+          [
+            740,
+            643
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "すなはあた",
+        "isTextline": "true",
+        "confidence": 0.489
+      },
+      {
+        "boundingBox": [
+          [
+            715,
+            202
+          ],
+          [
+            715,
+            650
+          ],
+          [
+            735,
+            202
+          ],
+          [
+            735,
+            650
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ず、何よりも第一に検査しなければなりません。即ち鮮",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            681,
+            202
+          ],
+          [
+            681,
+            646
+          ],
+          [
+            702,
+            202
+          ],
+          [
+            702,
+            646
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "らしいか古いかと云ふことを見るのです。それを調べる",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            648,
+            200
+          ],
+          [
+            648,
+            648
+          ],
+          [
+            668,
+            200
+          ],
+          [
+            668,
+            648
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "には、何の魚でも鱗に光澤があつて、鰓を開けて見ます",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            200
+          ],
+          [
+            612,
+            647
+          ],
+          [
+            635,
+            200
+          ],
+          [
+            635,
+            647
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "と、紅くつてその色が冴えて居れば大丈夫ですが、曇つ",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            579,
+            201
+          ],
+          [
+            579,
+            645
+          ],
+          [
+            601,
+            201
+          ],
+          [
+            601,
+            645
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "て居れば古いのです。いま一つは眼の玉を見ると、いか",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            545,
+            201
+          ],
+          [
+            545,
+            642
+          ],
+          [
+            566,
+            201
+          ],
+          [
+            566,
+            642
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "にも生き〳〵して居るのは鮮らしいのですが、若し古い",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            485,
+            111
+          ],
+          [
+            485,
+            691
+          ],
+          [
+            498,
+            111
+          ],
+          [
+            498,
+            691
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一〇〇、、、〇〇〇〇、、、〇〇〇、、〇〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、、〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、",
+        "isTextline": "true",
+        "confidence": 0.418
+      },
+      {
+        "boundingBox": [
+          [
+            365,
+            154
+          ],
+          [
+            365,
+            172
+          ],
+          [
+            379,
+            154
+          ],
+          [
+            379,
+            172
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "機",
+        "isTextline": "true",
+        "confidence": 0.442
+      },
+      {
+        "boundingBox": [
+          [
+            419,
+            200
+          ],
+          [
+            419,
+            640
+          ],
+          [
+            438,
+            200
+          ],
+          [
+            438,
+            640
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "魚ですと必ず曇つて居ります。また烏賊などは、鮮らし",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            385,
+            197
+          ],
+          [
+            385,
+            644
+          ],
+          [
+            405,
+            197
+          ],
+          [
+            405,
+            644
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ければ硬いし、古ければダラリと柔らかくなつて居りま",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            351,
+            201
+          ],
+          [
+            351,
+            371
+          ],
+          [
+            369,
+            201
+          ],
+          [
+            369,
+            371
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "すからすぐ分ります。",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            313,
+            154
+          ],
+          [
+            313,
+            171
+          ],
+          [
+            327,
+            154
+          ],
+          [
+            327,
+            171
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.395
+      },
+      {
+        "boundingBox": [
+          [
+            262,
+            154
+          ],
+          [
+            262,
+            172
+          ],
+          [
+            277,
+            154
+          ],
+          [
+            277,
+            172
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.359
+      },
+      {
+        "boundingBox": [
+          [
+            317,
+            211
+          ],
+          [
+            317,
+            643
+          ],
+          [
+            337,
+            211
+          ],
+          [
+            337,
+            643
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "また軒魚を作ります時には、その組板は必ず別のもの",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            284,
+            197
+          ],
+          [
+            284,
+            644
+          ],
+          [
+            305,
+            197
+          ],
+          [
+            305,
+            644
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "で作らせることです。何故なれば、魚屋などの持つて居",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            251,
+            196
+          ],
+          [
+            251,
+            645
+          ],
+          [
+            272,
+            196
+          ],
+          [
+            272,
+            645
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ります爼板は、その上でいろ〳〵の魚を切つて膓を出し",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            217,
+            195
+          ],
+          [
+            217,
+            645
+          ],
+          [
+            239,
+            195
+          ],
+          [
+            239,
+            645
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "たり鱗を取つたりするのですから、水をかけて洗つた位",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            183,
+            196
+          ],
+          [
+            183,
+            646
+          ],
+          [
+            205,
+            196
+          ],
+          [
+            205,
+            646
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "では迚もその臭ひを消すことは出來ません。その上で軒",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            150,
+            196
+          ],
+          [
+            150,
+            527
+          ],
+          [
+            170,
+            196
+          ],
+          [
+            170,
+            527
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "・魚を作られては實際氣味の惡いものです。",
+        "isTextline": "true",
+        "confidence": 0.834
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_063.jpg",
+    "img_name": "page_063.jpg"
+  }
+}

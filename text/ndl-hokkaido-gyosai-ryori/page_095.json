@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            836,
+            228
+          ],
+          [
+            836,
+            298
+          ],
+          [
+            847,
+            228
+          ],
+          [
+            847,
+            298
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "豆料理",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            530
+          ],
+          [
+            831,
+            557
+          ],
+          [
+            842,
+            530
+          ],
+          [
+            842,
+            557
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一六〇",
+        "isTextline": "true",
+        "confidence": 0.471
+      },
+      {
+        "boundingBox": [
+          [
+            807,
+            187
+          ],
+          [
+            807,
+            657
+          ],
+          [
+            826,
+            187
+          ],
+          [
+            826,
+            657
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "て、又中火にかげ、木杓子で煉り(色の赤きを好むならば、この煉る時に食紅を少",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            786,
+            190
+          ],
+          [
+            786,
+            653
+          ],
+          [
+            805,
+            190
+          ],
+          [
+            805,
+            653
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "し入れゝば好い)曩に味をつけた豆を加へてまぜ合し、寒めた處で曰取りに盛り込",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            772,
+            191
+          ],
+          [
+            772,
+            237
+          ],
+          [
+            783,
+            191
+          ],
+          [
+            783,
+            237
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "むこと。",
+        "isTextline": "true",
+        "confidence": 0.65
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            195
+          ],
+          [
+            771,
+            242
+          ],
+          [
+            782,
+            195
+          ],
+          [
+            782,
+            242
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "むこと。",
+        "isTextline": "true",
+        "confidence": 0.303
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            195
+          ],
+          [
+            744,
+            652
+          ],
+          [
+            763,
+            195
+          ],
+          [
+            763,
+            652
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "又於類豆の含め煮は、苗の通り豆を煮湯して、味醂を一合に水一合を加へ、砂糖",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            723,
+            193
+          ],
+          [
+            723,
+            649
+          ],
+          [
+            741,
+            193
+          ],
+          [
+            741,
+            649
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一斤を入れて中火で一時間も煮、汁の儘深井などに入れて、一夜おき、翌日にな",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            709,
+            187
+          ],
+          [
+            709,
+            299
+          ],
+          [
+            720,
+            187
+          ],
+          [
+            720,
+            299
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "つて用ふのである。",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            271
+          ],
+          [
+            673,
+            408
+          ],
+          [
+            689,
+            271
+          ],
+          [
+            689,
+            408
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○葡萄豆の煮方",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            642,
+            196
+          ],
+          [
+            642,
+            398
+          ],
+          [
+            658,
+            196
+          ],
+          [
+            658,
+            398
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "大豆五合、砂糖五十匁、醤油八勺。",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            617,
+            187
+          ],
+          [
+            617,
+            651
+          ],
+          [
+            636,
+            187
+          ],
+          [
+            636,
+            651
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "大豆を能く洗ひ、煮立てた湯の中へ入れて、柔かになるまで湯煮をし、煮汁のなく",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            595,
+            183
+          ],
+          [
+            595,
+            655
+          ],
+          [
+            615,
+            183
+          ],
+          [
+            615,
+            655
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "なるまで煮込む、やがて醤油と砂糖とを同時に入れ、中央で一時間位煮詰める、尚",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            574,
+            188
+          ],
+          [
+            574,
+            650
+          ],
+          [
+            593,
+            188
+          ],
+          [
+            593,
+            650
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ほ生姿を二十口許り小さく刻んで共に煮るもよろしい、豆を返る前に水に漬け、ふ",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            555,
+            184
+          ],
+          [
+            555,
+            525
+          ],
+          [
+            571,
+            184
+          ],
+          [
+            571,
+            525
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "やかしておけば、煮え方が早いことは一般の御案内の通り。",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            436,
+            265
+          ],
+          [
+            436,
+            400
+          ],
+          [
+            451,
+            265
+          ],
+          [
+            451,
+            400
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "○うぐひす豆",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            405,
+            193
+          ],
+          [
+            405,
+            380
+          ],
+          [
+            419,
+            193
+          ],
+          [
+            419,
+            380
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "青豌豆五合、砂糖百匁、鹽五匁。",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            382,
+            183
+          ],
+          [
+            382,
+            643
+          ],
+          [
+            399,
+            183
+          ],
+          [
+            399,
+            643
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "青豌豆を水に漬けてふやかし、湯煮をして柔かになつたならば、「最も早く煮やうと",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            361,
+            185
+          ],
+          [
+            361,
+            644
+          ],
+          [
+            378,
+            185
+          ],
+          [
+            378,
+            644
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "したならば、炭酸曹達を小匙に半杯程入れること)笊に上げて水を切り、(曹達を入",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            340,
+            187
+          ],
+          [
+            340,
+            643
+          ],
+          [
+            356,
+            187
+          ],
+          [
+            356,
+            643
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "れて水を一度取りかへる方がよい)砂糖を加へ、水一合許もで煮込んで錆を下す。",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            319,
+            187
+          ],
+          [
+            319,
+            645
+          ],
+          [
+            336,
+            187
+          ],
+          [
+            336,
+            645
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "先に鹽は入れてよいが、煮える間に杓子などで掻きまぜてはならぬ、軽きませなけ",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            188
+          ],
+          [
+            297,
+            647
+          ],
+          [
+            314,
+            188
+          ],
+          [
+            314,
+            647
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ればならぬ様な時は、鍋の耳を両手に持つて、豆を上下にすれば好い、煮えたなら",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            277,
+            182
+          ],
+          [
+            277,
+            653
+          ],
+          [
+            293,
+            182
+          ],
+          [
+            293,
+            653
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ば鍋なりに冷やして鉢に上げることである、これは鶯の色合に煮え上るから、鴛豆",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            261,
+            187
+          ],
+          [
+            261,
+            284
+          ],
+          [
+            272,
+            187
+          ],
+          [
+            272,
+            284
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "といふのである。",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            227,
+            266
+          ],
+          [
+            227,
+            402
+          ],
+          [
+            243,
+            266
+          ],
+          [
+            243,
+            402
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "〇五目豆",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            194,
+            195
+          ],
+          [
+            194,
+            647
+          ],
+          [
+            211,
+            195
+          ],
+          [
+            211,
+            647
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "黒豆、白大豆の内五合、中白砂糖五十匁、醤油一勺、胡蘿蔔の小一本、牛蒡の中",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            176,
+            198
+          ],
+          [
+            176,
+            370
+          ],
+          [
+            190,
+            198
+          ],
+          [
+            190,
+            370
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "二本、荷萠半分、生姜二十日。",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            156,
+            224
+          ],
+          [
+            156,
+            295
+          ],
+          [
+            167,
+            224
+          ],
+          [
+            167,
+            295
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "具料課",
+        "isTextline": "true",
+        "confidence": 0.769
+      },
+      {
+        "boundingBox": [
+          [
+            153,
+            527
+          ],
+          [
+            153,
+            555
+          ],
+          [
+            164,
+            527
+          ],
+          [
+            164,
+            555
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一六一",
+        "isTextline": "true",
+        "confidence": 0.415
+      },
+      {
+        "boundingBox": [
+          [
+            105,
+            82
+          ],
+          [
+            105,
+            720
+          ],
+          [
+            121,
+            82
+          ],
+          [
+            121,
+            720
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "同一一一",
+        "isTextline": "true",
+        "confidence": 0.549
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_095.jpg",
+    "img_name": "page_095.jpg"
+  }
+}

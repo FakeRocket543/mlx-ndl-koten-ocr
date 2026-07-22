@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            714,
+            134
+          ],
+          [
+            714,
+            149
+          ],
+          [
+            727,
+            134
+          ],
+          [
+            727,
+            149
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.4
+      },
+      {
+        "boundingBox": [
+          [
+            763,
+            133
+          ],
+          [
+            763,
+            149
+          ],
+          [
+            778,
+            133
+          ],
+          [
+            778,
+            149
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "空",
+        "isTextline": "true",
+        "confidence": 0.389
+      },
+      {
+        "boundingBox": [
+          [
+            816,
+            134
+          ],
+          [
+            816,
+            147
+          ],
+          [
+            829,
+            134
+          ],
+          [
+            829,
+            147
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "38",
+        "isTextline": "true",
+        "confidence": 0.39
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            134
+          ],
+          [
+            660,
+            150
+          ],
+          [
+            675,
+            134
+          ],
+          [
+            675,
+            150
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.387
+      },
+      {
+        "boundingBox": [
+          [
+            608,
+            135
+          ],
+          [
+            608,
+            151
+          ],
+          [
+            621,
+            135
+          ],
+          [
+            621,
+            151
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.343
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            175
+          ],
+          [
+            821,
+            633
+          ],
+          [
+            845,
+            175
+          ],
+          [
+            845,
+            633
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "つかせたり、錆をつけないやうにしませんと、早く損じ",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            789,
+            183
+          ],
+          [
+            789,
+            228
+          ],
+          [
+            804,
+            183
+          ],
+          [
+            804,
+            228
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ます。",
+        "isTextline": "true",
+        "confidence": 0.708
+      },
+      {
+        "boundingBox": [
+          [
+            755,
+            180
+          ],
+          [
+            755,
+            624
+          ],
+          [
+            777,
+            180
+          ],
+          [
+            777,
+            624
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "〔フライ鍋〕は、使つた時、紙であとをよく拭き取り、",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            180
+          ],
+          [
+            722,
+            626
+          ],
+          [
+            744,
+            180
+          ],
+          [
+            744,
+            626
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "また黒くなつた時は、炭酸曹達と水を入れて沸かし、そ",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            688,
+            178
+          ],
+          [
+            688,
+            623
+          ],
+          [
+            712,
+            178
+          ],
+          [
+            712,
+            623
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "の後へ清水を入れて、今一度沸立たせた後を水洗ひし、",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            653,
+            180
+          ],
+          [
+            653,
+            628
+          ],
+          [
+            677,
+            180
+          ],
+          [
+            677,
+            628
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "よく拭いて油を引いて置くとよいのです。フライ鍋ばか",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            621,
+            180
+          ],
+          [
+            621,
+            632
+          ],
+          [
+            644,
+            180
+          ],
+          [
+            644,
+            632
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "りでなく、ソース鍋も、シチユー鍋も同じく、折々曹達",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            184
+          ],
+          [
+            586,
+            533
+          ],
+          [
+            607,
+            184
+          ],
+          [
+            607,
+            533
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "水を沸立たせて洗つて置く必要があります。",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            552,
+            188
+          ],
+          [
+            552,
+            631
+          ],
+          [
+            574,
+            188
+          ],
+          [
+            574,
+            631
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "〔瀬戸物類〕瀬戸物類は、最初買つた時には必ず一度沸",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            482,
+            191
+          ],
+          [
+            482,
+            686
+          ],
+          [
+            493,
+            191
+          ],
+          [
+            493,
+            686
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            141
+          ],
+          [
+            297,
+            157
+          ],
+          [
+            311,
+            141
+          ],
+          [
+            311,
+            157
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.353
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            140
+          ],
+          [
+            347,
+            157
+          ],
+          [
+            363,
+            140
+          ],
+          [
+            363,
+            157
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            246,
+            143
+          ],
+          [
+            246,
+            160
+          ],
+          [
+            260,
+            143
+          ],
+          [
+            260,
+            160
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "門",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            405,
+            185
+          ],
+          [
+            405,
+            638
+          ],
+          [
+            433,
+            185
+          ],
+          [
+            433,
+            638
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "て使ふやうにするのが宜しい。殊に鹽を入れて沸て置け",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            373,
+            190
+          ],
+          [
+            373,
+            634
+          ],
+          [
+            398,
+            190
+          ],
+          [
+            398,
+            634
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ば、丈夫になります。また時々汚れの見えた時は、鹽を",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            338,
+            185
+          ],
+          [
+            338,
+            637
+          ],
+          [
+            366,
+            185
+          ],
+          [
+            366,
+            637
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "入れて沸立てますと、長く用ひることが出來ます。それ",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            304,
+            187
+          ],
+          [
+            304,
+            643
+          ],
+          [
+            331,
+            187
+          ],
+          [
+            331,
+            643
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "に仕舞ふ時は、一つ一つに紙を挾んで置くやうにすれば、",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            270,
+            189
+          ],
+          [
+            270,
+            503
+          ],
+          [
+            294,
+            189
+          ],
+          [
+            294,
+            503
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "決して裂を入らせることもありません。",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            239,
+            195
+          ],
+          [
+            239,
+            636
+          ],
+          [
+            265,
+            195
+          ],
+          [
+            265,
+            636
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "〔硝子類〕コツプ類は、瀬戸物と同じく沸て置く必要が",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            204,
+            192
+          ],
+          [
+            204,
+            640
+          ],
+          [
+            232,
+            192
+          ],
+          [
+            232,
+            640
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ありますが、始めに熱い湯を注ぐ時は、澤山注がずに少",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            168,
+            192
+          ],
+          [
+            168,
+            641
+          ],
+          [
+            197,
+            192
+          ],
+          [
+            197,
+            641
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "し入れて後、少し温めてからあとを注ぐやうにしなけれ",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            136,
+            191
+          ],
+          [
+            136,
+            639
+          ],
+          [
+            162,
+            191
+          ],
+          [
+            162,
+            639
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "ばいけません、また小匙を一本中へ入れて置いてお湯を",
+        "isTextline": "true",
+        "confidence": 0.81
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_024.jpg",
+    "img_name": "page_024.jpg"
+  }
+}

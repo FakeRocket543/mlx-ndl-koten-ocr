@@ -1,0 +1,662 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            753,
+            142
+          ],
+          [
+            753,
+            159
+          ],
+          [
+            768,
+            142
+          ],
+          [
+            768,
+            159
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "鉛",
+        "isTextline": "true",
+        "confidence": 0.391
+      },
+      {
+        "boundingBox": [
+          [
+            800,
+            141
+          ],
+          [
+            800,
+            157
+          ],
+          [
+            820,
+            141
+          ],
+          [
+            820,
+            157
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "100",
+        "isTextline": "true",
+        "confidence": 0.332
+      },
+      {
+        "boundingBox": [
+          [
+            701,
+            144
+          ],
+          [
+            701,
+            160
+          ],
+          [
+            715,
+            144
+          ],
+          [
+            715,
+            160
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.444
+      },
+      {
+        "boundingBox": [
+          [
+            649,
+            145
+          ],
+          [
+            649,
+            162
+          ],
+          [
+            664,
+            145
+          ],
+          [
+            664,
+            162
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.399
+      },
+      {
+        "boundingBox": [
+          [
+            597,
+            147
+          ],
+          [
+            597,
+            164
+          ],
+          [
+            610,
+            147
+          ],
+          [
+            610,
+            164
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "間",
+        "isTextline": "true",
+        "confidence": 0.418
+      },
+      {
+        "boundingBox": [
+          [
+            814,
+            181
+          ],
+          [
+            814,
+            627
+          ],
+          [
+            843,
+            181
+          ],
+          [
+            843,
+            627
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "けれども、愚圖々々磨いでは割れて仕方がありません。",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            779,
+            187
+          ],
+          [
+            779,
+            632
+          ],
+          [
+            810,
+            187
+          ],
+          [
+            810,
+            632
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "それに透き通らないやうな軟らかいお米ですと、ボロボ",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            745,
+            189
+          ],
+          [
+            745,
+            634
+          ],
+          [
+            776,
+            189
+          ],
+          [
+            776,
+            634
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ロと缺けて尚ほいけませんが、よく透き通るやうな上等",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            711,
+            189
+          ],
+          [
+            711,
+            634
+          ],
+          [
+            740,
+            189
+          ],
+          [
+            740,
+            634
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "のお米を摺鉢で上手に磨ぎますと、それは〳〵綺麗にな",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            681,
+            195
+          ],
+          [
+            681,
+            256
+          ],
+          [
+            696,
+            195
+          ],
+          [
+            696,
+            256
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ります。",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            203
+          ],
+          [
+            646,
+            634
+          ],
+          [
+            675,
+            203
+          ],
+          [
+            675,
+            634
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "また味の善いお米には、どうしても石の多いものです。",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            611,
+            193
+          ],
+          [
+            611,
+            636
+          ],
+          [
+            640,
+            193
+          ],
+          [
+            640,
+            636
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "それは小石の多いやうな川の端に出來たお米は、味の善",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            577,
+            196
+          ],
+          [
+            577,
+            632
+          ],
+          [
+            605,
+            196
+          ],
+          [
+            605,
+            632
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "いものですが、その小石を一々拾ひ取つて居ては迚も取",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            543,
+            199
+          ],
+          [
+            543,
+            625
+          ],
+          [
+            570,
+            199
+          ],
+          [
+            570,
+            625
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "り切れるものではありません。それを取りますのには、",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            375,
+            143
+          ],
+          [
+            375,
+            160
+          ],
+          [
+            390,
+            143
+          ],
+          [
+            390,
+            160
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.346
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            141
+          ],
+          [
+            271,
+            158
+          ],
+          [
+            284,
+            141
+          ],
+          [
+            284,
+            158
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "概",
+        "isTextline": "true",
+        "confidence": 0.39
+      },
+      {
+        "boundingBox": [
+          [
+            219,
+            139
+          ],
+          [
+            219,
+            156
+          ],
+          [
+            233,
+            139
+          ],
+          [
+            233,
+            156
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            421,
+            193
+          ],
+          [
+            421,
+            628
+          ],
+          [
+            443,
+            193
+          ],
+          [
+            443,
+            628
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "磨ぐ時にゆなげますと、すつかり石などは取れてしまひ",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            188
+          ],
+          [
+            388,
+            632
+          ],
+          [
+            411,
+            188
+          ],
+          [
+            411,
+            632
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ます。例令大きな石がないにいたしましても、此の節の",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            187
+          ],
+          [
+            355,
+            632
+          ],
+          [
+            378,
+            187
+          ],
+          [
+            378,
+            632
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "お米は、細かい砂を入れて搗くのですから、よくゆなげ",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            193
+          ],
+          [
+            321,
+            603
+          ],
+          [
+            342,
+            193
+          ],
+          [
+            342,
+            603
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ないでは氣持が惡くて食られたものではありません。",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            285,
+            199
+          ],
+          [
+            285,
+            621
+          ],
+          [
+            309,
+            199
+          ],
+          [
+            309,
+            621
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ゆなげると云ふことは、よくお米を洗つた後に、水を",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            253,
+            190
+          ],
+          [
+            253,
+            624
+          ],
+          [
+            274,
+            190
+          ],
+          [
+            274,
+            624
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "澤山入れて桶を兩手でゆすぶりながら、そのお米を水と",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            220,
+            191
+          ],
+          [
+            220,
+            624
+          ],
+          [
+            242,
+            191
+          ],
+          [
+            242,
+            624
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一緒に愈の中へ流し込むのです。さうしますると、石は",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            187,
+            184
+          ],
+          [
+            187,
+            629
+          ],
+          [
+            210,
+            184
+          ],
+          [
+            210,
+            629
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "重いものですから桶の底へ残つたところを捨てゝ、また",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            154,
+            182
+          ],
+          [
+            154,
+            627
+          ],
+          [
+            176,
+            182
+          ],
+          [
+            176,
+            627
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "今一度お米と水とを入れて前の通りにゆすぶつて笊へあ",
+        "isTextline": "true",
+        "confidence": 0.835
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_055.jpg",
+    "img_name": "page_055.jpg"
+  }
+}

@@ -1,0 +1,612 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            694,
+            145
+          ],
+          [
+            694,
+            161
+          ],
+          [
+            707,
+            145
+          ],
+          [
+            707,
+            161
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.302
+      },
+      {
+        "boundingBox": [
+          [
+            807,
+            187
+          ],
+          [
+            807,
+            632
+          ],
+          [
+            831,
+            187
+          ],
+          [
+            831,
+            632
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "譯ではありません。御飯には小粒で肉の肥えたのが最も",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            772,
+            192
+          ],
+          [
+            772,
+            410
+          ],
+          [
+            792,
+            192
+          ],
+          [
+            792,
+            410
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "適當で且つ上等であります。",
+        "isTextline": "true",
+        "confidence": 0.808
+      },
+      {
+        "boundingBox": [
+          [
+            738,
+            198
+          ],
+          [
+            738,
+            631
+          ],
+          [
+            762,
+            198
+          ],
+          [
+            762,
+            631
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "次には、いくら小粒で揃つて居りまつて居りましても、品物が惡",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            705,
+            191
+          ],
+          [
+            705,
+            632
+          ],
+          [
+            729,
+            191
+          ],
+          [
+            729,
+            632
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "くつては何にもなりません。これを見分けますのは、お",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            189
+          ],
+          [
+            670,
+            633
+          ],
+          [
+            696,
+            189
+          ],
+          [
+            696,
+            633
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "米を少し掌へ載せて、よく揉んで糠を綺麗に取り除い",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            637,
+            190
+          ],
+          [
+            637,
+            634
+          ],
+          [
+            662,
+            190
+          ],
+          [
+            662,
+            634
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "て見ますると、上等のお米は、俗に芽と云ふ所の白いや",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            603,
+            189
+          ],
+          [
+            603,
+            635
+          ],
+          [
+            627,
+            189
+          ],
+          [
+            627,
+            635
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "うなものが小さくなつて、お米が全體によく透き通つて",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            567,
+            189
+          ],
+          [
+            567,
+            636
+          ],
+          [
+            591,
+            189
+          ],
+          [
+            591,
+            636
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "居て、その上に光澤がありますが、悪いお米になります",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            534,
+            196
+          ],
+          [
+            534,
+            630
+          ],
+          [
+            556,
+            196
+          ],
+          [
+            556,
+            630
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "と、芽が大きくつて、黄色くつて、お米の全體が薄白く",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            481,
+            9
+          ],
+          [
+            481,
+            545
+          ],
+          [
+            495,
+            9
+          ],
+          [
+            495,
+            545
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.397
+      },
+      {
+        "boundingBox": [
+          [
+            481,
+            71
+          ],
+          [
+            481,
+            667
+          ],
+          [
+            496,
+            71
+          ],
+          [
+            496,
+            667
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            367,
+            151
+          ],
+          [
+            367,
+            167
+          ],
+          [
+            383,
+            151
+          ],
+          [
+            383,
+            167
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "堂",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            419,
+            198
+          ],
+          [
+            419,
+            636
+          ],
+          [
+            439,
+            198
+          ],
+          [
+            439,
+            636
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "曇つて居て、光澤が少しもありません。數ある粒の中に",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            385,
+            194
+          ],
+          [
+            385,
+            639
+          ],
+          [
+            405,
+            194
+          ],
+          [
+            405,
+            639
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "は一つや二つは透き通つたのがありましても、惡いのが",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            197
+          ],
+          [
+            355,
+            384
+          ],
+          [
+            371,
+            197
+          ],
+          [
+            371,
+            384
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "交つて居れば駄目です。",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            316,
+            150
+          ],
+          [
+            316,
+            167
+          ],
+          [
+            330,
+            150
+          ],
+          [
+            330,
+            167
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.316
+      },
+      {
+        "boundingBox": [
+          [
+            320,
+            213
+          ],
+          [
+            320,
+            625
+          ],
+          [
+            339,
+            213
+          ],
+          [
+            339,
+            625
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "又指で摘んで見ましても、透き通つた方は固くつて、",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            284,
+            197
+          ],
+          [
+            284,
+            637
+          ],
+          [
+            306,
+            197
+          ],
+          [
+            306,
+            637
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "曇つた方は軟らかいと云ふことが分ります。この曇つた",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            251,
+            194
+          ],
+          [
+            251,
+            641
+          ],
+          [
+            273,
+            194
+          ],
+          [
+            273,
+            641
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "方は、磨ぐ時に碎け易く、炊く時には割れ易くつて、御",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            213,
+            150
+          ],
+          [
+            213,
+            166
+          ],
+          [
+            226,
+            150
+          ],
+          [
+            226,
+            166
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "間",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            218,
+            197
+          ],
+          [
+            218,
+            509
+          ],
+          [
+            237,
+            197
+          ],
+          [
+            237,
+            509
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "飯になつてから大層味が惡いものです。",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            185,
+            204
+          ],
+          [
+            185,
+            641
+          ],
+          [
+            204,
+            204
+          ],
+          [
+            204,
+            641
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "要するに、第一、粒の揃つてゐること第二、小粒で",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            152,
+            197
+          ],
+          [
+            152,
+            634
+          ],
+          [
+            171,
+            197
+          ],
+          [
+            171,
+            634
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "肥えて居ること、第三、手で揉んで見ると芽が小さ",
+        "isTextline": "true",
+        "confidence": 0.849
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_053.jpg",
+    "img_name": "page_053.jpg"
+  }
+}

@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            885,
+            31
+          ],
+          [
+            885,
+            612
+          ],
+          [
+            897,
+            31
+          ],
+          [
+            897,
+            612
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            886,
+            156
+          ],
+          [
+            886,
+            735
+          ],
+          [
+            896,
+            156
+          ],
+          [
+            896,
+            735
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "(1,100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            804,
+            114
+          ],
+          [
+            804,
+            142
+          ],
+          [
+            814,
+            114
+          ],
+          [
+            814,
+            142
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "消毒炎",
+        "isTextline": "true",
+        "confidence": 0.46
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            223
+          ],
+          [
+            821,
+            309
+          ],
+          [
+            832,
+            223
+          ],
+          [
+            832,
+            309
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "衛生食物調理法",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            796,
+            160
+          ],
+          [
+            796,
+            665
+          ],
+          [
+            814,
+            160
+          ],
+          [
+            814,
+            665
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "すべし又いつも料理を爲すときは消毒衣とて病院看護婦の着す",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            768,
+            164
+          ],
+          [
+            768,
+            665
+          ],
+          [
+            787,
+            164
+          ],
+          [
+            787,
+            665
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "るが如き白衣を着るか又は白布にて胸當前垂を兼ねたるも妙な",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            741,
+            165
+          ],
+          [
+            741,
+            667
+          ],
+          [
+            759,
+            165
+          ],
+          [
+            759,
+            667
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "り去ながら白衣はいつも白きが宜し垢つきたるはなか〳〵に見",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            716,
+            164
+          ],
+          [
+            716,
+            198
+          ],
+          [
+            729,
+            164
+          ],
+          [
+            729,
+            198
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "苦し",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            164
+          ],
+          [
+            686,
+            658
+          ],
+          [
+            705,
+            164
+          ],
+          [
+            705,
+            658
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "先第一着手すべきは鍋、釜、鐵瓶、藥罐、何れにても若し急きならばシ",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            634,
+            113
+          ],
+          [
+            634,
+            148
+          ],
+          [
+            652,
+            113
+          ],
+          [
+            652,
+            148
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "柁刀箱の",
+        "isTextline": "true",
+        "confidence": 0.475
+      },
+      {
+        "boundingBox": [
+          [
+            657,
+            163
+          ],
+          [
+            657,
+            665
+          ],
+          [
+            677,
+            163
+          ],
+          [
+            677,
+            665
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "チリンにて湯を沸かし、紅、庖刀、皿、茶碗、丼など其時、使用する器具を",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            629,
+            158
+          ],
+          [
+            629,
+            671
+          ],
+          [
+            649,
+            158
+          ],
+          [
+            649,
+            671
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "沸湯にて洗ひ清むべし最も庖刀類は使用了らば毎夜沸湯に重炭",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            602,
+            162
+          ],
+          [
+            602,
+            663
+          ],
+          [
+            622,
+            162
+          ],
+          [
+            622,
+            663
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "酸曹達を入れ之れにて能く洗ひ又は磨きて湿気を拭ひ置くべし",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            576,
+            163
+          ],
+          [
+            576,
+            665
+          ],
+          [
+            594,
+            163
+          ],
+          [
+            594,
+            665
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "こは六ヶ敷やうなれども庖刀の切れぬこそ面倒なれ調理用の器",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            548,
+            163
+          ],
+          [
+            548,
+            664
+          ],
+          [
+            567,
+            163
+          ],
+          [
+            567,
+            664
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "具は數多けれど誰家にも有合のものは數へずとも爼は廣く平か",
+        "isTextline": "true",
+        "confidence": 0.914
+      },
+      {
+        "boundingBox": [
+          [
+            521,
+            161
+          ],
+          [
+            521,
+            663
+          ],
+          [
+            540,
+            161
+          ],
+          [
+            540,
+            663
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "なるべし骨なと敲くときは裏がへし又は別の爼を具へ置くべし",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            482,
+            162
+          ],
+          [
+            482,
+            664
+          ],
+          [
+            500,
+            162
+          ],
+          [
+            500,
+            664
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "創つきて凹みたる乱にて刺輿は爲苦くし庖刀は出刄。薄刄、刺身庖",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            456,
+            161
+          ],
+          [
+            456,
+            665
+          ],
+          [
+            474,
+            161
+          ],
+          [
+            474,
+            665
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "刀の三種は常に要用なり凹みたる爼にて出刄や薄刃もて刻身を",
+        "isTextline": "true",
+        "confidence": 0.901
+      },
+      {
+        "boundingBox": [
+          [
+            428,
+            162
+          ],
+          [
+            428,
+            663
+          ],
+          [
+            447,
+            162
+          ],
+          [
+            447,
+            663
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "作る主婦達あるは感服の外なし其他切溜の備へなければ井、大皿、",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            400,
+            157
+          ],
+          [
+            400,
+            670
+          ],
+          [
+            420,
+            157
+          ],
+          [
+            420,
+            670
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "職など代用し簡子、煑揚笊、金杓子、別に孔の數あきたる金杓子、蒸籠、",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            373,
+            161
+          ],
+          [
+            373,
+            433
+          ],
+          [
+            389,
+            161
+          ],
+          [
+            389,
+            433
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "卵干焼鍋、早鍋、簀など具へ置くべし",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            346,
+            111
+          ],
+          [
+            346,
+            148
+          ],
+          [
+            361,
+            111
+          ],
+          [
+            361,
+            148
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "怨恬の繪",
+        "isTextline": "true",
+        "confidence": 0.426
+      },
+      {
+        "boundingBox": [
+          [
+            342,
+            112
+          ],
+          [
+            342,
+            135
+          ],
+          [
+            358,
+            112
+          ],
+          [
+            358,
+            135
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "四日",
+        "isTextline": "true",
+        "confidence": 0.338
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            163
+          ],
+          [
+            345,
+            663
+          ],
+          [
+            364,
+            163
+          ],
+          [
+            364,
+            663
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "膳、椀、茶碗、黄物椀、吸物椀、大中小皿、猪口、壺、平、夏は硝子類、器具など是",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            318,
+            165
+          ],
+          [
+            318,
+            662
+          ],
+          [
+            337,
+            165
+          ],
+          [
+            337,
+            662
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "等の器物を買求むるときは其繪摸樣に注意すべきことなり例之",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            291,
+            157
+          ],
+          [
+            291,
+            670
+          ],
+          [
+            311,
+            157
+          ],
+          [
+            311,
+            670
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "ば四季に應じて春は梅。秋は七草。紅葉など其時々の器具に摸樣あ。",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            162
+          ],
+          [
+            263,
+            664
+          ],
+          [
+            283,
+            162
+          ],
+          [
+            283,
+            664
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "るものに盛り合すれば風雅じみて人の心を喜ばしめ夏は凉き模",
+        "isTextline": "true",
+        "confidence": 0.913
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            161
+          ],
+          [
+            235,
+            661
+          ],
+          [
+            256,
+            161
+          ],
+          [
+            256,
+            661
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "様など又は硝子袋など清潔にしてよろし去ながら斯る器具を一",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            209,
+            164
+          ],
+          [
+            209,
+            663
+          ],
+          [
+            228,
+            164
+          ],
+          [
+            228,
+            663
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "揃整ふるは富る人ならては出來難ければ摸樣のなきもの又は雜",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            190,
+            220
+          ],
+          [
+            190,
+            319
+          ],
+          [
+            199,
+            220
+          ],
+          [
+            199,
+            319
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "同座に立ての心得",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            120,
+            31
+          ],
+          [
+            120,
+            736
+          ],
+          [
+            142,
+            31
+          ],
+          [
+            142,
+            736
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.575
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_018.jpg",
+    "img_name": "page_018.jpg"
+  }
+}

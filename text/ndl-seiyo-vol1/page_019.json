@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2859,
+            866
+          ],
+          [
+            2859,
+            2432
+          ],
+          [
+            2936,
+            866
+          ],
+          [
+            2936,
+            2432
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "○玻璃ヲ以テ作リタル此一器ハ○玻璃壜ハ水ヲ入テ食案ノ玻璃杯",
+        "isTextline": "true",
+        "confidence": 0.509
+      },
+      {
+        "boundingBox": [
+          [
+            2767,
+            915
+          ],
+          [
+            2767,
+            1503
+          ],
+          [
+            2838,
+            915
+          ],
+          [
+            2838,
+            1503
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "牛酪ヲ盛ル器ナリ夏ハ牛",
+        "isTextline": "true",
+        "confidence": 0.601
+      },
+      {
+        "boundingBox": [
+          [
+            2657,
+            912
+          ],
+          [
+            2657,
+            1534
+          ],
+          [
+            2739,
+            912
+          ],
+          [
+            2739,
+            1534
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "酪ノ上ヘ氷片ヲ載セテ食按ニ上スヘシ",
+        "isTextline": "true",
+        "confidence": 0.577
+      },
+      {
+        "boundingBox": [
+          [
+            2559,
+            1714
+          ],
+          [
+            2559,
+            2405
+          ],
+          [
+            2616,
+            1714
+          ],
+          [
+            2616,
+            2405
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ハ蓋トナルナリ水ハ食ノ初レルトキ",
+        "isTextline": "true",
+        "confidence": 0.532
+      },
+      {
+        "boundingBox": [
+          [
+            2182,
+            1714
+          ],
+          [
+            2182,
+            2247
+          ],
+          [
+            2243,
+            1714
+          ],
+          [
+            2243,
+            2247
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ヨリ終リ迄不断モノナリ",
+        "isTextline": "true",
+        "confidence": 0.616
+      },
+      {
+        "boundingBox": [
+          [
+            2043,
+            843
+          ],
+          [
+            2043,
+            1664
+          ],
+          [
+            2113,
+            843
+          ],
+          [
+            2113,
+            1664
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○此ノ匙ニ似タル一器ハ牛酪ヲ玻璃噐ヨリ",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            1950,
+            857
+          ],
+          [
+            1950,
+            1660
+          ],
+          [
+            2026,
+            857
+          ],
+          [
+            2026,
+            1660
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "各小皿ニ分與スルトキニ用ユ銀ヲ以テ作ル",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            1500,
+            1416
+          ],
+          [
+            1500,
+            1665
+          ],
+          [
+            1551,
+            1416
+          ],
+          [
+            1551,
+            1665
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ホウテウザウ",
+        "isTextline": "true",
+        "confidence": 0.303
+      },
+      {
+        "boundingBox": [
+          [
+            1467,
+            1403
+          ],
+          [
+            1467,
+            1651
+          ],
+          [
+            1525,
+            1403
+          ],
+          [
+            1525,
+            1651
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "庖庁ハ象",
+        "isTextline": "true",
+        "confidence": 0.343
+      },
+      {
+        "boundingBox": [
+          [
+            1462,
+            843
+          ],
+          [
+            1462,
+            1167
+          ],
+          [
+            1525,
+            843
+          ],
+          [
+            1525,
+            1167
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○肉刺鉄ニ",
+        "isTextline": "true",
+        "confidence": 0.409
+      },
+      {
+        "boundingBox": [
+          [
+            1457,
+            854
+          ],
+          [
+            1457,
+            2486
+          ],
+          [
+            1527,
+            854
+          ],
+          [
+            1527,
+            2486
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○肉刺鉄ニ○庖庁ハ象○匙ハ銀ヲ以テ造レケ佳トス大",
+        "isTextline": "true",
+        "confidence": 0.569
+      },
+      {
+        "boundingBox": [
+          [
+            1378,
+            1406
+          ],
+          [
+            1378,
+            1638
+          ],
+          [
+            1446,
+            1406
+          ],
+          [
+            1446,
+            1638
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "牙ノ柄ヲ副",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            1373,
+            871
+          ],
+          [
+            1373,
+            2485
+          ],
+          [
+            1442,
+            871
+          ],
+          [
+            1442,
+            2485
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "シテ象牙ノ牙ノ柄ヲ副中小ノ三品アリ小ナルモノハ茶",
+        "isTextline": "true",
+        "confidence": 0.547
+      },
+      {
+        "boundingBox": [
+          [
+            1290,
+            912
+          ],
+          [
+            1290,
+            2470
+          ],
+          [
+            1356,
+            912
+          ],
+          [
+            1356,
+            2470
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "柄アルヲ佳トスタルヲ以テ佳又「ヨーヒ」其他菓子類ニ用",
+        "isTextline": "true",
+        "confidence": 0.511
+      },
+      {
+        "boundingBox": [
+          [
+            1284,
+            903
+          ],
+          [
+            1284,
+            1163
+          ],
+          [
+            1359,
+            903
+          ],
+          [
+            1359,
+            1163
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "柄アルヲ佳トス",
+        "isTextline": "true",
+        "confidence": 0.428
+      },
+      {
+        "boundingBox": [
+          [
+            1197,
+            908
+          ],
+          [
+            1197,
+            1168
+          ],
+          [
+            1258,
+            908
+          ],
+          [
+            1258,
+            1168
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "大小二品アリ",
+        "isTextline": "true",
+        "confidence": 0.395
+      },
+      {
+        "boundingBox": [
+          [
+            1195,
+            920
+          ],
+          [
+            1195,
+            2463
+          ],
+          [
+            1260,
+            920
+          ],
+          [
+            1260,
+            2463
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "大小二品アリトス大小ノ二ユ大ナルモノハ羹汁」ヲ吸フニ",
+        "isTextline": "true",
+        "confidence": 0.476
+      },
+      {
+        "boundingBox": [
+          [
+            1108,
+            1394
+          ],
+          [
+            1108,
+            2462
+          ],
+          [
+            1174,
+            1394
+          ],
+          [
+            1174,
+            2462
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "品アリ小ナ用ユ中ナルモノハ食案ニ上ル",
+        "isTextline": "true",
+        "confidence": 0.365
+      },
+      {
+        "boundingBox": [
+          [
+            1105,
+            914
+          ],
+          [
+            1105,
+            1168
+          ],
+          [
+            1178,
+            914
+          ],
+          [
+            1178,
+            1168
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "小ナル物ハ菓",
+        "isTextline": "true",
+        "confidence": 0.429
+      },
+      {
+        "boundingBox": [
+          [
+            1102,
+            921
+          ],
+          [
+            1102,
+            2481
+          ],
+          [
+            1174,
+            921
+          ],
+          [
+            1174,
+            2481
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "小ナル物ハ菓品アリ小ナ用ユ中ナルモノハ食素ニ上ル",
+        "isTextline": "true",
+        "confidence": 0.476
+      },
+      {
+        "boundingBox": [
+          [
+            1014,
+            1395
+          ],
+          [
+            1014,
+            2427
+          ],
+          [
+            1079,
+            1395
+          ],
+          [
+            1079,
+            2427
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ナル物ハ菓所ノ流動ノ諸物ニ用ユ",
+        "isTextline": "true",
+        "confidence": 0.383
+      },
+      {
+        "boundingBox": [
+          [
+            1008,
+            905
+          ],
+          [
+            1008,
+            1652
+          ],
+          [
+            1081,
+            905
+          ],
+          [
+            1081,
+            1652
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "子類ニ用ヒナル物ハ菓",
+        "isTextline": "true",
+        "confidence": 0.494
+      },
+      {
+        "boundingBox": [
+          [
+            919,
+            907
+          ],
+          [
+            919,
+            1655
+          ],
+          [
+            989,
+            907
+          ],
+          [
+            989,
+            1655
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "大ナル者ハ凡子類ニ用ユ",
+        "isTextline": "true",
+        "confidence": 0.568
+      },
+      {
+        "boundingBox": [
+          [
+            833,
+            913
+          ],
+          [
+            833,
+            1655
+          ],
+          [
+            899,
+            913
+          ],
+          [
+            899,
+            1655
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "テ刺スベキ物大ナルモノハ",
+        "isTextline": "true",
+        "confidence": 0.622
+      },
+      {
+        "boundingBox": [
+          [
+            742,
+            900
+          ],
+          [
+            742,
+            1670
+          ],
+          [
+            816,
+            900
+          ],
+          [
+            816,
+            1670
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ニ用ユ諸ノ断テ食",
+        "isTextline": "true",
+        "confidence": 0.544
+      },
+      {
+        "boundingBox": [
+          [
+            661,
+            913
+          ],
+          [
+            661,
+            1663
+          ],
+          [
+            714,
+            913
+          ],
+          [
+            714,
+            1663
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "スベキ物ニ用",
+        "isTextline": "true",
+        "confidence": 0.391
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            1410
+          ],
+          [
+            660,
+            1664
+          ],
+          [
+            719,
+            1410
+          ],
+          [
+            719,
+            1664
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "スベキ物ニ用",
+        "isTextline": "true",
+        "confidence": 0.476
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            1414
+          ],
+          [
+            586,
+            1451
+          ],
+          [
+            631,
+            1414
+          ],
+          [
+            631,
+            1451
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "二",
+        "isTextline": "true",
+        "confidence": 0.451
+      },
+      {
+        "boundingBox": [
+          [
+            462,
+            1175
+          ],
+          [
+            462,
+            1403
+          ],
+          [
+            520,
+            1175
+          ],
+          [
+            520,
+            1403
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.455
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_019.jpg",
+    "img_name": "page_019.jpg"
+  }
+}

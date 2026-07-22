@@ -1,0 +1,62 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            856,
+            441
+          ],
+          [
+            856,
+            470
+          ],
+          [
+            872,
+            441
+          ],
+          [
+            872,
+            470
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "十人女",
+        "isTextline": "true",
+        "confidence": 0.453
+      },
+      {
+        "boundingBox": [
+          [
+            868,
+            501
+          ],
+          [
+            868,
+            595
+          ],
+          [
+            887,
+            501
+          ],
+          [
+            887,
+            595
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "大和六十一丁",
+        "isTextline": "true",
+        "confidence": 0.546
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_004.jpg",
+    "img_name": "page_004.jpg"
+  }
+}

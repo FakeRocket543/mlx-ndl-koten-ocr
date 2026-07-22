@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3376,
+            378
+          ],
+          [
+            3376,
+            2655
+          ],
+          [
+            3434,
+            378
+          ],
+          [
+            3434,
+            2655
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "十月十一日には十二月十一日にて十一月十一日には",
+        "isTextline": "true",
+        "confidence": 0.392
+      },
+      {
+        "boundingBox": [
+          [
+            3107,
+            652
+          ],
+          [
+            3107,
+            712
+          ],
+          [
+            3200,
+            652
+          ],
+          [
+            3200,
+            712
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "(216)",
+        "isTextline": "true",
+        "confidence": 0.432
+      },
+      {
+        "boundingBox": [
+          [
+            3127,
+            685
+          ],
+          [
+            3127,
+            2578
+          ],
+          [
+            3200,
+            685
+          ],
+          [
+            3200,
+            2578
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "高く轉ばし囲めて例の濡布を敷いた輪蒸籠内に少々宛間を離して列",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            3032,
+            741
+          ],
+          [
+            3032,
+            2558
+          ],
+          [
+            3102,
+            741
+          ],
+          [
+            3102,
+            2558
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ぺ入れ直に充分沸騰し強湯氣を蒸発する飯焚釜椽に蒸籠底を掛け上",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            2938,
+            709
+          ],
+          [
+            2938,
+            2557
+          ],
+          [
+            3007,
+            709
+          ],
+          [
+            3007,
+            2557
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "蓋を載せ七分時内外注意して充分蒸通し揚げ程を良く見計りて濡手",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            2847,
+            695
+          ],
+          [
+            2847,
+            2567
+          ],
+          [
+            2915,
+            695
+          ],
+          [
+            2915,
+            2567
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "で摘み取り胡麻油を稍塗つた葭簀上に取列べ冷し用ゆなり、但し茹蓬",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            2760,
+            719
+          ],
+          [
+            2760,
+            1783
+          ],
+          [
+            2816,
+            719
+          ],
+          [
+            2816,
+            1783
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "草は前述若菜餅内に拵へ法を記しあり",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            2681,
+            651
+          ],
+          [
+            2681,
+            694
+          ],
+          [
+            2722,
+            651
+          ],
+          [
+            2722,
+            694
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            2402,
+            648
+          ],
+          [
+            2402,
+            686
+          ],
+          [
+            2439,
+            648
+          ],
+          [
+            2439,
+            686
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            1623,
+            1394
+          ],
+          [
+            1623,
+            2116
+          ],
+          [
+            1721,
+            1394
+          ],
+          [
+            1721,
+            2116
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "精製生菓子類精法",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            1616,
+            1013
+          ],
+          [
+            1616,
+            2124
+          ],
+          [
+            1705,
+            1013
+          ],
+          [
+            1705,
+            2124
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "第八章精製生菓子類精法",
+        "isTextline": "true",
+        "confidence": 0.747
+      },
+      {
+        "boundingBox": [
+          [
+            1399,
+            647
+          ],
+          [
+            1399,
+            690
+          ],
+          [
+            1433,
+            647
+          ],
+          [
+            1433,
+            690
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "精",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            1335,
+            646
+          ],
+          [
+            1335,
+            685
+          ],
+          [
+            1371,
+            646
+          ],
+          [
+            1371,
+            685
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            1274,
+            649
+          ],
+          [
+            1274,
+            686
+          ],
+          [
+            1305,
+            649
+          ],
+          [
+            1305,
+            686
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "生",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            1074,
+            647
+          ],
+          [
+            1074,
+            689
+          ],
+          [
+            1111,
+            647
+          ],
+          [
+            1111,
+            689
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "類",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            1006,
+            648
+          ],
+          [
+            1006,
+            691
+          ],
+          [
+            1045,
+            648
+          ],
+          [
+            1045,
+            691
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.338
+      },
+      {
+        "boundingBox": [
+          [
+            937,
+            649
+          ],
+          [
+            937,
+            692
+          ],
+          [
+            975,
+            649
+          ],
+          [
+            975,
+            692
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.33
+      },
+      {
+        "boundingBox": [
+          [
+            1438,
+            1119
+          ],
+          [
+            1438,
+            1515
+          ],
+          [
+            1512,
+            1119
+          ],
+          [
+            1512,
+            1515
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "初音昆布巻",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            1309,
+            727
+          ],
+          [
+            1309,
+            2552
+          ],
+          [
+            1398,
+            727
+          ],
+          [
+            1398,
+            2552
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "是は別項流し寄せ凝結物物類製法中に述べある鶯羮を二寸五分角宛に",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            1214,
+            736
+          ],
+          [
+            1214,
+            2547
+          ],
+          [
+            1301,
+            736
+          ],
+          [
+            1301,
+            2547
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "庖丁を濕して押切斷ち、次に壹分凹み位の溝板中に羊羹を入れ上面に",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            1122,
+            746
+          ],
+          [
+            1122,
+            2534
+          ],
+          [
+            1204,
+            746
+          ],
+          [
+            1204,
+            2534
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "板を当て重量物を載せ兩手に三味線糸をピンと引張りて向側より手",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            1034,
+            740
+          ],
+          [
+            1034,
+            2542
+          ],
+          [
+            1117,
+            740
+          ],
+          [
+            1117,
+            2542
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "前に引切る様操返して行ひ薄くすきへぎ、後板上に列べ其中央部に厚",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            943,
+            736
+          ],
+          [
+            943,
+            2551
+          ],
+          [
+            1025,
+            736
+          ],
+          [
+            1025,
+            2551
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "サ五分幅一寸長サ一寸五分程宛に切分けた、白牛肥糖を載せ兩端を捲",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            852,
+            736
+          ],
+          [
+            852,
+            2551
+          ],
+          [
+            931,
+            736
+          ],
+          [
+            931,
+            2551
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "附け重ね裏面と為し更に其真中を蜜漬の干瓢にて結び括り尚周囲に",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            756,
+            736
+          ],
+          [
+            756,
+            2552
+          ],
+          [
+            840,
+            736
+          ],
+          [
+            840,
+            2552
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "光澤用寒天糖の熱汁を刷毛に浸して塗引き漆塗板上に取列べて冷し",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            661,
+            640
+          ],
+          [
+            661,
+            1543
+          ],
+          [
+            726,
+            640
+          ],
+          [
+            726,
+            1543
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "固めてから離し取り用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            456,
+            334
+          ],
+          [
+            456,
+            2427
+          ],
+          [
+            494,
+            334
+          ],
+          [
+            494,
+            2427
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "一一一〇、、、、、〇〇、一〇〇、、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、、〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇〇、〇〇、〇〇〇〇、〇〇、",
+        "isTextline": "true",
+        "confidence": 0.324
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_117.jpg",
+    "img_name": "page_117.jpg"
+  }
+}

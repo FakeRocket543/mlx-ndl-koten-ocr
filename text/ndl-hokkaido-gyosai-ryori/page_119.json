@@ -1,0 +1,362 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            864,
+            91
+          ],
+          [
+            864,
+            733
+          ],
+          [
+            882,
+            91
+          ],
+          [
+            882,
+            733
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同一一一一一一一一、、、、一一一一一一、、一一一、、、、一",
+        "isTextline": "true",
+        "confidence": 0.5
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            226
+          ],
+          [
+            831,
+            295
+          ],
+          [
+            843,
+            226
+          ],
+          [
+            843,
+            295
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "脚の種類",
+        "isTextline": "true",
+        "confidence": 0.749
+      },
+      {
+        "boundingBox": [
+          [
+            825,
+            525
+          ],
+          [
+            825,
+            555
+          ],
+          [
+            835,
+            525
+          ],
+          [
+            835,
+            555
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "二〇八",
+        "isTextline": "true",
+        "confidence": 0.451
+      },
+      {
+        "boundingBox": [
+          [
+            794,
+            266
+          ],
+          [
+            794,
+            572
+          ],
+          [
+            813,
+            266
+          ],
+          [
+            813,
+            572
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○アツプル、サンドウヰツチ(林檎入)",
+        "isTextline": "true",
+        "confidence": 0.674
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            190
+          ],
+          [
+            761,
+            648
+          ],
+          [
+            781,
+            190
+          ],
+          [
+            781,
+            648
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "これも食バンを薄切りにして、一方の内側にアツブル、ジヤムを塗附け、手早〻",
+        "isTextline": "true",
+        "confidence": 0.778
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            190
+          ],
+          [
+            747,
+            395
+          ],
+          [
+            761,
+            190
+          ],
+          [
+            761,
+            395
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "一枚のバンを重ね、前の通りにする。",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            709,
+            264
+          ],
+          [
+            709,
+            567
+          ],
+          [
+            730,
+            264
+          ],
+          [
+            730,
+            567
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○トマト、サンドウヰツチ",
+        "isTextline": "true",
+        "confidence": 0.689
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            188
+          ],
+          [
+            659,
+            471
+          ],
+          [
+            676,
+            188
+          ],
+          [
+            676,
+            471
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ンを重ね、適宜の大きさに切り、前の通りにする。",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            675,
+            189
+          ],
+          [
+            675,
+            646
+          ],
+          [
+            698,
+            189
+          ],
+          [
+            698,
+            646
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "これも食パンを薄く切り、トマト、ジヤムを一方の内側に塗附け、手早く一枚のバ",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            249
+          ],
+          [
+            625,
+            576
+          ],
+          [
+            644,
+            249
+          ],
+          [
+            644,
+            576
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○ペコロンドビーフ(牛肉とバンの場物)",
+        "isTextline": "true",
+        "confidence": 0.619
+      },
+      {
+        "boundingBox": [
+          [
+            591,
+            191
+          ],
+          [
+            591,
+            643
+          ],
+          [
+            611,
+            191
+          ],
+          [
+            611,
+            643
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "牛肉ロース肉の軟かい部分を薄く切り、食バンを薄くサンドウイツチのように切",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            570,
+            188
+          ],
+          [
+            570,
+            646
+          ],
+          [
+            591,
+            188
+          ],
+          [
+            591,
+            646
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "り、井の鶏卵を割り込み、塩と胡椒とで味をつけ、よく攪拌して落切りの肉を入れ",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            548,
+            182
+          ],
+          [
+            548,
+            647
+          ],
+          [
+            571,
+            182
+          ],
+          [
+            571,
+            647
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "直に引上げてバンの上に一パーに置き、又その上より一切れのパンにて肉をはさみ",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            526,
+            182
+          ],
+          [
+            526,
+            648
+          ],
+          [
+            550,
+            182
+          ],
+          [
+            550,
+            648
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "四方のふちに鶏卵を附け、フライ為にヘツトを入れ、中火に架け、煙の出るのを俟",
+        "isTextline": "true",
+        "confidence": 0.834
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_119.jpg",
+    "img_name": "page_119.jpg"
+  }
+}

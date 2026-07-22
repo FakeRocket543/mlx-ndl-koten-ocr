@@ -1,0 +1,337 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2956,
+            251
+          ],
+          [
+            2956,
+            2166
+          ],
+          [
+            3011,
+            251
+          ],
+          [
+            3011,
+            2166
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.363
+      },
+      {
+        "boundingBox": [
+          [
+            2791,
+            754
+          ],
+          [
+            2791,
+            2338
+          ],
+          [
+            2876,
+            754
+          ],
+          [
+            2876,
+            2338
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "○菓子ノ汁蜜等ヲ盛リテ直ニ口ヨリ洗グベシ銀又ハ渡銀",
+        "isTextline": "true",
+        "confidence": 0.733
+      },
+      {
+        "boundingBox": [
+          [
+            2671,
+            827
+          ],
+          [
+            2671,
+            2056
+          ],
+          [
+            2759,
+            827
+          ],
+          [
+            2759,
+            2056
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "又ハ磁噐アリ若シ磁噐ノトキハ蓋ハ必ズ渡銀ナリ",
+        "isTextline": "true",
+        "confidence": 0.769
+      },
+      {
+        "boundingBox": [
+          [
+            2637,
+            941
+          ],
+          [
+            2637,
+            1092
+          ],
+          [
+            2672,
+            941
+          ],
+          [
+            2672,
+            1092
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "セトモウ",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            1414,
+            1596
+          ],
+          [
+            1414,
+            2351
+          ],
+          [
+            1495,
+            1596
+          ],
+          [
+            1495,
+            2351
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○菓子類ヲ分ツ時此小皿ニ",
+        "isTextline": "true",
+        "confidence": 0.509
+      },
+      {
+        "boundingBox": [
+          [
+            1411,
+            784
+          ],
+          [
+            1411,
+            1304
+          ],
+          [
+            1494,
+            784
+          ],
+          [
+            1494,
+            1304
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○菓子類ヲ盛ル器",
+        "isTextline": "true",
+        "confidence": 0.57
+      },
+      {
+        "boundingBox": [
+          [
+            1303,
+            837
+          ],
+          [
+            1303,
+            2258
+          ],
+          [
+            1385,
+            837
+          ],
+          [
+            1385,
+            2258
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "渡銀又ハ磁噐ナリ或リ小匙ニテ食ス",
+        "isTextline": "true",
+        "confidence": 0.443
+      },
+      {
+        "boundingBox": [
+          [
+            1303,
+            1658
+          ],
+          [
+            1303,
+            2231
+          ],
+          [
+            1397,
+            1658
+          ],
+          [
+            1397,
+            2231
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "盛リ小匙ニテ食ス",
+        "isTextline": "true",
+        "confidence": 0.622
+      },
+      {
+        "boundingBox": [
+          [
+            1298,
+            845
+          ],
+          [
+            1298,
+            1317
+          ],
+          [
+            1392,
+            845
+          ],
+          [
+            1392,
+            1317
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "渡銀又ハ磁噐ナリ",
+        "isTextline": "true",
+        "confidence": 0.691
+      },
+      {
+        "boundingBox": [
+          [
+            1272,
+            831
+          ],
+          [
+            1272,
+            976
+          ],
+          [
+            1306,
+            831
+          ],
+          [
+            1306,
+            976
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ギンノツギ",
+        "isTextline": "true",
+        "confidence": 0.446
+      },
+      {
+        "boundingBox": [
+          [
+            1274,
+            1829
+          ],
+          [
+            1274,
+            1975
+          ],
+          [
+            1317,
+            1829
+          ],
+          [
+            1317,
+            1975
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "コサジ。",
+        "isTextline": "true",
+        "confidence": 0.417
+      },
+      {
+        "boundingBox": [
+          [
+            421,
+            1120
+          ],
+          [
+            421,
+            1336
+          ],
+          [
+            470,
+            1120
+          ],
+          [
+            470,
+            1336
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.451
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            1509
+          ],
+          [
+            673,
+            1539
+          ],
+          [
+            703,
+            1509
+          ],
+          [
+            703,
+            1539
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.395
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_025.jpg",
+    "img_name": "page_025.jpg"
+  }
+}

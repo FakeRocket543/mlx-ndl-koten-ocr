@@ -1,0 +1,27 @@
+736
+第 二章 電機に関する常識 (I)三相変頻器特性及重量表(概略)-次 $-3,000 \sim 5.00 V$ -二次 $\cdot 220 V-\mathrm{IO}^{V}$ 50-HZサイクル
+\begin{tabular}{|l|r|r||r|r||c|c|}
+\hline
+電 & KVA & \% \\
+力率 & \multicolumn{}{} & \multirow{3}*{\shortstack[c]{電気容量数\\$\%$}} & 相負荷電力 $K W A$ & $\frac{\text { 効 }}{\mathbf{x}^{\prime}}$ & KVA \\
+\hline
+0.5 & .265 & 4.8 & 139 & \multirow{7}{*}{$x_{i}$} & $y^{n}$ \\
+& .285 & 4.1 & 15 & $\frac{\text { 率 }}{}$ & \\
+\cline{1-6}\multicolumn{1}{|c||}{電機容量数$\%$} & \multirow{3}*{$x_{i}$} & $y^{n}$ & \multirow{20}{*}{$K W A$} & $\frac{\text { 効 }}{}$ \\
+\cline{6-7}\multicolumn{1}{|c||}{} & .94.3 & 5.8 & 124 & $x_{i}$ & \multirow{20}{*}{$K W A$} \\
+& .94.9 & 5.8 & 76 & $\frac{\text { 率 }}{}$ & \\
+\cline{3-6}\multicolumn{1}{|c||}{} & $x_{i}$ & \multirow{20}{*}{$K W A$} & \multirow{5}*{$y^{n}$} & $\frac{\text { 効 }}{}$ \\
+\cline{3-6}\multicolumn{1}{|c||}{} & .84.9 & $x_{i}$ & 70 & $K W A$ & \multirow{5}*{$y^{n}$} \\
+& .82.4 & $\frac{\text { 率 }}{}$ & 36 & $\frac{x}{\mathbf{n}}$ & \\
+\cline{1-6}\multicolumn{1}{|c||}{$x_{i}$} & \multirow{5}*{$y^{n}$} & $K W A$ & \multirow{20}{*}{$K W A$} & $\frac{\text { 効 }}{}$ \\
+\cline{3-6}\multicolumn{1}{|c||}{} & .84.9 & $x_{i}$ & 75 & $y^{n}$ & \multirow{20}{*}{$K W A$} \\
+& $\frac{\text { 率 }}{}$ & 36 & $\mathbf{x}_{\mathrm{i}}^{\prime}$ & $\frac{\text { 効 }}{}$ \\
+7.5 .841 & $x_{i}$ & \multirow{20}{*}{$K W A$} & \multicolumn{1}{|c||}{} & KVA & \multirow{3}*{$y^{n}$} \\
+\cline{6-7}\multicolumn{5}{|l|}{} & $\frac{\text { 率 }}{}$ \\
+& .84.9 & $x_{i}$ & 20 & KVA & \multirow{3}*{$y^{n}$} \\
+\cline{6-7}\multicolumn{5}{|l|}{} & $\frac{\text { 率 }}{}$ \\
+& .84.9 & $x_{i}$ & 20 & KVA & \multirow{3}*{$y^{n}$} \\
+\cline{6-7}\multicolumn{5}{|l|}{} & $\frac{\text { 率 }}{}$ \\
+& .84.9 & $x_{i}$ & 20 & KVA & \multirow{3}*{$y^{n}$} \\
+\cline{6-7}\multicolumn{5}{|l|}{} & $\frac{\text { 率 }}{}$ \\
+& .84.9 & $x_{i}$ & 20 &

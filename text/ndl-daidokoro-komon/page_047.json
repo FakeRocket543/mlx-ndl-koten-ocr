@@ -1,0 +1,712 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            790,
+            155
+          ],
+          [
+            790,
+            169
+          ],
+          [
+            804,
+            155
+          ],
+          [
+            804,
+            169
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "84",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            737,
+            155
+          ],
+          [
+            737,
+            171
+          ],
+          [
+            752,
+            155
+          ],
+          [
+            752,
+            171
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "十一",
+        "isTextline": "true",
+        "confidence": 0.453
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            156
+          ],
+          [
+            686,
+            171
+          ],
+          [
+            699,
+            156
+          ],
+          [
+            699,
+            171
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.48
+      },
+      {
+        "boundingBox": [
+          [
+            634,
+            155
+          ],
+          [
+            634,
+            172
+          ],
+          [
+            648,
+            155
+          ],
+          [
+            648,
+            172
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.423
+      },
+      {
+        "boundingBox": [
+          [
+            582,
+            156
+          ],
+          [
+            582,
+            172
+          ],
+          [
+            595,
+            156
+          ],
+          [
+            595,
+            172
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.38
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            203
+          ],
+          [
+            798,
+            644
+          ],
+          [
+            820,
+            203
+          ],
+          [
+            820,
+            644
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ですから冷たい中によく砂糖へ混ぜて火にかけるやうに",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            763,
+            203
+          ],
+          [
+            763,
+            303
+          ],
+          [
+            780,
+            203
+          ],
+          [
+            780,
+            303
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "するのです。",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            729,
+            215
+          ],
+          [
+            729,
+            646
+          ],
+          [
+            754,
+            215
+          ],
+          [
+            754,
+            646
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "また夏になりますと蟻がたかつて困るものですが、こ",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            693,
+            203
+          ],
+          [
+            693,
+            645
+          ],
+          [
+            720,
+            203
+          ],
+          [
+            720,
+            645
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "れは砂糖の入物を板の上へ載せて、その周圍に白墨で",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            661,
+            200
+          ],
+          [
+            661,
+            648
+          ],
+          [
+            686,
+            200
+          ],
+          [
+            686,
+            648
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "白い筋を充分太く板の上へ書いて置きますと、小さな蟻",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            627,
+            203
+          ],
+          [
+            627,
+            643
+          ],
+          [
+            653,
+            203
+          ],
+          [
+            653,
+            643
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "は、例へその白い筋のところまで来ましても、决してそ",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            593,
+            199
+          ],
+          [
+            593,
+            645
+          ],
+          [
+            619,
+            199
+          ],
+          [
+            619,
+            645
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "れより中へ這入るやうなことはありません。若しそれで",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            558,
+            204
+          ],
+          [
+            558,
+            644
+          ],
+          [
+            584,
+            204
+          ],
+          [
+            584,
+            644
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "も大きな蟻が這入るやうなことがありましたら、大きな",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            526,
+            205
+          ],
+          [
+            526,
+            644
+          ],
+          [
+            549,
+            205
+          ],
+          [
+            549,
+            644
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "鉢に水を入れて、その中へ砂糖の壺を入れるのに限りま",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            469,
+            100
+          ],
+          [
+            469,
+            652
+          ],
+          [
+            480,
+            100
+          ],
+          [
+            480,
+            652
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "110.00.00.00.00.00.00.00.00000.00000000000000.000.00000000000000.00000.0000000000000000",
+        "isTextline": "true",
+        "confidence": 0.405
+      },
+      {
+        "boundingBox": [
+          [
+            357,
+            147
+          ],
+          [
+            357,
+            165
+          ],
+          [
+            371,
+            147
+          ],
+          [
+            371,
+            165
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "臺",
+        "isTextline": "true",
+        "confidence": 0.451
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            146
+          ],
+          [
+            306,
+            164
+          ],
+          [
+            320,
+            146
+          ],
+          [
+            320,
+            164
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.461
+      },
+      {
+        "boundingBox": [
+          [
+            255,
+            146
+          ],
+          [
+            255,
+            164
+          ],
+          [
+            269,
+            146
+          ],
+          [
+            269,
+            164
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.431
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            194
+          ],
+          [
+            409,
+            636
+          ],
+          [
+            428,
+            194
+          ],
+          [
+            428,
+            636
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "す。斯うしますと、中へ這入つて居た蟻をも追ひ出すこ",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            395,
+            235
+          ],
+          [
+            395,
+            262
+          ],
+          [
+            402,
+            235
+          ],
+          [
+            402,
+            262
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "でき",
+        "isTextline": "true",
+        "confidence": 0.403
+      },
+      {
+        "boundingBox": [
+          [
+            376,
+            198
+          ],
+          [
+            376,
+            308
+          ],
+          [
+            393,
+            198
+          ],
+          [
+            393,
+            308
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "とが出來ます。",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            341,
+            201
+          ],
+          [
+            341,
+            635
+          ],
+          [
+            361,
+            201
+          ],
+          [
+            361,
+            635
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "第四〔酒〕毎日二合も三合も酒を飮む人は、嚴重に檢査",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            308,
+            191
+          ],
+          [
+            308,
+            637
+          ],
+          [
+            328,
+            191
+          ],
+          [
+            328,
+            637
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "しませんと、長い間には、身体にどんなに害を及ぼすか",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            275,
+            189
+          ],
+          [
+            275,
+            638
+          ],
+          [
+            295,
+            189
+          ],
+          [
+            295,
+            638
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "知れないのです。ですから例へお料理に使ふだけでも、成",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            241,
+            188
+          ],
+          [
+            241,
+            638
+          ],
+          [
+            262,
+            188
+          ],
+          [
+            262,
+            638
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "るべくは檢査して、好い酒を用ひたいものです。酒を檢",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            207,
+            192
+          ],
+          [
+            207,
+            634
+          ],
+          [
+            227,
+            192
+          ],
+          [
+            227,
+            634
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "査しますのは、過格魯兒化鐵液で調べるのですが、夏な",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            173,
+            191
+          ],
+          [
+            173,
+            633
+          ],
+          [
+            195,
+            191
+          ],
+          [
+            195,
+            633
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "どは大底な酒は色の變るやうなことがあります。併し上",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            139,
+            192
+          ],
+          [
+            139,
+            632
+          ],
+          [
+            161,
+            192
+          ],
+          [
+            161,
+            632
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "等の酒は决してそんなことはありません。また酒を沸立",
+        "isTextline": "true",
+        "confidence": 0.798
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_047.jpg",
+    "img_name": "page_047.jpg"
+  }
+}

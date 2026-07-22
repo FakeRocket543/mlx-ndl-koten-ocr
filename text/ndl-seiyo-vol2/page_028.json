@@ -1,0 +1,512 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2790,
+            951
+          ],
+          [
+            2790,
+            2444
+          ],
+          [
+            2873,
+            951
+          ],
+          [
+            2873,
+            2444
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "冷ユルヲ嫌フ故ニ蓋アル皿ニ盛ルナリ他ノ者ハ或ハ其皿ニ感シ",
+        "isTextline": "true",
+        "confidence": 0.737
+      },
+      {
+        "boundingBox": [
+          [
+            2744,
+            1962
+          ],
+          [
+            2744,
+            2408
+          ],
+          [
+            2802,
+            1962
+          ],
+          [
+            2802,
+            2408
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "飯ハ漆器ニ盛ル可",
+        "isTextline": "true",
+        "confidence": 0.332
+      },
+      {
+        "boundingBox": [
+          [
+            2724,
+            970
+          ],
+          [
+            2724,
+            2424
+          ],
+          [
+            2794,
+            970
+          ],
+          [
+            2794,
+            2424
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "テ焙クヿモアレハ磁噐家モ可ナルヘケレトモ飯ハ漆噐ニ盛ル可",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            2638,
+            956
+          ],
+          [
+            2638,
+            2441
+          ],
+          [
+            2719,
+            956
+          ],
+          [
+            2719,
+            2441
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ナリ殊ニ我國ニ於ル漆器ハ天下家第一トス之ヲ捨テ用ヒサルニ",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            2579,
+            968
+          ],
+          [
+            2579,
+            2414
+          ],
+          [
+            2646,
+            968
+          ],
+          [
+            2646,
+            2414
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ハ遺憾ナラズヤ因ニ云漆塗ノ美ナル大汗ヲ用ユルヿ最モヨロ",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            2485,
+            969
+          ],
+          [
+            2485,
+            2436
+          ],
+          [
+            2561,
+            969
+          ],
+          [
+            2561,
+            2436
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "シ啻ニ美ナルノミナラス木造ニシテ漆ク之ヲ取ルキハ大毘",
+        "isTextline": "true",
+        "confidence": 0.569
+      },
+      {
+        "boundingBox": [
+          [
+            2473,
+            1839
+          ],
+          [
+            2473,
+            2446
+          ],
+          [
+            2543,
+            1839
+          ],
+          [
+            2543,
+            2446
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "之ヲ取ル戊ハ大是",
+        "isTextline": "true",
+        "confidence": 0.655
+      },
+      {
+        "boundingBox": [
+          [
+            2428,
+            970
+          ],
+          [
+            2428,
+            1817
+          ],
+          [
+            2488,
+            970
+          ],
+          [
+            2488,
+            1817
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "加ヘタル物ナレハ温ヲ保ツー至テ長シ",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            2317,
+            949
+          ],
+          [
+            2317,
+            2474
+          ],
+          [
+            2408,
+            949
+          ],
+          [
+            2408,
+            2474
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ニ一ツ或ハ二ツ「ガレー」「ジヤニ」「「ヤヤブ子」ヲ施",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            2178,
+            970
+          ],
+          [
+            2178,
+            2470
+          ],
+          [
+            2267,
+            970
+          ],
+          [
+            2267,
+            2470
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "シテ食フベシ「カレー」ノ製ハ汁類ノ部ニ出ス",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            2037,
+            1041
+          ],
+          [
+            2037,
+            2479
+          ],
+          [
+            2130,
+            1041
+          ],
+          [
+            2130,
+            2479
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "作者曰飯ハ我國ニ謂フトコロ菜ノ一部分",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            1884,
+            1049
+          ],
+          [
+            1884,
+            2454
+          ],
+          [
+            1987,
+            1049
+          ],
+          [
+            1987,
+            2454
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ナレハ決シテ我風習ノ如ク莫大ニ食スベ",
+        "isTextline": "true",
+        "confidence": 0.766
+      },
+      {
+        "boundingBox": [
+          [
+            1478,
+            1043
+          ],
+          [
+            1478,
+            2455
+          ],
+          [
+            1579,
+            1043
+          ],
+          [
+            1579,
+            2455
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "カラズ誰デ少許ヲ食フベシ若シ甚タ多食",
+        "isTextline": "true",
+        "confidence": 0.74
+      },
+      {
+        "boundingBox": [
+          [
+            1338,
+            1068
+          ],
+          [
+            1338,
+            2389
+          ],
+          [
+            1437,
+            1068
+          ],
+          [
+            1437,
+            2389
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "セバ膓胃ニ充塞セルノニニシテ益少シ",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            1185,
+            881
+          ],
+          [
+            1185,
+            1197
+          ],
+          [
+            1266,
+            881
+          ],
+          [
+            1266,
+            1197
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ヒノ温純ハ",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            891,
+            981
+          ],
+          [
+            891,
+            2481
+          ],
+          [
+            1007,
+            981
+          ],
+          [
+            1007,
+            2481
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "図ニ示セル竹管ノ如キハ器械ヲ以テ製セリ",
+        "isTextline": "true",
+        "confidence": 0.712
+      },
+      {
+        "boundingBox": [
+          [
+            748,
+            980
+          ],
+          [
+            748,
+            2483
+          ],
+          [
+            860,
+            980
+          ],
+          [
+            860,
+            2483
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "我国此器械ナシ故ニ方今用ユル温純ノ形",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            606,
+            1017
+          ],
+          [
+            606,
+            2448
+          ],
+          [
+            712,
+            1017
+          ],
+          [
+            712,
+            2448
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "チニ製シテ圖ノ長サニ剪リテ代用ス温純ノ",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            470,
+            1210
+          ],
+          [
+            470,
+            1431
+          ],
+          [
+            543,
+            1210
+          ],
+          [
+            543,
+            1431
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            460,
+            1215
+          ],
+          [
+            460,
+            2299
+          ],
+          [
+            531,
+            1215
+          ],
+          [
+            531,
+            2299
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "巻之下○二十一",
+        "isTextline": "true",
+        "confidence": 0.305
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_028.jpg",
+    "img_name": "page_028.jpg"
+  }
+}

@@ -1,0 +1,1162 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            881,
+            23
+          ],
+          [
+            881,
+            753
+          ],
+          [
+            900,
+            23
+          ],
+          [
+            900,
+            753
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一、、、、、、、、、、、〇〇、〇〇、〇〇、〇〇〇、〇〇",
+        "isTextline": "true",
+        "confidence": 0.594
+      },
+      {
+        "boundingBox": [
+          [
+            829,
+            230
+          ],
+          [
+            829,
+            319
+          ],
+          [
+            838,
+            230
+          ],
+          [
+            838,
+            319
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "新監念物編感情",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            828,
+            238
+          ],
+          [
+            828,
+            304
+          ],
+          [
+            837,
+            238
+          ],
+          [
+            837,
+            304
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "拾監金物期求",
+        "isTextline": "true",
+        "confidence": 0.34
+      },
+      {
+        "boundingBox": [
+          [
+            825,
+            585
+          ],
+          [
+            825,
+            604
+          ],
+          [
+            834,
+            585
+          ],
+          [
+            834,
+            604
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "六十",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            797,
+            171
+          ],
+          [
+            797,
+            225
+          ],
+          [
+            815,
+            171
+          ],
+          [
+            815,
+            225
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○鯉鱸",
+        "isTextline": "true",
+        "confidence": 0.483
+      },
+      {
+        "boundingBox": [
+          [
+            803,
+            224
+          ],
+          [
+            803,
+            685
+          ],
+          [
+            820,
+            224
+          ],
+          [
+            820,
+            685
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "など三枚におろし極薄くすい切にして最冷き水に鹽を少し入れ三四回流",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            229
+          ],
+          [
+            781,
+            682
+          ],
+          [
+            799,
+            229
+          ],
+          [
+            799,
+            682
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ふべし之をすいのうに入れ水を切りて山葵醤油に生荷醤油などに防猟尊",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            182
+          ],
+          [
+            765,
+            267
+          ],
+          [
+            777,
+            182
+          ],
+          [
+            777,
+            267
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "菜など副へる",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            732,
+            171
+          ],
+          [
+            732,
+            224
+          ],
+          [
+            747,
+            171
+          ],
+          [
+            747,
+            224
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○赤貝",
+        "isTextline": "true",
+        "confidence": 0.609
+      },
+      {
+        "boundingBox": [
+          [
+            738,
+            224
+          ],
+          [
+            738,
+            681
+          ],
+          [
+            755,
+            224
+          ],
+          [
+            755,
+            681
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "竅をすり付け能く洗ひ二つ期にして喪を取り除け尚清水にて洗ひへき作",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            716,
+            230
+          ],
+          [
+            716,
+            681
+          ],
+          [
+            733,
+            230
+          ],
+          [
+            733,
+            681
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "りとし又はへぎて細作りにし冷き鹽水にて洗ひ山葵鶴油、二杯酢など是れ",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            701,
+            183
+          ],
+          [
+            701,
+            279
+          ],
+          [
+            712,
+            183
+          ],
+          [
+            712,
+            279
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "も所謂洗ひなり",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            164
+          ],
+          [
+            674,
+            647
+          ],
+          [
+            691,
+            164
+          ],
+          [
+            691,
+            647
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○まで貝充分湯表して砂を去り二つ割り又は割りかけ加減に醤油山葵など",
+        "isTextline": "true",
+        "confidence": 0.808
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            302
+          ],
+          [
+            652,
+            679
+          ],
+          [
+            667,
+            302
+          ],
+          [
+            667,
+            679
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "蠣の裏殻尾を去り返水にて能々洗ひ少し處かし塩を少々ふり",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            166
+          ],
+          [
+            646,
+            297
+          ],
+          [
+            662,
+            166
+          ],
+          [
+            662,
+            297
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "○鰯のひしこ酢",
+        "isTextline": "true",
+        "confidence": 0.696
+      },
+      {
+        "boundingBox": [
+          [
+            630,
+            298
+          ],
+          [
+            630,
+            681
+          ],
+          [
+            647,
+            298
+          ],
+          [
+            647,
+            681
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "掛け置き其後唐辛と共に既に入れ二時間程壓を置き更に又新",
+        "isTextline": "true",
+        "confidence": 0.719
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            174
+          ],
+          [
+            609,
+            678
+          ],
+          [
+            626,
+            174
+          ],
+          [
+            626,
+            678
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "き酢を入れ換へて艇を鋭く斯くすること四五回に及び鶏を去り竪をかけて食用に",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            595,
+            177
+          ],
+          [
+            595,
+            206
+          ],
+          [
+            605,
+            177
+          ],
+          [
+            605,
+            206
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "・三十",
+        "isTextline": "true",
+        "confidence": 0.445
+      },
+      {
+        "boundingBox": [
+          [
+            593,
+            179
+          ],
+          [
+            593,
+            208
+          ],
+          [
+            603,
+            179
+          ],
+          [
+            603,
+            208
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "出す",
+        "isTextline": "true",
+        "confidence": 0.619
+      },
+      {
+        "boundingBox": [
+          [
+            578,
+            237
+          ],
+          [
+            578,
+            302
+          ],
+          [
+            587,
+            237
+          ],
+          [
+            587,
+            302
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "同一七、一四一、、、七",
+        "isTextline": "true",
+        "confidence": 0.33
+      },
+      {
+        "boundingBox": [
+          [
+            561,
+            166
+          ],
+          [
+            561,
+            220
+          ],
+          [
+            577,
+            166
+          ],
+          [
+            577,
+            220
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "○沖鎗",
+        "isTextline": "true",
+        "confidence": 0.707
+      },
+      {
+        "boundingBox": [
+          [
+            566,
+            200
+          ],
+          [
+            566,
+            675
+          ],
+          [
+            582,
+            200
+          ],
+          [
+            582,
+            675
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "七片烏賊、島爺、など三枚におろし大きく薄くへぎて花かつを索雀、蘂、など恥へ",
+        "isTextline": "true",
+        "confidence": 0.679
+      },
+      {
+        "boundingBox": [
+          [
+            549,
+            222
+          ],
+          [
+            549,
+            303
+          ],
+          [
+            561,
+            222
+          ],
+          [
+            561,
+            303
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "…加減二杯酢",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            524,
+            162
+          ],
+          [
+            524,
+            662
+          ],
+          [
+            540,
+            162
+          ],
+          [
+            540,
+            662
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "○皮酪鉄、地ひらめ、などの皮を焼きて細に刻みおろし大根、昌胡腐、砂糖醤油、など",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            493,
+            201
+          ],
+          [
+            493,
+            794
+          ],
+          [
+            511,
+            201
+          ],
+          [
+            511,
+            794
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            465,
+            173
+          ],
+          [
+            465,
+            246
+          ],
+          [
+            481,
+            173
+          ],
+          [
+            481,
+            246
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "○日照鱠",
+        "isTextline": "true",
+        "confidence": 0.716
+      },
+      {
+        "boundingBox": [
+          [
+            473,
+            250
+          ],
+          [
+            473,
+            679
+          ],
+          [
+            488,
+            250
+          ],
+          [
+            488,
+            679
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "あめの魚を三枚におろし皮ともに焼きて刻み芋の莖を刻み入れ煮返し",
+        "isTextline": "true",
+        "confidence": 0.694
+      },
+      {
+        "boundingBox": [
+          [
+            454,
+            256
+          ],
+          [
+            454,
+            325
+          ],
+          [
+            465,
+            256
+          ],
+          [
+            465,
+            325
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "醋にて食す",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            429,
+            249
+          ],
+          [
+            429,
+            669
+          ],
+          [
+            445,
+            249
+          ],
+          [
+            445,
+            669
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "鰡いりこを湯煑して鰹ぶしの出し汁と醤油にて煮て青醋にて食す",
+        "isTextline": "true",
+        "confidence": 0.587
+      },
+      {
+        "boundingBox": [
+          [
+            400,
+            172
+          ],
+          [
+            400,
+            245
+          ],
+          [
+            416,
+            172
+          ],
+          [
+            416,
+            245
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "○田舎館",
+        "isTextline": "true",
+        "confidence": 0.659
+      },
+      {
+        "boundingBox": [
+          [
+            407,
+            245
+          ],
+          [
+            407,
+            691
+          ],
+          [
+            423,
+            245
+          ],
+          [
+            423,
+            691
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "鼠能麩と椎葺とを細に聴く刻み芹の莖を一寸許に切り油場を炙りて細",
+        "isTextline": "true",
+        "confidence": 0.78
+      },
+      {
+        "boundingBox": [
+          [
+            386,
+            255
+          ],
+          [
+            386,
+            676
+          ],
+          [
+            402,
+            255
+          ],
+          [
+            402,
+            676
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "に刻み大根を短册に切り鹽にて揉上げ置きて別に黒くなるまで焼たる",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            365,
+            259
+          ],
+          [
+            365,
+            654
+          ],
+          [
+            380,
+            259
+          ],
+          [
+            380,
+            654
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "當一つを摺りまぜて三杯酢にて延べたるものを以て和えるなり",
+        "isTextline": "true",
+        "confidence": 0.587
+      },
+      {
+        "boundingBox": [
+          [
+            336,
+            170
+          ],
+          [
+            336,
+            260
+          ],
+          [
+            354,
+            170
+          ],
+          [
+            354,
+            260
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "○太郎助館",
+        "isTextline": "true",
+        "confidence": 0.67
+      },
+      {
+        "boundingBox": [
+          [
+            344,
+            216
+          ],
+          [
+            344,
+            687
+          ],
+          [
+            358,
+            216
+          ],
+          [
+            358,
+            687
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "り、竹一窺の刻を極薄くへぎ又氣をも薄くへぎて大根、木くらげなど區へて",
+        "isTextline": "true",
+        "confidence": 0.655
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            266
+          ],
+          [
+            325,
+            366
+          ],
+          [
+            337,
+            266
+          ],
+          [
+            337,
+            366
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "…煑返酢にて食す",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            293,
+            169
+          ],
+          [
+            293,
+            243
+          ],
+          [
+            310,
+            169
+          ],
+          [
+            310,
+            243
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "○氷頭鮓",
+        "isTextline": "true",
+        "confidence": 0.759
+      },
+      {
+        "boundingBox": [
+          [
+            300,
+            244
+          ],
+          [
+            300,
+            681
+          ],
+          [
+            316,
+            244
+          ],
+          [
+            316,
+            681
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "鮭又は湿法ますの類の頭にある氷頭を取り細く薄く切て二杯酢にて搗",
+        "isTextline": "true",
+        "confidence": 0.761
+      },
+      {
+        "boundingBox": [
+          [
+            280,
+            250
+          ],
+          [
+            280,
+            403
+          ],
+          [
+            293,
+            250
+          ],
+          [
+            293,
+            403
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "活おろし大根など混ぜて",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            249,
+            169
+          ],
+          [
+            249,
+            223
+          ],
+          [
+            265,
+            169
+          ],
+          [
+            265,
+            223
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "○鳥餅",
+        "isTextline": "true",
+        "confidence": 0.732
+      },
+      {
+        "boundingBox": [
+          [
+            256,
+            232
+          ],
+          [
+            256,
+            675
+          ],
+          [
+            272,
+            232
+          ],
+          [
+            272,
+            675
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "◯時の類を薄くへぎ細作りにして爛画にて洗ひ烏の胴骨を酢煮し冷して",
+        "isTextline": "true",
+        "confidence": 0.704
+      },
+      {
+        "boundingBox": [
+          [
+            238,
+            237
+          ],
+          [
+            238,
+            307
+          ],
+          [
+            249,
+            237
+          ],
+          [
+            249,
+            307
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "之を注ける",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            206,
+            165
+          ],
+          [
+            206,
+            314
+          ],
+          [
+            220,
+            165
+          ],
+          [
+            220,
+            314
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "○あなごのぬた時",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            307
+          ],
+          [
+            212,
+            677
+          ],
+          [
+            228,
+            307
+          ],
+          [
+            228,
+            677
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "あなごを背ごし切に作り葱を勘炙し油揚を散食し油搗を熬り糸切にてけ",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            189,
+            312
+          ],
+          [
+            189,
+            679
+          ],
+          [
+            206,
+            312
+          ],
+          [
+            206,
+            679
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "づり大根、木くらげ、唐辛など一所にして酢、醤油、味噌。砂糖を能",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            175,
+            227
+          ],
+          [
+            175,
+            289
+          ],
+          [
+            184,
+            227
+          ],
+          [
+            184,
+            289
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "東京都西亞",
+        "isTextline": "true",
+        "confidence": 0.774
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_043.jpg",
+    "img_name": "page_043.jpg"
+  }
+}

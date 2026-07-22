@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            751,
+            161
+          ],
+          [
+            751,
+            179
+          ],
+          [
+            766,
+            161
+          ],
+          [
+            766,
+            179
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "羅",
+        "isTextline": "true",
+        "confidence": 0.358
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            161
+          ],
+          [
+            699,
+            178
+          ],
+          [
+            712,
+            161
+          ],
+          [
+            712,
+            178
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.369
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            205
+          ],
+          [
+            809,
+            653
+          ],
+          [
+            831,
+            205
+          ],
+          [
+            831,
+            653
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "から、これも試験して見るのが一番です。それはヨヂユー",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            210
+          ],
+          [
+            775,
+            650
+          ],
+          [
+            797,
+            210
+          ],
+          [
+            797,
+            650
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ームチンキを、一滴でも牛乳の中へ落して見ますと、米",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            739,
+            205
+          ],
+          [
+            739,
+            655
+          ],
+          [
+            762,
+            205
+          ],
+          [
+            762,
+            655
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "の洗ひ汁や、生麩などの澱粉質を混ぜた牛乳はきつと色",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            706,
+            206
+          ],
+          [
+            706,
+            651
+          ],
+          [
+            728,
+            206
+          ],
+          [
+            728,
+            651
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "が黒く變つてしまひます。斯う云ふのは脂肪分がないの",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            209
+          ],
+          [
+            673,
+            649
+          ],
+          [
+            694,
+            209
+          ],
+          [
+            694,
+            649
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ですから、殆んど牛乳の價値はありません。さうかと云",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            640,
+            203
+          ],
+          [
+            640,
+            651
+          ],
+          [
+            662,
+            203
+          ],
+          [
+            662,
+            651
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "つて、あんまり脂肪分の多いのは、牛の運動が不足して",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            606,
+            204
+          ],
+          [
+            606,
+            653
+          ],
+          [
+            629,
+            204
+          ],
+          [
+            629,
+            653
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "脂肪分が消化して居ませんから、一晩置きますと、上の",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            572,
+            204
+          ],
+          [
+            572,
+            652
+          ],
+          [
+            594,
+            204
+          ],
+          [
+            594,
+            652
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "方へ黄色い油が浮いて來ます。こんなのを小児などに飲",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            539,
+            206
+          ],
+          [
+            539,
+            502
+          ],
+          [
+            558,
+            206
+          ],
+          [
+            558,
+            502
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ませますと、直ぐに下痢を起します。",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            365,
+            162
+          ],
+          [
+            365,
+            181
+          ],
+          [
+            382,
+            162
+          ],
+          [
+            382,
+            181
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "図",
+        "isTextline": "true",
+        "confidence": 0.444
+      },
+      {
+        "boundingBox": [
+          [
+            314,
+            163
+          ],
+          [
+            314,
+            181
+          ],
+          [
+            329,
+            163
+          ],
+          [
+            329,
+            181
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.448
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            162
+          ],
+          [
+            263,
+            180
+          ],
+          [
+            278,
+            162
+          ],
+          [
+            278,
+            180
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.381
+      },
+      {
+        "boundingBox": [
+          [
+            210,
+            160
+          ],
+          [
+            210,
+            180
+          ],
+          [
+            224,
+            160
+          ],
+          [
+            224,
+            180
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "・",
+        "isTextline": "true",
+        "confidence": 0.472
+      },
+      {
+        "boundingBox": [
+          [
+            159,
+            162
+          ],
+          [
+            159,
+            177
+          ],
+          [
+            173,
+            162
+          ],
+          [
+            173,
+            177
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "11",
+        "isTextline": "true",
+        "confidence": 0.361
+      },
+      {
+        "boundingBox": [
+          [
+            420,
+            220
+          ],
+          [
+            420,
+            654
+          ],
+          [
+            440,
+            220
+          ],
+          [
+            440,
+            654
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "また牛乳は、必ず消毒器でよく沸立たせてから飲むこ",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            386,
+            211
+          ],
+          [
+            386,
+            654
+          ],
+          [
+            406,
+            211
+          ],
+          [
+            406,
+            654
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "とが肝要です。牛乳の中には悪い黴菌が居るばかりでな",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            352,
+            215
+          ],
+          [
+            352,
+            647
+          ],
+          [
+            372,
+            215
+          ],
+          [
+            372,
+            647
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "く、牛乳屋の桶や壜にはいろ〳〵なものがついて居つて、",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            318,
+            208
+          ],
+          [
+            318,
+            655
+          ],
+          [
+            339,
+            208
+          ],
+          [
+            339,
+            655
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "水で洗つた位ではなか〳〵落ちないのですから、嚴重に",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            285,
+            207
+          ],
+          [
+            285,
+            653
+          ],
+          [
+            306,
+            207
+          ],
+          [
+            306,
+            653
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "消毒しませんでは、人間の身体へどんな病氣が移つて来",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            251,
+            210
+          ],
+          [
+            251,
+            642
+          ],
+          [
+            273,
+            210
+          ],
+          [
+            273,
+            642
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "るか知れませんから、餘程氣を付なければなりません。",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            221
+          ],
+          [
+            216,
+            651
+          ],
+          [
+            237,
+            221
+          ],
+          [
+            237,
+            651
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "以上は毎日の食品中で、その最も重なるもので、その",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            183,
+            204
+          ],
+          [
+            183,
+            653
+          ],
+          [
+            204,
+            204
+          ],
+          [
+            204,
+            653
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "外潰物などのことは、別に『漬物の心得』と題して述べて",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            208
+          ],
+          [
+            149,
+            540
+          ],
+          [
+            168,
+            208
+          ],
+          [
+            168,
+            540
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "置きましたから、別頁を參照して下さい。",
+        "isTextline": "true",
+        "confidence": 0.818
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_050.jpg",
+    "img_name": "page_050.jpg"
+  }
+}

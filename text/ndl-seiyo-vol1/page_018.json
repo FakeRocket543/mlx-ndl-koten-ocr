@@ -1,0 +1,662 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3015,
+            330
+          ],
+          [
+            3015,
+            2413
+          ],
+          [
+            3067,
+            330
+          ],
+          [
+            3067,
+            2413
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            2832,
+            885
+          ],
+          [
+            2832,
+            2440
+          ],
+          [
+            2919,
+            885
+          ],
+          [
+            2919,
+            2440
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "○二叉ノ肉刺牛或鶏等ノ大ナル肉ヲ断リ分ツトキニ用ユ背",
+        "isTextline": "true",
+        "confidence": 0.759
+      },
+      {
+        "boundingBox": [
+          [
+            2817,
+            1067
+          ],
+          [
+            2817,
+            1215
+          ],
+          [
+            2873,
+            1067
+          ],
+          [
+            2873,
+            1215
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ニクナシ",
+        "isTextline": "true",
+        "confidence": 0.329
+      },
+      {
+        "boundingBox": [
+          [
+            2718,
+            906
+          ],
+          [
+            2718,
+            2440
+          ],
+          [
+            2802,
+            906
+          ],
+          [
+            2802,
+            2440
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ニアル所ノ一枝ハ庖片ヲ以テ物ヲ切タル余勢ノ手ニ及ハンコトヲ",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            2618,
+            918
+          ],
+          [
+            2618,
+            1486
+          ],
+          [
+            2688,
+            918
+          ],
+          [
+            2688,
+            1486
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "慮リテ豫備セルナリ",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            2511,
+            896
+          ],
+          [
+            2511,
+            1779
+          ],
+          [
+            2586,
+            896
+          ],
+          [
+            2586,
+            1779
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○庖庁ミ大ナル肉ヲ断ツトキニ用ユ",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            2275,
+            1209
+          ],
+          [
+            2275,
+            2385
+          ],
+          [
+            2363,
+            1209
+          ],
+          [
+            2363,
+            2385
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "小匙ハ塩ヲ酌フ",
+        "isTextline": "true",
+        "confidence": 0.441
+      },
+      {
+        "boundingBox": [
+          [
+            2103,
+            1080
+          ],
+          [
+            2103,
+            1808
+          ],
+          [
+            2177,
+            1080
+          ],
+          [
+            2177,
+            1808
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "同三三三三",
+        "isTextline": "true",
+        "confidence": 0.56
+      },
+      {
+        "boundingBox": [
+          [
+            2175,
+            1033
+          ],
+          [
+            2175,
+            2416
+          ],
+          [
+            2241,
+            1033
+          ],
+          [
+            2241,
+            2416
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ニ用ユ銀ヲ佳トス",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            2167,
+            1930
+          ],
+          [
+            2167,
+            2388
+          ],
+          [
+            2243,
+            1930
+          ],
+          [
+            2243,
+            2388
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ニ用ユ銀ヲ佳トス",
+        "isTextline": "true",
+        "confidence": 0.495
+      },
+      {
+        "boundingBox": [
+          [
+            1490,
+            871
+          ],
+          [
+            1490,
+            2428
+          ],
+          [
+            1565,
+            871
+          ],
+          [
+            1565,
+            2428
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○此杯ハ「ビヤ」又葡萄酒等ヲ飲ムニ用○「セリ」「キリサー」等ヲ",
+        "isTextline": "true",
+        "confidence": 0.565
+      },
+      {
+        "boundingBox": [
+          [
+            1385,
+            1248
+          ],
+          [
+            1385,
+            1745
+          ],
+          [
+            1452,
+            1248
+          ],
+          [
+            1452,
+            1745
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ニ水ヲ加ヘテ飲ムベシ又",
+        "isTextline": "true",
+        "confidence": 0.366
+      },
+      {
+        "boundingBox": [
+          [
+            1377,
+            890
+          ],
+          [
+            1377,
+            2421
+          ],
+          [
+            1462,
+            890
+          ],
+          [
+            1462,
+            2421
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ユ葡萄ハ適宜ニ水ヲ加ヘテ飲ムベシ又飲ムニ用ユ玻璃杯ナリ",
+        "isTextline": "true",
+        "confidence": 0.578
+      },
+      {
+        "boundingBox": [
+          [
+            1356,
+            2108
+          ],
+          [
+            1356,
+            2321
+          ],
+          [
+            1388,
+            2108
+          ],
+          [
+            1388,
+            2321
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ギヤマンサカヅキ",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            1281,
+            1278
+          ],
+          [
+            1281,
+            1744
+          ],
+          [
+            1354,
+            1278
+          ],
+          [
+            1354,
+            1744
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "「ポート」ヲ飲ムニ用ユ又",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            1179,
+            1294
+          ],
+          [
+            1179,
+            1760
+          ],
+          [
+            1235,
+            1294
+          ],
+          [
+            1235,
+            1760
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "「リーダワタ」「レモムハタ」「シ」「シン」「シ」「レモムハウ」「シモムハ",
+        "isTextline": "true",
+        "confidence": 0.706
+      },
+      {
+        "boundingBox": [
+          [
+            1064,
+            1290
+          ],
+          [
+            1064,
+            1743
+          ],
+          [
+            1130,
+            1290
+          ],
+          [
+            1130,
+            1743
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "等ヲ飲ムニモ用ユ杯ハ",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            965,
+            1319
+          ],
+          [
+            965,
+            1766
+          ],
+          [
+            1031,
+            1319
+          ],
+          [
+            1031,
+            1766
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "玻璃ヲ以テ造レルナリ",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            876,
+            1873
+          ],
+          [
+            876,
+            2313
+          ],
+          [
+            986,
+            1873
+          ],
+          [
+            986,
+            2313
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            863,
+            923
+          ],
+          [
+            863,
+            2386
+          ],
+          [
+            966,
+            923
+          ],
+          [
+            966,
+            2386
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            741,
+            1582
+          ],
+          [
+            741,
+            2430
+          ],
+          [
+            817,
+            1582
+          ],
+          [
+            817,
+            2430
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "〇此玻璃杯ハ「シヤンパン」ヲ飲ニ用ユ「シヤ",
+        "isTextline": "true",
+        "confidence": 0.6
+      },
+      {
+        "boundingBox": [
+          [
+            695,
+            888
+          ],
+          [
+            695,
+            1448
+          ],
+          [
+            779,
+            888
+          ],
+          [
+            779,
+            1448
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○此玻璃杯ハ白葡萄",
+        "isTextline": "true",
+        "confidence": 0.5
+      },
+      {
+        "boundingBox": [
+          [
+            641,
+            1649
+          ],
+          [
+            641,
+            2402
+          ],
+          [
+            705,
+            1649
+          ],
+          [
+            705,
+            2402
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "六ン」ハ沸騰甚シキ故ニ杯甚タ高シ",
+        "isTextline": "true",
+        "confidence": 0.69
+      },
+      {
+        "boundingBox": [
+          [
+            607,
+            887
+          ],
+          [
+            607,
+            2424
+          ],
+          [
+            688,
+            887
+          ],
+          [
+            688,
+            2424
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "酒ヲ飲ムニ用ユ六匹ハ沸騰甚シキ故ニ何甚ク高シ",
+        "isTextline": "true",
+        "confidence": 0.417
+      },
+      {
+        "boundingBox": [
+          [
+            592,
+            912
+          ],
+          [
+            592,
+            1332
+          ],
+          [
+            671,
+            912
+          ],
+          [
+            671,
+            1332
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "酒ヲ飲ムニ用ユ",
+        "isTextline": "true",
+        "confidence": 0.747
+      },
+      {
+        "boundingBox": [
+          [
+            482,
+            1189
+          ],
+          [
+            482,
+            1410
+          ],
+          [
+            531,
+            1189
+          ],
+          [
+            531,
+            1410
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.338
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_018.jpg",
+    "img_name": "page_018.jpg"
+  }
+}

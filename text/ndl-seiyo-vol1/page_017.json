@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2867,
+            875
+          ],
+          [
+            2867,
+            2447
+          ],
+          [
+            2965,
+            875
+          ],
+          [
+            2965,
+            2447
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "「イ」ノ微備ハ芥子ヲ水ヲ以テ溶觧セシメテ此器ヘ入ルヘシ佛國ニテハ酸ヲ以テ",
+        "isTextline": "true",
+        "confidence": 0.695
+      },
+      {
+        "boundingBox": [
+          [
+            2778,
+            872
+          ],
+          [
+            2778,
+            2432
+          ],
+          [
+            2862,
+            872
+          ],
+          [
+            2862,
+            2432
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "溶解セシメシヲ佳トス此芥子ハ舶来ノ品ヲ用ユベン我國ノ品ハ癒ニシテ",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            2682,
+            856
+          ],
+          [
+            2682,
+            2453
+          ],
+          [
+            2774,
+            856
+          ],
+          [
+            2774,
+            2453
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "用ニ當ラズ用ユルトキハ図ノ鑷子ノ口ニアル小匙子ニテ食セント欲スルモノヽ端ヘ",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            2575,
+            887
+          ],
+          [
+            2575,
+            1149
+          ],
+          [
+            2638,
+            887
+          ],
+          [
+            2638,
+            1149
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "置クベシ「ロ」ハ",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            2478,
+            887
+          ],
+          [
+            2478,
+            1161
+          ],
+          [
+            2553,
+            887
+          ],
+          [
+            2553,
+            1161
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "胡椒ヲ入ルベシ",
+        "isTextline": "true",
+        "confidence": 0.743
+      },
+      {
+        "boundingBox": [
+          [
+            2385,
+            895
+          ],
+          [
+            2385,
+            1153
+          ],
+          [
+            2448,
+            895
+          ],
+          [
+            2448,
+            1153
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "食物ニ點スル",
+        "isTextline": "true",
+        "confidence": 0.722
+      },
+      {
+        "boundingBox": [
+          [
+            2288,
+            890
+          ],
+          [
+            2288,
+            1371
+          ],
+          [
+            2354,
+            890
+          ],
+          [
+            2354,
+            1371
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "トキハ上部ノ微ナル穴ヨリ",
+        "isTextline": "true",
+        "confidence": 0.695
+      },
+      {
+        "boundingBox": [
+          [
+            2351,
+            1960
+          ],
+          [
+            2351,
+            2415
+          ],
+          [
+            2423,
+            1960
+          ],
+          [
+            2423,
+            2415
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "楊子ハ食ヲ了テ後ニ",
+        "isTextline": "true",
+        "confidence": 0.731
+      },
+      {
+        "boundingBox": [
+          [
+            2282,
+            1970
+          ],
+          [
+            2282,
+            2279
+          ],
+          [
+            2343,
+            1970
+          ],
+          [
+            2343,
+            2279
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ニ案ニ上スベシ",
+        "isTextline": "true",
+        "confidence": 0.538
+      },
+      {
+        "boundingBox": [
+          [
+            2195,
+            878
+          ],
+          [
+            2195,
+            1576
+          ],
+          [
+            2255,
+            878
+          ],
+          [
+            2255,
+            1576
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "振出スベシ「ハ一ハ醤油ナリ此品ハ我",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            2104,
+            886
+          ],
+          [
+            2104,
+            2460
+          ],
+          [
+            2186,
+            886
+          ],
+          [
+            2186,
+            2460
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "国ニ有セズ我醤油ヨリ上品トス舶来ノ品ヲ用ユベシ「二」ハ酸ナリ我国ノ品",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            2020,
+            869
+          ],
+          [
+            2020,
+            2470
+          ],
+          [
+            2107,
+            869
+          ],
+          [
+            2107,
+            2470
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ハ佳ナラス舶来ノ品ヲ用ユベシ「ホ」ハ「サルデ」油ト云モノナリ我國ニ有ヒス舶",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            1943,
+            871
+          ],
+          [
+            1943,
+            2139
+          ],
+          [
+            2013,
+            871
+          ],
+          [
+            2013,
+            2139
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "来ヲ用ユベシ此六品ハ會食ヲ始メザル前ニ案ヘ上スベシ",
+        "isTextline": "true",
+        "confidence": 0.739
+      },
+      {
+        "boundingBox": [
+          [
+            1926,
+            1364
+          ],
+          [
+            1926,
+            1592
+          ],
+          [
+            1974,
+            1364
+          ],
+          [
+            1974,
+            1592
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ヨリアウマリタダ",
+        "isTextline": "true",
+        "confidence": 0.462
+      },
+      {
+        "boundingBox": [
+          [
+            1499,
+            839
+          ],
+          [
+            1499,
+            2508
+          ],
+          [
+            1582,
+            839
+          ],
+          [
+            1582,
+            2508
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "此図ハ玻堺抔ニ口拭ヒテ盛リタ上ノ圖ト同シ口拭ナリ此レハ木綿",
+        "isTextline": "true",
+        "confidence": 0.592
+      },
+      {
+        "boundingBox": [
+          [
+            1395,
+            866
+          ],
+          [
+            1395,
+            2400
+          ],
+          [
+            1475,
+            866
+          ],
+          [
+            1475,
+            2400
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ルナリ賓客アルトキ或ハ「スメンテー」ヲ折リ銀又ハ破又",
+        "isTextline": "true",
+        "confidence": 0.484
+      },
+      {
+        "boundingBox": [
+          [
+            1297,
+            891
+          ],
+          [
+            1297,
+            2196
+          ],
+          [
+            1371,
+            891
+          ],
+          [
+            1371,
+            2196
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ノ晝食ノ一ツヽ",
+        "isTextline": "true",
+        "confidence": 0.456
+      },
+      {
+        "boundingBox": [
+          [
+            1285,
+            885
+          ],
+          [
+            1285,
+            1117
+          ],
+          [
+            1365,
+            885
+          ],
+          [
+            1365,
+            1117
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ノ晝食ノ",
+        "isTextline": "true",
+        "confidence": 0.579
+      },
+      {
+        "boundingBox": [
+          [
+            1192,
+            887
+          ],
+          [
+            1192,
+            1165
+          ],
+          [
+            1255,
+            887
+          ],
+          [
+            1255,
+            1165
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "キニ此ヲ用",
+        "isTextline": "true",
+        "confidence": 0.582
+      },
+      {
+        "boundingBox": [
+          [
+            1195,
+            1826
+          ],
+          [
+            1195,
+            2183
+          ],
+          [
+            1266,
+            1826
+          ],
+          [
+            1266,
+            2183
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "噐ニテ造リタル塩",
+        "isTextline": "true",
+        "confidence": 0.553
+      },
+      {
+        "boundingBox": [
+          [
+            1088,
+            892
+          ],
+          [
+            1088,
+            1179
+          ],
+          [
+            1155,
+            892
+          ],
+          [
+            1155,
+            1179
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ユル人モアリ",
+        "isTextline": "true",
+        "confidence": 0.683
+      },
+      {
+        "boundingBox": [
+          [
+            1082,
+            1823
+          ],
+          [
+            1082,
+            2184
+          ],
+          [
+            1160,
+            1823
+          ],
+          [
+            1160,
+            2184
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "個ノ管ヘ援キ洞",
+        "isTextline": "true",
+        "confidence": 0.583
+      },
+      {
+        "boundingBox": [
+          [
+            972,
+            1829
+          ],
+          [
+            972,
+            2186
+          ],
+          [
+            1051,
+            1829
+          ],
+          [
+            1051,
+            2186
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "シ置キ食按ニ就",
+        "isTextline": "true",
+        "confidence": 0.672
+      },
+      {
+        "boundingBox": [
+          [
+            868,
+            859
+          ],
+          [
+            868,
+            2487
+          ],
+          [
+            950,
+            859
+          ],
+          [
+            950,
+            2487
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "温器ハ玻璃ニテ製シタルトキニ之ヲ抜キ膝ノ上ヘ覆ノ上ヘ覆フベシ",
+        "isTextline": "true",
+        "confidence": 0.57
+      },
+      {
+        "boundingBox": [
+          [
+            856,
+            884
+          ],
+          [
+            856,
+            1415
+          ],
+          [
+            942,
+            884
+          ],
+          [
+            942,
+            1415
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "塩器ハ玻璃ニテ製シタル",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            760,
+            1817
+          ],
+          [
+            760,
+            2460
+          ],
+          [
+            835,
+            1817
+          ],
+          [
+            835,
+            2460
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "則千平常一家内ノ食場ニ",
+        "isTextline": "true",
+        "confidence": 0.657
+      },
+      {
+        "boundingBox": [
+          [
+            749,
+            884
+          ],
+          [
+            749,
+            1420
+          ],
+          [
+            822,
+            884
+          ],
+          [
+            822,
+            1420
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "モノアリ水晶ヲ用ルヿ佳",
+        "isTextline": "true",
+        "confidence": 0.744
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            881
+          ],
+          [
+            643,
+            1436
+          ],
+          [
+            713,
+            881
+          ],
+          [
+            713,
+            1436
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ナリ塩ハ舶来ノ品ヲ用ズシ",
+        "isTextline": "true",
+        "confidence": 0.767
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            1845
+          ],
+          [
+            660,
+            1949
+          ],
+          [
+            710,
+            1845
+          ],
+          [
+            710,
+            1949
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "用ユ",
+        "isTextline": "true",
+        "confidence": 0.658
+      },
+      {
+        "boundingBox": [
+          [
+            471,
+            1204
+          ],
+          [
+            471,
+            1430
+          ],
+          [
+            528,
+            1204
+          ],
+          [
+            528,
+            1430
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.474
+      },
+      {
+        "boundingBox": [
+          [
+            463,
+            1220
+          ],
+          [
+            463,
+            2219
+          ],
+          [
+            507,
+            1220
+          ],
+          [
+            507,
+            2219
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "者之上",
+        "isTextline": "true",
+        "confidence": 0.379
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_017.jpg",
+    "img_name": "page_017.jpg"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            500,
+            10
+          ],
+          [
+            500,
+            82
+          ],
+          [
+            507,
+            10
+          ],
+          [
+            507,
+            82
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.639
+      },
+      {
+        "boundingBox": [
+          [
+            400,
+            266
+          ],
+          [
+            400,
+            299
+          ],
+          [
+            423,
+            266
+          ],
+          [
+            423,
+            299
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "序",
+        "isTextline": "true",
+        "confidence": 0.681
+      },
+      {
+        "boundingBox": [
+          [
+            343,
+            177
+          ],
+          [
+            343,
+            584
+          ],
+          [
+            363,
+            177
+          ],
+          [
+            363,
+            584
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "主婦が一家の主宰者たることは、こゝに云ふまでも",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            305,
+            160
+          ],
+          [
+            305,
+            589
+          ],
+          [
+            325,
+            160
+          ],
+          [
+            325,
+            589
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ございませんが、別けて一家の主婦たるものが、其最",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            285,
+            492
+          ],
+          [
+            285,
+            576
+          ],
+          [
+            294,
+            492
+          ],
+          [
+            294,
+            576
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "すなはだいところ",
+        "isTextline": "true",
+        "confidence": 0.465
+      },
+      {
+        "boundingBox": [
+          [
+            266,
+            158
+          ],
+          [
+            266,
+            586
+          ],
+          [
+            286,
+            158
+          ],
+          [
+            286,
+            586
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "も意を注ぐべきは臺所のそれであります。即ち臺所は",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            228,
+            158
+          ],
+          [
+            228,
+            584
+          ],
+          [
+            248,
+            158
+          ],
+          [
+            248,
+            584
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "下女の司るべき所である、と放任して顧みないやうな",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            190,
+            161
+          ],
+          [
+            190,
+            583
+          ],
+          [
+            211,
+            161
+          ],
+          [
+            211,
+            583
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "主婦ならば、その人は主婦としての資格に缺けて居る",
+        "isTextline": "true",
+        "confidence": 0.82
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_002.jpg",
+    "img_name": "page_002.jpg"
+  }
+}

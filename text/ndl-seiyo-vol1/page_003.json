@@ -1,0 +1,187 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2950,
+            255
+          ],
+          [
+            2950,
+            2704
+          ],
+          [
+            3028,
+            255
+          ],
+          [
+            3028,
+            2704
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            1094,
+            1191
+          ],
+          [
+            1094,
+            1556
+          ],
+          [
+            1169,
+            1191
+          ],
+          [
+            1169,
+            1556
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "十一日",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            965,
+            2382
+          ],
+          [
+            965,
+            2434
+          ],
+          [
+            994,
+            2382
+          ],
+          [
+            994,
+            2434
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "□□□□□□□□",
+        "isTextline": "true",
+        "confidence": 0.371
+      },
+      {
+        "boundingBox": [
+          [
+            366,
+            1065
+          ],
+          [
+            366,
+            1160
+          ],
+          [
+            416,
+            1065
+          ],
+          [
+            416,
+            1160
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "序",
+        "isTextline": "true",
+        "confidence": 0.41
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            314
+          ],
+          [
+            326,
+            2348
+          ],
+          [
+            372,
+            314
+          ],
+          [
+            372,
+            2348
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            329,
+            390
+          ],
+          [
+            329,
+            2674
+          ],
+          [
+            387,
+            390
+          ],
+          [
+            387,
+            2674
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.41
+      },
+      {
+        "boundingBox": [
+          [
+            281,
+            447
+          ],
+          [
+            281,
+            613
+          ],
+          [
+            312,
+            447
+          ],
+          [
+            312,
+            613
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "同断同所以上",
+        "isTextline": "true",
+        "confidence": 0.331
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_003.jpg",
+    "img_name": "page_003.jpg"
+  }
+}

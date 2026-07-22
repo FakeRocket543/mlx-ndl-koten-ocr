@@ -1,0 +1,412 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2748,
+            1710
+          ],
+          [
+            2748,
+            2356
+          ],
+          [
+            2835,
+            1710
+          ],
+          [
+            2835,
+            2356
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "銕鍋ハ魚ノ形チヲ存シ",
+        "isTextline": "true",
+        "confidence": 0.486
+      },
+      {
+        "boundingBox": [
+          [
+            2722,
+            1231
+          ],
+          [
+            2722,
+            1559
+          ],
+          [
+            2803,
+            1231
+          ],
+          [
+            2803,
+            1559
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "落シ銕葉",
+        "isTextline": "true",
+        "confidence": 0.551
+      },
+      {
+        "boundingBox": [
+          [
+            2717,
+            823
+          ],
+          [
+            2717,
+            1564
+          ],
+          [
+            2792,
+            823
+          ],
+          [
+            2792,
+            1564
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "蓋銕葉落シ銕葉",
+        "isTextline": "true",
+        "confidence": 0.34
+      },
+      {
+        "boundingBox": [
+          [
+            2710,
+            836
+          ],
+          [
+            2710,
+            1111
+          ],
+          [
+            2796,
+            836
+          ],
+          [
+            2796,
+            1111
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "蓋銕葉",
+        "isTextline": "true",
+        "confidence": 0.595
+      },
+      {
+        "boundingBox": [
+          [
+            2643,
+            1246
+          ],
+          [
+            2643,
+            1504
+          ],
+          [
+            2689,
+            1246
+          ],
+          [
+            2689,
+            1504
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "二",
+        "isTextline": "true",
+        "confidence": 0.352
+      },
+      {
+        "boundingBox": [
+          [
+            2670,
+            2130
+          ],
+          [
+            2670,
+            2350
+          ],
+          [
+            2729,
+            2130
+          ],
+          [
+            2729,
+            2350
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "テ烹ルニ",
+        "isTextline": "true",
+        "confidence": 0.501
+      },
+      {
+        "boundingBox": [
+          [
+            2585,
+            2189
+          ],
+          [
+            2585,
+            2322
+          ],
+          [
+            2641,
+            2189
+          ],
+          [
+            2641,
+            2322
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "用ユ",
+        "isTextline": "true",
+        "confidence": 0.52
+      },
+      {
+        "boundingBox": [
+          [
+            1452,
+            634
+          ],
+          [
+            1452,
+            717
+          ],
+          [
+            1524,
+            634
+          ],
+          [
+            1524,
+            717
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "関",
+        "isTextline": "true",
+        "confidence": 0.516
+      },
+      {
+        "boundingBox": [
+          [
+            1405,
+            1087
+          ],
+          [
+            1405,
+            1682
+          ],
+          [
+            1501,
+            1087
+          ],
+          [
+            1501,
+            1682
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "「シウノ」石炭ヲ銕ノ",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            1292,
+            1196
+          ],
+          [
+            1292,
+            1684
+          ],
+          [
+            1386,
+            1196
+          ],
+          [
+            1386,
+            1684
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "戸内ニ入ルニ用ユ",
+        "isTextline": "true",
+        "confidence": 0.675
+      },
+      {
+        "boundingBox": [
+          [
+            1144,
+            2112
+          ],
+          [
+            1144,
+            2378
+          ],
+          [
+            1220,
+            2112
+          ],
+          [
+            1220,
+            2378
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "火箸我",
+        "isTextline": "true",
+        "confidence": 0.692
+      },
+      {
+        "boundingBox": [
+          [
+            1029,
+            2107
+          ],
+          [
+            1029,
+            2365
+          ],
+          [
+            1117,
+            2107
+          ],
+          [
+            1117,
+            2365
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "カ缺ミノ",
+        "isTextline": "true",
+        "confidence": 0.573
+      },
+      {
+        "boundingBox": [
+          [
+            922,
+            2121
+          ],
+          [
+            922,
+            2235
+          ],
+          [
+            994,
+            2121
+          ],
+          [
+            994,
+            2235
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "如シ",
+        "isTextline": "true",
+        "confidence": 0.512
+      },
+      {
+        "boundingBox": [
+          [
+            406,
+            1159
+          ],
+          [
+            406,
+            1382
+          ],
+          [
+            463,
+            1159
+          ],
+          [
+            463,
+            1382
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.642
+      },
+      {
+        "boundingBox": [
+          [
+            377,
+            341
+          ],
+          [
+            377,
+            1227
+          ],
+          [
+            410,
+            341
+          ],
+          [
+            410,
+            1227
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一一一一一一一一、、、、、、、、、、、、、一一一、一、一",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            410,
+            1989
+          ],
+          [
+            410,
+            2167
+          ],
+          [
+            458,
+            1989
+          ],
+          [
+            458,
+            2167
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "○七、",
+        "isTextline": "true",
+        "confidence": 0.302
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_015.jpg",
+    "img_name": "page_015.jpg"
+  }
+}

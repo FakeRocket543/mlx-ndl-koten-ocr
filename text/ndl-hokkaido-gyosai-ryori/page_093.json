@@ -1,0 +1,837 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            866,
+            98
+          ],
+          [
+            866,
+            725
+          ],
+          [
+            883,
+            98
+          ],
+          [
+            883,
+            725
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一、、一一、、、、、、一一一一一",
+        "isTextline": "true",
+        "confidence": 0.566
+      },
+      {
+        "boundingBox": [
+          [
+            842,
+            224
+          ],
+          [
+            842,
+            298
+          ],
+          [
+            852,
+            224
+          ],
+          [
+            852,
+            298
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "浅耳紙理",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            840,
+            208
+          ],
+          [
+            840,
+            301
+          ],
+          [
+            850,
+            208
+          ],
+          [
+            850,
+            301
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "同郡郡野郡郡",
+        "isTextline": "true",
+        "confidence": 0.348
+      },
+      {
+        "boundingBox": [
+          [
+            838,
+            528
+          ],
+          [
+            838,
+            555
+          ],
+          [
+            848,
+            528
+          ],
+          [
+            848,
+            555
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一五六",
+        "isTextline": "true",
+        "confidence": 0.585
+      },
+      {
+        "boundingBox": [
+          [
+            814,
+            187
+          ],
+          [
+            814,
+            638
+          ],
+          [
+            832,
+            187
+          ],
+          [
+            832,
+            638
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "汁丈を鍋に入れて火にかける、さすれば煮えるに従ひ、青身が上に浮ぶ、そして人",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            793,
+            184
+          ],
+          [
+            793,
+            644
+          ],
+          [
+            811,
+            184
+          ],
+          [
+            811,
+            644
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "煮え上る所を下して、裏測の上に布巾を敷き、其上に金杓子で青身を掬ひ上げる、",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            182
+          ],
+          [
+            771,
+            649
+          ],
+          [
+            790,
+            182
+          ],
+          [
+            790,
+            649
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "水気は下に落ち、青い處が布巾に変る、之を流し物、金剛の衣などの色に用ひて結",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            752,
+            184
+          ],
+          [
+            752,
+            555
+          ],
+          [
+            768,
+            184
+          ],
+          [
+            768,
+            555
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "構である、衛生上又適合した色付法であつて、之を育ぬたといふ。",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            721,
+            264
+          ],
+          [
+            721,
+            501
+          ],
+          [
+            736,
+            264
+          ],
+          [
+            736,
+            501
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○スピナーヂ菠恭章",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            688,
+            191
+          ],
+          [
+            688,
+            646
+          ],
+          [
+            704,
+            191
+          ],
+          [
+            704,
+            646
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "スピナーデとは満晨草のことである先づ蓑浅草をよく洗ひ、沸騰せる塩湯で茹で",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            665,
+            187
+          ],
+          [
+            665,
+            647
+          ],
+          [
+            684,
+            187
+          ],
+          [
+            684,
+            647
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "直に水に入れて冷却し、堅く水気を搾り、細かに刻み、摺鉢にて摺り、裏漉にかけ",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            644,
+            183
+          ],
+          [
+            644,
+            648
+          ],
+          [
+            662,
+            183
+          ],
+          [
+            662,
+            648
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "それよりスチュー釜に大声に二昇のバターを加へ、中火に架け、煮落して複雑草を",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            623,
+            185
+          ],
+          [
+            623,
+            646
+          ],
+          [
+            641,
+            185
+          ],
+          [
+            641,
+            646
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "入れ、塩間椒に五勺の牛乳を混め、たえずかきまはし、十分間ほども込みて、茹で",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            602,
+            187
+          ],
+          [
+            602,
+            647
+          ],
+          [
+            620,
+            187
+          ],
+          [
+            620,
+            647
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "鶏卵の殻を剥き、二三分の厚さに幅切りにして、且に盛り、その上にかけて出すの",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            588,
+            187
+          ],
+          [
+            588,
+            233
+          ],
+          [
+            598,
+            187
+          ],
+          [
+            598,
+            233
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "である。",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            550,
+            231
+          ],
+          [
+            550,
+            404
+          ],
+          [
+            568,
+            231
+          ],
+          [
+            568,
+            404
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "(一四)胡蘿蔔料理",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            452,
+            267
+          ],
+          [
+            452,
+            430
+          ],
+          [
+            462,
+            267
+          ],
+          [
+            462,
+            430
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "二九二九・二九二",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            438,
+            263
+          ],
+          [
+            438,
+            433
+          ],
+          [
+            455,
+            263
+          ],
+          [
+            455,
+            433
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○胡蘿蔔甘露梅の仕方",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            407,
+            186
+          ],
+          [
+            407,
+            649
+          ],
+          [
+            423,
+            186
+          ],
+          [
+            423,
+            649
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "胡蘿蔔を丸く梅干位の大きさに切り剥いたものを三合、之を湯煮して水を換へる",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            385,
+            187
+          ],
+          [
+            385,
+            642
+          ],
+          [
+            402,
+            187
+          ],
+          [
+            402,
+            642
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "こと二十回位で、期蘿蔔の香氣は取れる、後ち鍋に入れて味醂一合白砂糖三十目、",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            364,
+            186
+          ],
+          [
+            364,
+            645
+          ],
+          [
+            381,
+            186
+          ],
+          [
+            381,
+            645
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "水五勺、紅を梅干の色合に見合して入れる、之に梅酢(梅干の汁」と声菌の紫",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            342,
+            181
+          ],
+          [
+            342,
+            650
+          ],
+          [
+            359,
+            181
+          ],
+          [
+            359,
+            650
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "じくを取り棄許も)とを入れ、共に中火に掛けて煮込むこと三十分間、汁が",
+        "isTextline": "true",
+        "confidence": 0.906
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            186
+          ],
+          [
+            321,
+            647
+          ],
+          [
+            338,
+            186
+          ],
+          [
+            338,
+            647
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "たならば好い、此は焼肴、老者の付合せ、又は口取に好い、皿に盛るや三個に紫蘇",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            300,
+            182
+          ],
+          [
+            300,
+            651
+          ],
+          [
+            316,
+            182
+          ],
+          [
+            316,
+            651
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "を添へて付けると、梅干と何等変つた處がなく、そして種子のない處が、中々の興",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            280,
+            187
+          ],
+          [
+            280,
+            207
+          ],
+          [
+            293,
+            187
+          ],
+          [
+            293,
+            207
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "味。",
+        "isTextline": "true",
+        "confidence": 0.655
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            199
+          ],
+          [
+            271,
+            230
+          ],
+          [
+            278,
+            199
+          ],
+          [
+            278,
+            230
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一二二一",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            257,
+            194
+          ],
+          [
+            257,
+            645
+          ],
+          [
+            273,
+            194
+          ],
+          [
+            273,
+            645
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "胡粟荷は別に記すほどの料理法はないが、付合せには日本料理、西洋料理の内色",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            236,
+            183
+          ],
+          [
+            236,
+            569
+          ],
+          [
+            251,
+            183
+          ],
+          [
+            251,
+            569
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "々あること、前來述べ來つた通りであるから茲には羚すことにする。",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            203,
+            266
+          ],
+          [
+            203,
+            537
+          ],
+          [
+            220,
+            266
+          ],
+          [
+            220,
+            537
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "○スチユー、キヤロツト(胡蘿蔔)",
+        "isTextline": "true",
+        "confidence": 0.676
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            194
+          ],
+          [
+            171,
+            655
+          ],
+          [
+            187,
+            194
+          ],
+          [
+            187,
+            655
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "キヤロツトとは河蘿蔔のことで、先づ胡蘿蔔を乗と根端とを切り、皮を割き、適",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            150,
+            225
+          ],
+          [
+            150,
+            294
+          ],
+          [
+            161,
+            225
+          ],
+          [
+            161,
+            294
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "同郡荷料理",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            150,
+            528
+          ],
+          [
+            150,
+            556
+          ],
+          [
+            161,
+            528
+          ],
+          [
+            161,
+            556
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "一四七",
+        "isTextline": "true",
+        "confidence": 0.614
+      },
+      {
+        "boundingBox": [
+          [
+            118,
+            92
+          ],
+          [
+            118,
+            715
+          ],
+          [
+            131,
+            92
+          ],
+          [
+            131,
+            715
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "一、一二、、、、、、、、、、、、、、、、、、、、、、、、、、七七、七七、七六、七六、七七、七六、七六、七六、",
+        "isTextline": "true",
+        "confidence": 0.528
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_093.jpg",
+    "img_name": "page_093.jpg"
+  }
+}

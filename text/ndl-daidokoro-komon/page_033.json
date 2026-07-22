@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            759,
+            152
+          ],
+          [
+            759,
+            168
+          ],
+          [
+            774,
+            152
+          ],
+          [
+            774,
+            168
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "斑",
+        "isTextline": "true",
+        "confidence": 0.379
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            152
+          ],
+          [
+            809,
+            166
+          ],
+          [
+            824,
+            152
+          ],
+          [
+            824,
+            166
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "56",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            151
+          ],
+          [
+            703,
+            167
+          ],
+          [
+            717,
+            151
+          ],
+          [
+            717,
+            167
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.35
+      },
+      {
+        "boundingBox": [
+          [
+            650,
+            149
+          ],
+          [
+            650,
+            166
+          ],
+          [
+            665,
+            149
+          ],
+          [
+            665,
+            166
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧問",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            598,
+            149
+          ],
+          [
+            598,
+            166
+          ],
+          [
+            611,
+            149
+          ],
+          [
+            611,
+            166
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            814,
+            198
+          ],
+          [
+            814,
+            643
+          ],
+          [
+            834,
+            198
+          ],
+          [
+            834,
+            643
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "したものに改良したいと云ふ考へがうかむことだらうと",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            203
+          ],
+          [
+            798,
+            219
+          ],
+          [
+            807,
+            203
+          ],
+          [
+            807,
+            219
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "而も",
+        "isTextline": "true",
+        "confidence": 0.418
+      },
+      {
+        "boundingBox": [
+          [
+            782,
+            201
+          ],
+          [
+            782,
+            281
+          ],
+          [
+            799,
+            201
+          ],
+          [
+            799,
+            281
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "思ひます。",
+        "isTextline": "true",
+        "confidence": 0.623
+      },
+      {
+        "boundingBox": [
+          [
+            746,
+            203
+          ],
+          [
+            746,
+            642
+          ],
+          [
+            767,
+            203
+          ],
+          [
+            767,
+            642
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "けれどもどう云ふものか我が國の臺所には、之迄の弊",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            711,
+            193
+          ],
+          [
+            711,
+            631
+          ],
+          [
+            730,
+            193
+          ],
+          [
+            730,
+            631
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "習が残つて居て、兎角等閑にされて居るやうですから、",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            677,
+            193
+          ],
+          [
+            677,
+            629
+          ],
+          [
+            697,
+            193
+          ],
+          [
+            697,
+            629
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "自然改良道具の買ひ入れにまでも影響して居りますが、",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            199
+          ],
+          [
+            660,
+            628
+          ],
+          [
+            673,
+            199
+          ],
+          [
+            673,
+            628
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "もはやぶんめいふうべん?さ、せいてきだいでころかいうこういでやうあう",
+        "isTextline": "true",
+        "confidence": 0.448
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            194
+          ],
+          [
+            643,
+            638
+          ],
+          [
+            662,
+            194
+          ],
+          [
+            662,
+            638
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "最早文明風の便利な衛生的臺所に改良する以上は、妙な",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            192
+          ],
+          [
+            609,
+            641
+          ],
+          [
+            628,
+            192
+          ],
+          [
+            628,
+            641
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ところへ外見を張る考へを廃して、出來得るだけ臺所道",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            577,
+            193
+          ],
+          [
+            577,
+            509
+          ],
+          [
+            593,
+            193
+          ],
+          [
+            593,
+            509
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "具の改良にも心を注がれたいものです。",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            542,
+            208
+          ],
+          [
+            542,
+            634
+          ],
+          [
+            560,
+            208
+          ],
+          [
+            560,
+            634
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "尤も一時に悉く改良すると云ふことは出來ないでせ",
+        "isTextline": "true",
+        "confidence": 0.767
+      },
+      {
+        "boundingBox": [
+          [
+            470,
+            97
+          ],
+          [
+            470,
+            702
+          ],
+          [
+            484,
+            97
+          ],
+          [
+            484,
+            702
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一〇、、、、、、、、〇〇、〇〇〇、〇〇、〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇〇〇、〇〇、、〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            144
+          ],
+          [
+            345,
+            160
+          ],
+          [
+            359,
+            144
+          ],
+          [
+            359,
+            160
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "斑",
+        "isTextline": "true",
+        "confidence": 0.348
+      },
+      {
+        "boundingBox": [
+          [
+            396,
+            188
+          ],
+          [
+            396,
+            637
+          ],
+          [
+            417,
+            188
+          ],
+          [
+            417,
+            637
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "うから、その中での最も必要品から漸次に、事情の許す",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            381,
+            192
+          ],
+          [
+            381,
+            355
+          ],
+          [
+            390,
+            192
+          ],
+          [
+            390,
+            355
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "はんろおいかいりようはか",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            363,
+            186
+          ],
+          [
+            363,
+            638
+          ],
+          [
+            384,
+            186
+          ],
+          [
+            384,
+            638
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "範園に於て改良を計りたいものです。舊來の臺所道具中",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            186
+          ],
+          [
+            330,
+            637
+          ],
+          [
+            349,
+            186
+          ],
+          [
+            349,
+            637
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "で、改良したいものは澤山ありますが、いまその最も重",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            192
+          ],
+          [
+            297,
+            414
+          ],
+          [
+            314,
+            192
+          ],
+          [
+            314,
+            414
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "なるものを掲げて見ませう。",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            294,
+            0
+          ],
+          [
+            294,
+            429
+          ],
+          [
+            311,
+            0
+          ],
+          [
+            311,
+            429
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "なるものを撰げて見ませう。",
+        "isTextline": "true",
+        "confidence": 0.346
+      },
+      {
+        "boundingBox": [
+          [
+            292,
+            144
+          ],
+          [
+            292,
+            159
+          ],
+          [
+            305,
+            144
+          ],
+          [
+            305,
+            159
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            262,
+            191
+          ],
+          [
+            262,
+            625
+          ],
+          [
+            281,
+            191
+          ],
+          [
+            281,
+            625
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "第一〔竈〕從來の日本竈は、火を焚く口が廣いために、",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            228,
+            192
+          ],
+          [
+            228,
+            629
+          ],
+          [
+            246,
+            192
+          ],
+          [
+            246,
+            629
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "折角燃して居る火氣が、ドン〳〵口の方から出てしまつ、",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            194,
+            193
+          ],
+          [
+            194,
+            634
+          ],
+          [
+            215,
+            193
+          ],
+          [
+            215,
+            634
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "て、非常に不経濟です。のみならず所謂一方口の竈です",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            161,
+            190
+          ],
+          [
+            161,
+            636
+          ],
+          [
+            180,
+            190
+          ],
+          [
+            180,
+            636
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "から、烟だの塵埃だのが立つて、天井は眞黒になり、臺",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            127,
+            191
+          ],
+          [
+            127,
+            413
+          ],
+          [
+            145,
+            191
+          ],
+          [
+            145,
+            413
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "所中塵埃だらけになります。",
+        "isTextline": "true",
+        "confidence": 0.731
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_033.jpg",
+    "img_name": "page_033.jpg"
+  }
+}

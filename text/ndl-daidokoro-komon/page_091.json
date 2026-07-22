@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            786,
+            130
+          ],
+          [
+            786,
+            148
+          ],
+          [
+            801,
+            130
+          ],
+          [
+            801,
+            148
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "鮭",
+        "isTextline": "true",
+        "confidence": 0.353
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            130
+          ],
+          [
+            831,
+            146
+          ],
+          [
+            853,
+            130
+          ],
+          [
+            853,
+            146
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "172",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            735,
+            131
+          ],
+          [
+            735,
+            148
+          ],
+          [
+            749,
+            131
+          ],
+          [
+            749,
+            148
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.382
+      },
+      {
+        "boundingBox": [
+          [
+            683,
+            130
+          ],
+          [
+            683,
+            148
+          ],
+          [
+            697,
+            130
+          ],
+          [
+            697,
+            148
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "職",
+        "isTextline": "true",
+        "confidence": 0.366
+      },
+      {
+        "boundingBox": [
+          [
+            631,
+            131
+          ],
+          [
+            631,
+            148
+          ],
+          [
+            645,
+            131
+          ],
+          [
+            645,
+            148
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.333
+      },
+      {
+        "boundingBox": [
+          [
+            844,
+            178
+          ],
+          [
+            844,
+            630
+          ],
+          [
+            866,
+            178
+          ],
+          [
+            866,
+            630
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "その他菓物の液や、煮た物が轉げたりするものです。こ",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            811,
+            175
+          ],
+          [
+            811,
+            628
+          ],
+          [
+            833,
+            175
+          ],
+          [
+            833,
+            628
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "れは一つは食べる人の心掛けにも依ることですが、何で",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            777,
+            175
+          ],
+          [
+            777,
+            629
+          ],
+          [
+            799,
+            175
+          ],
+          [
+            799,
+            629
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "も食事の時にシミをつけますれば、直ぐに塩か砂糖をそ",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            175
+          ],
+          [
+            744,
+            631
+          ],
+          [
+            764,
+            175
+          ],
+          [
+            764,
+            631
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "のシミの處へこすり込んで置いて、あとでアンモニアを",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            710,
+            174
+          ],
+          [
+            710,
+            629
+          ],
+          [
+            731,
+            174
+          ],
+          [
+            731,
+            629
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "少したらした水で洗へば宜いのです。若しアンモニアが",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            676,
+            173
+          ],
+          [
+            676,
+            620
+          ],
+          [
+            697,
+            173
+          ],
+          [
+            697,
+            620
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "無い場合には、硼砂を少しばかり熱いお湯で溶かして、",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            177
+          ],
+          [
+            643,
+            476
+          ],
+          [
+            662,
+            177
+          ],
+          [
+            662,
+            476
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "水へ混ぜて洗つても綺麗に落ちます。",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            181
+          ],
+          [
+            609,
+            620
+          ],
+          [
+            629,
+            181
+          ],
+          [
+            629,
+            620
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "〔菓物のシミ〕菓物のシミは中々落ち難いものですが、",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            575,
+            180
+          ],
+          [
+            575,
+            623
+          ],
+          [
+            596,
+            180
+          ],
+          [
+            596,
+            623
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "直ぐならばアンモニアを水へ滴らして洗へば宜しい。若",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            489,
+            9
+          ],
+          [
+            489,
+            83
+          ],
+          [
+            496,
+            9
+          ],
+          [
+            496,
+            83
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "{",
+        "isTextline": "true",
+        "confidence": 0.305
+      },
+      {
+        "boundingBox": [
+          [
+            305,
+            136
+          ],
+          [
+            305,
+            154
+          ],
+          [
+            318,
+            136
+          ],
+          [
+            318,
+            154
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.392
+      },
+      {
+        "boundingBox": [
+          [
+            251,
+            137
+          ],
+          [
+            251,
+            154
+          ],
+          [
+            266,
+            137
+          ],
+          [
+            266,
+            154
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.35
+      },
+      {
+        "boundingBox": [
+          [
+            201,
+            138
+          ],
+          [
+            201,
+            155
+          ],
+          [
+            215,
+            138
+          ],
+          [
+            215,
+            155
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.311
+      },
+      {
+        "boundingBox": [
+          [
+            411,
+            182
+          ],
+          [
+            411,
+            634
+          ],
+          [
+            439,
+            182
+          ],
+          [
+            439,
+            634
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "シ一日過ぎますれば、水の中へアンモニアと、お湯で溶",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            378,
+            180
+          ],
+          [
+            378,
+            634
+          ],
+          [
+            405,
+            180
+          ],
+          [
+            405,
+            634
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "かした硼砂を入れて、幾度も〳〵洗へば落ちます。同じ",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            343,
+            180
+          ],
+          [
+            343,
+            625
+          ],
+          [
+            371,
+            180
+          ],
+          [
+            371,
+            625
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "菓物の中でも柿の澁などは、隨分落ち難いものですが、",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            310,
+            181
+          ],
+          [
+            310,
+            634
+          ],
+          [
+            338,
+            181
+          ],
+          [
+            338,
+            634
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "これは白砂糖を擦りつけておいて、水で洗ひます。渋の",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            277,
+            188
+          ],
+          [
+            277,
+            427
+          ],
+          [
+            298,
+            188
+          ],
+          [
+            298,
+            427
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "シミも同じやうにするのです。",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            243,
+            185
+          ],
+          [
+            243,
+            634
+          ],
+          [
+            272,
+            185
+          ],
+          [
+            272,
+            634
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "〔油のシミ〕は揮發油を眞綿へつけて拭けば大概は取れ",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            210,
+            187
+          ],
+          [
+            210,
+            632
+          ],
+          [
+            236,
+            187
+          ],
+          [
+            236,
+            632
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "てしまひます。尚それでも取れないものは、ベンヂンと",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            176,
+            186
+          ],
+          [
+            176,
+            631
+          ],
+          [
+            204,
+            186
+          ],
+          [
+            204,
+            631
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "云ふ揮發性の藥で拭くのです。その拭き方は、最初吸取",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            141,
+            185
+          ],
+          [
+            141,
+            630
+          ],
+          [
+            171,
+            185
+          ],
+          [
+            171,
+            630
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "紙のやうなものでよく押して油氣を取り、そのあとへべ",
+        "isTextline": "true",
+        "confidence": 0.845
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_091.jpg",
+    "img_name": "page_091.jpg"
+  }
+}

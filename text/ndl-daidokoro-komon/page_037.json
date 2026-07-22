@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            756,
+            158
+          ],
+          [
+            756,
+            173
+          ],
+          [
+            770,
+            158
+          ],
+          [
+            770,
+            173
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "堀",
+        "isTextline": "true",
+        "confidence": 0.391
+      },
+      {
+        "boundingBox": [
+          [
+            704,
+            156
+          ],
+          [
+            704,
+            172
+          ],
+          [
+            718,
+            156
+          ],
+          [
+            718,
+            172
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.46
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            155
+          ],
+          [
+            652,
+            172
+          ],
+          [
+            667,
+            155
+          ],
+          [
+            667,
+            172
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.419
+      },
+      {
+        "boundingBox": [
+          [
+            600,
+            155
+          ],
+          [
+            600,
+            170
+          ],
+          [
+            614,
+            155
+          ],
+          [
+            614,
+            170
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.378
+      },
+      {
+        "boundingBox": [
+          [
+            829,
+            225
+          ],
+          [
+            829,
+            261
+          ],
+          [
+            839,
+            225
+          ],
+          [
+            839,
+            261
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "せいけつ",
+        "isTextline": "true",
+        "confidence": 0.427
+      },
+      {
+        "boundingBox": [
+          [
+            811,
+            206
+          ],
+          [
+            811,
+            649
+          ],
+          [
+            831,
+            206
+          ],
+          [
+            831,
+            649
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "く淸潔にして、一々一定の場所に置くことが必要であり",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            782,
+            209
+          ],
+          [
+            782,
+            252
+          ],
+          [
+            797,
+            209
+          ],
+          [
+            797,
+            252
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ます。",
+        "isTextline": "true",
+        "confidence": 0.745
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            207
+          ],
+          [
+            744,
+            653
+          ],
+          [
+            764,
+            207
+          ],
+          [
+            764,
+            653
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "第三〔米櫃〕従来の米櫃〕従来の米極のやうなもので、上",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            711,
+            204
+          ],
+          [
+            711,
+            651
+          ],
+          [
+            730,
+            204
+          ],
+          [
+            730,
+            651
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "から蓋をするやうになつて居りますが、これは上から米",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            677,
+            201
+          ],
+          [
+            677,
+            648
+          ],
+          [
+            697,
+            201
+          ],
+          [
+            697,
+            648
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "を取つて行くのですから、下の方の米はいつまでも下の",
+        "isTextline": "true",
+        "confidence": 0.903
+      },
+      {
+        "boundingBox": [
+          [
+            643,
+            200
+          ],
+          [
+            643,
+            647
+          ],
+          [
+            662,
+            200
+          ],
+          [
+            662,
+            647
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "方に附着して古くなり、遂には虫が生くやうなことがあ",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            199
+          ],
+          [
+            609,
+            646
+          ],
+          [
+            630,
+            199
+          ],
+          [
+            630,
+            646
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ります。ですから漏斗のやうなものにして、下の方を捻",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            574,
+            200
+          ],
+          [
+            574,
+            644
+          ],
+          [
+            595,
+            200
+          ],
+          [
+            595,
+            644
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ぢれば、下から米の出るやうにすれば、雨繰りに下から",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            540,
+            197
+          ],
+          [
+            540,
+            645
+          ],
+          [
+            559,
+            197
+          ],
+          [
+            559,
+            645
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "と出て行きますから、底の方に古米の溜まる憂ひもなく、",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            403,
+            197
+          ],
+          [
+            403,
+            648
+          ],
+          [
+            429,
+            197
+          ],
+          [
+            429,
+            648
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "つた米櫃に糠の巻くやうなこともありませんから、自然鼠",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            361,
+            149
+          ],
+          [
+            361,
+            165
+          ],
+          [
+            376,
+            149
+          ],
+          [
+            376,
+            165
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "窟",
+        "isTextline": "true",
+        "confidence": 0.34
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            148
+          ],
+          [
+            309,
+            165
+          ],
+          [
+            324,
+            148
+          ],
+          [
+            324,
+            165
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.333
+      },
+      {
+        "boundingBox": [
+          [
+            259,
+            146
+          ],
+          [
+            259,
+            163
+          ],
+          [
+            273,
+            146
+          ],
+          [
+            273,
+            163
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.409
+      },
+      {
+        "boundingBox": [
+          [
+            208,
+            145
+          ],
+          [
+            208,
+            160
+          ],
+          [
+            220,
+            145
+          ],
+          [
+            220,
+            160
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.334
+      },
+      {
+        "boundingBox": [
+          [
+            373,
+            198
+          ],
+          [
+            373,
+            493
+          ],
+          [
+            394,
+            198
+          ],
+          [
+            394,
+            493
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "に噛られるやうな心配もありません。",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            334,
+            194
+          ],
+          [
+            334,
+            643
+          ],
+          [
+            362,
+            194
+          ],
+          [
+            362,
+            643
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "第四の傳芥箱〕塵芥は一種の傅染病媒介物とまで大家の",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            301,
+            196
+          ],
+          [
+            301,
+            639
+          ],
+          [
+            327,
+            196
+          ],
+          [
+            327,
+            639
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "唱道される程ですから、孰れの家庭でもこの塵芥には非",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            276,
+            194
+          ],
+          [
+            276,
+            320
+          ],
+          [
+            295,
+            194
+          ],
+          [
+            295,
+            320
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "常の注意を拂つ",
+        "isTextline": "true",
+        "confidence": 0.354
+      },
+      {
+        "boundingBox": [
+          [
+            269,
+            197
+          ],
+          [
+            269,
+            637
+          ],
+          [
+            293,
+            197
+          ],
+          [
+            293,
+            637
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "常の注意を拂つて、一々塵芥箱の中へ捨てるやうにしな",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            192
+          ],
+          [
+            235,
+            640
+          ],
+          [
+            261,
+            192
+          ],
+          [
+            261,
+            640
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ければなりません。ところが我が國の臺所では洗ひ流し",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            233,
+            422
+          ],
+          [
+            233,
+            635
+          ],
+          [
+            253,
+            422
+          ],
+          [
+            253,
+            635
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "我が國の臺所では洗ひ流し",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            202,
+            193
+          ],
+          [
+            202,
+            637
+          ],
+          [
+            227,
+            193
+          ],
+          [
+            227,
+            637
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "の塵が不規律で、無雑作に放棄られるのが多く、また屋",
+        "isTextline": "true",
+        "confidence": 0.749
+      },
+      {
+        "boundingBox": [
+          [
+            169,
+            190
+          ],
+          [
+            169,
+            634
+          ],
+          [
+            196,
+            190
+          ],
+          [
+            196,
+            634
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "外の塵芥箱へ棄てる前に、一時流し元の塵容器へ纏めて",
+        "isTextline": "true",
+        "confidence": 0.808
+      },
+      {
+        "boundingBox": [
+          [
+            155,
+            139
+          ],
+          [
+            155,
+            208
+          ],
+          [
+            171,
+            139
+          ],
+          [
+            171,
+            208
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "第一七七",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            134,
+            186
+          ],
+          [
+            134,
+            638
+          ],
+          [
+            161,
+            186
+          ],
+          [
+            161,
+            638
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "置くやうですが、殆んど流してしまふのが多いやうです。",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            474,
+            696
+          ],
+          [
+            474,
+            771
+          ],
+          [
+            481,
+            696
+          ],
+          [
+            481,
+            771
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.344
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_037.jpg",
+    "img_name": "page_037.jpg"
+  }
+}

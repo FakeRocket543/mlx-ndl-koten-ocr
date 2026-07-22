@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3415,
+            346
+          ],
+          [
+            3415,
+            2523
+          ],
+          [
+            3466,
+            346
+          ],
+          [
+            3466,
+            2523
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.339
+      },
+      {
+        "boundingBox": [
+          [
+            3184,
+            697
+          ],
+          [
+            3184,
+            1863
+          ],
+          [
+            3254,
+            697
+          ],
+          [
+            3254,
+            1863
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "○九白四白並餡百六拾匁五挽茶粉少々",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            3081,
+            758
+          ],
+          [
+            3081,
+            2584
+          ],
+          [
+            3159,
+            758
+          ],
+          [
+            3159,
+            2584
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "是も前者の如く寒天を水中に半日程漬け柔かく水膨し後其水分を握",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            2990,
+            754
+          ],
+          [
+            2990,
+            2583
+          ],
+          [
+            3068,
+            754
+          ],
+          [
+            3068,
+            2583
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "り絞去り琺瑯鍋か銅鍋中に細かく解し入れ前記の清水を加へ交ぜ七",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            2899,
+            752
+          ],
+          [
+            2899,
+            2582
+          ],
+          [
+            2978,
+            752
+          ],
+          [
+            2978,
+            2582
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "輪烈火に掛け充分煮崩し煮上りなば記述分量の砂糖を投じ稍杓子で",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            2808,
+            751
+          ],
+          [
+            2808,
+            2574
+          ],
+          [
+            2884,
+            751
+          ],
+          [
+            2884,
+            2574
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "交ぜ溶かし沸騰したれば其煮汁を別器に毛篩を当て漉出し塵芥を除",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            2715,
+            734
+          ],
+          [
+            2715,
+            2587
+          ],
+          [
+            2795,
+            734
+          ],
+          [
+            2795,
+            2587
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "け以前の鍋に戻しあけ再び烈火に掛け煮沸し次に白並餡を加へ。直に",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            2622,
+            744
+          ],
+          [
+            2622,
+            2574
+          ],
+          [
+            2701,
+            744
+          ],
+          [
+            2701,
+            2574
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "杓子で間断なく掻廻し鍋底に燃着せぬ様に注意して煉合し濃く煉詰",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            2528,
+            743
+          ],
+          [
+            2528,
+            2574
+          ],
+          [
+            2609,
+            743
+          ],
+          [
+            2609,
+            2574
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "め試みに杓子で掬ひ垂し見計り加減を定め火を去り更に別鍋に挽茶",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            2437,
+            739
+          ],
+          [
+            2437,
+            2570
+          ],
+          [
+            2517,
+            739
+          ],
+          [
+            2517,
+            2570
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "粉を篩漉入れ其中に前の煮液を少々宛杓子で掬ひ垂し能く混合し濃",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2344,
+            740
+          ],
+          [
+            2344,
+            2573
+          ],
+          [
+            2424,
+            740
+          ],
+          [
+            2424,
+            2573
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "く着色し尚羹汁を順次に注ぎ込み薄く溶き展ばし全部注入れ混ぜた",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            2253,
+            743
+          ],
+          [
+            2253,
+            2571
+          ],
+          [
+            2333,
+            743
+          ],
+          [
+            2333,
+            2571
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "れば直に例の漆塗重箱中に注ぎ流し入れ其儘半日程風に曝し冷し凝",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            2158,
+            743
+          ],
+          [
+            2158,
+            2565
+          ],
+          [
+            2240,
+            743
+          ],
+          [
+            2240,
+            2565
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "結め後板上に拔出し光澤面を表面とし庖丁を濕し適宜に押切り断ち",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            1730,
+            725
+          ],
+          [
+            1730,
+            1157
+          ],
+          [
+            1792,
+            725
+          ],
+          [
+            1792,
+            1157
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "離し食用すべし",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            1575,
+            1108
+          ],
+          [
+            1575,
+            1345
+          ],
+          [
+            1641,
+            1108
+          ],
+          [
+            1641,
+            1345
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "養精羹",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            1438,
+            727
+          ],
+          [
+            1438,
+            2548
+          ],
+          [
+            1513,
+            727
+          ],
+          [
+            1513,
+            2548
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白寒天壹本二粗目糖九拾匁三清水壱合四",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            1351,
+            771
+          ],
+          [
+            1351,
+            1883
+          ],
+          [
+            1416,
+            771
+          ],
+          [
+            1416,
+            1883
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "勺四上水飴世匁五鶏卵蛋黄汁六勺程",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            1256,
+            729
+          ],
+          [
+            1256,
+            2537
+          ],
+          [
+            1326,
+            729
+          ],
+          [
+            1326,
+            2537
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "是も同じく寒天を水中に半日程浸し柔かく水膨し後其含水を搾り去",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            1123,
+            629
+          ],
+          [
+            1123,
+            690
+          ],
+          [
+            1177,
+            629
+          ],
+          [
+            1177,
+            690
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "類{",
+        "isTextline": "true",
+        "confidence": 0.314
+      },
+      {
+        "boundingBox": [
+          [
+            1162,
+            705
+          ],
+          [
+            1162,
+            2554
+          ],
+          [
+            1232,
+            705
+          ],
+          [
+            1232,
+            2554
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "り琺瑯鍋内に細かく切入れ前記の清水を加へ七輪强火に掛け能く表",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            1068,
+            722
+          ],
+          [
+            1068,
+            2530
+          ],
+          [
+            1139,
+            722
+          ],
+          [
+            1139,
+            2530
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "解し煮立ちたれば砂糖を投じ杓子で交ぜつゝ煮溶かし沸騰せしめ直",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            976,
+            713
+          ],
+          [
+            976,
+            2533
+          ],
+          [
+            1046,
+            713
+          ],
+          [
+            1046,
+            2533
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "に別器に毛篩を当て煮汁を漉出し塵芥糟を取除け以前の鍋に戻しあ",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            880,
+            705
+          ],
+          [
+            880,
+            2534
+          ],
+          [
+            954,
+            705
+          ],
+          [
+            954,
+            2534
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "け再び強火に掛け煮沸し濃く煮詰め試みに煮汁を掬ひ垂し五六寸程",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            791,
+            698
+          ],
+          [
+            791,
+            2534
+          ],
+          [
+            861,
+            698
+          ],
+          [
+            861,
+            2534
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "液が長く垂下り続く位を良き加減とし火を去り更に別鍋に玉子黄身",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            654
+          ],
+          [
+            699,
+            2533
+          ],
+          [
+            769,
+            654
+          ],
+          [
+            769,
+            2533
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "汁を取分け入れ潰し解し其中に前の煮汁を少々宛注ぎ込み混ぜ合し",
+        "isTextline": "true",
+        "confidence": 0.825
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_075.jpg",
+    "img_name": "page_075.jpg"
+  }
+}

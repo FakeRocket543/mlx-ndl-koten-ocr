@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            862,
+            109
+          ],
+          [
+            862,
+            743
+          ],
+          [
+            887,
+            109
+          ],
+          [
+            887,
+            743
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一十一、十九一、一七、一七、一〇、〇〇、、、、〇〇、〇、、〇",
+        "isTextline": "true",
+        "confidence": 0.548
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            231
+          ],
+          [
+            831,
+            300
+          ],
+          [
+            843,
+            231
+          ],
+          [
+            843,
+            300
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "計料理",
+        "isTextline": "true",
+        "confidence": 0.763
+      },
+      {
+        "boundingBox": [
+          [
+            823,
+            529
+          ],
+          [
+            823,
+            549
+          ],
+          [
+            833,
+            529
+          ],
+          [
+            833,
+            549
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "三",
+        "isTextline": "true",
+        "confidence": 0.43
+      },
+      {
+        "boundingBox": [
+          [
+            796,
+            190
+          ],
+          [
+            796,
+            653
+          ],
+          [
+            823,
+            190
+          ],
+          [
+            823,
+            653
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "中でばら〳〵にほぐし、是を布袋に入れて能く酒し、水を搾り、金の篩に入れて湛",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            191
+          ],
+          [
+            778,
+            650
+          ],
+          [
+            801,
+            191
+          ],
+          [
+            801,
+            650
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "の中へおろし、バラ〳〵入れて右の作り身を一枚宛まぶして皿に襠折に盛つて、白",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            757,
+            191
+          ],
+          [
+            757,
+            651
+          ],
+          [
+            780,
+            191
+          ],
+          [
+            780,
+            651
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "髪大根法道艸の湯煮をしたものをつまみにおき、山葵醤油て出せばよろしいのであ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            750,
+            196
+          ],
+          [
+            750,
+            215
+          ],
+          [
+            759,
+            196
+          ],
+          [
+            759,
+            215
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "る。",
+        "isTextline": "true",
+        "confidence": 0.626
+      },
+      {
+        "boundingBox": [
+          [
+            709,
+            270
+          ],
+          [
+            709,
+            403
+          ],
+          [
+            728,
+            270
+          ],
+          [
+            728,
+            403
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○平目の南蠻辛酢",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            672,
+            190
+          ],
+          [
+            672,
+            653
+          ],
+          [
+            698,
+            190
+          ],
+          [
+            698,
+            653
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "平目の身を薄く朝身の様に切つて二杯酢に漬け置き、豆腐のなんばん酢のやうに",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            653,
+            190
+          ],
+          [
+            653,
+            644
+          ],
+          [
+            676,
+            190
+          ],
+          [
+            676,
+            644
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "胡瓜、木耳、生姜、赤大根位を長谷盛にして三杯酢をかけて出す、その盛方の寺、",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            632,
+            189
+          ],
+          [
+            632,
+            644
+          ],
+          [
+            655,
+            189
+          ],
+          [
+            655,
+            644
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "素、黄、黒、赤等の配合に注意することが肝腎である、三杯酢は酢、醤油三勺づゝ",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            620,
+            190
+          ],
+          [
+            620,
+            320
+          ],
+          [
+            635,
+            190
+          ],
+          [
+            635,
+            320
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "味淋三勺の割合でよい。",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            590,
+            195
+          ],
+          [
+            590,
+            649
+          ],
+          [
+            613,
+            195
+          ],
+          [
+            613,
+            649
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "「二杯酢は」醤油三勺、酢七勺の制、この「なんばん酢」は夏季晩迄呑の腐収せぬ塩",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            570,
+            196
+          ],
+          [
+            570,
+            646
+          ],
+          [
+            593,
+            196
+          ],
+          [
+            593,
+            646
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "生のよい時分に刺身様に切つて、二杯酢に漬けて置けば夜迄置いても決して腐る",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            386
+          ],
+          [
+            568,
+            643
+          ],
+          [
+            588,
+            386
+          ],
+          [
+            588,
+            643
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "二杯酢に漬けて置けば夜迄置いても決して腐る",
+        "isTextline": "true",
+        "confidence": 0.323
+      },
+      {
+        "boundingBox": [
+          [
+            560,
+            202
+          ],
+          [
+            560,
+            271
+          ],
+          [
+            570,
+            202
+          ],
+          [
+            570,
+            271
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ことはない。",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            493,
+            -4
+          ],
+          [
+            493,
+            685
+          ],
+          [
+            514,
+            -4
+          ],
+          [
+            514,
+            685
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.334
+      },
+      {
+        "boundingBox": [
+          [
+            492,
+            136
+          ],
+          [
+            492,
+            764
+          ],
+          [
+            510,
+            136
+          ],
+          [
+            510,
+            764
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一、〇、、、、、、〇〇、〇〇〇〇、〇〇〇〇、〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、、〇〇、〇〇〇、〇〇、〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇〇、〇〇、〇、、、〇〇、〇",
+        "isTextline": "true",
+        "confidence": 0.416
+      },
+      {
+        "boundingBox": [
+          [
+            447,
+            266
+          ],
+          [
+            447,
+            401
+          ],
+          [
+            464,
+            266
+          ],
+          [
+            464,
+            401
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "○魚田楽",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            415,
+            193
+          ],
+          [
+            415,
+            643
+          ],
+          [
+            432,
+            193
+          ],
+          [
+            432,
+            643
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "平目の身に少し塩をしておき、白味噌を捕つて稟流にして、生姿の皮を剥き、山",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            393,
+            188
+          ],
+          [
+            393,
+            643
+          ],
+          [
+            410,
+            188
+          ],
+          [
+            410,
+            643
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "莢擦子でおろし、汁許り搾り入れて、砂糖少量に味をつけ、平日の身を金串にさし",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            373,
+            185
+          ],
+          [
+            373,
+            647
+          ],
+          [
+            390,
+            185
+          ],
+          [
+            390,
+            647
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "火に掛け、半方焼けた時、味噌を一面につけて一寸焼いたならば、裏返して能く残",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            353,
+            190
+          ],
+          [
+            353,
+            556
+          ],
+          [
+            367,
+            190
+          ],
+          [
+            367,
+            556
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "くのである、味噌に合はすものは木の芽、雲丹山椒の粉などがよい",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            320,
+            273
+          ],
+          [
+            320,
+            398
+          ],
+          [
+            337,
+            273
+          ],
+          [
+            337,
+            398
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "○餡掛げ",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            289,
+            190
+          ],
+          [
+            289,
+            643
+          ],
+          [
+            305,
+            190
+          ],
+          [
+            305,
+            643
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "平目の身を小串に切つて襪をあてる、小串切りは巾一寸長さ一寸七八分位に切る",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            267,
+            185
+          ],
+          [
+            267,
+            647
+          ],
+          [
+            283,
+            185
+          ],
+          [
+            283,
+            647
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "のである、その塩のきいた時分に湯煮をする、別に出し汁に醤油少量、砂糖少量を",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            246,
+            184
+          ],
+          [
+            246,
+            645
+          ],
+          [
+            263,
+            184
+          ],
+          [
+            263,
+            645
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "入れて味を付け、葛粉を水で解き、上から汁の中へ入れて、ドロ〳〵になる處で、",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            226,
+            188
+          ],
+          [
+            226,
+            646
+          ],
+          [
+            241,
+            188
+          ],
+          [
+            241,
+            646
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "平目の身を引きあげて水を切り、皿碗等に盛つて、その傾を掛けるのである、その",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            206,
+            186
+          ],
+          [
+            206,
+            429
+          ],
+          [
+            220,
+            186
+          ],
+          [
+            220,
+            429
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "上に生姜か山葵を擦子して少し置けば上品。",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            164,
+            225
+          ],
+          [
+            164,
+            295
+          ],
+          [
+            176,
+            225
+          ],
+          [
+            176,
+            295
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "野科理",
+        "isTextline": "true",
+        "confidence": 0.674
+      },
+      {
+        "boundingBox": [
+          [
+            164,
+            523
+          ],
+          [
+            164,
+            545
+          ],
+          [
+            175,
+            523
+          ],
+          [
+            175,
+            545
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "二三",
+        "isTextline": "true",
+        "confidence": 0.34
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_026.jpg",
+    "img_name": "page_026.jpg"
+  }
+}

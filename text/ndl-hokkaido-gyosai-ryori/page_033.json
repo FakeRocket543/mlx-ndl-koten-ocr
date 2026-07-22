@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            846,
+            220
+          ],
+          [
+            846,
+            294
+          ],
+          [
+            856,
+            220
+          ],
+          [
+            856,
+            294
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "〃証料課",
+        "isTextline": "true",
+        "confidence": 0.738
+      },
+      {
+        "boundingBox": [
+          [
+            843,
+            522
+          ],
+          [
+            843,
+            542
+          ],
+          [
+            856,
+            522
+          ],
+          [
+            856,
+            542
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "三六",
+        "isTextline": "true",
+        "confidence": 0.37
+      },
+      {
+        "boundingBox": [
+          [
+            820,
+            181
+          ],
+          [
+            820,
+            646
+          ],
+          [
+            837,
+            181
+          ],
+          [
+            837,
+            646
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "合に醤油一合を鍋に入れ、火に架けて十分間程煮詰め、鍋を下して冷却してまつた",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            186
+          ],
+          [
+            798,
+            643
+          ],
+          [
+            815,
+            186
+          ],
+          [
+            815,
+            643
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "くひえたるを壺に入れ、右の鮭を入れて、一口置いて焼き、その上に山椒の粉をふ",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            191
+          ],
+          [
+            781,
+            273
+          ],
+          [
+            793,
+            191
+          ],
+          [
+            793,
+            273
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "りかけて出す。",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            267
+          ],
+          [
+            747,
+            400
+          ],
+          [
+            764,
+            267
+          ],
+          [
+            764,
+            400
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○同敷味噌",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            715,
+            188
+          ],
+          [
+            715,
+            646
+          ],
+          [
+            733,
+            188
+          ],
+          [
+            733,
+            646
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "鮭の身をさいの日に切り、塩をふりかけ置き、暫時置いて熱湯に入れて茹で、紺",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            693,
+            184
+          ],
+          [
+            693,
+            650
+          ],
+          [
+            711,
+            184
+          ],
+          [
+            711,
+            650
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "杓子で引上げ、日本葱を長いまゝよく洗ひ、その湯に入れて茹で水を搾り、一寸程",
+        "isTextline": "true",
+        "confidence": 0.913
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            189
+          ],
+          [
+            673,
+            643
+          ],
+          [
+            690,
+            189
+          ],
+          [
+            690,
+            643
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "に切り、白味噌を摺り、裏漉にして、少しの砂糖に酢を加へて、かためにとき、爪",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            183
+          ],
+          [
+            652,
+            647
+          ],
+          [
+            668,
+            183
+          ],
+          [
+            668,
+            647
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "に入れてその上に葱と酢みを盛合せ、針生姜を添へて、さしみがはり、又は酢のも",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            635,
+            190
+          ],
+          [
+            635,
+            297
+          ],
+          [
+            646,
+            190
+          ],
+          [
+            646,
+            297
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "のとするのである。",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            601,
+            269
+          ],
+          [
+            601,
+            384
+          ],
+          [
+            616,
+            269
+          ],
+          [
+            616,
+            384
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "○同でんかく",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            190
+          ],
+          [
+            568,
+            642
+          ],
+          [
+            583,
+            190
+          ],
+          [
+            583,
+            642
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "鮭を大切れにして、礁を少しふりかけ、暫時置き、白味噌を摺り、裏漉にかけ、",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            546,
+            190
+          ],
+          [
+            546,
+            642
+          ],
+          [
+            563,
+            190
+          ],
+          [
+            563,
+            642
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "砂糖を少し加へて、摺合せて、鮭を洗ひ、串にさして火にかけ、半焼けのころ味噌",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            502,
+            101
+          ],
+          [
+            502,
+            745
+          ],
+          [
+            519,
+            101
+          ],
+          [
+            519,
+            745
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "十七軒堺屋敷屋敷屋敷合之節御座候",
+        "isTextline": "true",
+        "confidence": 0.471
+      },
+      {
+        "boundingBox": [
+          [
+            452,
+            192
+          ],
+          [
+            452,
+            645
+          ],
+          [
+            469,
+            192
+          ],
+          [
+            469,
+            645
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "を附け、一寸あぶり、裏を焼いて皿に罹り、葉生姜位を附合せて出す。その外に汁",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            430,
+            192
+          ],
+          [
+            430,
+            645
+          ],
+          [
+            448,
+            192
+          ],
+          [
+            448,
+            645
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "又は汲物などには、摘み入れとす、つみ入れは、鮭の身をくずし、筋を取り、メリ",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            410,
+            192
+          ],
+          [
+            410,
+            646
+          ],
+          [
+            427,
+            192
+          ],
+          [
+            427,
+            646
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ケン粉に塩と砂糖とを少し加へて、よくすり、熱湯の中へ梅干位に丸く落して、茹",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            389,
+            188
+          ],
+          [
+            389,
+            648
+          ],
+          [
+            407,
+            188
+          ],
+          [
+            407,
+            648
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "でて使用す、鬱焼きは、切身に塩をふりかけ置き、二時間も置いて、一旦塊を洗ひ",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            369,
+            194
+          ],
+          [
+            369,
+            645
+          ],
+          [
+            385,
+            194
+          ],
+          [
+            385,
+            645
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "落し、串にさし、遠火でこげぬやう焼けばよい照焼きは、切身を醤油に砂糖を少",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            348,
+            190
+          ],
+          [
+            348,
+            523
+          ],
+          [
+            362,
+            190
+          ],
+          [
+            362,
+            523
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "し入れ、よく混合せて、つけて二時間許おいてやけばよい。",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            315,
+            274
+          ],
+          [
+            315,
+            402
+          ],
+          [
+            330,
+            274
+          ],
+          [
+            330,
+            402
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○鮭のフライ",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            285,
+            199
+          ],
+          [
+            285,
+            645
+          ],
+          [
+            301,
+            199
+          ],
+          [
+            301,
+            645
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "鮭の身を廣く四分程に薄く切り、塩と胡椒とを振りかけ十分間許り置いて、メリ",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            193
+          ],
+          [
+            263,
+            651
+          ],
+          [
+            281,
+            193
+          ],
+          [
+            281,
+            651
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ケン粉をまぶし、其上へ玉子の黄味許りをつけ、(多く作らうとするには黄身の中へ",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            242,
+            193
+          ],
+          [
+            242,
+            648
+          ],
+          [
+            259,
+            193
+          ],
+          [
+            259,
+            648
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "水を少し入れて解けばよい)又パン粉でまぶし、ヘツトで揚げるのである、此場合",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            191
+          ],
+          [
+            221,
+            649
+          ],
+          [
+            238,
+            191
+          ],
+          [
+            238,
+            649
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "に苦しヘツトが、生意えでは、泡が立つ、ヘツトは、鰻の立つ樣に、なつてから、",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            200,
+            193
+          ],
+          [
+            200,
+            648
+          ],
+          [
+            218,
+            193
+          ],
+          [
+            218,
+            648
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "入れると、丁度好い、入れて狐色になつたなら、新聞紙の上に揚げて、油氣を取り",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            179,
+            191
+          ],
+          [
+            179,
+            653
+          ],
+          [
+            196,
+            191
+          ],
+          [
+            196,
+            653
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "皿に盛り、付け合せは、馬鈴薯位がよろしい、是はダース、又は食塩で食べるので",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            158,
+            233
+          ],
+          [
+            158,
+            303
+          ],
+          [
+            169,
+            233
+          ],
+          [
+            169,
+            303
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "鮭料理",
+        "isTextline": "true",
+        "confidence": 0.787
+      },
+      {
+        "boundingBox": [
+          [
+            160,
+            528
+          ],
+          [
+            160,
+            550
+          ],
+          [
+            171,
+            528
+          ],
+          [
+            171,
+            550
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "三七",
+        "isTextline": "true",
+        "confidence": 0.55
+      },
+      {
+        "boundingBox": [
+          [
+            129,
+            83
+          ],
+          [
+            129,
+            530
+          ],
+          [
+            141,
+            83
+          ],
+          [
+            141,
+            530
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "第二十二年二月二十一日、同二十一年十一年十一年十一年二月二十一日",
+        "isTextline": "true",
+        "confidence": 0.444
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_033.jpg",
+    "img_name": "page_033.jpg"
+  }
+}

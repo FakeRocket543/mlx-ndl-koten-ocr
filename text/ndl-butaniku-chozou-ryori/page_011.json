@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            831,
+            202
+          ],
+          [
+            831,
+            449
+          ],
+          [
+            847,
+            202
+          ],
+          [
+            847,
+            449
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "したるものを、ハム若くはベーコレと云ふ。",
+        "isTextline": "true",
+        "confidence": 0.612
+      },
+      {
+        "boundingBox": [
+          [
+            807,
+            209
+          ],
+          [
+            807,
+            643
+          ],
+          [
+            829,
+            209
+          ],
+          [
+            829,
+            643
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "斯の如く鹽藏法に二接あり、之か名稱に三種の區別ある所以は、一頭の豚と",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            207
+          ],
+          [
+            781,
+            602
+          ],
+          [
+            802,
+            207
+          ],
+          [
+            802,
+            602
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "貯藏するに当り、其製する部分の、三者各其所を異にするを以てなり。",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            757,
+            204
+          ],
+          [
+            757,
+            642
+          ],
+          [
+            778,
+            204
+          ],
+          [
+            778,
+            642
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "勿論其部分の三者各異なるが為めのみならず、睡藏スパイと、然癡脆寒とは、",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            734,
+            206
+          ],
+          [
+            734,
+            639
+          ],
+          [
+            754,
+            206
+          ],
+          [
+            754,
+            639
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "其方法を異にずるものは云ふ迄もあらされども、若し適当に之を黙分ずべくん",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            712,
+            204
+          ],
+          [
+            712,
+            609
+          ],
+          [
+            731,
+            204
+          ],
+          [
+            731,
+            609
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ば、其部分に従い、之を三種に區別するの最良最善の方法なればなり。",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            689,
+            211
+          ],
+          [
+            689,
+            641
+          ],
+          [
+            708,
+            211
+          ],
+          [
+            708,
+            641
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "即ち豚の、腹肉及び背殻等の肉は、之を塩豚即ちスパイとなすべく、其四肢",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            664,
+            205
+          ],
+          [
+            664,
+            648
+          ],
+          [
+            683,
+            205
+          ],
+          [
+            683,
+            648
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "をば、之を煉腿即ちハムことなすべく、其胸肉をば、之を焼肉即ちベーコンとな",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            639,
+            204
+          ],
+          [
+            639,
+            326
+          ],
+          [
+            653,
+            204
+          ],
+          [
+            653,
+            326
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "すべきものたるなり。",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            616,
+            214
+          ],
+          [
+            616,
+            642
+          ],
+          [
+            635,
+            214
+          ],
+          [
+            635,
+            642
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "尤も時に婬肉には、腹肉及び背歴肉等を為すことあれども、多くは胸肉を為",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            208
+          ],
+          [
+            589,
+            629
+          ],
+          [
+            609,
+            208
+          ],
+          [
+            609,
+            629
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "すものにして、亦胸肉と為せるものとベーコンとは稱すべきものたるなり。",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            564,
+            207
+          ],
+          [
+            564,
+            377
+          ],
+          [
+            578,
+            207
+          ],
+          [
+            578,
+            377
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "先づ鹽豚よりして之を説かん。",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            453,
+            289
+          ],
+          [
+            453,
+            369
+          ],
+          [
+            464,
+            289
+          ],
+          [
+            464,
+            369
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "(五)鹽豚の製法",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            440,
+            206
+          ],
+          [
+            440,
+            312
+          ],
+          [
+            449,
+            206
+          ],
+          [
+            449,
+            312
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ぜんだかったとかくにおほと",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            427,
+            201
+          ],
+          [
+            427,
+            645
+          ],
+          [
+            445,
+            201
+          ],
+          [
+            445,
+            645
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "前述の如く各部大切りにしたる肉片を大槪の如きものに入れて之れに水を八分",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            404,
+            201
+          ],
+          [
+            404,
+            645
+          ],
+          [
+            422,
+            201
+          ],
+          [
+            422,
+            645
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "日に盛り棒を以つて霧を洗ふが如くギウツ〳〵と焼き廻わせば肉中の血水滲出",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            202
+          ],
+          [
+            380,
+            644
+          ],
+          [
+            397,
+            202
+          ],
+          [
+            397,
+            644
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "して水色淡赤色と変ずこの時肉片を笊に取り揚げ水を切り更らに傾斜面ある",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            202
+          ],
+          [
+            355,
+            645
+          ],
+          [
+            372,
+            202
+          ],
+          [
+            372,
+            645
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "台上にのせて肉百斤に付き食鹽五升硝石十五匁の割に混和したるものを肉片",
+        "isTextline": "true",
+        "confidence": 0.903
+      },
+      {
+        "boundingBox": [
+          [
+            331,
+            200
+          ],
+          [
+            331,
+            645
+          ],
+          [
+            349,
+            200
+          ],
+          [
+            349,
+            645
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "毎に擦り込み之れを積み重さねて其の上に蚕糖のものを載せ肉百斤に付き大凡",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            307,
+            199
+          ],
+          [
+            307,
+            644
+          ],
+          [
+            324,
+            199
+          ],
+          [
+            324,
+            644
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "二貫目位の重石をかひ夏は一目冬は一晝夜位押し置くべし然かる時は肉中の血",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            283,
+            199
+          ],
+          [
+            283,
+            643
+          ],
+          [
+            301,
+            199
+          ],
+          [
+            301,
+            643
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "水猶は能く絞ばり出され※の低き方に流下し去るものなるが故に之れを見計か",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            258,
+            201
+          ],
+          [
+            258,
+            644
+          ],
+          [
+            277,
+            201
+          ],
+          [
+            277,
+            644
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "らひ愈々製壊水へ漬け込むなり、其の漬け方は肉片を大総又たは大変に入れ上",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            234,
+            200
+          ],
+          [
+            234,
+            643
+          ],
+          [
+            252,
+            200
+          ],
+          [
+            252,
+            643
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "に溢るゝまで製鹽水を注入して蓋を為し成るべく日光若くは外気の温暖なるに",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            208,
+            200
+          ],
+          [
+            208,
+            642
+          ],
+          [
+            227,
+            200
+          ],
+          [
+            227,
+            642
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "触れしめざる様冷したる土間に置き大凡才麺間位も経過せしむれば鹽水亦た淡",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            183,
+            194
+          ],
+          [
+            183,
+            644
+          ],
+          [
+            201,
+            194
+          ],
+          [
+            201,
+            644
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "赤色に発色し之れを其の儘に打過ぐるときは豆期は直ちに腐敗して豚肉固有の",
+        "isTextline": "true",
+        "confidence": 0.848
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_011.jpg",
+    "img_name": "page_011.jpg"
+  }
+}

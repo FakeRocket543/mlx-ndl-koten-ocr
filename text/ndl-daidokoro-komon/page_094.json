@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            770,
+            136
+          ],
+          [
+            770,
+            153
+          ],
+          [
+            784,
+            136
+          ],
+          [
+            784,
+            153
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "関係",
+        "isTextline": "true",
+        "confidence": 0.445
+      },
+      {
+        "boundingBox": [
+          [
+            817,
+            136
+          ],
+          [
+            817,
+            151
+          ],
+          [
+            834,
+            136
+          ],
+          [
+            834,
+            151
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "178",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            719,
+            138
+          ],
+          [
+            719,
+            152
+          ],
+          [
+            731,
+            138
+          ],
+          [
+            731,
+            152
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.469
+      },
+      {
+        "boundingBox": [
+          [
+            667,
+            138
+          ],
+          [
+            667,
+            153
+          ],
+          [
+            680,
+            138
+          ],
+          [
+            680,
+            153
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.424
+      },
+      {
+        "boundingBox": [
+          [
+            615,
+            138
+          ],
+          [
+            615,
+            154
+          ],
+          [
+            628,
+            138
+          ],
+          [
+            628,
+            154
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.372
+      },
+      {
+        "boundingBox": [
+          [
+            826,
+            182
+          ],
+          [
+            826,
+            629
+          ],
+          [
+            846,
+            182
+          ],
+          [
+            846,
+            629
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "〕蝋燭のシミ〕蝋燭のシミなどがついた時には、吸収紙を",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            792,
+            182
+          ],
+          [
+            792,
+            624
+          ],
+          [
+            812,
+            182
+          ],
+          [
+            812,
+            624
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "當て熱い捏手で押して居ると、蝋が溶けて吸ひ取られま",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            757,
+            183
+          ],
+          [
+            757,
+            624
+          ],
+          [
+            778,
+            183
+          ],
+          [
+            778,
+            624
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "すから、その跡へベンヂンか揮發油で、前の通りに拭き",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            724,
+            180
+          ],
+          [
+            724,
+            627
+          ],
+          [
+            745,
+            180
+          ],
+          [
+            745,
+            627
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "取るのです、若し吸取紙が無ければ、熱い灰を紙に包ん",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            184
+          ],
+          [
+            691,
+            496
+          ],
+          [
+            709,
+            184
+          ],
+          [
+            709,
+            496
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "でシミの上へ押し當てゝも宜いのです。",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            656,
+            185
+          ],
+          [
+            656,
+            626
+          ],
+          [
+            677,
+            185
+          ],
+          [
+            677,
+            626
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "〔酒のシミ〕日本酒を着物へかけました時は、直ぐに烟",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            623,
+            182
+          ],
+          [
+            623,
+            627
+          ],
+          [
+            643,
+            182
+          ],
+          [
+            643,
+            627
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "草の烟を澤山吹きかけて、掌で暫らく押して暖めると、",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            185
+          ],
+          [
+            589,
+            622
+          ],
+          [
+            610,
+            185
+          ],
+          [
+            610,
+            622
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "大概は取れてしまひます。また直ぐに灰を振りかけて置",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            556,
+            188
+          ],
+          [
+            556,
+            339
+          ],
+          [
+            573,
+            188
+          ],
+          [
+            573,
+            339
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "いても宜いのです。",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            435,
+            191
+          ],
+          [
+            435,
+            622
+          ],
+          [
+            457,
+            191
+          ],
+          [
+            457,
+            622
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "〔汗のシミ〕が着物につきましたら、アンモニヤを水に",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            402,
+            184
+          ],
+          [
+            402,
+            622
+          ],
+          [
+            424,
+            184
+          ],
+          [
+            424,
+            622
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "滴して洗ふか、洗へない物はその水を取綿かフランネル",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            367,
+            183
+          ],
+          [
+            367,
+            622
+          ],
+          [
+            390,
+            183
+          ],
+          [
+            390,
+            622
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "に浸して拭いても宜しい。一度で落ちなければ、幾度も",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            332,
+            181
+          ],
+          [
+            332,
+            622
+          ],
+          [
+            354,
+            181
+          ],
+          [
+            354,
+            622
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "洗へばよいのです。何でも汗になつた物は、直ぐにアン",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            298,
+            89
+          ],
+          [
+            298,
+            435
+          ],
+          [
+            316,
+            89
+          ],
+          [
+            316,
+            435
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "モニアの水で洗ふのが第一です。",
+        "isTextline": "true",
+        "confidence": 0.386
+      },
+      {
+        "boundingBox": [
+          [
+            299,
+            189
+          ],
+          [
+            299,
+            439
+          ],
+          [
+            318,
+            189
+          ],
+          [
+            318,
+            439
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "モニアの水で洗ふのが第一です。",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            281,
+            137
+          ],
+          [
+            281,
+            153
+          ],
+          [
+            294,
+            137
+          ],
+          [
+            294,
+            153
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "頤",
+        "isTextline": "true",
+        "confidence": 0.408
+      },
+      {
+        "boundingBox": [
+          [
+            264,
+            183
+          ],
+          [
+            264,
+            628
+          ],
+          [
+            287,
+            183
+          ],
+          [
+            287,
+            628
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "〔珈球のシミ〕もアンモニアを滴らした水で洗つてよ",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            231,
+            188
+          ],
+          [
+            231,
+            624
+          ],
+          [
+            253,
+            188
+          ],
+          [
+            253,
+            624
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "し、アンモニアと硼砂とを混ぜた水で洗へば、尚更早く綺",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            185
+          ],
+          [
+            196,
+            302
+          ],
+          [
+            213,
+            185
+          ],
+          [
+            213,
+            302
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "麗に落ちます。",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            163,
+            191
+          ],
+          [
+            163,
+            624
+          ],
+          [
+            187,
+            191
+          ],
+          [
+            187,
+            624
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "〔茶のシミ〕は中々れな取いものですが、早い中なれば",
+        "isTextline": "true",
+        "confidence": 0.817
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_094.jpg",
+    "img_name": "page_094.jpg"
+  }
+}

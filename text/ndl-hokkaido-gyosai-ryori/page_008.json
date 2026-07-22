@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            834,
+            227
+          ],
+          [
+            834,
+            240
+          ],
+          [
+            845,
+            227
+          ],
+          [
+            845,
+            240
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "※",
+        "isTextline": "true",
+        "confidence": 0.614
+      },
+      {
+        "boundingBox": [
+          [
+            832,
+            548
+          ],
+          [
+            832,
+            558
+          ],
+          [
+            842,
+            548
+          ],
+          [
+            842,
+            558
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.403
+      },
+      {
+        "boundingBox": [
+          [
+            804,
+            185
+          ],
+          [
+            804,
+            654
+          ],
+          [
+            822,
+            185
+          ],
+          [
+            822,
+            654
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "茲に在るので、其技倆も總て之から割出されてをる、予の夙に",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            783,
+            190
+          ],
+          [
+            783,
+            649
+          ],
+          [
+            800,
+            190
+          ],
+          [
+            800,
+            649
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "稱揚する所は實にこれである、本書收むる所、予未だ精讀の時",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            189
+          ],
+          [
+            761,
+            649
+          ],
+          [
+            779,
+            189
+          ],
+          [
+            779,
+            649
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "問を有しないが、盖し思ひ半に過ぎるのである、世の女子之に",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            738,
+            184
+          ],
+          [
+            738,
+            652
+          ],
+          [
+            757,
+            184
+          ],
+          [
+            757,
+            652
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "依て其が平生の短を補ふことが出來たならば、著者の滿足は勿",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            716,
+            182
+          ],
+          [
+            716,
+            651
+          ],
+          [
+            734,
+            182
+          ],
+          [
+            734,
+            651
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "論、予等の欣喜亦之に如く者がない、悃望に因り、聊か一言を",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            697,
+            187
+          ],
+          [
+            697,
+            358
+          ],
+          [
+            712,
+            187
+          ],
+          [
+            712,
+            358
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "呈する次第如斯である。",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            663,
+            222
+          ],
+          [
+            663,
+            372
+          ],
+          [
+            679,
+            222
+          ],
+          [
+            679,
+            372
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "明治四十四年十二月",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            622,
+            321
+          ],
+          [
+            622,
+            533
+          ],
+          [
+            640,
+            321
+          ],
+          [
+            640,
+            533
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "札幌區立女子職業學校に於て",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            412
+          ],
+          [
+            586,
+            615
+          ],
+          [
+            610,
+            412
+          ],
+          [
+            610,
+            615
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "泉繁太郎識",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            488,
+            16
+          ],
+          [
+            488,
+            787
+          ],
+          [
+            508,
+            16
+          ],
+          [
+            508,
+            787
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "同一、、、",
+        "isTextline": "true",
+        "confidence": 0.407
+      },
+      {
+        "boundingBox": [
+          [
+            423,
+            286
+          ],
+          [
+            423,
+            531
+          ],
+          [
+            429,
+            286
+          ],
+          [
+            429,
+            531
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一、",
+        "isTextline": "true",
+        "confidence": 0.329
+      },
+      {
+        "boundingBox": [
+          [
+            402,
+            299
+          ],
+          [
+            402,
+            311
+          ],
+          [
+            413,
+            299
+          ],
+          [
+            413,
+            311
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "叙",
+        "isTextline": "true",
+        "confidence": 0.59
+      },
+      {
+        "boundingBox": [
+          [
+            379,
+            290
+          ],
+          [
+            379,
+            535
+          ],
+          [
+            391,
+            290
+          ],
+          [
+            391,
+            535
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "昨年八月本書を撰して後に公にしたが、幸に人の容るる",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            359,
+            292
+          ],
+          [
+            359,
+            537
+          ],
+          [
+            370,
+            292
+          ],
+          [
+            370,
+            537
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "所となり、茲に再紙をすることなつたが、普通料理の外",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            336,
+            292
+          ],
+          [
+            336,
+            542
+          ],
+          [
+            348,
+            292
+          ],
+          [
+            348,
+            542
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "に、西洋料理の一斑、菓子製法の一斑をも倍載した方が",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            315,
+            294
+          ],
+          [
+            315,
+            540
+          ],
+          [
+            327,
+            294
+          ],
+          [
+            327,
+            540
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "よいといふので、本書はその一般をも載せることなした",
+        "isTextline": "true",
+        "confidence": 0.904
+      },
+      {
+        "boundingBox": [
+          [
+            295,
+            294
+          ],
+          [
+            295,
+            539
+          ],
+          [
+            306,
+            294
+          ],
+          [
+            306,
+            539
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "随つて多少高等の終理社をも記述したが、亦は本書の主",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            273,
+            292
+          ],
+          [
+            273,
+            544
+          ],
+          [
+            284,
+            292
+          ],
+          [
+            284,
+            544
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "脳ではないのである。生するに本書の目的は材料の物情",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            251,
+            293
+          ],
+          [
+            251,
+            542
+          ],
+          [
+            264,
+            293
+          ],
+          [
+            264,
+            542
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "と平凡と方法の簡易と排径とにあるのである、世の頽客",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            231,
+            296
+          ],
+          [
+            231,
+            411
+          ],
+          [
+            241,
+            296
+          ],
+          [
+            241,
+            411
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "掌に意を爰に用ひられよ。",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            210,
+            314
+          ],
+          [
+            210,
+            526
+          ],
+          [
+            219,
+            314
+          ],
+          [
+            219,
+            526
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "明治辛亥年十二月著者記",
+        "isTextline": "true",
+        "confidence": 0.453
+      },
+      {
+        "boundingBox": [
+          [
+            210,
+            450
+          ],
+          [
+            210,
+            520
+          ],
+          [
+            220,
+            450
+          ],
+          [
+            220,
+            520
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "著者誌",
+        "isTextline": "true",
+        "confidence": 0.374
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            299
+          ],
+          [
+            195,
+            547
+          ],
+          [
+            201,
+            299
+          ],
+          [
+            201,
+            547
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "るものをしている。してものものものものものものものものものもここ",
+        "isTextline": "true",
+        "confidence": 0.421
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_008.jpg",
+    "img_name": "page_008.jpg"
+  }
+}

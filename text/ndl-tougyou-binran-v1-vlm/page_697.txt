@@ -1,0 +1,125 @@
+1296
+第十八編 製糖用集
+Evaporator 蒸発器
+Evaporator supply pump 給水ポンプ
+Evaporator supply tank 給水タンク
+Ewart carrier エワートキャリア
+Excess air 過剰空気
+Exhaust fan 排気扇
+Exhaust steam 排気蒸気
+Exhaust steam pressure 排気蒸気圧
+Exhausted molasses 搾り滓
+Exhausted molasses tank 搾り滓タンク
+Exciter 励磁機
+Expansion joint 膨張継手
+Extraction 抽出
+Extraction ratio 抽出率
+Extra vapour 過剰蒸気
+Face lathe 面盤旋盤
+Factor of evaporation 蒸発係数
+Factor of safety 安全係数
+Factory yield 工場歩留
+Fallen case 倒伏箱
+False bottom 偽底
+False grain 偽粒
+Fan 風扇
+Feed pipe 給水管
+Feed pump 給水ポンプ
+Feed roller 給水ローラー
+Feed water 給水
+Feed water filter 給水濾過器
+Feed water heater 給水加熱器
+Feed water tank 給水タンク
+Fehling's solution フェーリング液
+Ferment 醗酵
+Fermentation 醗酵
+Filter (filter) 濾過器
+Field trash (canal) 田間雑草運河
+Film evaporation 薄膜蒸発
+Filter aid 濾過助剤
+Filter-cell フィルターセル
+Filter cloth 濾過布
+Filtered juice (press juice) 濾過搾汁
+Filtered juice pump 濾過搾汁ポンプ
+Filtered juice tank 濾過搾汁タンク
+Filter frame 濾過枠
+Filter plate 濾過板
+Filter press 濾過機
+Filter washings 濾過洗浄液
+Filterability 濾過性
+Filtrate 濾過液
+Final molasses 搾り滓
+Fine syrup 精糖
+Finishing 仕上げ
+Fire bar 火格子
+Fire box 火箱
+Fire brick 耐火レンガ
+Fire bridge 火橋
+Fire clay 耐火粘土
+Fire door 火口
+Fire grate 火格子
+Fire tube boiler 火管ボイラー
+First expressed juice 初搾汁
+First masscuite 一搾糖蜜
+First mill juice 第一搾搾汁
+First sugar 一搾糖
+Flame plate 火格子板
+Flange フランジ
+Flashing point 閃火点
+Flat bar chain (flat link chain) 平棒チェーン
+Flat grate 平火格子
+Flexible coupling 可動継手
+Flour 粉
+Flour gauge 粉量計
+Floating scum 浮遊滓
+Flocculation 凝集
+Flocculent precipitation 凝集沈澱
+Flow meter (metre) 流量計
+Flue 煙道
+Flue gas 煙道ガス
+Fly press フライプレス
+Fly wheel 飛車
+Foot valve 足弁
+Foiling (of boiling) 沸騰防止
+Forced draft (draught) 強制通気
+Forced lubrication 強制潤滑
+Formaline 福馬林
+Forming test 成形試験
+Foundation bolt 基礎ボルト
+Frame フレーム
+Frame and plate filter 板濾過器
+Free acid 遊離酸
+Freight elevator 貨物エレベーター
+Friction clutch 摩擦クラッチ
+Friction coupling 摩擦継手
+1297
+第十八編 製糖用集
+Footh fermentation 逆流醗酵
+Footing 足
+Fructose (levulose) 果糖
+Fuel 燃料
+Fuel economiser (economizer) 燃料節約器
+Fulton crusher フルトン破砕機
+Fungi 菌類
+Furnace 炉
+Furnace door 炉門
+G
+Galvanised (galvanized) iron 亜鉛鉄
+Galvanometer 電流計
+Cap lathe 蓋盤旋盤
+Gas burner ガスバーナー
+Gas chamber ガス室
+Gasoline engine ガソリン機関
+Gas pipe ガスパイプ
+Gas pump ガスポンプ
+Gas purifier ガス精製器
+Gas washer ガス洗浄器
+Gas welding ガス溶接
+Gauge cock ゲージコック
+Gauge pressure ゲージ圧力
+Geared pump 歯車ポンプ
+Geared steam turbine 歯車蒸気タービン
+Gearing 歯車
+Gear pump 歯車ポンプ
+Gelatinous substance 膠状物質
+Generator 発電機

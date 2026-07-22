@@ -1,0 +1,587 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3379,
+            279
+          ],
+          [
+            3379,
+            2688
+          ],
+          [
+            3434,
+            279
+          ],
+          [
+            3434,
+            2688
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            3144,
+            760
+          ],
+          [
+            3144,
+            2222
+          ],
+          [
+            3211,
+            760
+          ],
+          [
+            3211,
+            2222
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "亜粉二匁強四黒胡麻種拾匁五米利堅粉九拾五匁",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            3052,
+            744
+          ],
+          [
+            3052,
+            2587
+          ],
+          [
+            3124,
+            744
+          ],
+          [
+            3124,
+            2587
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "是は前記分量の塊なき白砂糖と清水を鉢内に投じ杓子で溶き解し其",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            2960,
+            750
+          ],
+          [
+            2960,
+            2565
+          ],
+          [
+            3031,
+            750
+          ],
+          [
+            3031,
+            2565
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "中に安母尼亜粉と米利堅粉等を順次に毛篩で漉入れ尚胡麻種を加へ",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            2868,
+            743
+          ],
+          [
+            2868,
+            2566
+          ],
+          [
+            2938,
+            743
+          ],
+          [
+            2938,
+            2566
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "徐々と揉混ぜ合し捏ね固めて生種を拵へ麺粉内に掬ひ揚げ一寸折返",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            2775,
+            734
+          ],
+          [
+            2775,
+            2571
+          ],
+          [
+            2845,
+            734
+          ],
+          [
+            2845,
+            2571
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "して周囲に粉を附け五匁程宛に切分け其切口に粉を移し左掌に揚げ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            2679,
+            710
+          ],
+          [
+            2679,
+            2584
+          ],
+          [
+            2749,
+            710
+          ],
+          [
+            2749,
+            2584
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "兩指て椽を摘み延べ其中に赤豆並餡を箆で掬ひ取り拾匁位を徐々と",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            2591,
+            722
+          ],
+          [
+            2591,
+            2562
+          ],
+          [
+            2659,
+            722
+          ],
+          [
+            2659,
+            2562
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "押詰入れ底皮を薄手に寄せ括り附け小判形と為して、濡布を敷いた輪",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            2507,
+            726
+          ],
+          [
+            2507,
+            2558
+          ],
+          [
+            2578,
+            726
+          ],
+          [
+            2578,
+            2558
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "蒸籠内に間を離しつゝ列べ入れ直に充分沸騰せる強蒸気の飯焚釜椽",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            2413,
+            708
+          ],
+          [
+            2413,
+            2581
+          ],
+          [
+            2487,
+            708
+          ],
+          [
+            2487,
+            2581
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "に蒸籠底を掛け八分時程注意して蒸膨脹して釜を去り程を見計り濡",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            2317,
+            699
+          ],
+          [
+            2317,
+            2570
+          ],
+          [
+            2391,
+            699
+          ],
+          [
+            2391,
+            2570
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一手で静に摘み取り胡麻油を少々塗附けた葭簀上に列べ冷して用ゆべ",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            2245,
+            770
+          ],
+          [
+            2245,
+            821
+          ],
+          [
+            2286,
+            770
+          ],
+          [
+            2286,
+            821
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "し",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            1682,
+            1131
+          ],
+          [
+            1682,
+            1361
+          ],
+          [
+            1755,
+            1131
+          ],
+          [
+            1755,
+            1361
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "揉渦卷",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            1548,
+            736
+          ],
+          [
+            1548,
+            2559
+          ],
+          [
+            1621,
+            736
+          ],
+          [
+            1621,
+            2559
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "是は赤豆採餡を平板上に揚げ囲めて周囲に浮粉を附けて押平め其上",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            1451,
+            747
+          ],
+          [
+            1451,
+            2558
+          ],
+          [
+            1527,
+            747
+          ],
+          [
+            1527,
+            2558
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "面を麺棒を以て前後左右と順次に押擴げ五分均一位にて成べく角形",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            1358,
+            723
+          ],
+          [
+            1358,
+            2576
+          ],
+          [
+            1433,
+            723
+          ],
+          [
+            1433,
+            2576
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "に展べ更に白揉餡を板上に載せ粉を移し前全様の寸法に押延ばして",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            1265,
+            727
+          ],
+          [
+            1265,
+            2557
+          ],
+          [
+            1340,
+            727
+          ],
+          [
+            1340,
+            2557
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "前の展し焔上に重ね、中間に清水を塗りて押附け尚上面にも水を附け",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            1170,
+            720
+          ],
+          [
+            1170,
+            2570
+          ],
+          [
+            1246,
+            720
+          ],
+          [
+            1246,
+            2570
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "て小口より堅く捲き込みて一寸撚り轉がし直径一寸五分圓位で細長",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            1080,
+            713
+          ],
+          [
+            1080,
+            2562
+          ],
+          [
+            1158,
+            713
+          ],
+          [
+            1158,
+            2562
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "く延し暫時其儘置き後庖丁を湿し小口より五六分宛に引切り断ち用",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            991,
+            760
+          ],
+          [
+            991,
+            933
+          ],
+          [
+            1041,
+            760
+          ],
+          [
+            1041,
+            933
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ゆべし",
+        "isTextline": "true",
+        "confidence": 0.752
+      },
+      {
+        "boundingBox": [
+          [
+            894,
+            790
+          ],
+          [
+            894,
+            2153
+          ],
+          [
+            960,
+            790
+          ],
+          [
+            960,
+            2153
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "但し此者は揉餡の暖き内に手早く作る樣爲すべし",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            701,
+            649
+          ],
+          [
+            701,
+            712
+          ],
+          [
+            788,
+            649
+          ],
+          [
+            788,
+            712
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "(209)",
+        "isTextline": "true",
+        "confidence": 0.47
+      },
+      {
+        "boundingBox": [
+          [
+            740,
+            1129
+          ],
+          [
+            740,
+            1457
+          ],
+          [
+            813,
+            1129
+          ],
+          [
+            813,
+            1457
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "其揉餡種",
+        "isTextline": "true",
+        "confidence": 0.807
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_113.jpg",
+    "img_name": "page_113.jpg"
+  }
+}

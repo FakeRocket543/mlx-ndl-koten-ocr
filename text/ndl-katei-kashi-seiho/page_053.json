@@ -1,0 +1,587 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3139,
+            721
+          ],
+          [
+            3139,
+            2584
+          ],
+          [
+            3230,
+            721
+          ],
+          [
+            3230,
+            2584
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "先づ佛掌薯か長芋の上皮を剥き昼夜清水に浸し置き悪水を拔取り後",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            3045,
+            758
+          ],
+          [
+            3045,
+            2583
+          ],
+          [
+            3130,
+            758
+          ],
+          [
+            3130,
+            2583
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "薄く切り土鍋に投じ清水をビシヤ〳〵に注ぎ七輪強火に載せ暫時煮",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            2956,
+            762
+          ],
+          [
+            2956,
+            2582
+          ],
+          [
+            3041,
+            762
+          ],
+          [
+            3041,
+            2582
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "沸し柔かく茹揚げ手早く毛網裏漉上に少々宛揚げ杓子で擦潰し漉出",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            2868,
+            751
+          ],
+          [
+            2868,
+            2587
+          ],
+          [
+            2951,
+            751
+          ],
+          [
+            2951,
+            2587
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "し糟を除け多少共に前記分量に準じ最初漉肉を琺瑯鍋に投し七輪火",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            2781,
+            749
+          ],
+          [
+            2781,
+            2586
+          ],
+          [
+            2869,
+            749
+          ],
+          [
+            2869,
+            2586
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "に掛け其中に砂糖を少許つゝ入れては能く煉合す等繰返し、注意して",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            2690,
+            754
+          ],
+          [
+            2690,
+            2573
+          ],
+          [
+            2772,
+            754
+          ],
+          [
+            2772,
+            2573
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "燃着せぬ様に堅く煉返し火取りて火を去り再び裏漉にて擦漉出し稍",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            2592,
+            733
+          ],
+          [
+            2592,
+            2579
+          ],
+          [
+            2683,
+            733
+          ],
+          [
+            2683,
+            2579
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "冷し次に浮粉を篩ひ込み採混ぜて薯餡を拵らへ手を濕して摘み取り",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            2506,
+            741
+          ],
+          [
+            2506,
+            2566
+          ],
+          [
+            2587,
+            741
+          ],
+          [
+            2587,
+            2566
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "掌に入れ薄く押延ばし其中に御膳僧玉を押詰込み底を寄せ括り一端",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            2412,
+            744
+          ],
+          [
+            2412,
+            2556
+          ],
+          [
+            2499,
+            744
+          ],
+          [
+            2499,
+            2556
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "の尖がりし小判形とし稍押平め其尖端を後尾とし焼火箸を以て二三",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            2338,
+            754
+          ],
+          [
+            2338,
+            1549
+          ],
+          [
+            2400,
+            754
+          ],
+          [
+            2400,
+            1549
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "筋尾羽状の焼目を附けるべし",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            2184,
+            1131
+          ],
+          [
+            2184,
+            1609
+          ],
+          [
+            2254,
+            1131
+          ],
+          [
+            2254,
+            1609
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "通常煉切餡種",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            1734,
+            762
+          ],
+          [
+            1734,
+            2535
+          ],
+          [
+            1800,
+            762
+          ],
+          [
+            1800,
+            2535
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一其の原料調合分量一白並餡赤小豆並餡何れにても各百匁につき",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            1640,
+            769
+          ],
+          [
+            1640,
+            2374
+          ],
+          [
+            1705,
+            769
+          ],
+          [
+            1705,
+            2374
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "二上微塵粉拾二匁外に紅青黄等の着色は凡て食料色を用ゆ",
+        "isTextline": "true",
+        "confidence": 0.758
+      },
+      {
+        "boundingBox": [
+          [
+            1546,
+            732
+          ],
+          [
+            1546,
+            2563
+          ],
+          [
+            1617,
+            732
+          ],
+          [
+            1617,
+            2563
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "是は先づ銅鍋か琺瑯鍋中に前記分量に準じ白赤何れも並餡を投じ七",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            1451,
+            730
+          ],
+          [
+            1451,
+            2548
+          ],
+          [
+            1521,
+            730
+          ],
+          [
+            1521,
+            2548
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "輸火上に掛け杓子で鍋底に燃着せぬ様絶へず煉返し混ぜ充分熱氣を",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            1357,
+            714
+          ],
+          [
+            1357,
+            2563
+          ],
+          [
+            1428,
+            714
+          ],
+          [
+            1428,
+            2563
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "通し堅く煉揚げ直に毛篩裏漉上に揚げ杓子で擦漉出し稍冷し其儘又",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            1264,
+            733
+          ],
+          [
+            1264,
+            2547
+          ],
+          [
+            1333,
+            733
+          ],
+          [
+            1333,
+            2547
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "は各種食料色を混合し着色し次に微塵粉を篩漉込み手頭で充分採練",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            1172,
+            713
+          ],
+          [
+            1172,
+            2555
+          ],
+          [
+            1239,
+            713
+          ],
+          [
+            1239,
+            2555
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "り交ぜ更に用ゆる時は尚能く手を濕し板面で折返しでつち揉み滑か",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            1081,
+            697
+          ],
+          [
+            1081,
+            1172
+          ],
+          [
+            1132,
+            697
+          ],
+          [
+            1132,
+            1172
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "と爲し行ふべし",
+        "isTextline": "true",
+        "confidence": 0.687
+      },
+      {
+        "boundingBox": [
+          [
+            989,
+            649
+          ],
+          [
+            989,
+            694
+          ],
+          [
+            1025,
+            649
+          ],
+          [
+            1025,
+            694
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.451
+      },
+      {
+        "boundingBox": [
+          [
+            941,
+            1127
+          ],
+          [
+            941,
+            1358
+          ],
+          [
+            1012,
+            1127
+          ],
+          [
+            1012,
+            1358
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "祝竹",
+        "isTextline": "true",
+        "confidence": 0.749
+      },
+      {
+        "boundingBox": [
+          [
+            800,
+            724
+          ],
+          [
+            800,
+            2548
+          ],
+          [
+            871,
+            724
+          ],
+          [
+            871,
+            2548
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "是は青色煉切飴種を濕布上て薄く麺棒で押延ばし更に白煉切飴種を",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            704,
+            681
+          ],
+          [
+            704,
+            2551
+          ],
+          [
+            775,
+            681
+          ],
+          [
+            775,
+            2551
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "同じく濡布上に揚げ何れも成べく角形にて同厚身同形に展し拡げ二",
+        "isTextline": "true",
+        "confidence": 0.813
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_053.jpg",
+    "img_name": "page_053.jpg"
+  }
+}

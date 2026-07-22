@@ -1,0 +1,387 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2746,
+            931
+          ],
+          [
+            2746,
+            2398
+          ],
+          [
+            2838,
+            931
+          ],
+          [
+            2838,
+            2398
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "キハ自ラ汁アツテ副テ食按ニ上ス葡萄酒ニ",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            2593,
+            925
+          ],
+          [
+            2593,
+            2432
+          ],
+          [
+            2698,
+            925
+          ],
+          [
+            2698,
+            2432
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "テ製シタル汁宜シ時トシテ砂糖ヲ以テ烹タ",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            2457,
+            928
+          ],
+          [
+            2457,
+            1733
+          ],
+          [
+            2548,
+            928
+          ],
+          [
+            2548,
+            1733
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ル水菓ヲ入ルヽヿアリ",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            2307,
+            799
+          ],
+          [
+            2307,
+            2428
+          ],
+          [
+            2404,
+            799
+          ],
+          [
+            2404,
+            2428
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ヒ○牛乳五勺ト鶏卵黄三ツト砂糖大三匙ヲ合セ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            2157,
+            932
+          ],
+          [
+            2157,
+            2419
+          ],
+          [
+            2250,
+            932
+          ],
+          [
+            2250,
+            2419
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "小ナル茶碗ヘ分チ入「スタフ」ヘ籠メテ焙クヘ",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            2024,
+            913
+          ],
+          [
+            2024,
+            2446
+          ],
+          [
+            2111,
+            913
+          ],
+          [
+            2111,
+            2446
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "シ食按ニ上セルトキハ其茶碗ヘ小匙ヲ添テ出",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            1907,
+            930
+          ],
+          [
+            1907,
+            1138
+          ],
+          [
+            1965,
+            930
+          ],
+          [
+            1965,
+            1138
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "スベシ",
+        "isTextline": "true",
+        "confidence": 0.693
+      },
+      {
+        "boundingBox": [
+          [
+            1395,
+            815
+          ],
+          [
+            1395,
+            2432
+          ],
+          [
+            1491,
+            815
+          ],
+          [
+            1491,
+            2432
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一四)○牛乳五勺ト鷄卵三ツト砂糖大五匙トヲ合セ",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            1266,
+            909
+          ],
+          [
+            1266,
+            2441
+          ],
+          [
+            1359,
+            909
+          ],
+          [
+            1359,
+            2441
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一能ク攪瀉シテ砂糖漬ノ葡萄少許ヲ加ヘ飯ヘ",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            1133,
+            932
+          ],
+          [
+            1133,
+            1363
+          ],
+          [
+            1229,
+            932
+          ],
+          [
+            1229,
+            1363
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "交ゼ模ヘ盛ト",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            1121,
+            906
+          ],
+          [
+            1121,
+            2444
+          ],
+          [
+            1216,
+            906
+          ],
+          [
+            1216,
+            2444
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "交ゼ横ヘ盛リテ「スタフ」ヘ籠メ焙クベシ形チ",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            973,
+            928
+          ],
+          [
+            973,
+            2353
+          ],
+          [
+            1058,
+            928
+          ],
+          [
+            1058,
+            2353
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ハ前条ニ見ヱタル「カステーラ」ノ器ノ如シ",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            828,
+            810
+          ],
+          [
+            828,
+            2438
+          ],
+          [
+            925,
+            810
+          ],
+          [
+            925,
+            2438
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "目の干藻四分一ヲ水少許ヲ以テ溶解セシメ些ノ",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            681,
+            909
+          ],
+          [
+            681,
+            2449
+          ],
+          [
+            778,
+            909
+          ],
+          [
+            778,
+            2449
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "細ユ紅ヲ加ヘ紅クシ梨林萬桃等ノ實ノ砂糖",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            913
+          ],
+          [
+            537,
+            2435
+          ],
+          [
+            636,
+            913
+          ],
+          [
+            636,
+            2435
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "煮ヲ投入シ砂糖大二匙ヲ入溶解シタル干藻",
+        "isTextline": "true",
+        "confidence": 0.825
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_037.jpg",
+    "img_name": "page_037.jpg"
+  }
+}

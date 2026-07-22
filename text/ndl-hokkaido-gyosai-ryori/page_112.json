@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            861,
+            104
+          ],
+          [
+            861,
+            739
+          ],
+          [
+            878,
+            104
+          ],
+          [
+            878,
+            739
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一、、、、、、、、、〇",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            812,
+            218
+          ],
+          [
+            812,
+            291
+          ],
+          [
+            823,
+            218
+          ],
+          [
+            823,
+            291
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "演物",
+        "isTextline": "true",
+        "confidence": 0.607
+      },
+      {
+        "boundingBox": [
+          [
+            811,
+            523
+          ],
+          [
+            811,
+            553
+          ],
+          [
+            823,
+            523
+          ],
+          [
+            823,
+            553
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一九四",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            786,
+            185
+          ],
+          [
+            786,
+            642
+          ],
+          [
+            803,
+            185
+          ],
+          [
+            803,
+            642
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "白瓜青瓜などの南端を切捨てゝ、中子をぬき、螺旋形に長くつないで剥き、一夜",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            183
+          ],
+          [
+            765,
+            640
+          ],
+          [
+            782,
+            183
+          ],
+          [
+            782,
+            640
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "鹽壓をして後ち、天日に乾すのである、當座食には、別に鹽壓することはない、さ",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            177
+          ],
+          [
+            744,
+            643
+          ],
+          [
+            761,
+            177
+          ],
+          [
+            761,
+            643
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "て貯へ置いたものは、食ふときに細く切り、三杯酢に漬け、柔かになるの待つて、",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            724,
+            182
+          ],
+          [
+            724,
+            263
+          ],
+          [
+            737,
+            182
+          ],
+          [
+            737,
+            263
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "用ひるがよい。",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            262
+          ],
+          [
+            691,
+            398
+          ],
+          [
+            708,
+            262
+          ],
+          [
+            708,
+            398
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○渦巻漬",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            183
+          ],
+          [
+            660,
+            648
+          ],
+          [
+            677,
+            183
+          ],
+          [
+            677,
+            648
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "胡瓜の末のころ、蕃椒を澤山に入れて、甘塩に漬けおき、水の十分上つた時、劉",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            640,
+            185
+          ],
+          [
+            640,
+            642
+          ],
+          [
+            656,
+            185
+          ],
+          [
+            656,
+            642
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "らずに縦に庖丁目を入れて、種子を抜取り、一日天日に乾し、其の一方より固く卷",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            182
+          ],
+          [
+            618,
+            642
+          ],
+          [
+            635,
+            182
+          ],
+          [
+            635,
+            642
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "き、竹の皮を削いて縛りおき、謙五合に鹽一升を合せ、洋庵の如く潰込み、確と緊",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            597,
+            178
+          ],
+          [
+            597,
+            647
+          ],
+          [
+            613,
+            178
+          ],
+          [
+            613,
+            647
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "をかけおくのである、十五日間も経つて取出し、結目を解いて小口から切れば、満",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            578,
+            182
+          ],
+          [
+            578,
+            465
+          ],
+          [
+            591,
+            182
+          ],
+          [
+            591,
+            465
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "をなして其味が辛甘く、齒切れがよいものである。",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            546,
+            261
+          ],
+          [
+            546,
+            395
+          ],
+          [
+            561,
+            261
+          ],
+          [
+            561,
+            395
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○やたら漬",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            513,
+            190
+          ],
+          [
+            513,
+            642
+          ],
+          [
+            530,
+            190
+          ],
+          [
+            530,
+            642
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "少し隣を強くしてひしほを造りおき、茄子器綴などを刻み込んで漬けるのである",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            448,
+            183
+          ],
+          [
+            448,
+            640
+          ],
+          [
+            466,
+            183
+          ],
+          [
+            466,
+            640
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "澤庵大根の味の変つたものなど切り込んでも悪くない、紫蘇の實又は生姜など入れ",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            428,
+            177
+          ],
+          [
+            428,
+            490
+          ],
+          [
+            443,
+            177
+          ],
+          [
+            443,
+            490
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "てよい、瓜茄子は甘鹽に押し水を切つて漬けるがよい。",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            395,
+            260
+          ],
+          [
+            395,
+            399
+          ],
+          [
+            413,
+            260
+          ],
+          [
+            413,
+            399
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "○即席の茄子漬",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            363,
+            181
+          ],
+          [
+            363,
+            639
+          ],
+          [
+            379,
+            181
+          ],
+          [
+            379,
+            639
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "秋茄子の種少なく長形なのを小口に極く薄く切り、鹽を揉んでしぼり、生醤油に",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            341,
+            181
+          ],
+          [
+            341,
+            640
+          ],
+          [
+            358,
+            181
+          ],
+          [
+            358,
+            640
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "味醂を少し加へたのをかけて食ふ、又醤油七分に酢一分半と、砂糖二合とを加へて",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            323,
+            178
+          ],
+          [
+            323,
+            414
+          ],
+          [
+            337,
+            178
+          ],
+          [
+            337,
+            414
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "混ぜたものをかければ、更に結構である。",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            259
+          ],
+          [
+            290,
+            555
+          ],
+          [
+            306,
+            259
+          ],
+          [
+            306,
+            555
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○アーテチヨーク菊芋とも云ふ",
+        "isTextline": "true",
+        "confidence": 0.569
+      },
+      {
+        "boundingBox": [
+          [
+            257,
+            189
+          ],
+          [
+            257,
+            642
+          ],
+          [
+            274,
+            189
+          ],
+          [
+            274,
+            642
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "これは当座喰によい、先づよく洗つて、水一升に一合位の割合にして、一旦沸騰",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            179
+          ],
+          [
+            235,
+            645
+          ],
+          [
+            252,
+            179
+          ],
+          [
+            252,
+            645
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "さしてよく冷却し、芋の上にかぶる程の響水に漬けて置けば、三四日たてば食によ",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            222,
+            182
+          ],
+          [
+            222,
+            204
+          ],
+          [
+            232,
+            182
+          ],
+          [
+            232,
+            204
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "い。",
+        "isTextline": "true",
+        "confidence": 0.385
+      },
+      {
+        "boundingBox": [
+          [
+            183,
+            259
+          ],
+          [
+            183,
+            396
+          ],
+          [
+            201,
+            259
+          ],
+          [
+            201,
+            396
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "○同粕漬",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            157,
+            215
+          ],
+          [
+            157,
+            227
+          ],
+          [
+            167,
+            215
+          ],
+          [
+            167,
+            227
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "着",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            155,
+            273
+          ],
+          [
+            155,
+            283
+          ],
+          [
+            165,
+            273
+          ],
+          [
+            165,
+            283
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.461
+      },
+      {
+        "boundingBox": [
+          [
+            153,
+            519
+          ],
+          [
+            153,
+            547
+          ],
+          [
+            163,
+            519
+          ],
+          [
+            163,
+            547
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一九五",
+        "isTextline": "true",
+        "confidence": 0.494
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_112.jpg",
+    "img_name": "page_112.jpg"
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            868,
+            95
+          ],
+          [
+            868,
+            728
+          ],
+          [
+            888,
+            95
+          ],
+          [
+            888,
+            728
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "十一",
+        "isTextline": "true",
+        "confidence": 0.622
+      },
+      {
+        "boundingBox": [
+          [
+            840,
+            232
+          ],
+          [
+            840,
+            300
+          ],
+          [
+            849,
+            232
+          ],
+          [
+            849,
+            300
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "海老料理",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            805,
+            273
+          ],
+          [
+            805,
+            411
+          ],
+          [
+            822,
+            273
+          ],
+          [
+            822,
+            411
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "○海老の天麩羅",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            834,
+            526
+          ],
+          [
+            834,
+            548
+          ],
+          [
+            844,
+            526
+          ],
+          [
+            844,
+            548
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "五六",
+        "isTextline": "true",
+        "confidence": 0.403
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            194
+          ],
+          [
+            771,
+            649
+          ],
+          [
+            790,
+            194
+          ],
+          [
+            790,
+            649
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "海老を生の攀皮をむき、足の先きを発して薄剣をあて、笊に入れて驚き、メリケ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            750,
+            195
+          ],
+          [
+            750,
+            645
+          ],
+          [
+            769,
+            195
+          ],
+          [
+            769,
+            645
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ン粉に瓦子に水と塩とを入れて能く解き、分量は前と同じでよい、海老を二尾づゝ",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            729,
+            193
+          ],
+          [
+            729,
+            644
+          ],
+          [
+            747,
+            193
+          ],
+          [
+            747,
+            644
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "揃へ、胡麻の油で揚げるのである、謝袢油は出汁に醤油に味酢を合せ、漆子大根を",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            715,
+            193
+          ],
+          [
+            715,
+            275
+          ],
+          [
+            728,
+            193
+          ],
+          [
+            728,
+            275
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "添へてよろし。",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            678,
+            271
+          ],
+          [
+            678,
+            408
+          ],
+          [
+            697,
+            271
+          ],
+          [
+            697,
+            408
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○海老飯",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            190
+          ],
+          [
+            646,
+            647
+          ],
+          [
+            664,
+            190
+          ],
+          [
+            664,
+            647
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "海老を二時間程水に漬け置き灰汁を抜いたのを笊に上げて水気を切り、金串にさ",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            626,
+            191
+          ],
+          [
+            626,
+            644
+          ],
+          [
+            643,
+            191
+          ],
+          [
+            643,
+            644
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "し、醤油一合に砂糖二十目酒五勺位でつけ焼きにして、庖丁で能く叩き、稲鉢で横",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            605,
+            191
+          ],
+          [
+            605,
+            643
+          ],
+          [
+            623,
+            191
+          ],
+          [
+            623,
+            643
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "り、此を発に入れて弱火で無り、リ本口の様にして、出汁に日本葱、大根、椎茸を",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            582,
+            186
+          ],
+          [
+            582,
+            648
+          ],
+          [
+            602,
+            186
+          ],
+          [
+            602,
+            648
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "細く刻み、醤油と味鱒みで味をつけて釜取りの飯を茶碗に八分目程盛り、右の出汁",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            563,
+            189
+          ],
+          [
+            563,
+            639
+          ],
+          [
+            580,
+            189
+          ],
+          [
+            580,
+            639
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "をかけ、上に前の海老りボ口をかけて、熱い内に七味を振りかけて出すのである。",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            498,
+            178
+          ],
+          [
+            498,
+            777
+          ],
+          [
+            511,
+            178
+          ],
+          [
+            511,
+            777
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "第二十六條第一條第一條第一條第一條第一條第一條第一條第一條第二條條項",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            455,
+            270
+          ],
+          [
+            455,
+            404
+          ],
+          [
+            472,
+            270
+          ],
+          [
+            472,
+            404
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "○海老のソボロ",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            423,
+            188
+          ],
+          [
+            423,
+            647
+          ],
+          [
+            440,
+            188
+          ],
+          [
+            440,
+            647
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "海老を湯煮をして皮をむき、柿鉢で能く枯り、味醂に鹽と砂糖とを程能く入れて",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            402,
+            189
+          ],
+          [
+            402,
+            641
+          ],
+          [
+            419,
+            189
+          ],
+          [
+            419,
+            641
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "味をつけ、食紅をすこし加へて薄桃色にし、弱火にかけて煎ればり水口になる、こ",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            383,
+            192
+          ],
+          [
+            383,
+            371
+          ],
+          [
+            397,
+            192
+          ],
+          [
+            397,
+            371
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "れは握り飴、卷き鮨に用ひて妙。",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            350,
+            272
+          ],
+          [
+            350,
+            403
+          ],
+          [
+            368,
+            272
+          ],
+          [
+            368,
+            403
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "○花海老",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            318,
+            197
+          ],
+          [
+            318,
+            640
+          ],
+          [
+            336,
+            197
+          ],
+          [
+            336,
+            640
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "花海老は生の猛皮を潤き、脊から竪に庖丁を入れ、煮立つた湯の中へ入れて茹で",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            299,
+            -3
+          ],
+          [
+            299,
+            507
+          ],
+          [
+            316,
+            -3
+          ],
+          [
+            316,
+            507
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            298,
+            188
+          ],
+          [
+            298,
+            543
+          ],
+          [
+            315,
+            188
+          ],
+          [
+            315,
+            543
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "れば、北の形になる、これを花海老といふ、吸物の種には上等。",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            265,
+            -1
+          ],
+          [
+            265,
+            418
+          ],
+          [
+            281,
+            -1
+          ],
+          [
+            281,
+            418
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.367
+      },
+      {
+        "boundingBox": [
+          [
+            264,
+            269
+          ],
+          [
+            264,
+            399
+          ],
+          [
+            282,
+            269
+          ],
+          [
+            282,
+            399
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "○氷り海者",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            232,
+            184
+          ],
+          [
+            232,
+            644
+          ],
+          [
+            249,
+            184
+          ],
+          [
+            249,
+            644
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "海老を生の儘皮を剥き。甕をして一時間程おき。葛を粉にして擂槌て平に打てば",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            211,
+            190
+          ],
+          [
+            211,
+            638
+          ],
+          [
+            228,
+            190
+          ],
+          [
+            228,
+            638
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "薄く平になる、葛を粉にするには、板の上に葛を置き柾槌を横にして押せば粉にな",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            190,
+            189
+          ],
+          [
+            190,
+            634
+          ],
+          [
+            207,
+            189
+          ],
+          [
+            207,
+            634
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "る、その薄く平になつたのを、熱湯に入れて煑え立つたならば、網杓子で揚げて、",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            223
+          ],
+          [
+            171,
+            293
+          ],
+          [
+            182,
+            223
+          ],
+          [
+            182,
+            293
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "海老料理",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            169,
+            518
+          ],
+          [
+            169,
+            540
+          ],
+          [
+            179,
+            518
+          ],
+          [
+            179,
+            540
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "五七",
+        "isTextline": "true",
+        "confidence": 0.58
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_043.jpg",
+    "img_name": "page_043.jpg"
+  }
+}

@@ -1,0 +1,837 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            874,
+            540
+          ],
+          [
+            874,
+            562
+          ],
+          [
+            887,
+            540
+          ],
+          [
+            887,
+            562
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "六一",
+        "isTextline": "true",
+        "confidence": 0.475
+      },
+      {
+        "boundingBox": [
+          [
+            846,
+            143
+          ],
+          [
+            846,
+            660
+          ],
+          [
+            864,
+            143
+          ],
+          [
+            864,
+            660
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "煮出汁ニテ溶キ鯉ノ輪切ヲニシタルモノヲ入レテ煮込ミタルヲ鯉コクト云フ汁ノ濃キヲ",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            141
+          ],
+          [
+            819,
+            408
+          ],
+          [
+            835,
+            141
+          ],
+          [
+            835,
+            408
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "欲せは葛粉を水に解きて少し混せても可なり",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            795,
+            141
+          ],
+          [
+            795,
+            660
+          ],
+          [
+            812,
+            141
+          ],
+          [
+            812,
+            660
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "以上ノ如ク味噌汁ノ仕立テ方ニ就テハ大差ナシト雖モ汁ノ材料及配合ノ仕方ハ大ニ味ニ",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            769,
+            141
+          ],
+          [
+            769,
+            664
+          ],
+          [
+            787,
+            141
+          ],
+          [
+            787,
+            664
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "影響スルヲ以テ茲ニ四季ニ分テ調和關係ノ善良ナル材料ヲ撰ミ一週間割ヲ以テ之ヲ示ス",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            746,
+            147
+          ],
+          [
+            746,
+            169
+          ],
+          [
+            756,
+            147
+          ],
+          [
+            756,
+            169
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ヘシ",
+        "isTextline": "true",
+        "confidence": 0.689
+      },
+      {
+        "boundingBox": [
+          [
+            719,
+            143
+          ],
+          [
+            719,
+            184
+          ],
+          [
+            732,
+            143
+          ],
+          [
+            732,
+            184
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "春期",
+        "isTextline": "true",
+        "confidence": 0.754
+      },
+      {
+        "boundingBox": [
+          [
+            693,
+            146
+          ],
+          [
+            693,
+            508
+          ],
+          [
+            708,
+            146
+          ],
+          [
+            708,
+            508
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "日小蕪菁生揚里芋",
+        "isTextline": "true",
+        "confidence": 0.677
+      },
+      {
+        "boundingBox": [
+          [
+            667,
+            155
+          ],
+          [
+            667,
+            505
+          ],
+          [
+            683,
+            155
+          ],
+          [
+            683,
+            505
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "月大根葱油揚",
+        "isTextline": "true",
+        "confidence": 0.732
+      },
+      {
+        "boundingBox": [
+          [
+            641,
+            153
+          ],
+          [
+            641,
+            503
+          ],
+          [
+            657,
+            153
+          ],
+          [
+            657,
+            503
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "火甘藷生姜青菜",
+        "isTextline": "true",
+        "confidence": 0.772
+      },
+      {
+        "boundingBox": [
+          [
+            616,
+            154
+          ],
+          [
+            616,
+            503
+          ],
+          [
+            632,
+            154
+          ],
+          [
+            632,
+            503
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "水牛蒡人參馬鈴薯",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            593,
+            437
+          ],
+          [
+            593,
+            500
+          ],
+          [
+            604,
+            437
+          ],
+          [
+            604,
+            500
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "櫻海老",
+        "isTextline": "true",
+        "confidence": 0.3
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            154
+          ],
+          [
+            589,
+            499
+          ],
+          [
+            606,
+            154
+          ],
+          [
+            606,
+            499
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "木豆腐葱櫻海老",
+        "isTextline": "true",
+        "confidence": 0.686
+      },
+      {
+        "boundingBox": [
+          [
+            564,
+            153
+          ],
+          [
+            564,
+            502
+          ],
+          [
+            581,
+            153
+          ],
+          [
+            581,
+            502
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "金切乾大根若布煮干魚",
+        "isTextline": "true",
+        "confidence": 0.704
+      },
+      {
+        "boundingBox": [
+          [
+            538,
+            150
+          ],
+          [
+            538,
+            507
+          ],
+          [
+            554,
+            150
+          ],
+          [
+            554,
+            507
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "土里芋豆腐青菜",
+        "isTextline": "true",
+        "confidence": 0.627
+      },
+      {
+        "boundingBox": [
+          [
+            469,
+            142
+          ],
+          [
+            469,
+            187
+          ],
+          [
+            486,
+            142
+          ],
+          [
+            486,
+            187
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "夏期",
+        "isTextline": "true",
+        "confidence": 0.713
+      },
+      {
+        "boundingBox": [
+          [
+            460,
+            196
+          ],
+          [
+            460,
+            205
+          ],
+          [
+            467,
+            196
+          ],
+          [
+            467,
+            205
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            444,
+            158
+          ],
+          [
+            444,
+            385
+          ],
+          [
+            458,
+            158
+          ],
+          [
+            458,
+            385
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "日南瓜黒胡麻",
+        "isTextline": "true",
+        "confidence": 0.677
+      },
+      {
+        "boundingBox": [
+          [
+            419,
+            151
+          ],
+          [
+            419,
+            513
+          ],
+          [
+            435,
+            151
+          ],
+          [
+            435,
+            513
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "月茄子玉葱生姜",
+        "isTextline": "true",
+        "confidence": 0.616
+      },
+      {
+        "boundingBox": [
+          [
+            393,
+            154
+          ],
+          [
+            393,
+            387
+          ],
+          [
+            409,
+            154
+          ],
+          [
+            409,
+            387
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "火芋莖納豆",
+        "isTextline": "true",
+        "confidence": 0.647
+      },
+      {
+        "boundingBox": [
+          [
+            366,
+            153
+          ],
+          [
+            366,
+            501
+          ],
+          [
+            384,
+            153
+          ],
+          [
+            384,
+            501
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "水若布摘菜生麩",
+        "isTextline": "true",
+        "confidence": 0.512
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            430
+          ],
+          [
+            345,
+            629
+          ],
+          [
+            359,
+            430
+          ],
+          [
+            359,
+            629
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "著者汁昆布",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            341,
+            149
+          ],
+          [
+            341,
+            591
+          ],
+          [
+            360,
+            149
+          ],
+          [
+            360,
+            591
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "木筍穂先皮蕗薯蕷汁昆布",
+        "isTextline": "true",
+        "confidence": 0.417
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            550
+          ],
+          [
+            345,
+            625
+          ],
+          [
+            358,
+            550
+          ],
+          [
+            358,
+            625
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "昆布",
+        "isTextline": "true",
+        "confidence": 0.361
+      },
+      {
+        "boundingBox": [
+          [
+            316,
+            148
+          ],
+          [
+            316,
+            407
+          ],
+          [
+            332,
+            148
+          ],
+          [
+            332,
+            407
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "金冬瓜豆腐皮",
+        "isTextline": "true",
+        "confidence": 0.518
+      },
+      {
+        "boundingBox": [
+          [
+            318,
+            434
+          ],
+          [
+            318,
+            449
+          ],
+          [
+            332,
+            434
+          ],
+          [
+            332,
+            449
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "慈",
+        "isTextline": "true",
+        "confidence": 0.374
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            153
+          ],
+          [
+            290,
+            386
+          ],
+          [
+            305,
+            153
+          ],
+          [
+            305,
+            386
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "土切麩玉菜",
+        "isTextline": "true",
+        "confidence": 0.681
+      },
+      {
+        "boundingBox": [
+          [
+            264,
+            142
+          ],
+          [
+            264,
+            184
+          ],
+          [
+            279,
+            142
+          ],
+          [
+            279,
+            184
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "秋期",
+        "isTextline": "true",
+        "confidence": 0.658
+      },
+      {
+        "boundingBox": [
+          [
+            239,
+            147
+          ],
+          [
+            239,
+            387
+          ],
+          [
+            253,
+            147
+          ],
+          [
+            253,
+            387
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "日八ツ頭芋玉葱",
+        "isTextline": "true",
+        "confidence": 0.501
+      },
+      {
+        "boundingBox": [
+          [
+            213,
+            152
+          ],
+          [
+            213,
+            385
+          ],
+          [
+            228,
+            152
+          ],
+          [
+            228,
+            385
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "月豆腐茗荷",
+        "isTextline": "true",
+        "confidence": 0.676
+      },
+      {
+        "boundingBox": [
+          [
+            187,
+            151
+          ],
+          [
+            187,
+            388
+          ],
+          [
+            203,
+            151
+          ],
+          [
+            203,
+            388
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "火落花生青菜",
+        "isTextline": "true",
+        "confidence": 0.665
+      },
+      {
+        "boundingBox": [
+          [
+            161,
+            149
+          ],
+          [
+            161,
+            392
+          ],
+          [
+            176,
+            149
+          ],
+          [
+            176,
+            392
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "水松茸豆腐",
+        "isTextline": "true",
+        "confidence": 0.666
+      },
+      {
+        "boundingBox": [
+          [
+            139,
+            541
+          ],
+          [
+            139,
+            564
+          ],
+          [
+            151,
+            541
+          ],
+          [
+            151,
+            564
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "六三",
+        "isTextline": "true",
+        "confidence": 0.344
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_042.jpg",
+    "img_name": "page_042.jpg"
+  }
+}

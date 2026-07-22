@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3420,
+            339
+          ],
+          [
+            3420,
+            2518
+          ],
+          [
+            3467,
+            339
+          ],
+          [
+            3467,
+            2518
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一〇、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.361
+      },
+      {
+        "boundingBox": [
+          [
+            3139,
+            649
+          ],
+          [
+            3139,
+            707
+          ],
+          [
+            3224,
+            649
+          ],
+          [
+            3224,
+            707
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "(126)",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            3157,
+            740
+          ],
+          [
+            3157,
+            2537
+          ],
+          [
+            3228,
+            740
+          ],
+          [
+            3228,
+            2537
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "別鉢内に玉子蛋白を二個分割落し泡殖器か竹箸を五六本程先を擴げ",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            3063,
+            753
+          ],
+          [
+            3063,
+            2546
+          ],
+          [
+            3134,
+            753
+          ],
+          [
+            3134,
+            2546
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "て持ち徐々と揺廻し交ぜ堅き白泡と為し其中に前の煮汁を少許づゝ",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            2970,
+            736
+          ],
+          [
+            2970,
+            2562
+          ],
+          [
+            3044,
+            736
+          ],
+          [
+            3044,
+            2562
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "垂し杓子で混合し直に例の如く漆塗重箱中に流し入れ均し其儘風通",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            2882,
+            734
+          ],
+          [
+            2882,
+            2564
+          ],
+          [
+            2952,
+            734
+          ],
+          [
+            2952,
+            2564
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "し宜き場處に列べ半日程置き充分冷し凝結し板上に取出し濡庖丁で",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            2800,
+            749
+          ],
+          [
+            2800,
+            1474
+          ],
+          [
+            2857,
+            749
+          ],
+          [
+            2857,
+            1474
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "適宜に押切り斷ち用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            2698,
+            791
+          ],
+          [
+            2698,
+            2555
+          ],
+          [
+            2766,
+            791
+          ],
+          [
+            2766,
+            2555
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "但し玉子白身は成べく堅く泡を立殖やす様而して白身には蛋黄が",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            2610,
+            803
+          ],
+          [
+            2610,
+            2022
+          ],
+          [
+            2666,
+            803
+          ],
+          [
+            2666,
+            2022
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一滴たりとも混ずると泡が堅く立たぬ者なり",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            2530,
+            645
+          ],
+          [
+            2530,
+            688
+          ],
+          [
+            2574,
+            645
+          ],
+          [
+            2574,
+            688
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            2457,
+            1120
+          ],
+          [
+            2457,
+            1435
+          ],
+          [
+            2528,
+            1120
+          ],
+          [
+            2528,
+            1435
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "胡麻羊羹",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            2320,
+            734
+          ],
+          [
+            2320,
+            2557
+          ],
+          [
+            2390,
+            734
+          ],
+          [
+            2390,
+            2557
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白寒天壹本二粗目糖百五拾匁三清水壹合",
+        "isTextline": "true",
+        "confidence": 0.746
+      },
+      {
+        "boundingBox": [
+          [
+            2230,
+            779
+          ],
+          [
+            2230,
+            2017
+          ],
+          [
+            2295,
+            779
+          ],
+          [
+            2295,
+            2017
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "六勺四黒胡麻碎粉百卅匁五上水飴廿五匁",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            2133,
+            736
+          ],
+          [
+            2133,
+            2537
+          ],
+          [
+            2204,
+            736
+          ],
+          [
+            2204,
+            2537
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "是も先づ寒天を半日程清水に漬け柔かく水膨し後其含水を搾去り琺",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            1751,
+            749
+          ],
+          [
+            1751,
+            2554
+          ],
+          [
+            1824,
+            749
+          ],
+          [
+            1824,
+            2554
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "瑯鍋中に細かく切入れ前記の清水を加へ七輪強火上に載せ充分煑崩",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            1657,
+            750
+          ],
+          [
+            1657,
+            2557
+          ],
+          [
+            1732,
+            750
+          ],
+          [
+            1732,
+            2557
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "し次に砂糖を投じ稍杓子で交ぜ煮溶かし沸騰したれば火を去り別器",
+        "isTextline": "true",
+        "confidence": 0.896
+      },
+      {
+        "boundingBox": [
+          [
+            1561,
+            748
+          ],
+          [
+            1561,
+            2550
+          ],
+          [
+            1636,
+            748
+          ],
+          [
+            1636,
+            2550
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "に毛篩を当て煮汁を漉出し塵芥糟を取除け以前の鍋に戻しあけ再び",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            1467,
+            730
+          ],
+          [
+            1467,
+            2567
+          ],
+          [
+            1541,
+            730
+          ],
+          [
+            1541,
+            2567
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "強火に掛け煮沸し前記の胡麻碎粉を加へ杓子で絶へず鍋底を掻廻し",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            1375,
+            750
+          ],
+          [
+            1375,
+            2554
+          ],
+          [
+            1447,
+            750
+          ],
+          [
+            1447,
+            2554
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "煉交ぜ更に水飴を入れ濃く煉詰め試みに煮汁を杓子で掬ひ取り垂し",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            1282,
+            730
+          ],
+          [
+            1282,
+            2567
+          ],
+          [
+            1356,
+            730
+          ],
+          [
+            1356,
+            2567
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "加減を見計り火を去り一寸混ぜ冷し直に例の漆塗重箱中に流し注ぎ",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            1211,
+            660
+          ],
+          [
+            1211,
+            709
+          ],
+          [
+            1252,
+            660
+          ],
+          [
+            1252,
+            709
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "物{",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            1144,
+            659
+          ],
+          [
+            1144,
+            711
+          ],
+          [
+            1187,
+            659
+          ],
+          [
+            1187,
+            711
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "類{",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            1074,
+            658
+          ],
+          [
+            1074,
+            714
+          ],
+          [
+            1118,
+            658
+          ],
+          [
+            1118,
+            714
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "製{",
+        "isTextline": "true",
+        "confidence": 0.349
+      },
+      {
+        "boundingBox": [
+          [
+            1190,
+            743
+          ],
+          [
+            1190,
+            2553
+          ],
+          [
+            1261,
+            743
+          ],
+          [
+            1261,
+            2553
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "込み其儘風に曝し充分冷し凝結し板上に取出し庖丁を濕し適宜に押",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            1100,
+            749
+          ],
+          [
+            1100,
+            1306
+          ],
+          [
+            1158,
+            749
+          ],
+          [
+            1158,
+            1306
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "切り断離し用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            1009,
+            798
+          ],
+          [
+            1009,
+            2547
+          ],
+          [
+            1077,
+            798
+          ],
+          [
+            1077,
+            2547
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "但し胡麻種は水桶中に投じ再三洗ひ浮塵芥を流し毛篩に揚げ水分",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            914,
+            801
+          ],
+          [
+            914,
+            2547
+          ],
+          [
+            986,
+            801
+          ],
+          [
+            986,
+            2547
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "を去り焙烙内に入れ火に掛け掻交ぜつゝ熬乾かし下ろし直に擂鉢",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            717,
+            651
+          ],
+          [
+            717,
+            712
+          ],
+          [
+            807,
+            651
+          ],
+          [
+            807,
+            712
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "(127)",
+        "isTextline": "true",
+        "confidence": 0.494
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            816
+          ],
+          [
+            822,
+            1783
+          ],
+          [
+            879,
+            816
+          ],
+          [
+            879,
+            1783
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "にあけ擦碎し毛篩て漉出し用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.845
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_072.jpg",
+    "img_name": "page_072.jpg"
+  }
+}

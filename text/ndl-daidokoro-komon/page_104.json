@@ -1,0 +1,662 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            769,
+            133
+          ],
+          [
+            769,
+            149
+          ],
+          [
+            783,
+            133
+          ],
+          [
+            783,
+            149
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            716,
+            133
+          ],
+          [
+            716,
+            149
+          ],
+          [
+            731,
+            133
+          ],
+          [
+            731,
+            149
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.456
+      },
+      {
+        "boundingBox": [
+          [
+            828,
+            175
+          ],
+          [
+            828,
+            624
+          ],
+          [
+            850,
+            175
+          ],
+          [
+            850,
+            624
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ならぬのです。また衣服の汚れた時には、相當に洗濯の",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            795,
+            179
+          ],
+          [
+            795,
+            623
+          ],
+          [
+            816,
+            179
+          ],
+          [
+            816,
+            623
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "時間を與へて、出來得るだけ清潔にさせなければなりま",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            760,
+            177
+          ],
+          [
+            760,
+            627
+          ],
+          [
+            784,
+            177
+          ],
+          [
+            784,
+            627
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "せん。殊に肌着などの人の目に觸れないものは、兎角不",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            727,
+            175
+          ],
+          [
+            727,
+            627
+          ],
+          [
+            750,
+            175
+          ],
+          [
+            750,
+            627
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "性するものですが、其れが為めに虱などの生くことがあ",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            693,
+            183
+          ],
+          [
+            693,
+            621
+          ],
+          [
+            715,
+            183
+          ],
+          [
+            715,
+            621
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "りますから、さう云ふこのないやうに注意を與へたいも",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            184
+          ],
+          [
+            659,
+            248
+          ],
+          [
+            676,
+            184
+          ],
+          [
+            676,
+            248
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "のです。",
+        "isTextline": "true",
+        "confidence": 0.614
+      },
+      {
+        "boundingBox": [
+          [
+            613,
+            135
+          ],
+          [
+            613,
+            152
+          ],
+          [
+            627,
+            135
+          ],
+          [
+            627,
+            152
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.368
+      },
+      {
+        "boundingBox": [
+          [
+            626,
+            191
+          ],
+          [
+            626,
+            624
+          ],
+          [
+            647,
+            191
+          ],
+          [
+            647,
+            624
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "女中を使ひますには、仕事と時間との規律を定めて實",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            591,
+            181
+          ],
+          [
+            591,
+            625
+          ],
+          [
+            616,
+            181
+          ],
+          [
+            616,
+            625
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "行させたいものです。我が國では昔から女中の使ひ方が",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            559,
+            182
+          ],
+          [
+            559,
+            621
+          ],
+          [
+            582,
+            182
+          ],
+          [
+            582,
+            621
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "不規律で、朝起きるから夜寢るまで、女中は臺所で働か",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            346,
+            138
+          ],
+          [
+            346,
+            155
+          ],
+          [
+            362,
+            138
+          ],
+          [
+            362,
+            155
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "側",
+        "isTextline": "true",
+        "confidence": 0.339
+      },
+      {
+        "boundingBox": [
+          [
+            295,
+            138
+          ],
+          [
+            295,
+            156
+          ],
+          [
+            310,
+            138
+          ],
+          [
+            310,
+            156
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            241,
+            139
+          ],
+          [
+            241,
+            157
+          ],
+          [
+            257,
+            139
+          ],
+          [
+            257,
+            157
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "職",
+        "isTextline": "true",
+        "confidence": 0.406
+      },
+      {
+        "boundingBox": [
+          [
+            140,
+            140
+          ],
+          [
+            140,
+            157
+          ],
+          [
+            160,
+            140
+          ],
+          [
+            160,
+            157
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "199",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            192,
+            140
+          ],
+          [
+            192,
+            159
+          ],
+          [
+            206,
+            140
+          ],
+          [
+            206,
+            159
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            402,
+            179
+          ],
+          [
+            402,
+            627
+          ],
+          [
+            424,
+            179
+          ],
+          [
+            424,
+            627
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "なければならぬと云ふやうな風ですが、それではいくら",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            369,
+            181
+          ],
+          [
+            369,
+            586
+          ],
+          [
+            391,
+            181
+          ],
+          [
+            391,
+            586
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "女中でもなか〳〵骨の折れる事だらうと思ひます。",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            336,
+            193
+          ],
+          [
+            336,
+            627
+          ],
+          [
+            358,
+            193
+          ],
+          [
+            358,
+            627
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一歐米諸國では、女中の爲る仕事と、其の時間とは堅く",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            303,
+            189
+          ],
+          [
+            303,
+            625
+          ],
+          [
+            324,
+            189
+          ],
+          [
+            324,
+            625
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "定められてありますから、何の仕事は何々の時間に爲し、",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            268,
+            184
+          ],
+          [
+            268,
+            629
+          ],
+          [
+            292,
+            184
+          ],
+          [
+            292,
+            629
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "また一日には何れだけの仕事をすれば、其れで女中の役",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            234,
+            184
+          ],
+          [
+            234,
+            629
+          ],
+          [
+            258,
+            184
+          ],
+          [
+            258,
+            629
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "目が濟むことになつて居りますから、あとは当人の自由",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            201,
+            183
+          ],
+          [
+            201,
+            627
+          ],
+          [
+            224,
+            183
+          ],
+          [
+            224,
+            627
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "の時間になつて居ります。尤も歐米諸國と我が國とは、",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            166,
+            183
+          ],
+          [
+            166,
+            632
+          ],
+          [
+            190,
+            183
+          ],
+          [
+            190,
+            632
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "風俗、習慣、その他の事情も變つて居りますから、全然",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            133,
+            190
+          ],
+          [
+            133,
+            628
+          ],
+          [
+            155,
+            190
+          ],
+          [
+            155,
+            628
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "西洋風にすると云ふことは出來ないでせうが、せめては",
+        "isTextline": "true",
+        "confidence": 0.86
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_104.jpg",
+    "img_name": "page_104.jpg"
+  }
+}

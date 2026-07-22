@@ -1,0 +1,3512 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3425,
+            370
+          ],
+          [
+            3425,
+            1493
+          ],
+          [
+            3450,
+            370
+          ],
+          [
+            3450,
+            1493
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一〇〇、〇〇、、、〇〇、〇〇、、、、、、〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇〇〇、〇〇、、〇〇、〇〇〇、〇〇、〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇〇、〇〇、〇、、、〇〇、〇〇、",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            3123,
+            722
+          ],
+          [
+            3123,
+            1020
+          ],
+          [
+            3170,
+            722
+          ],
+          [
+            3170,
+            1020
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "堀内新泉著",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            3123,
+            1598
+          ],
+          [
+            3123,
+            2136
+          ],
+          [
+            3169,
+            1598
+          ],
+          [
+            3169,
+            2136
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "蘆川忠雄山崎淸風兩君著",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            2970,
+            2489
+          ],
+          [
+            2970,
+            2573
+          ],
+          [
+            3182,
+            2489
+          ],
+          [
+            3182,
+            2573
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "東京都京東京",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            3086,
+            1319
+          ],
+          [
+            3086,
+            1581
+          ],
+          [
+            3124,
+            1319
+          ],
+          [
+            3124,
+            1581
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○大版全一册",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            3079,
+            2195
+          ],
+          [
+            3079,
+            2456
+          ],
+          [
+            3117,
+            2195
+          ],
+          [
+            3117,
+            2456
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "◎上製金文字入",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            3049,
+            1323
+          ],
+          [
+            3049,
+            1578
+          ],
+          [
+            3085,
+            1323
+          ],
+          [
+            3085,
+            1578
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "正價五拾錢",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            3044,
+            2197
+          ],
+          [
+            3044,
+            2456
+          ],
+          [
+            3078,
+            2197
+          ],
+          [
+            3078,
+            2456
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "正價壹圓",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            3035,
+            727
+          ],
+          [
+            3035,
+            1290
+          ],
+          [
+            3104,
+            727
+          ],
+          [
+            3104,
+            1290
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "精力増進法",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            3028,
+            1622
+          ],
+          [
+            3028,
+            2149
+          ],
+          [
+            3094,
+            1622
+          ],
+          [
+            3094,
+            2149
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "克己心の修養",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            3014,
+            1324
+          ],
+          [
+            3014,
+            1581
+          ],
+          [
+            3052,
+            1324
+          ],
+          [
+            3052,
+            1581
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            3005,
+            2199
+          ],
+          [
+            3005,
+            2456
+          ],
+          [
+            3045,
+            2199
+          ],
+          [
+            3045,
+            2456
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "郵税拾貳錢",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            2960,
+            713
+          ],
+          [
+            2960,
+            1383
+          ],
+          [
+            3004,
+            713
+          ],
+          [
+            3004,
+            1383
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "英國ノールソン著日本海嶽生譯",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            2949,
+            1593
+          ],
+          [
+            2949,
+            2262
+          ],
+          [
+            2998,
+            1593
+          ],
+          [
+            2998,
+            2262
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "東京朝日新聞記者杉村縱横君編",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            2922,
+            1317
+          ],
+          [
+            2922,
+            1582
+          ],
+          [
+            2958,
+            1317
+          ],
+          [
+            2958,
+            1582
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "○中版全一冊",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            2914,
+            2194
+          ],
+          [
+            2914,
+            2458
+          ],
+          [
+            2950,
+            2194
+          ],
+          [
+            2950,
+            2458
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "◎中版全一冊",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            2889,
+            1316
+          ],
+          [
+            2889,
+            1580
+          ],
+          [
+            2923,
+            1316
+          ],
+          [
+            2923,
+            1580
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "正価三十錢",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            2881,
+            2194
+          ],
+          [
+            2881,
+            2455
+          ],
+          [
+            2915,
+            2194
+          ],
+          [
+            2915,
+            2455
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "正價五十錢",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            2874,
+            714
+          ],
+          [
+            2874,
+            1275
+          ],
+          [
+            2937,
+            714
+          ],
+          [
+            2937,
+            1275
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "思想健全法",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            2866,
+            1610
+          ],
+          [
+            2866,
+            2153
+          ],
+          [
+            2929,
+            1610
+          ],
+          [
+            2929,
+            2153
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "肺病全快談",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            2853,
+            1314
+          ],
+          [
+            2853,
+            1579
+          ],
+          [
+            2891,
+            1314
+          ],
+          [
+            2891,
+            1579
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "郵税四錢",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2848,
+            2194
+          ],
+          [
+            2848,
+            2456
+          ],
+          [
+            2882,
+            2194
+          ],
+          [
+            2882,
+            2456
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "◎郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            2808,
+            713
+          ],
+          [
+            2808,
+            1352
+          ],
+          [
+            2852,
+            713
+          ],
+          [
+            2852,
+            1352
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "法學博士松崎藏之助先生序",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            2796,
+            1596
+          ],
+          [
+            2796,
+            1822
+          ],
+          [
+            2832,
+            1596
+          ],
+          [
+            2832,
+            1822
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "鈴木孔龍新著",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            2758,
+            715
+          ],
+          [
+            2758,
+            1348
+          ],
+          [
+            2809,
+            715
+          ],
+          [
+            2809,
+            1348
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "實業之日本記者都倉義一君著",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            2740,
+            2195
+          ],
+          [
+            2740,
+            2461
+          ],
+          [
+            2779,
+            2195
+          ],
+          [
+            2779,
+            2461
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "〇價卅錢",
+        "isTextline": "true",
+        "confidence": 0.718
+      },
+      {
+        "boundingBox": [
+          [
+            2717,
+            1318
+          ],
+          [
+            2717,
+            1582
+          ],
+          [
+            2754,
+            1318
+          ],
+          [
+            2754,
+            1582
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "◎大版全一冊",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            2707,
+            1615
+          ],
+          [
+            2707,
+            2145
+          ],
+          [
+            2773,
+            1615
+          ],
+          [
+            2773,
+            2145
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "人生の光明",
+        "isTextline": "true",
+        "confidence": 0.74
+      },
+      {
+        "boundingBox": [
+          [
+            2701,
+            2196
+          ],
+          [
+            2701,
+            2458
+          ],
+          [
+            2740,
+            2196
+          ],
+          [
+            2740,
+            2458
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "郵税四錢",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            2684,
+            1316
+          ],
+          [
+            2684,
+            1579
+          ],
+          [
+            2717,
+            1316
+          ],
+          [
+            2717,
+            1579
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "◎正価七十錢",
+        "isTextline": "true",
+        "confidence": 0.787
+      },
+      {
+        "boundingBox": [
+          [
+            2666,
+            741
+          ],
+          [
+            2666,
+            1269
+          ],
+          [
+            2736,
+            741
+          ],
+          [
+            2736,
+            1269
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "最新式記帳法",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            2649,
+            1317
+          ],
+          [
+            2649,
+            1578
+          ],
+          [
+            2683,
+            1317
+          ],
+          [
+            2683,
+            1578
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "郵税八錢",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            2627,
+            1591
+          ],
+          [
+            2627,
+            2034
+          ],
+          [
+            2676,
+            1591
+          ],
+          [
+            2676,
+            2034
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "文學士久保天隨君著",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            2589,
+            719
+          ],
+          [
+            2589,
+            1018
+          ],
+          [
+            2638,
+            719
+          ],
+          [
+            2638,
+            1018
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "土屋長吉君著",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            2584,
+            2188
+          ],
+          [
+            2584,
+            2457
+          ],
+          [
+            2618,
+            2188
+          ],
+          [
+            2618,
+            2457
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "中版全一冊",
+        "isTextline": "true",
+        "confidence": 0.733
+      },
+      {
+        "boundingBox": [
+          [
+            2566,
+            2190
+          ],
+          [
+            2566,
+            2455
+          ],
+          [
+            2602,
+            2190
+          ],
+          [
+            2602,
+            2455
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "の正規圖十七度",
+        "isTextline": "true",
+        "confidence": 0.381
+      },
+      {
+        "boundingBox": [
+          [
+            2558,
+            1314
+          ],
+          [
+            2558,
+            1579
+          ],
+          [
+            2592,
+            1314
+          ],
+          [
+            2592,
+            1579
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "◎中版全一冊",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            2549,
+            2192
+          ],
+          [
+            2549,
+            2453
+          ],
+          [
+            2581,
+            2192
+          ],
+          [
+            2581,
+            2453
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "◎正價四十五銭",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            2535,
+            1610
+          ],
+          [
+            2535,
+            2150
+          ],
+          [
+            2600,
+            1610
+          ],
+          [
+            2600,
+            2150
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "儀式文作法",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            2525,
+            1314
+          ],
+          [
+            2525,
+            1577
+          ],
+          [
+            2557,
+            1314
+          ],
+          [
+            2557,
+            1577
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "正價卅五錢",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            2512,
+            2191
+          ],
+          [
+            2512,
+            2452
+          ],
+          [
+            2549,
+            2191
+          ],
+          [
+            2549,
+            2452
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            2502,
+            738
+          ],
+          [
+            2502,
+            1275
+          ],
+          [
+            2572,
+            738
+          ],
+          [
+            2572,
+            1275
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "最新販売術",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            2497,
+            819
+          ],
+          [
+            2497,
+            2515
+          ],
+          [
+            2612,
+            819
+          ],
+          [
+            2612,
+            2515
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "一新販賣術新田販売一冊儀式文作法",
+        "isTextline": "true",
+        "confidence": 0.397
+      },
+      {
+        "boundingBox": [
+          [
+            2486,
+            1312
+          ],
+          [
+            2486,
+            1577
+          ],
+          [
+            2523,
+            1312
+          ],
+          [
+            2523,
+            1577
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            2432,
+            721
+          ],
+          [
+            2432,
+            1014
+          ],
+          [
+            2481,
+            721
+          ],
+          [
+            2481,
+            1014
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "山方香峰新著",
+        "isTextline": "true",
+        "confidence": 0.674
+      },
+      {
+        "boundingBox": [
+          [
+            2450,
+            1593
+          ],
+          [
+            2450,
+            1854
+          ],
+          [
+            2489,
+            1593
+          ],
+          [
+            2489,
+            1854
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "未莟庵矯菓新著",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            2414,
+            2190
+          ],
+          [
+            2414,
+            2456
+          ],
+          [
+            2448,
+            2190
+          ],
+          [
+            2448,
+            2456
+          ]
+        ],
+        "id": 46,
+        "isVertical": "true",
+        "text": "◎中版全一冊",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            2378,
+            756
+          ],
+          [
+            2378,
+            833
+          ],
+          [
+            2408,
+            756
+          ],
+          [
+            2408,
+            833
+          ]
+        ],
+        "id": 47,
+        "isVertical": "true",
+        "text": "日常",
+        "isTextline": "true",
+        "confidence": 0.465
+      },
+      {
+        "boundingBox": [
+          [
+            2343,
+            755
+          ],
+          [
+            2343,
+            1267
+          ],
+          [
+            2407,
+            755
+          ],
+          [
+            2407,
+            1267
+          ]
+        ],
+        "id": 48,
+        "isVertical": "true",
+        "text": "日常生活衣食住",
+        "isTextline": "true",
+        "confidence": 0.715
+      },
+      {
+        "boundingBox": [
+          [
+            2389,
+            1311
+          ],
+          [
+            2389,
+            1576
+          ],
+          [
+            2429,
+            1311
+          ],
+          [
+            2429,
+            1576
+          ]
+        ],
+        "id": 49,
+        "isVertical": "true",
+        "text": "◎上製金文字入",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            2376,
+            2192
+          ],
+          [
+            2376,
+            2453
+          ],
+          [
+            2412,
+            2192
+          ],
+          [
+            2412,
+            2453
+          ]
+        ],
+        "id": 50,
+        "isVertical": "true",
+        "text": "正價五十錢",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            2362,
+            1614
+          ],
+          [
+            2362,
+            2139
+          ],
+          [
+            2429,
+            1614
+          ],
+          [
+            2429,
+            2139
+          ]
+        ],
+        "id": 51,
+        "isVertical": "true",
+        "text": "家庭菓子製法",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            2355,
+            1317
+          ],
+          [
+            2355,
+            1573
+          ],
+          [
+            2389,
+            1317
+          ],
+          [
+            2389,
+            1573
+          ]
+        ],
+        "id": 52,
+        "isVertical": "true",
+        "text": "◎定價壹圓廿錢",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            2342,
+            2188
+          ],
+          [
+            2342,
+            2455
+          ],
+          [
+            2376,
+            2188
+          ],
+          [
+            2376,
+            2455
+          ]
+        ],
+        "id": 53,
+        "isVertical": "true",
+        "text": "◎郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            2264,
+            717
+          ],
+          [
+            2264,
+            1011
+          ],
+          [
+            2310,
+            717
+          ],
+          [
+            2310,
+            1011
+          ]
+        ],
+        "id": 54,
+        "isVertical": "true",
+        "text": "波多野烏峰著",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            2181,
+            737
+          ],
+          [
+            2181,
+            1267
+          ],
+          [
+            2245,
+            737
+          ],
+          [
+            2245,
+            1267
+          ]
+        ],
+        "id": 55,
+        "isVertical": "true",
+        "text": "成功の順路",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            2321,
+            1317
+          ],
+          [
+            2321,
+            1575
+          ],
+          [
+            2359,
+            1317
+          ],
+          [
+            2359,
+            1575
+          ]
+        ],
+        "id": 56,
+        "isVertical": "true",
+        "text": "郵税十二錢",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            2274,
+            1589
+          ],
+          [
+            2274,
+            2303
+          ],
+          [
+            2321,
+            1589
+          ],
+          [
+            2321,
+            2303
+          ]
+        ],
+        "id": 57,
+        "isVertical": "true",
+        "text": "獨逸マイアー原著波多野烏峰譯",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            2229,
+            1305
+          ],
+          [
+            2229,
+            1575
+          ],
+          [
+            2266,
+            1305
+          ],
+          [
+            2266,
+            1575
+          ]
+        ],
+        "id": 58,
+        "isVertical": "true",
+        "text": "中版全一冊",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            2195,
+            1309
+          ],
+          [
+            2195,
+            1571
+          ],
+          [
+            2229,
+            1309
+          ],
+          [
+            2229,
+            1571
+          ]
+        ],
+        "id": 59,
+        "isVertical": "true",
+        "text": "正價三十万錢",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            2158,
+            1307
+          ],
+          [
+            2158,
+            1573
+          ],
+          [
+            2198,
+            1307
+          ],
+          [
+            2198,
+            1573
+          ]
+        ],
+        "id": 60,
+        "isVertical": "true",
+        "text": "郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            2183,
+            1617
+          ],
+          [
+            2183,
+            2144
+          ],
+          [
+            2246,
+            1617
+          ],
+          [
+            2246,
+            2144
+          ]
+        ],
+        "id": 61,
+        "isVertical": "true",
+        "text": "樂天の勝利",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            2230,
+            2185
+          ],
+          [
+            2230,
+            2459
+          ],
+          [
+            2268,
+            2185
+          ],
+          [
+            2268,
+            2459
+          ]
+        ],
+        "id": 62,
+        "isVertical": "true",
+        "text": "◎大版全一冊",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            2196,
+            2189
+          ],
+          [
+            2196,
+            2455
+          ],
+          [
+            2232,
+            2189
+          ],
+          [
+            2232,
+            2455
+          ]
+        ],
+        "id": 63,
+        "isVertical": "true",
+        "text": "正價四拾錢",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            2170,
+            2198
+          ],
+          [
+            2170,
+            2454
+          ],
+          [
+            2213,
+            2198
+          ],
+          [
+            2213,
+            2454
+          ]
+        ],
+        "id": 64,
+        "isVertical": "true",
+        "text": "〇郎税六錢",
+        "isTextline": "true",
+        "confidence": 0.349
+      },
+      {
+        "boundingBox": [
+          [
+            2160,
+            2189
+          ],
+          [
+            2160,
+            2461
+          ],
+          [
+            2198,
+            2189
+          ],
+          [
+            2198,
+            2461
+          ]
+        ],
+        "id": 65,
+        "isVertical": "true",
+        "text": "郵税六銭",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            2156,
+            2490
+          ],
+          [
+            2156,
+            2564
+          ],
+          [
+            2545,
+            2490
+          ],
+          [
+            2545,
+            2564
+          ]
+        ],
+        "id": 66,
+        "isVertical": "true",
+        "text": "店國棚(六番目",
+        "isTextline": "true",
+        "confidence": 0.319
+      },
+      {
+        "boundingBox": [
+          [
+            1756,
+            974
+          ],
+          [
+            1756,
+            2199
+          ],
+          [
+            1858,
+            974
+          ],
+          [
+            1858,
+            2199
+          ]
+        ],
+        "id": 67,
+        "isVertical": "true",
+        "text": "観實業之日本社發行書目",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            1698,
+            700
+          ],
+          [
+            1698,
+            1387
+          ],
+          [
+            1749,
+            700
+          ],
+          [
+            1749,
+            1387
+          ]
+        ],
+        "id": 68,
+        "isVertical": "true",
+        "text": "東京日々新聞記者市吉徹夫君著",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            1712,
+            1650
+          ],
+          [
+            1712,
+            2282
+          ],
+          [
+            1763,
+            1650
+          ],
+          [
+            1763,
+            2282
+          ]
+        ],
+        "id": 69,
+        "isVertical": "true",
+        "text": "文學士久保天隨先生著",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            1611,
+            706
+          ],
+          [
+            1611,
+            1312
+          ],
+          [
+            1679,
+            706
+          ],
+          [
+            1679,
+            1312
+          ]
+        ],
+        "id": 70,
+        "isVertical": "true",
+        "text": "銀行と會社",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            1670,
+            1346
+          ],
+          [
+            1670,
+            1614
+          ],
+          [
+            1708,
+            1346
+          ],
+          [
+            1708,
+            1614
+          ]
+        ],
+        "id": 71,
+        "isVertical": "true",
+        "text": "○中版全一冊",
+        "isTextline": "true",
+        "confidence": 0.698
+      },
+      {
+        "boundingBox": [
+          [
+            1633,
+            1351
+          ],
+          [
+            1633,
+            1607
+          ],
+          [
+            1673,
+            1351
+          ],
+          [
+            1673,
+            1607
+          ]
+        ],
+        "id": 72,
+        "isVertical": "true",
+        "text": "正價貳拾五錢",
+        "isTextline": "true",
+        "confidence": 0.691
+      },
+      {
+        "boundingBox": [
+          [
+            1598,
+            1350
+          ],
+          [
+            1598,
+            1613
+          ],
+          [
+            1637,
+            1350
+          ],
+          [
+            1637,
+            1613
+          ]
+        ],
+        "id": 73,
+        "isVertical": "true",
+        "text": "郵税四錢",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            1625,
+            1649
+          ],
+          [
+            1625,
+            2269
+          ],
+          [
+            1694,
+            1649
+          ],
+          [
+            1694,
+            2269
+          ]
+        ],
+        "id": 74,
+        "isVertical": "true",
+        "text": "叙事文作法",
+        "isTextline": "true",
+        "confidence": 0.808
+      },
+      {
+        "boundingBox": [
+          [
+            1686,
+            2300
+          ],
+          [
+            1686,
+            2562
+          ],
+          [
+            1723,
+            2300
+          ],
+          [
+            1723,
+            2562
+          ]
+        ],
+        "id": 75,
+        "isVertical": "true",
+        "text": "◎中版全一冊",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            1649,
+            2299
+          ],
+          [
+            1649,
+            2563
+          ],
+          [
+            1687,
+            2299
+          ],
+          [
+            1687,
+            2563
+          ]
+        ],
+        "id": 76,
+        "isVertical": "true",
+        "text": "◎正價四拾五錢",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            1617,
+            2301
+          ],
+          [
+            1617,
+            2575
+          ],
+          [
+            1653,
+            2301
+          ],
+          [
+            1653,
+            2575
+          ]
+        ],
+        "id": 77,
+        "isVertical": "true",
+        "text": "郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            1585,
+            1335
+          ],
+          [
+            1585,
+            1629
+          ],
+          [
+            1625,
+            1335
+          ],
+          [
+            1625,
+            1629
+          ]
+        ],
+        "id": 78,
+        "isVertical": "true",
+        "text": "郵税四錢",
+        "isTextline": "true",
+        "confidence": 0.3
+      },
+      {
+        "boundingBox": [
+          [
+            1533,
+            701
+          ],
+          [
+            1533,
+            1099
+          ],
+          [
+            1582,
+            701
+          ],
+          [
+            1582,
+            1099
+          ]
+        ],
+        "id": 79,
+        "isVertical": "true",
+        "text": "高橋五郎先生新著",
+        "isTextline": "true",
+        "confidence": 0.714
+      },
+      {
+        "boundingBox": [
+          [
+            1548,
+            1642
+          ],
+          [
+            1548,
+            2281
+          ],
+          [
+            1604,
+            1642
+          ],
+          [
+            1604,
+            2281
+          ]
+        ],
+        "id": 80,
+        "isVertical": "true",
+        "text": "文學士久保天隨先生著",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            1526,
+            2300
+          ],
+          [
+            1526,
+            2566
+          ],
+          [
+            1562,
+            2300
+          ],
+          [
+            1562,
+            2566
+          ]
+        ],
+        "id": 81,
+        "isVertical": "true",
+        "text": "中版全一冊",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            1448,
+            709
+          ],
+          [
+            1448,
+            1313
+          ],
+          [
+            1518,
+            709
+          ],
+          [
+            1518,
+            1313
+          ]
+        ],
+        "id": 82,
+        "isVertical": "true",
+        "text": "英語熟達法",
+        "isTextline": "true",
+        "confidence": 0.711
+      },
+      {
+        "boundingBox": [
+          [
+            1492,
+            2303
+          ],
+          [
+            1492,
+            2563
+          ],
+          [
+            1526,
+            2303
+          ],
+          [
+            1526,
+            2563
+          ]
+        ],
+        "id": 83,
+        "isVertical": "true",
+        "text": "◎正價四拾五錢",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            1491,
+            1342
+          ],
+          [
+            1491,
+            1611
+          ],
+          [
+            1529,
+            1342
+          ],
+          [
+            1529,
+            1611
+          ]
+        ],
+        "id": 84,
+        "isVertical": "true",
+        "text": "正價五拾錢",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            1466,
+            1644
+          ],
+          [
+            1466,
+            2263
+          ],
+          [
+            1535,
+            1644
+          ],
+          [
+            1535,
+            2263
+          ]
+        ],
+        "id": 85,
+        "isVertical": "true",
+        "text": "論文作法",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            1456,
+            2303
+          ],
+          [
+            1456,
+            2560
+          ],
+          [
+            1491,
+            2303
+          ],
+          [
+            1491,
+            2560
+          ]
+        ],
+        "id": 86,
+        "isVertical": "true",
+        "text": "○郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            1455,
+            1337
+          ],
+          [
+            1455,
+            1614
+          ],
+          [
+            1492,
+            1337
+          ],
+          [
+            1492,
+            1614
+          ]
+        ],
+        "id": 87,
+        "isVertical": "true",
+        "text": "◎郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.725
+      },
+      {
+        "boundingBox": [
+          [
+            1415,
+            1631
+          ],
+          [
+            1415,
+            2275
+          ],
+          [
+            1476,
+            1631
+          ],
+          [
+            1476,
+            2275
+          ]
+        ],
+        "id": 88,
+        "isVertical": "true",
+        "text": "一〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇",
+        "isTextline": "true",
+        "confidence": 0.354
+      },
+      {
+        "boundingBox": [
+          [
+            1373,
+            702
+          ],
+          [
+            1373,
+            1045
+          ],
+          [
+            1422,
+            702
+          ],
+          [
+            1422,
+            1045
+          ]
+        ],
+        "id": 89,
+        "isVertical": "true",
+        "text": "谷原孝太郎君著",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            1392,
+            1652
+          ],
+          [
+            1392,
+            2250
+          ],
+          [
+            1443,
+            1652
+          ],
+          [
+            1443,
+            2250
+          ]
+        ],
+        "id": 90,
+        "isVertical": "true",
+        "text": "大隈伯序蘆川忠雄君新著",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            1366,
+            2300
+          ],
+          [
+            1366,
+            2566
+          ],
+          [
+            1403,
+            2300
+          ],
+          [
+            1403,
+            2566
+          ]
+        ],
+        "id": 91,
+        "isVertical": "true",
+        "text": "◎大阪全一冊",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            1291,
+            709
+          ],
+          [
+            1291,
+            1318
+          ],
+          [
+            1359,
+            709
+          ],
+          [
+            1359,
+            1318
+          ]
+        ],
+        "id": 92,
+        "isVertical": "true",
+        "text": "日清英會話",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            1346,
+            1348
+          ],
+          [
+            1346,
+            1613
+          ],
+          [
+            1387,
+            1348
+          ],
+          [
+            1387,
+            1613
+          ]
+        ],
+        "id": 93,
+        "isVertical": "true",
+        "text": "◎上製金文字入",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            1335,
+            1351
+          ],
+          [
+            1335,
+            1612
+          ],
+          [
+            1375,
+            1351
+          ],
+          [
+            1375,
+            1612
+          ]
+        ],
+        "id": 94,
+        "isVertical": "true",
+        "text": "○上製金文字入",
+        "isTextline": "true",
+        "confidence": 0.439
+      },
+      {
+        "boundingBox": [
+          [
+            1316,
+            1352
+          ],
+          [
+            1316,
+            1610
+          ],
+          [
+            1350,
+            1352
+          ],
+          [
+            1350,
+            1610
+          ]
+        ],
+        "id": 95,
+        "isVertical": "true",
+        "text": "◎正價壹圓",
+        "isTextline": "true",
+        "confidence": 0.722
+      },
+      {
+        "boundingBox": [
+          [
+            1307,
+            1649
+          ],
+          [
+            1307,
+            2265
+          ],
+          [
+            1373,
+            1649
+          ],
+          [
+            1373,
+            2265
+          ]
+        ],
+        "id": 96,
+        "isVertical": "true",
+        "text": "樂天の生活",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            1297,
+            2302
+          ],
+          [
+            1297,
+            2565
+          ],
+          [
+            1332,
+            2302
+          ],
+          [
+            1332,
+            2565
+          ]
+        ],
+        "id": 97,
+        "isVertical": "true",
+        "text": "郵税八錢",
+        "isTextline": "true",
+        "confidence": 0.808
+      },
+      {
+        "boundingBox": [
+          [
+            1278,
+            878
+          ],
+          [
+            1278,
+            2525
+          ],
+          [
+            1385,
+            878
+          ],
+          [
+            1385,
+            2525
+          ]
+        ],
+        "id": 98,
+        "isVertical": "true",
+        "text": "何英會話雜草版物語雜誌』樂天の生活",
+        "isTextline": "true",
+        "confidence": 0.441
+      },
+      {
+        "boundingBox": [
+          [
+            1332,
+            2300
+          ],
+          [
+            1332,
+            2562
+          ],
+          [
+            1366,
+            2300
+          ],
+          [
+            1366,
+            2562
+          ]
+        ],
+        "id": 99,
+        "isVertical": "true",
+        "text": "◎正価五拾錢",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            1275,
+            1350
+          ],
+          [
+            1275,
+            1610
+          ],
+          [
+            1318,
+            1350
+          ],
+          [
+            1318,
+            1610
+          ]
+        ],
+        "id": 100,
+        "isVertical": "true",
+        "text": "郵税拾貳錢",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            1238,
+            1643
+          ],
+          [
+            1238,
+            2150
+          ],
+          [
+            1291,
+            1643
+          ],
+          [
+            1291,
+            2150
+          ]
+        ],
+        "id": 101,
+        "isVertical": "true",
+        "text": "村井弦齋居士著",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            1227,
+            2304
+          ],
+          [
+            1227,
+            2567
+          ],
+          [
+            1265,
+            2304
+          ],
+          [
+            1265,
+            2567
+          ]
+        ],
+        "id": 102,
+        "isVertical": "true",
+        "text": "◎上製壹円廿錢",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            1176,
+            705
+          ],
+          [
+            1176,
+            1320
+          ],
+          [
+            1243,
+            705
+          ],
+          [
+            1243,
+            1320
+          ]
+        ],
+        "id": 103,
+        "isVertical": "true",
+        "text": "太郎の母の答",
+        "isTextline": "true",
+        "confidence": 0.669
+      },
+      {
+        "boundingBox": [
+          [
+            1169,
+            718
+          ],
+          [
+            1169,
+            896
+          ],
+          [
+            1206,
+            718
+          ],
+          [
+            1206,
+            896
+          ]
+        ],
+        "id": 104,
+        "isVertical": "true",
+        "text": "質問に",
+        "isTextline": "true",
+        "confidence": 0.522
+      },
+      {
+        "boundingBox": [
+          [
+            1214,
+            1351
+          ],
+          [
+            1214,
+            1610
+          ],
+          [
+            1255,
+            1351
+          ],
+          [
+            1255,
+            1610
+          ]
+        ],
+        "id": 105,
+        "isVertical": "true",
+        "text": "正價貳拾錢",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            1192,
+            2313
+          ],
+          [
+            1192,
+            2398
+          ],
+          [
+            1224,
+            2313
+          ],
+          [
+            1224,
+            2398
+          ]
+        ],
+        "id": 106,
+        "isVertical": "true",
+        "text": "○並割",
+        "isTextline": "true",
+        "confidence": 0.569
+      },
+      {
+        "boundingBox": [
+          [
+            1177,
+            1351
+          ],
+          [
+            1177,
+            1616
+          ],
+          [
+            1216,
+            1351
+          ],
+          [
+            1216,
+            1616
+          ]
+        ],
+        "id": 107,
+        "isVertical": "true",
+        "text": "郵税四錢",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            1159,
+            2380
+          ],
+          [
+            1159,
+            2565
+          ],
+          [
+            1196,
+            2380
+          ],
+          [
+            1196,
+            2565
+          ]
+        ],
+        "id": 108,
+        "isVertical": "true",
+        "text": "上製拾貳錢",
+        "isTextline": "true",
+        "confidence": 0.732
+      },
+      {
+        "boundingBox": [
+          [
+            1157,
+            1652
+          ],
+          [
+            1157,
+            2260
+          ],
+          [
+            1227,
+            1652
+          ],
+          [
+            1227,
+            2260
+          ]
+        ],
+        "id": 109,
+        "isVertical": "true",
+        "text": "婦人の日常生活法",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            1141,
+            2309
+          ],
+          [
+            1141,
+            2383
+          ],
+          [
+            1175,
+            2309
+          ],
+          [
+            1175,
+            2383
+          ]
+        ],
+        "id": 110,
+        "isVertical": "true",
+        "text": "郵税",
+        "isTextline": "true",
+        "confidence": 0.67
+      },
+      {
+        "boundingBox": [
+          [
+            1123,
+            2376
+          ],
+          [
+            1123,
+            2564
+          ],
+          [
+            1158,
+            2376
+          ],
+          [
+            1158,
+            2564
+          ]
+        ],
+        "id": 111,
+        "isVertical": "true",
+        "text": "並製八錢",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            1112,
+            701
+          ],
+          [
+            1112,
+            1324
+          ],
+          [
+            1160,
+            701
+          ],
+          [
+            1160,
+            1324
+          ]
+        ],
+        "id": 112,
+        "isVertical": "true",
+        "text": "英國ゼローム、ケイ、ゼローム、ケイ、ゼロ",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            1120,
+            1359
+          ],
+          [
+            1120,
+            1521
+          ],
+          [
+            1165,
+            1359
+          ],
+          [
+            1165,
+            1521
+          ]
+        ],
+        "id": 113,
+        "isVertical": "true",
+        "text": "ム氏氏",
+        "isTextline": "true",
+        "confidence": 0.649
+      },
+      {
+        "boundingBox": [
+          [
+            1092,
+            1660
+          ],
+          [
+            1092,
+            1958
+          ],
+          [
+            1139,
+            1660
+          ],
+          [
+            1139,
+            1958
+          ]
+        ],
+        "id": 114,
+        "isVertical": "true",
+        "text": "石塚月亭君編",
+        "isTextline": "true",
+        "confidence": 0.766
+      },
+      {
+        "boundingBox": [
+          [
+            1114,
+            2355
+          ],
+          [
+            1114,
+            2568
+          ],
+          [
+            1150,
+            2355
+          ],
+          [
+            1150,
+            2568
+          ]
+        ],
+        "id": 115,
+        "isVertical": "true",
+        "text": "木並製八錢",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            1067,
+            706
+          ],
+          [
+            1067,
+            1305
+          ],
+          [
+            1111,
+            706
+          ],
+          [
+            1111,
+            1305
+          ]
+        ],
+        "id": 116,
+        "isVertical": "true",
+        "text": "日本波多野烏峰君譯",
+        "isTextline": "true",
+        "confidence": 0.714
+      },
+      {
+        "boundingBox": [
+          [
+            990,
+            711
+          ],
+          [
+            990,
+            1317
+          ],
+          [
+            1056,
+            711
+          ],
+          [
+            1056,
+            1317
+          ]
+        ],
+        "id": 117,
+        "isVertical": "true",
+        "text": "人生の半面",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            925,
+            701
+          ],
+          [
+            925,
+            1295
+          ],
+          [
+            976,
+            701
+          ],
+          [
+            976,
+            1295
+          ]
+        ],
+        "id": 118,
+        "isVertical": "true",
+        "text": "英國グランヴヰル博士著",
+        "isTextline": "true",
+        "confidence": 0.754
+      },
+      {
+        "boundingBox": [
+          [
+            877,
+            706
+          ],
+          [
+            877,
+            1293
+          ],
+          [
+            925,
+            706
+          ],
+          [
+            925,
+            1293
+          ]
+        ],
+        "id": 119,
+        "isVertical": "true",
+        "text": "日本海嶽生譯",
+        "isTextline": "true",
+        "confidence": 0.65
+      },
+      {
+        "boundingBox": [
+          [
+            791,
+            709
+          ],
+          [
+            791,
+            1311
+          ],
+          [
+            864,
+            709
+          ],
+          [
+            864,
+            1311
+          ]
+        ],
+        "id": 120,
+        "isVertical": "true",
+        "text": "簡易安眠法",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            1045,
+            1351
+          ],
+          [
+            1045,
+            1612
+          ],
+          [
+            1078,
+            1351
+          ],
+          [
+            1078,
+            1612
+          ]
+        ],
+        "id": 121,
+        "isVertical": "true",
+        "text": "○中版全一冊",
+        "isTextline": "true",
+        "confidence": 0.743
+      },
+      {
+        "boundingBox": [
+          [
+            1016,
+            1350
+          ],
+          [
+            1016,
+            1610
+          ],
+          [
+            1049,
+            1350
+          ],
+          [
+            1049,
+            1610
+          ]
+        ],
+        "id": 122,
+        "isVertical": "true",
+        "text": "正価三十五銭",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            1019,
+            1656
+          ],
+          [
+            1019,
+            2267
+          ],
+          [
+            1081,
+            1656
+          ],
+          [
+            1081,
+            2267
+          ]
+        ],
+        "id": 123,
+        "isVertical": "true",
+        "text": "弦齋夫人料理談",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            1069,
+            2301
+          ],
+          [
+            1069,
+            2568
+          ],
+          [
+            1109,
+            2301
+          ],
+          [
+            1109,
+            2568
+          ]
+        ],
+        "id": 124,
+        "isVertical": "true",
+        "text": "◎大版全一冊",
+        "isTextline": "true",
+        "confidence": 0.645
+      },
+      {
+        "boundingBox": [
+          [
+            1062,
+            2302
+          ],
+          [
+            1062,
+            2569
+          ],
+          [
+            1099,
+            2302
+          ],
+          [
+            1099,
+            2569
+          ]
+        ],
+        "id": 125,
+        "isVertical": "true",
+        "text": "◎大阪全一冊",
+        "isTextline": "true",
+        "confidence": 0.485
+      },
+      {
+        "boundingBox": [
+          [
+            1048,
+            2302
+          ],
+          [
+            1048,
+            2562
+          ],
+          [
+            1085,
+            2302
+          ],
+          [
+            1085,
+            2562
+          ]
+        ],
+        "id": 126,
+        "isVertical": "true",
+        "text": "◎正圓六拾錢",
+        "isTextline": "true",
+        "confidence": 0.523
+      },
+      {
+        "boundingBox": [
+          [
+            1038,
+            2301
+          ],
+          [
+            1038,
+            2571
+          ],
+          [
+            1074,
+            2301
+          ],
+          [
+            1074,
+            2571
+          ]
+        ],
+        "id": 127,
+        "isVertical": "true",
+        "text": "◎正価六拾銭",
+        "isTextline": "true",
+        "confidence": 0.645
+      },
+      {
+        "boundingBox": [
+          [
+            1007,
+            2301
+          ],
+          [
+            1007,
+            2566
+          ],
+          [
+            1042,
+            2301
+          ],
+          [
+            1042,
+            2566
+          ]
+        ],
+        "id": 128,
+        "isVertical": "true",
+        "text": "郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.671
+      },
+      {
+        "boundingBox": [
+          [
+            979,
+            1352
+          ],
+          [
+            979,
+            1614
+          ],
+          [
+            1017,
+            1352
+          ],
+          [
+            1017,
+            1614
+          ]
+        ],
+        "id": 129,
+        "isVertical": "true",
+        "text": "郵税六錢",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            938,
+            1661
+          ],
+          [
+            938,
+            1902
+          ],
+          [
+            987,
+            1661
+          ],
+          [
+            987,
+            1902
+          ]
+        ],
+        "id": 130,
+        "isVertical": "true",
+        "text": "医学博士加",
+        "isTextline": "true",
+        "confidence": 0.38
+      },
+      {
+        "boundingBox": [
+          [
+            940,
+            1653
+          ],
+          [
+            940,
+            2325
+          ],
+          [
+            992,
+            1653
+          ],
+          [
+            992,
+            2325
+          ]
+        ],
+        "id": 131,
+        "isVertical": "true",
+        "text": "醫學博士加藤照麿先生校閲",
+        "isTextline": "true",
+        "confidence": 0.614
+      },
+      {
+        "boundingBox": [
+          [
+            899,
+            1896
+          ],
+          [
+            899,
+            2341
+          ],
+          [
+            944,
+            1896
+          ],
+          [
+            944,
+            2341
+          ]
+        ],
+        "id": 132,
+        "isVertical": "true",
+        "text": "西谷龍顯君著",
+        "isTextline": "true",
+        "confidence": 0.724
+      },
+      {
+        "boundingBox": [
+          [
+            866,
+            2306
+          ],
+          [
+            866,
+            2575
+          ],
+          [
+            906,
+            2306
+          ],
+          [
+            906,
+            2575
+          ]
+        ],
+        "id": 133,
+        "isVertical": "true",
+        "text": "◎大版全一冊",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            851,
+            1350
+          ],
+          [
+            851,
+            1623
+          ],
+          [
+            890,
+            1350
+          ],
+          [
+            890,
+            1623
+          ]
+        ],
+        "id": 134,
+        "isVertical": "true",
+        "text": "◎中版全一冊",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            829,
+            2305
+          ],
+          [
+            829,
+            2572
+          ],
+          [
+            867,
+            2305
+          ],
+          [
+            867,
+            2572
+          ]
+        ],
+        "id": 135,
+        "isVertical": "true",
+        "text": "○價七拾錢",
+        "isTextline": "true",
+        "confidence": 0.744
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            1351
+          ],
+          [
+            819,
+            1617
+          ],
+          [
+            854,
+            1351
+          ],
+          [
+            854,
+            1617
+          ]
+        ],
+        "id": 136,
+        "isVertical": "true",
+        "text": "正價二十五錢",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            1663
+          ],
+          [
+            809,
+            2270
+          ],
+          [
+            879,
+            1663
+          ],
+          [
+            879,
+            2270
+          ]
+        ],
+        "id": 137,
+        "isVertical": "true",
+        "text": "最新育兒法",
+        "isTextline": "true",
+        "confidence": 0.732
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            2301
+          ],
+          [
+            798,
+            2571
+          ],
+          [
+            836,
+            2301
+          ],
+          [
+            836,
+            2571
+          ]
+        ],
+        "id": 138,
+        "isVertical": "true",
+        "text": "郵税八錢",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            1353
+          ],
+          [
+            781,
+            1620
+          ],
+          [
+            820,
+            1353
+          ],
+          [
+            820,
+            1620
+          ]
+        ],
+        "id": 139,
+        "isVertical": "true",
+        "text": "郵税四錢",
+        "isTextline": "true",
+        "confidence": 0.813
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_154.jpg",
+    "img_name": "page_154.jpg"
+  }
+}

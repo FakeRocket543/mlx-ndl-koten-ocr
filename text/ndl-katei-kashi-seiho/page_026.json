@@ -1,0 +1,662 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3039,
+            663
+          ],
+          [
+            3039,
+            2551
+          ],
+          [
+            3115,
+            663
+          ],
+          [
+            3115,
+            2551
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "○但し乾き次に小鍋に白擦蜜を取入れ弱火に掛け暖め箆先て溶き解し其",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            2954,
+            735
+          ],
+          [
+            2954,
+            2526
+          ],
+          [
+            3029,
+            735
+          ],
+          [
+            3029,
+            2526
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "中に清水数滴加へ延べて刷毛先に蜜を浸し前の種の上面に生地の隠",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            2862,
+            722
+          ],
+          [
+            2862,
+            2541
+          ],
+          [
+            2934,
+            722
+          ],
+          [
+            2934,
+            2541
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "れる様に充分塗引き直に白粗目糖上に軽く押附け糖粒を附け稍冷し",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            2769,
+            732
+          ],
+          [
+            2769,
+            2519
+          ],
+          [
+            2841,
+            732
+          ],
+          [
+            2841,
+            2519
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "固め尚片面にも前同様に蜜を引撫て其の蜜の乾かぬ内に手早く例の",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            2675,
+            712
+          ],
+          [
+            2675,
+            2299
+          ],
+          [
+            2739,
+            712
+          ],
+          [
+            2739,
+            2299
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "粗目糖粒上に載せ附着せしめ能く乾固して其儘用ゆるなり",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            2593,
+            645
+          ],
+          [
+            2593,
+            690
+          ],
+          [
+            2633,
+            645
+          ],
+          [
+            2633,
+            690
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.366
+      },
+      {
+        "boundingBox": [
+          [
+            2503,
+            646
+          ],
+          [
+            2503,
+            685
+          ],
+          [
+            2537,
+            646
+          ],
+          [
+            2537,
+            685
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "子",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            2537,
+            1119
+          ],
+          [
+            2537,
+            1506
+          ],
+          [
+            2610,
+            1119
+          ],
+          [
+            2610,
+            1506
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "利久まん頭",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2401,
+            736
+          ],
+          [
+            2401,
+            2524
+          ],
+          [
+            2471,
+            736
+          ],
+          [
+            2471,
+            2524
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "是は小さき壼形の白色焼最中種皮を買ひ求め其種中に挽茶最中飴を",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            2307,
+            741
+          ],
+          [
+            2307,
+            2526
+          ],
+          [
+            2379,
+            741
+          ],
+          [
+            2379,
+            2526
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "箆先で掬ひ取り詰入れ其上に、更に壹個の種皮の綴目を濡布に伏せて",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            2212,
+            741
+          ],
+          [
+            2212,
+            2527
+          ],
+          [
+            2284,
+            741
+          ],
+          [
+            2284,
+            2527
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "濕し粘ばらして抱き合し能く附け置き後鍋内に白擦蜜を入れ弱火に",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2119,
+            741
+          ],
+          [
+            2119,
+            2529
+          ],
+          [
+            2190,
+            741
+          ],
+          [
+            2190,
+            2529
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "掛け揺交ぜつゝ溶き解し水を数滴加へ流動體の熱き液と為し其中に",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            2031,
+            724
+          ],
+          [
+            2031,
+            2551
+          ],
+          [
+            2104,
+            724
+          ],
+          [
+            2104,
+            2551
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "前の最中を投し周囲に蜜衣を附け金網上に揚げ雑と蜜を垂し直に紙",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            1894,
+            359
+          ],
+          [
+            1894,
+            2479
+          ],
+          [
+            1951,
+            359
+          ],
+          [
+            1951,
+            2479
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "一月二十一日",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            1761,
+            783
+          ],
+          [
+            1761,
+            2545
+          ],
+          [
+            1849,
+            783
+          ],
+          [
+            1849,
+            2545
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "か木綿布上に取列べ蜜の乾くを待つて剥き離し箱中に入れ貯へ用ゆ",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            1665,
+            781
+          ],
+          [
+            1665,
+            888
+          ],
+          [
+            1704,
+            781
+          ],
+          [
+            1704,
+            888
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "なり",
+        "isTextline": "true",
+        "confidence": 0.641
+      },
+      {
+        "boundingBox": [
+          [
+            1579,
+            813
+          ],
+          [
+            1579,
+            2556
+          ],
+          [
+            1670,
+            813
+          ],
+          [
+            1670,
+            2556
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "但し挽茶最中餡は先づ菓子屋より白餡五拾匁程求め琺瑯塗鍋内に",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            1492,
+            828
+          ],
+          [
+            1492,
+            2554
+          ],
+          [
+            1577,
+            828
+          ],
+          [
+            1577,
+            2554
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "投し其中に清水數滴と粗目糖廿匁入れ七輪烈火に掛け杓子で絶へ",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            1400,
+            832
+          ],
+          [
+            1400,
+            2557
+          ],
+          [
+            1490,
+            832
+          ],
+          [
+            1490,
+            2557
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ず揺廻しつゝ煑沸し濃く流動體に煉返し更に水飴五匁加へ交ぜて",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            1309,
+            838
+          ],
+          [
+            1309,
+            2561
+          ],
+          [
+            1397,
+            838
+          ],
+          [
+            1397,
+            2561
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "火を去り、別鉢に其飴を少々取入れ其中に挽茶粉を濃く着色する程",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            1217,
+            840
+          ],
+          [
+            1217,
+            2559
+          ],
+          [
+            1307,
+            840
+          ],
+          [
+            1307,
+            2559
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "縮ひ込み能く混ぜ解して鍋に戻しあけ揺交ぜ再び一寸火に当て煉",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            1125,
+            838
+          ],
+          [
+            1125,
+            2568
+          ],
+          [
+            1217,
+            838
+          ],
+          [
+            1217,
+            2568
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "返して揚げ鍋裏を冷水に浸して冷し鉢内に掬ひ入れ貯へ置き用ゆ",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            1024,
+            690
+          ],
+          [
+            1024,
+            739
+          ],
+          [
+            1062,
+            690
+          ],
+          [
+            1062,
+            739
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.401
+      },
+      {
+        "boundingBox": [
+          [
+            1028,
+            854
+          ],
+          [
+            1028,
+            961
+          ],
+          [
+            1075,
+            854
+          ],
+          [
+            1075,
+            961
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "べし",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            894,
+            1162
+          ],
+          [
+            894,
+            1392
+          ],
+          [
+            965,
+            1162
+          ],
+          [
+            965,
+            1392
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "村時雨",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            746,
+            675
+          ],
+          [
+            746,
+            2580
+          ],
+          [
+            843,
+            675
+          ],
+          [
+            843,
+            2580
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "瓦是は紅色焼の桜花輪の生地種を焼種屋より買ひ求め鑚上に載せ適火",
+        "isTextline": "true",
+        "confidence": 0.804
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_026.jpg",
+    "img_name": "page_026.jpg"
+  }
+}

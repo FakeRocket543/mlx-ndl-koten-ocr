@@ -1,0 +1,612 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3148,
+            667
+          ],
+          [
+            3148,
+            2612
+          ],
+          [
+            3230,
+            667
+          ],
+          [
+            3230,
+            2612
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白並箔百匁二鶏卵蛋黄四個分三上微塵粉",
+        "isTextline": "true",
+        "confidence": 0.687
+      },
+      {
+        "boundingBox": [
+          [
+            3069,
+            817
+          ],
+          [
+            3069,
+            1691
+          ],
+          [
+            3129,
+            817
+          ],
+          [
+            3129,
+            1691
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "十七匁外に御膳館玉を用意すべし",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            2964,
+            762
+          ],
+          [
+            2964,
+            2586
+          ],
+          [
+            3038,
+            762
+          ],
+          [
+            3038,
+            2586
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "先づ前記の白並箔を琺瑯鍋に投じ七輪烈火に掛け杓子で絶へず掻交",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            2872,
+            739
+          ],
+          [
+            2872,
+            2598
+          ],
+          [
+            2950,
+            739
+          ],
+          [
+            2950,
+            2598
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ぜ充分熱し堅く煉返し其中に前記の玉子黄身を投じ手早く煉混ぜ合",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            2781,
+            761
+          ],
+          [
+            2781,
+            2582
+          ],
+          [
+            2855,
+            761
+          ],
+          [
+            2855,
+            2582
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "し尚硬目に火取りて火を去り直に毛篩裏漉上に揚げ杓子で擦漉出し",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            2688,
+            735
+          ],
+          [
+            2688,
+            2591
+          ],
+          [
+            2765,
+            735
+          ],
+          [
+            2765,
+            2591
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "暫く冷し後其の中に記述ある微塵粉を加へ交ぜ揉み合せ次に角目の",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            2594,
+            732
+          ],
+          [
+            2594,
+            2593
+          ],
+          [
+            2673,
+            732
+          ],
+          [
+            2673,
+            2593
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "朦難上に揚げ掌で擦押出し朦循を作り更に内部の乾きし蚕中に臓飴",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            2498,
+            738
+          ],
+          [
+            2498,
+            2592
+          ],
+          [
+            2580,
+            738
+          ],
+          [
+            2580,
+            2592
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "を少々掬ひ入れ其眞中に御膳館玉を詰め尚朦飴を載せ軽く掌て押詰",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            2415,
+            752
+          ],
+          [
+            2415,
+            2218
+          ],
+          [
+            2484,
+            752
+          ],
+          [
+            2484,
+            2218
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "め盃の外部を叩き動かし揺り浮かべ裏返し拔出すなり",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            2285,
+            1143
+          ],
+          [
+            2285,
+            1458
+          ],
+          [
+            2348,
+            1143
+          ],
+          [
+            2348,
+            1458
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "赤豆金頓",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            2129,
+            766
+          ],
+          [
+            2129,
+            2567
+          ],
+          [
+            2210,
+            766
+          ],
+          [
+            2210,
+            2567
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一其原料調合分量一赤豆並餡百匁二微塵粉八匁三食料練紅少",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            1683,
+            804
+          ],
+          [
+            1683,
+            1610
+          ],
+          [
+            1745,
+            804
+          ],
+          [
+            1745,
+            1610
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "許外に白並餡玉を用意すべし",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            1586,
+            765
+          ],
+          [
+            1586,
+            2567
+          ],
+          [
+            1680,
+            765
+          ],
+          [
+            1680,
+            2567
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "是は先づ琺瑯塗鋼に前記分量の赤豆並箔を投じ七輪火上に掛け絶へ",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            1495,
+            754
+          ],
+          [
+            1495,
+            2573
+          ],
+          [
+            1584,
+            754
+          ],
+          [
+            1584,
+            2573
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ず掻廻はし煉返し堅く熱して火を去り直に毛篩裏漉に掛け擦漉出し",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            1401,
+            754
+          ],
+          [
+            1401,
+            2575
+          ],
+          [
+            1494,
+            754
+          ],
+          [
+            1494,
+            2575
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "権を除け稍冷し其中に練紅を少々加へ交ぜ一寸赤味を着色し更に微",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            1310,
+            757
+          ],
+          [
+            1310,
+            2574
+          ],
+          [
+            1403,
+            757
+          ],
+          [
+            1403,
+            2574
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "塵粉を投じ能く揉練り混ぜ合し次に角目の膿漉上に揚げ掌で擦り落",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            1218,
+            762
+          ],
+          [
+            1218,
+            2574
+          ],
+          [
+            1307,
+            762
+          ],
+          [
+            1307,
+            2574
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "し膿飴を造り後其朦鰌を上皮とし中に白並循玉を押詰入れ半包と為",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            1125,
+            769
+          ],
+          [
+            1125,
+            2578
+          ],
+          [
+            1217,
+            769
+          ],
+          [
+            1217,
+            2578
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "し其上面に前の朦鰌を竹箸で摘み取り縁から噴火に中央部へと載せ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            1022,
+            671
+          ],
+          [
+            1022,
+            720
+          ],
+          [
+            1064,
+            671
+          ],
+          [
+            1064,
+            720
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "図",
+        "isTextline": "true",
+        "confidence": 0.395
+      },
+      {
+        "boundingBox": [
+          [
+            1032,
+            771
+          ],
+          [
+            1032,
+            1077
+          ],
+          [
+            1086,
+            771
+          ],
+          [
+            1086,
+            1077
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "附けるべし",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            900,
+            1156
+          ],
+          [
+            900,
+            1389
+          ],
+          [
+            965,
+            1156
+          ],
+          [
+            965,
+            1389
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "巣籠",
+        "isTextline": "true",
+        "confidence": 0.732
+      },
+      {
+        "boundingBox": [
+          [
+            753,
+            794
+          ],
+          [
+            753,
+            2594
+          ],
+          [
+            843,
+            794
+          ],
+          [
+            843,
+            2594
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一其原料調合分量一佛掌薯灘肉五拾匁粗目糖廿五匁三浮粉",
+        "isTextline": "true",
+        "confidence": 0.752
+      },
+      {
+        "boundingBox": [
+          [
+            743,
+            785
+          ],
+          [
+            743,
+            1241
+          ],
+          [
+            803,
+            785
+          ],
+          [
+            803,
+            1241
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "一其原料調合分量",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            653,
+            833
+          ],
+          [
+            653,
+            1750
+          ],
+          [
+            726,
+            833
+          ],
+          [
+            726,
+            1750
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "三匁程外に御膳館玉を用意すべし",
+        "isTextline": "true",
+        "confidence": 0.803
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_052.jpg",
+    "img_name": "page_052.jpg"
+  }
+}

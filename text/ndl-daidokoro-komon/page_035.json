@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            799,
+            157
+          ],
+          [
+            799,
+            173
+          ],
+          [
+            813,
+            157
+          ],
+          [
+            813,
+            173
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(00",
+        "isTextline": "true",
+        "confidence": 0.347
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            157
+          ],
+          [
+            747,
+            175
+          ],
+          [
+            762,
+            157
+          ],
+          [
+            762,
+            175
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "細",
+        "isTextline": "true",
+        "confidence": 0.338
+      },
+      {
+        "boundingBox": [
+          [
+            696,
+            157
+          ],
+          [
+            696,
+            174
+          ],
+          [
+            710,
+            157
+          ],
+          [
+            710,
+            174
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            803,
+            201
+          ],
+          [
+            803,
+            637
+          ],
+          [
+            825,
+            201
+          ],
+          [
+            825,
+            637
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "庭に使用されて居るやうです。これは何れも改良竈で、",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            201
+          ],
+          [
+            771,
+            651
+          ],
+          [
+            792,
+            201
+          ],
+          [
+            792,
+            651
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "各々その特徴を有つて居ります。代價は、一升器二圓六",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            737,
+            208
+          ],
+          [
+            737,
+            609
+          ],
+          [
+            756,
+            208
+          ],
+          [
+            756,
+            609
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "十五錢位から、六升器十圓内外まで種々あります。",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            216
+          ],
+          [
+            703,
+            626
+          ],
+          [
+            722,
+            216
+          ],
+          [
+            722,
+            626
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "要するにこの改良竈は、從來の日本竈に比べて、",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            207
+          ],
+          [
+            686,
+            291
+          ],
+          [
+            696,
+            207
+          ],
+          [
+            696,
+            291
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "くわたつむだ",
+        "isTextline": "true",
+        "confidence": 0.552
+      },
+      {
+        "boundingBox": [
+          [
+            668,
+            199
+          ],
+          [
+            668,
+            652
+          ],
+          [
+            689,
+            199
+          ],
+          [
+            689,
+            652
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "火熱が無駄にならぬこと、二、臺所の経濟、三、塵埃の立た",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            634,
+            199
+          ],
+          [
+            634,
+            656
+          ],
+          [
+            654,
+            199
+          ],
+          [
+            654,
+            656
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ぬこと、四、臺所の清潔を保つこと等の特徴のあることは、",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            599,
+            205
+          ],
+          [
+            599,
+            648
+          ],
+          [
+            620,
+            205
+          ],
+          [
+            620,
+            648
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "既に使用して居る人の實験するところです。併し茲に最",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            566,
+            201
+          ],
+          [
+            566,
+            650
+          ],
+          [
+            586,
+            201
+          ],
+          [
+            586,
+            650
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "も注意しなければならないことは、姻突の附いて居ない。",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            532,
+            204
+          ],
+          [
+            532,
+            648
+          ],
+          [
+            552,
+            204
+          ],
+          [
+            552,
+            648
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "改良竈は、例へ炭やコークスを焚くにしましても、火",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            470,
+            100
+          ],
+          [
+            470,
+            699
+          ],
+          [
+            485,
+            100
+          ],
+          [
+            485,
+            699
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ているからず、その間の中の中では、そのことである。それである。それである。それは、それである。それである。",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            350,
+            152
+          ],
+          [
+            350,
+            168
+          ],
+          [
+            364,
+            152
+          ],
+          [
+            364,
+            168
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "淵",
+        "isTextline": "true",
+        "confidence": 0.324
+      },
+      {
+        "boundingBox": [
+          [
+            246,
+            149
+          ],
+          [
+            246,
+            166
+          ],
+          [
+            261,
+            149
+          ],
+          [
+            261,
+            166
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            141,
+            148
+          ],
+          [
+            141,
+            162
+          ],
+          [
+            155,
+            148
+          ],
+          [
+            155,
+            162
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "61",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            396,
+            200
+          ],
+          [
+            396,
+            644
+          ],
+          [
+            417,
+            200
+          ],
+          [
+            417,
+            644
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "を煽ぐ度に塵埃が竈の外へ散りますから、是非其煙突の",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            364,
+            200
+          ],
+          [
+            364,
+            565
+          ],
+          [
+            383,
+            200
+          ],
+          [
+            383,
+            565
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "設置がなければ、改良した効力が薄らぎます。",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            331,
+            201
+          ],
+          [
+            331,
+            643
+          ],
+          [
+            351,
+            201
+          ],
+          [
+            351,
+            643
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "第二〔流し元〕日用食器類を洗つたり、その外総ての食",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            301,
+            184
+          ],
+          [
+            301,
+            632
+          ],
+          [
+            321,
+            184
+          ],
+          [
+            321,
+            632
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "物を取扱ふ流し元は、臺所中で最も重要なる立置を占め",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            197
+          ],
+          [
+            297,
+            643
+          ],
+          [
+            317,
+            197
+          ],
+          [
+            317,
+            643
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "物を取扱ふ流し元は、臺所中で最も重要なる位置を占め",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            283,
+            216
+          ],
+          [
+            283,
+            229
+          ],
+          [
+            292,
+            216
+          ],
+          [
+            292,
+            229
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "る",
+        "isTextline": "true",
+        "confidence": 0.334
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            200
+          ],
+          [
+            263,
+            639
+          ],
+          [
+            282,
+            200
+          ],
+          [
+            282,
+            639
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "て居るところですから、出來得るだけ注意をして、何時",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            229,
+            201
+          ],
+          [
+            229,
+            639
+          ],
+          [
+            250,
+            201
+          ],
+          [
+            250,
+            639
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "も淸潔にして置かなければなりません。ところが稍もす",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            194,
+            194
+          ],
+          [
+            194,
+            642
+          ],
+          [
+            217,
+            194
+          ],
+          [
+            217,
+            642
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "ると、始終不潔になり易いものですから、自然一種異様",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            160,
+            192
+          ],
+          [
+            160,
+            643
+          ],
+          [
+            181,
+            192
+          ],
+          [
+            181,
+            643
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "の臭氣を放つて、牽いては食物にまでそれが及び、衛生",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            148,
+            198
+          ],
+          [
+            148,
+            288
+          ],
+          [
+            156,
+            198
+          ],
+          [
+            156,
+            288
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "じうひけよやうがい",
+        "isTextline": "true",
+        "confidence": 0.353
+      },
+      {
+        "boundingBox": [
+          [
+            129,
+            203
+          ],
+          [
+            129,
+            471
+          ],
+          [
+            145,
+            203
+          ],
+          [
+            145,
+            471
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "上非常な害になることがあります。",
+        "isTextline": "true",
+        "confidence": 0.833
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_035.jpg",
+    "img_name": "page_035.jpg"
+  }
+}

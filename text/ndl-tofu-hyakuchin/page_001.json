@@ -1,0 +1,537 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2856,
+            875
+          ],
+          [
+            2856,
+            1981
+          ],
+          [
+            2926,
+            875
+          ],
+          [
+            2926,
+            1981
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "024",
+        "isTextline": "true",
+        "confidence": 0.436
+      },
+      {
+        "boundingBox": [
+          [
+            2784,
+            868
+          ],
+          [
+            2784,
+            2040
+          ],
+          [
+            2850,
+            868
+          ],
+          [
+            2850,
+            2040
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "〇21",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            2759,
+            875
+          ],
+          [
+            2759,
+            2005
+          ],
+          [
+            2840,
+            875
+          ],
+          [
+            2840,
+            2005
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "221",
+        "isTextline": "true",
+        "confidence": 0.348
+      },
+      {
+        "boundingBox": [
+          [
+            2669,
+            866
+          ],
+          [
+            2669,
+            2006
+          ],
+          [
+            2748,
+            866
+          ],
+          [
+            2748,
+            2006
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "}以",
+        "isTextline": "true",
+        "confidence": 0.415
+      },
+      {
+        "boundingBox": [
+          [
+            2656,
+            888
+          ],
+          [
+            2656,
+            1994
+          ],
+          [
+            2719,
+            888
+          ],
+          [
+            2719,
+            1994
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.314
+      },
+      {
+        "boundingBox": [
+          [
+            2608,
+            894
+          ],
+          [
+            2608,
+            1202
+          ],
+          [
+            2654,
+            894
+          ],
+          [
+            2654,
+            1202
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "39",
+        "isTextline": "true",
+        "confidence": 0.372
+      },
+      {
+        "boundingBox": [
+          [
+            2516,
+            882
+          ],
+          [
+            2516,
+            1988
+          ],
+          [
+            2623,
+            882
+          ],
+          [
+            2623,
+            1988
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "08珍編P",
+        "isTextline": "true",
+        "confidence": 0.474
+      },
+      {
+        "boundingBox": [
+          [
+            2430,
+            875
+          ],
+          [
+            2430,
+            2026
+          ],
+          [
+            2526,
+            875
+          ],
+          [
+            2526,
+            2026
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "83000",
+        "isTextline": "true",
+        "confidence": 0.604
+      },
+      {
+        "boundingBox": [
+          [
+            2349,
+            869
+          ],
+          [
+            2349,
+            2011
+          ],
+          [
+            2444,
+            869
+          ],
+          [
+            2444,
+            2011
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "67腐道C",
+        "isTextline": "true",
+        "confidence": 0.648
+      },
+      {
+        "boundingBox": [
+          [
+            2278,
+            890
+          ],
+          [
+            2278,
+            2017
+          ],
+          [
+            2362,
+            890
+          ],
+          [
+            2362,
+            2017
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "06豆班",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            2219,
+            1115
+          ],
+          [
+            2219,
+            1194
+          ],
+          [
+            2276,
+            1115
+          ],
+          [
+            2276,
+            1194
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "特",
+        "isTextline": "true",
+        "confidence": 0.468
+      },
+      {
+        "boundingBox": [
+          [
+            1693,
+            397
+          ],
+          [
+            1693,
+            443
+          ],
+          [
+            1723,
+            397
+          ],
+          [
+            1723,
+            443
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "▽",
+        "isTextline": "true",
+        "confidence": 0.332
+      },
+      {
+        "boundingBox": [
+          [
+            1680,
+            566
+          ],
+          [
+            1680,
+            638
+          ],
+          [
+            1718,
+            566
+          ],
+          [
+            1718,
+            638
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "□□",
+        "isTextline": "true",
+        "confidence": 0.38
+      },
+      {
+        "boundingBox": [
+          [
+            1649,
+            397
+          ],
+          [
+            1649,
+            454
+          ],
+          [
+            1683,
+            397
+          ],
+          [
+            1683,
+            454
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "6",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            1633,
+            561
+          ],
+          [
+            1633,
+            632
+          ],
+          [
+            1669,
+            561
+          ],
+          [
+            1669,
+            632
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "○",
+        "isTextline": "true",
+        "confidence": 0.33
+      },
+      {
+        "boundingBox": [
+          [
+            1580,
+            387
+          ],
+          [
+            1580,
+            637
+          ],
+          [
+            1633,
+            387
+          ],
+          [
+            1633,
+            637
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "特2",
+        "isTextline": "true",
+        "confidence": 0.465
+      },
+      {
+        "boundingBox": [
+          [
+            1072,
+            846
+          ],
+          [
+            1072,
+            1010
+          ],
+          [
+            1131,
+            846
+          ],
+          [
+            1131,
+            1010
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "手輕",
+        "isTextline": "true",
+        "confidence": 0.693
+      },
+      {
+        "boundingBox": [
+          [
+            1033,
+            1032
+          ],
+          [
+            1033,
+            1544
+          ],
+          [
+            1116,
+            1032
+          ],
+          [
+            1116,
+            1544
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "豆腐百珍",
+        "isTextline": "true",
+        "confidence": 0.671
+      },
+      {
+        "boundingBox": [
+          [
+            955,
+            860
+          ],
+          [
+            955,
+            1014
+          ],
+          [
+            1019,
+            860
+          ],
+          [
+            1019,
+            1014
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "料理",
+        "isTextline": "true",
+        "confidence": 0.652
+      },
+      {
+        "boundingBox": [
+          [
+            1734,
+            2687
+          ],
+          [
+            1734,
+            2927
+          ],
+          [
+            1780,
+            2687
+          ],
+          [
+            1780,
+            2927
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.561
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            332
+          ],
+          [
+            271,
+            2737
+          ],
+          [
+            347,
+            332
+          ],
+          [
+            347,
+            2737
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.483
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3769,
+    "img_height": 2988,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/tofu-hyakuchin/page_001.jpg",
+    "img_name": "page_001.jpg"
+  }
+}

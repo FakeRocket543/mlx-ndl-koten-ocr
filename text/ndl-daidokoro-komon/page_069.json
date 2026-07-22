@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            806,
+            163
+          ],
+          [
+            806,
+            179
+          ],
+          [
+            827,
+            163
+          ],
+          [
+            827,
+            179
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "128",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            815,
+            211
+          ],
+          [
+            815,
+            651
+          ],
+          [
+            835,
+            211
+          ],
+          [
+            835,
+            651
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "近來消化藥として、廣く世に用ひられて居りまするとこ",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            782,
+            211
+          ],
+          [
+            782,
+            650
+          ],
+          [
+            802,
+            211
+          ],
+          [
+            802,
+            650
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ろのヂアスターゼなどは、その原料を主としてこの大根",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            751,
+            124
+          ],
+          [
+            751,
+            660
+          ],
+          [
+            772,
+            124
+          ],
+          [
+            772,
+            660
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "から取つて居る位です。また餅は大根で消化されますか",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            747,
+            204
+          ],
+          [
+            747,
+            654
+          ],
+          [
+            769,
+            204
+          ],
+          [
+            769,
+            654
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "から取つて居る位です。また餅は大根で消化されますか",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            708,
+            162
+          ],
+          [
+            708,
+            180
+          ],
+          [
+            721,
+            162
+          ],
+          [
+            721,
+            180
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            656,
+            162
+          ],
+          [
+            656,
+            179
+          ],
+          [
+            670,
+            162
+          ],
+          [
+            670,
+            179
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "頗",
+        "isTextline": "true",
+        "confidence": 0.316
+      },
+      {
+        "boundingBox": [
+          [
+            715,
+            210
+          ],
+          [
+            715,
+            453
+          ],
+          [
+            732,
+            210
+          ],
+          [
+            732,
+            453
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ら、カラビ餅にして食べます。",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            680,
+            214
+          ],
+          [
+            680,
+            653
+          ],
+          [
+            699,
+            214
+          ],
+          [
+            699,
+            653
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "それからこれは少し意味が違ふかも知れませんが、餅",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            647,
+            210
+          ],
+          [
+            647,
+            650
+          ],
+          [
+            667,
+            210
+          ],
+          [
+            667,
+            650
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "を搗いた時に、臼や杵を大根の葉で洗ふと直ぐに綺麗に",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            614,
+            203
+          ],
+          [
+            614,
+            654
+          ],
+          [
+            635,
+            203
+          ],
+          [
+            635,
+            654
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "なりますし、餅を切る時は、大根を側に置いて、庖丁で",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            580,
+            208
+          ],
+          [
+            580,
+            648
+          ],
+          [
+            600,
+            208
+          ],
+          [
+            600,
+            648
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "サクリと切つては餅を切るやうにしますと、庖丁の刄へ",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            548,
+            204
+          ],
+          [
+            548,
+            652
+          ],
+          [
+            567,
+            204
+          ],
+          [
+            567,
+            652
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "餅がつくやうなことはなく、綺麗に切ることが出來ます。",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            366,
+            163
+          ],
+          [
+            366,
+            180
+          ],
+          [
+            382,
+            163
+          ],
+          [
+            382,
+            180
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "■",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            316,
+            164
+          ],
+          [
+            316,
+            180
+          ],
+          [
+            329,
+            164
+          ],
+          [
+            329,
+            180
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.433
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            163
+          ],
+          [
+            263,
+            180
+          ],
+          [
+            278,
+            163
+          ],
+          [
+            278,
+            180
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.35
+      },
+      {
+        "boundingBox": [
+          [
+            159,
+            163
+          ],
+          [
+            159,
+            179
+          ],
+          [
+            179,
+            163
+          ],
+          [
+            179,
+            179
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "129",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            163
+          ],
+          [
+            212,
+            181
+          ],
+          [
+            226,
+            163
+          ],
+          [
+            226,
+            181
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            421,
+            212
+          ],
+          [
+            421,
+            654
+          ],
+          [
+            445,
+            212
+          ],
+          [
+            445,
+            654
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "またお赤飯や糯米のお菓子などを食べて、お腹の張つた",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            387,
+            208
+          ],
+          [
+            387,
+            654
+          ],
+          [
+            411,
+            208
+          ],
+          [
+            411,
+            654
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "時は、あとで大根卸しを食べると胸がすつといたします。",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            353,
+            219
+          ],
+          [
+            353,
+            655
+          ],
+          [
+            378,
+            219
+          ],
+          [
+            378,
+            655
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一話が横道へ入りましたが、その外の外の野菜にも功能のあ",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            210
+          ],
+          [
+            321,
+            653
+          ],
+          [
+            344,
+            210
+          ],
+          [
+            344,
+            653
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "るものが隨分御座います。西洋の諺に、『一皿のホウレ",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            286,
+            213
+          ],
+          [
+            286,
+            652
+          ],
+          [
+            309,
+            213
+          ],
+          [
+            309,
+            652
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ン草は、薬一壜に向ふ』と云ふ位で、ホウレン草は人間",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            252,
+            209
+          ],
+          [
+            252,
+            652
+          ],
+          [
+            275,
+            209
+          ],
+          [
+            275,
+            652
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "の身體に藥で、特に腎臓病には非常な効力があります。",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            220,
+            210
+          ],
+          [
+            220,
+            654
+          ],
+          [
+            242,
+            210
+          ],
+          [
+            242,
+            654
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "それからアスパラガスヤ、日本の獨活などは血液を綺麗",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            184,
+            207
+          ],
+          [
+            184,
+            654
+          ],
+          [
+            206,
+            207
+          ],
+          [
+            206,
+            654
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "にしまし、赤茄子は肝臓病の薬になり、薇は虫下しに",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            204
+          ],
+          [
+            149,
+            656
+          ],
+          [
+            174,
+            204
+          ],
+          [
+            174,
+            656
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "効があり、普通の小豆や八重なり小豆は脚氣の藥で、八",
+        "isTextline": "true",
+        "confidence": 0.849
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_069.jpg",
+    "img_name": "page_069.jpg"
+  }
+}

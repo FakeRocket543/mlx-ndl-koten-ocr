@@ -1,0 +1,337 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            493,
+            122
+          ],
+          [
+            493,
+            186
+          ],
+          [
+            507,
+            122
+          ],
+          [
+            507,
+            186
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.341
+      },
+      {
+        "boundingBox": [
+          [
+            419,
+            188
+          ],
+          [
+            419,
+            625
+          ],
+          [
+            436,
+            188
+          ],
+          [
+            436,
+            625
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "或る人北書を讀みて雑じて曰へるに子が誤理書は坊間に、販賣しつゝあ",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            397,
+            190
+          ],
+          [
+            397,
+            624
+          ],
+          [
+            414,
+            190
+          ],
+          [
+            414,
+            624
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "る競争の科団書と異なる所なきやう點はるゝなり桁生とは如何なる點",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            375,
+            186
+          ],
+          [
+            375,
+            627
+          ],
+          [
+            393,
+            186
+          ],
+          [
+            393,
+            627
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "を云はれしならむと全粹へて曰く否々然らず素人為にて宿生とし云へ",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            353,
+            189
+          ],
+          [
+            353,
+            622
+          ],
+          [
+            371,
+            189
+          ],
+          [
+            371,
+            622
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "は俄発時とか消化物とが稀へ之を衛生の詞卸と思へるは誤りなり健計",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            331,
+            189
+          ],
+          [
+            331,
+            622
+          ],
+          [
+            349,
+            189
+          ],
+          [
+            349,
+            622
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "日常嶽の所の食物と病人又は小児老人に對る料此と訴一には、為し妙し",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            310,
+            184
+          ],
+          [
+            310,
+            627
+          ],
+          [
+            327,
+            184
+          ],
+          [
+            327,
+            627
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "・例之ば。衛生真州なりとて勢飼者に延県米粥などのみ負ひたらんにに好",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            289,
+            188
+          ],
+          [
+            289,
+            622
+          ],
+          [
+            306,
+            188
+          ],
+          [
+            306,
+            622
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "力に厭へ難かるべし即ち病人の食物を能者に興ふるに直ればなり其法",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            267,
+            185
+          ],
+          [
+            267,
+            626
+          ],
+          [
+            284,
+            185
+          ],
+          [
+            284,
+            626
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "に衛生調理とて自常の食物以外に別にこと珍しき。調理を為ずにはあら",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            247,
+            184
+          ],
+          [
+            247,
+            626
+          ],
+          [
+            263,
+            184
+          ],
+          [
+            263,
+            626
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ざるなり唯日々の陳食物より匂ひの生ぜざるやう注意して丹降するに、",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            225,
+            185
+          ],
+          [
+            225,
+            621
+          ],
+          [
+            242,
+            185
+          ],
+          [
+            242,
+            621
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "方法なれば抑も衛生に通ひたらんものは何人の科起たりと言又は健事",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            172,
+            118
+          ],
+          [
+            172,
+            182
+          ],
+          [
+            199,
+            118
+          ],
+          [
+            199,
+            182
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "□□□□□□□",
+        "isTextline": "true",
+        "confidence": 0.349
+      },
+      {
+        "boundingBox": [
+          [
+            107,
+            45
+          ],
+          [
+            107,
+            724
+          ],
+          [
+            126,
+            45
+          ],
+          [
+            126,
+            724
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一二",
+        "isTextline": "true",
+        "confidence": 0.466
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_005.jpg",
+    "img_name": "page_005.jpg"
+  }
+}

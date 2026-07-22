@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            845,
+            237
+          ],
+          [
+            845,
+            307
+          ],
+          [
+            854,
+            237
+          ],
+          [
+            854,
+            307
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "豆腐料理",
+        "isTextline": "true",
+        "confidence": 0.323
+      },
+      {
+        "boundingBox": [
+          [
+            842,
+            239
+          ],
+          [
+            842,
+            310
+          ],
+          [
+            852,
+            239
+          ],
+          [
+            852,
+            310
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "豆腐料理",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            838,
+            540
+          ],
+          [
+            838,
+            558
+          ],
+          [
+            850,
+            540
+          ],
+          [
+            850,
+            558
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "1",
+        "isTextline": "true",
+        "confidence": 0.489
+      },
+      {
+        "boundingBox": [
+          [
+            815,
+            202
+          ],
+          [
+            815,
+            652
+          ],
+          [
+            833,
+            202
+          ],
+          [
+            833,
+            652
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "圃に盛ればよい、胡悪味噌の仕方は、胡麻は砂石の滑りのあるものであるから、灯",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            794,
+            198
+          ],
+          [
+            794,
+            656
+          ],
+          [
+            812,
+            198
+          ],
+          [
+            812,
+            656
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "麻を水に入れて能く洗ひ、砂石の下に落ち沈んだのを見て、胡麻丈を籠にあげ能く",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            772,
+            194
+          ],
+          [
+            772,
+            661
+          ],
+          [
+            792,
+            194
+          ],
+          [
+            792,
+            661
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "乾したものを薄麻煎で煎り、擂鉢でよく描つたならば、白味噌を入れて又枯り、此",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            751,
+            198
+          ],
+          [
+            751,
+            657
+          ],
+          [
+            770,
+            198
+          ],
+          [
+            770,
+            657
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "を裏漉にして又描鉢に入れ、砂糖を入れて味をつけるのである、分聚は白味噌百目",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            734,
+            198
+          ],
+          [
+            734,
+            393
+          ],
+          [
+            748,
+            198
+          ],
+          [
+            748,
+            393
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "朝鮮一合砂糖三十目計りで宜敷い。",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            700,
+            278
+          ],
+          [
+            700,
+            413
+          ],
+          [
+            718,
+            278
+          ],
+          [
+            718,
+            413
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○豆腐金団",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            667,
+            200
+          ],
+          [
+            667,
+            657
+          ],
+          [
+            686,
+            200
+          ],
+          [
+            686,
+            657
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "豆腐一丁を布巾に包み、能く水気を来り取り、内半分を殘し置き、他の半分を結",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            192
+          ],
+          [
+            646,
+            661
+          ],
+          [
+            666,
+            192
+          ],
+          [
+            666,
+            661
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "鉢に入れて、メリケン粉、片栗、葛などの内、米堅利粉ならば大匙に一杯、片栗落",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            626,
+            195
+          ],
+          [
+            626,
+            655
+          ],
+          [
+            645,
+            195
+          ],
+          [
+            645,
+            655
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "は小匙に一杯と、砂糖、鹽を適宜に入れて苦く粘り合せ、梅干位の丸さにして、胡",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            605,
+            194
+          ],
+          [
+            605,
+            655
+          ],
+          [
+            624,
+            194
+          ],
+          [
+            624,
+            655
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "広油で揚げる揚げるには、薄黒色に色のついた分を先に、用意の新聞紙に上げて油",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            584,
+            195
+          ],
+          [
+            584,
+            650
+          ],
+          [
+            603,
+            195
+          ],
+          [
+            603,
+            650
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "気を取り、是を醤油、砂糖で味を付け置き、前に残して置いた半分の豆腐の中へ、",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            563,
+            190
+          ],
+          [
+            563,
+            655
+          ],
+          [
+            582,
+            190
+          ],
+          [
+            582,
+            655
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "白砂糖と鹽みで味を付け、塩鉢で能く稲つたものへ入れてあへるのである、此金剛",
+        "isTextline": "true",
+        "confidence": 0.901
+      },
+      {
+        "boundingBox": [
+          [
+            542,
+            194
+          ],
+          [
+            542,
+            652
+          ],
+          [
+            561,
+            194
+          ],
+          [
+            561,
+            652
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "の衣は生豆腐に砂糖、鹽を加味したものであるから、その丸く煮付けた種にあたゝ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            451,
+            197
+          ],
+          [
+            451,
+            650
+          ],
+          [
+            467,
+            197
+          ],
+          [
+            467,
+            650
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "まりがあると腐敗する憂があるから、能く冷やしてからあざる樣に注意が大事であ",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            429,
+            197
+          ],
+          [
+            429,
+            649
+          ],
+          [
+            445,
+            197
+          ],
+          [
+            445,
+            649
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "る、此は口取りに盛合してもよく、又更にそれ許りを一品盛つても外見がよいもの",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            411,
+            197
+          ],
+          [
+            411,
+            243
+          ],
+          [
+            423,
+            197
+          ],
+          [
+            423,
+            243
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "である。",
+        "isTextline": "true",
+        "confidence": 0.779
+      },
+      {
+        "boundingBox": [
+          [
+            378,
+            274
+          ],
+          [
+            378,
+            423
+          ],
+          [
+            394,
+            274
+          ],
+          [
+            394,
+            423
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "○豆腐のナンパン酢",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            346,
+            199
+          ],
+          [
+            346,
+            654
+          ],
+          [
+            362,
+            199
+          ],
+          [
+            362,
+            654
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "豆腐半よを湯煮をして碎き、鑓に入れて上から鍋釜を置いて重石をして水氣を取",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            324,
+            196
+          ],
+          [
+            324,
+            654
+          ],
+          [
+            341,
+            196
+          ],
+          [
+            341,
+            654
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "り、鍋に酢を五勺許り、食鹽を小匙に学杯、砂糖を大匙に一杯、味の茶を小匙に半",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            304,
+            194
+          ],
+          [
+            304,
+            653
+          ],
+          [
+            320,
+            194
+          ],
+          [
+            320,
+            653
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "杯を入れて、木耳を水に二時間程浸し置き、後湯煮をして細く切り、蓋も細く切り",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            283,
+            190
+          ],
+          [
+            283,
+            655
+          ],
+          [
+            300,
+            190
+          ],
+          [
+            300,
+            655
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "共に煮て味をつけ、是を皿に盛つて、此の上に胡瓜白鳳赤苦を適宜に切つて色取り",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            189
+          ],
+          [
+            263,
+            652
+          ],
+          [
+            280,
+            189
+          ],
+          [
+            280,
+            652
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "配合よく置き、三杯酢を掛けで出せばよいのである、三杯酢は酢五勺に醤油三勺、",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            241,
+            188
+          ],
+          [
+            241,
+            658
+          ],
+          [
+            258,
+            188
+          ],
+          [
+            258,
+            658
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "味醂二勺の割合でよい、是も稽迦料理であるから、向付剌身の處に付けるものであ",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            192
+          ],
+          [
+            221,
+            516
+          ],
+          [
+            236,
+            192
+          ],
+          [
+            236,
+            516
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "る、此をナンパン酢といふ、酒の肴には至極結構である。",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            188,
+            270
+          ],
+          [
+            188,
+            581
+          ],
+          [
+            205,
+            270
+          ],
+          [
+            205,
+            581
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "○埋み豆腐「雪消し豆腐」ともいふ",
+        "isTextline": "true",
+        "confidence": 0.67
+      },
+      {
+        "boundingBox": [
+          [
+            158,
+            233
+          ],
+          [
+            158,
+            301
+          ],
+          [
+            168,
+            233
+          ],
+          [
+            168,
+            301
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "豆腐料理",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            157,
+            530
+          ],
+          [
+            157,
+            552
+          ],
+          [
+            169,
+            530
+          ],
+          [
+            169,
+            552
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "一五",
+        "isTextline": "true",
+        "confidence": 0.448
+      },
+      {
+        "boundingBox": [
+          [
+            494,
+            715
+          ],
+          [
+            494,
+            763
+          ],
+          [
+            500,
+            715
+          ],
+          [
+            500,
+            763
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.371
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_022.jpg",
+    "img_name": "page_022.jpg"
+  }
+}

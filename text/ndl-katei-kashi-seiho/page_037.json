@@ -1,0 +1,587 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3047,
+            646
+          ],
+          [
+            3047,
+            2575
+          ],
+          [
+            3125,
+            646
+          ],
+          [
+            3125,
+            2575
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "㊃一其原料調合分量一白砂糖卅匁二上水飴二十匁三清水三勺位",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            2961,
+            853
+          ],
+          [
+            2961,
+            1768
+          ],
+          [
+            3019,
+            853
+          ],
+          [
+            3019,
+            1768
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "四新挽白熱種四合五挽茶粉少許",
+        "isTextline": "true",
+        "confidence": 0.746
+      },
+      {
+        "boundingBox": [
+          [
+            2865,
+            700
+          ],
+          [
+            2865,
+            2567
+          ],
+          [
+            2933,
+            700
+          ],
+          [
+            2933,
+            2567
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "是は同じく琺瑯鍋内に前記分量の砂糖と水飴清水等を投じ七輪強火",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            2773,
+            690
+          ],
+          [
+            2773,
+            2539
+          ],
+          [
+            2841,
+            690
+          ],
+          [
+            2841,
+            2539
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "上に掛け煮溶かし暫時煮沸し濃く煮詰まりたれば其煮蜜を杓子で掬",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            2680,
+            679
+          ],
+          [
+            2680,
+            2555
+          ],
+          [
+            2751,
+            679
+          ],
+          [
+            2751,
+            2555
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ひ垂し見計り煮泡が容易に潰れ消へず垂れ落つる位を良き加減とし",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2590,
+            698
+          ],
+          [
+            2590,
+            2542
+          ],
+          [
+            2660,
+            698
+          ],
+          [
+            2660,
+            2542
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "火を去り直に濡桶内に前記の新挽種を投し次に挽茶粉を色着く程入",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            2497,
+            677
+          ],
+          [
+            2497,
+            2556
+          ],
+          [
+            2569,
+            677
+          ],
+          [
+            2569,
+            2556
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "れ更に其中に前の糞蜜を注ぎあけ杓子で徐々と掻廻し交ぜ直に濡手",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            2402,
+            682
+          ],
+          [
+            2402,
+            2553
+          ],
+          [
+            2475,
+            682
+          ],
+          [
+            2475,
+            2553
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "で少さく摘み取り堅く握り圓形と為し例の如く胡麻油を一寸塗し葭",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            2312,
+            672
+          ],
+          [
+            2312,
+            2507
+          ],
+          [
+            2380,
+            672
+          ],
+          [
+            2380,
+            2507
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "二簀上に列べ入れ冷し固め散々に壱個宛離し壺類に入れ貯用すべし",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            2183,
+            1117
+          ],
+          [
+            2183,
+            1348
+          ],
+          [
+            2245,
+            1117
+          ],
+          [
+            2245,
+            1348
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "肉桂糖",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            2033,
+            708
+          ],
+          [
+            2033,
+            2387
+          ],
+          [
+            2100,
+            708
+          ],
+          [
+            2100,
+            2387
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "其調合率一粗目糖五拾匁二清水參勺程三肉桂細末少許",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            1754,
+            732
+          ],
+          [
+            1754,
+            2556
+          ],
+          [
+            1843,
+            732
+          ],
+          [
+            1843,
+            2556
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "先づ琺瑯鍋中に前記分量の砂糖と清水を投じ七輪烈火に掛け稍小箆",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            1662,
+            737
+          ],
+          [
+            1662,
+            2552
+          ],
+          [
+            1749,
+            737
+          ],
+          [
+            1749,
+            2552
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "で掻廻しつゝ煮溶かし暫く煑沸し濃く煑詰まりたれば其蜜を箆先て",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            1566,
+            740
+          ],
+          [
+            1566,
+            2556
+          ],
+          [
+            1660,
+            740
+          ],
+          [
+            1660,
+            2556
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "掬ひ取り冷水に漬け見計り忽ち軟目に固まる位を良き加減とし火を",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            1479,
+            740
+          ],
+          [
+            1479,
+            2558
+          ],
+          [
+            1562,
+            740
+          ],
+          [
+            1562,
+            2558
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "去り直に擂木で徐々と擦交ぜ稍白色に變りたれば其中に肉桂粉を香",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            1387,
+            738
+          ],
+          [
+            1387,
+            2555
+          ],
+          [
+            1475,
+            738
+          ],
+          [
+            1475,
+            2555
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "気強く色着く程加へ合し再び火に掛け交ぜつゝ雑と熱し揚げ直に美",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            1293,
+            726
+          ],
+          [
+            1293,
+            2575
+          ],
+          [
+            1383,
+            726
+          ],
+          [
+            1383,
+            2575
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "濃紙上に陥意の形状に垂し流し延べ暫く冷固め乾き次第離し取り用",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            1204,
+            757
+          ],
+          [
+            1204,
+            930
+          ],
+          [
+            1248,
+            757
+          ],
+          [
+            1248,
+            930
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ゆべし",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            1072,
+            1136
+          ],
+          [
+            1072,
+            1530
+          ],
+          [
+            1140,
+            1136
+          ],
+          [
+            1140,
+            1530
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "生姜於こし",
+        "isTextline": "true",
+        "confidence": 0.707
+      },
+      {
+        "boundingBox": [
+          [
+            930,
+            702
+          ],
+          [
+            930,
+            2582
+          ],
+          [
+            1012,
+            702
+          ],
+          [
+            1012,
+            2582
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白砂糖卅匁二上水飴二拾匁清水參勺程",
+        "isTextline": "true",
+        "confidence": 0.712
+      },
+      {
+        "boundingBox": [
+          [
+            924,
+            765
+          ],
+          [
+            924,
+            1248
+          ],
+          [
+            983,
+            765
+          ],
+          [
+            983,
+            1248
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一其原料調合分量",
+        "isTextline": "true",
+        "confidence": 0.349
+      },
+      {
+        "boundingBox": [
+          [
+            828,
+            754
+          ],
+          [
+            828,
+            1915
+          ],
+          [
+            903,
+            754
+          ],
+          [
+            903,
+            1915
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "四荒子白熱種四合五勺生姜根擦汁少許",
+        "isTextline": "true",
+        "confidence": 0.694
+      },
+      {
+        "boundingBox": [
+          [
+            742,
+            686
+          ],
+          [
+            742,
+            2592
+          ],
+          [
+            825,
+            686
+          ],
+          [
+            825,
+            2592
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "同九九九九九九郷鍋内に前記の白糖と水飴・清水等を投じ七輪烈火上に掛け杓",
+        "isTextline": "true",
+        "confidence": 0.784
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_037.jpg",
+    "img_name": "page_037.jpg"
+  }
+}

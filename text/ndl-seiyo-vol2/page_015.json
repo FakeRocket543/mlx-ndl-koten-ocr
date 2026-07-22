@@ -1,0 +1,412 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2786,
+            1005
+          ],
+          [
+            2786,
+            2494
+          ],
+          [
+            2891,
+            1005
+          ],
+          [
+            2891,
+            2494
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "シ水分ノ稍ヤ騰ルヲ待テ爪ヲ以テ表皮ヲ剥",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            2637,
+            991
+          ],
+          [
+            2637,
+            2507
+          ],
+          [
+            2733,
+            991
+          ],
+          [
+            2733,
+            2507
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "ギ去リ薄ク剪テ用ユベシ牛乳一合ヲ以テ小",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            2485,
+            995
+          ],
+          [
+            2485,
+            2506
+          ],
+          [
+            2588,
+            995
+          ],
+          [
+            2588,
+            2506
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "菱粉大一匙ヲ解キ塩小半匙ヲ加ヘ煮テ之ヲ",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            2350,
+            997
+          ],
+          [
+            2350,
+            2515
+          ],
+          [
+            2446,
+            997
+          ],
+          [
+            2446,
+            2515
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "舌ヘ灌グモアリ又曽テ烹タルモノヲ牛酪ヲ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            2201,
+            994
+          ],
+          [
+            2201,
+            2518
+          ],
+          [
+            2299,
+            994
+          ],
+          [
+            2299,
+            2518
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "以テ焼タルモアリ又冷タル肉ノ如ク温氣ヲ",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            2076,
+            1002
+          ],
+          [
+            2076,
+            2516
+          ],
+          [
+            2164,
+            1002
+          ],
+          [
+            2164,
+            2516
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "去テ皿ヘ盛ルモアリ冷ヘタルモノヲ食フキ",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            1919,
+            1003
+          ],
+          [
+            1919,
+            2521
+          ],
+          [
+            2014,
+            1003
+          ],
+          [
+            2014,
+            2521
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ハ酸及ビ芥子適宜ヲ副テ食フ此牛舌ハ多ク",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            1451,
+            1021
+          ],
+          [
+            1451,
+            2526
+          ],
+          [
+            1542,
+            1021
+          ],
+          [
+            1542,
+            2526
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ハ羹汁ヲ取ツタル後ニ用ユルナリ羹汁ヲ取",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            1304,
+            1004
+          ],
+          [
+            1304,
+            2534
+          ],
+          [
+            1401,
+            1004
+          ],
+          [
+            1401,
+            2534
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ラントナレバ一箇ノ舌ニ水二升ヲ以テ煮ル",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            1163,
+            1026
+          ],
+          [
+            1163,
+            1816
+          ],
+          [
+            1249,
+            1026
+          ],
+          [
+            1249,
+            1816
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ヿ前ニ云羹汁法ノ如シ",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            1014,
+            950
+          ],
+          [
+            1014,
+            2540
+          ],
+          [
+            1117,
+            950
+          ],
+          [
+            1117,
+            2540
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○牛ノ腎臓ヲ煮テ絞リ水分ヲ去リ他ノ鍋ヘ遷",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            874,
+            1011
+          ],
+          [
+            874,
+            2544
+          ],
+          [
+            974,
+            1011
+          ],
+          [
+            974,
+            2544
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "シテ牛酪及ヒ塩・胡椒ヲ以テ塩梅シテ後之ヲ",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            727,
+            1035
+          ],
+          [
+            727,
+            1183
+          ],
+          [
+            813,
+            1035
+          ],
+          [
+            813,
+            1183
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "煎ル",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            953
+          ],
+          [
+            586,
+            2573
+          ],
+          [
+            682,
+            953
+          ],
+          [
+            682,
+            2573
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "㊂牛ノ腦ヲ牛脂ヲ以テ煮ルヿアリ塩ヲ添テ食",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            554,
+            1366
+          ],
+          [
+            554,
+            1544
+          ],
+          [
+            591,
+            1366
+          ],
+          [
+            591,
+            1544
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ウンノアグラ",
+        "isTextline": "true",
+        "confidence": 0.408
+      },
+      {
+        "boundingBox": [
+          [
+            457,
+            1249
+          ],
+          [
+            457,
+            1461
+          ],
+          [
+            514,
+            1249
+          ],
+          [
+            514,
+            1461
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.547
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_015.jpg",
+    "img_name": "page_015.jpg"
+  }
+}

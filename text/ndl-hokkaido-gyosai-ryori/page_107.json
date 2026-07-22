@@ -1,0 +1,837 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            858,
+            99
+          ],
+          [
+            858,
+            735
+          ],
+          [
+            874,
+            99
+          ],
+          [
+            874,
+            735
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一一一一一一一一一一、一一一一一一一一一一一一一九一、一一、一一、一二一、一二",
+        "isTextline": "true",
+        "confidence": 0.552
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            282
+          ],
+          [
+            821,
+            291
+          ],
+          [
+            831,
+            282
+          ],
+          [
+            831,
+            291
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "国",
+        "isTextline": "true",
+        "confidence": 0.463
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            224
+          ],
+          [
+            821,
+            235
+          ],
+          [
+            832,
+            224
+          ],
+          [
+            832,
+            235
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "滋",
+        "isTextline": "true",
+        "confidence": 0.51
+      },
+      {
+        "boundingBox": [
+          [
+            816,
+            521
+          ],
+          [
+            816,
+            550
+          ],
+          [
+            826,
+            521
+          ],
+          [
+            826,
+            550
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一八四",
+        "isTextline": "true",
+        "confidence": 0.472
+      },
+      {
+        "boundingBox": [
+          [
+            783,
+            266
+          ],
+          [
+            783,
+            399
+          ],
+          [
+            800,
+            266
+          ],
+          [
+            800,
+            399
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○京絲菜漬",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            751,
+            190
+          ],
+          [
+            751,
+            646
+          ],
+          [
+            768,
+            190
+          ],
+          [
+            768,
+            646
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "水菜の根を切捨て、庖丁目を多く入れて、土を洗ひ、甘塩に漬ける、あくが少し",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            731,
+            181
+          ],
+          [
+            731,
+            496
+          ],
+          [
+            748,
+            181
+          ],
+          [
+            748,
+            496
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "もなく上品である、奈良漬味噌漬などの香物の附合せにと",
+        "isTextline": "true",
+        "confidence": 0.518
+      },
+      {
+        "boundingBox": [
+          [
+            731,
+            263
+          ],
+          [
+            731,
+            493
+          ],
+          [
+            746,
+            263
+          ],
+          [
+            746,
+            493
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ある、奈良漬味噌漬などの香物の附合せに",
+        "isTextline": "true",
+        "confidence": 0.382
+      },
+      {
+        "boundingBox": [
+          [
+            700,
+            264
+          ],
+          [
+            700,
+            382
+          ],
+          [
+            717,
+            264
+          ],
+          [
+            717,
+            382
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○茄子の鹽壓漬",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            666,
+            188
+          ],
+          [
+            666,
+            641
+          ],
+          [
+            685,
+            188
+          ],
+          [
+            685,
+            641
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "茄子の色をよく漬けるには鹽に川の砂を交ぜて漬けるか、又は明礬を少し入れる",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            182
+          ],
+          [
+            646,
+            640
+          ],
+          [
+            663,
+            182
+          ],
+          [
+            663,
+            640
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "がよい、いづれも當屋喰の料である、久しく貯へるには、鹽を多くして、湿を強く",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            631,
+            186
+          ],
+          [
+            631,
+            267
+          ],
+          [
+            642,
+            186
+          ],
+          [
+            642,
+            267
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "かけれはよい。",
+        "isTextline": "true",
+        "confidence": 0.743
+      },
+      {
+        "boundingBox": [
+          [
+            595,
+            264
+          ],
+          [
+            595,
+            396
+          ],
+          [
+            611,
+            264
+          ],
+          [
+            611,
+            396
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○茄子芥子漬",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            562,
+            181
+          ],
+          [
+            562,
+            644
+          ],
+          [
+            580,
+            181
+          ],
+          [
+            580,
+            644
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "末なりの小さな茄子の帯を去り、横を蝋目にして六七日間漬け置き、一旦引き上",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            541,
+            182
+          ],
+          [
+            541,
+            638
+          ],
+          [
+            560,
+            182
+          ],
+          [
+            560,
+            638
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "げて日に干し、茄子を漬け置いた穂汁で芥子を掻き、鉋を交お能く煉り和ぜ、庭、",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            519,
+            180
+          ],
+          [
+            519,
+            641
+          ],
+          [
+            538,
+            180
+          ],
+          [
+            538,
+            641
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "甕などに漬込み、能く圧し付けて日貼をして貯ふのである、分量は茄子一升なれば",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            441,
+            178
+          ],
+          [
+            441,
+            645
+          ],
+          [
+            459,
+            178
+          ],
+          [
+            459,
+            645
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "芥子四合、麹四合許りの割合で好い、又当座漬であるならば、芥子を酢で解き、総",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            421,
+            181
+          ],
+          [
+            421,
+            518
+          ],
+          [
+            436,
+            181
+          ],
+          [
+            436,
+            518
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "をさぜ、醤油を少量入れて漬ければ好いが、水持ちはせぬ。",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            263
+          ],
+          [
+            388,
+            382
+          ],
+          [
+            405,
+            263
+          ],
+          [
+            405,
+            382
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "○紫蘇の實鹽漬",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            356,
+            185
+          ],
+          [
+            356,
+            643
+          ],
+          [
+            372,
+            185
+          ],
+          [
+            372,
+            643
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "紫蘇の實の熟し加減のよい物を取り、鹽水でよく洗ひ、清水で濯ぎ、水を切つて",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            335,
+            187
+          ],
+          [
+            335,
+            641
+          ],
+          [
+            352,
+            187
+          ],
+          [
+            352,
+            641
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "蕃椒を丸のまゝ交ぜて漬け込むがよい、紫蘇の實一升に鹽二合もあれば澤山、紫蘇",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            315,
+            180
+          ],
+          [
+            315,
+            518
+          ],
+          [
+            330,
+            180
+          ],
+          [
+            330,
+            518
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "には往々蟲の着いて居るものがあるから注意せねばならぬ。",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            283,
+            262
+          ],
+          [
+            283,
+            397
+          ],
+          [
+            299,
+            262
+          ],
+          [
+            299,
+            397
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○梅干漬",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            250,
+            187
+          ],
+          [
+            250,
+            643
+          ],
+          [
+            267,
+            187
+          ],
+          [
+            267,
+            643
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "海の實を一二時間水に浸して洗ひ、梅一斗に鹽を三升入れ、紫縣の韮を適宜に添",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            229,
+            181
+          ],
+          [
+            229,
+            644
+          ],
+          [
+            246,
+            181
+          ],
+          [
+            246,
+            644
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "へて漬る、初めは圧を強くして、梅に鹽の浸込み次第弱くするがよい、二週間或は",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            208,
+            184
+          ],
+          [
+            208,
+            635
+          ],
+          [
+            224,
+            184
+          ],
+          [
+            224,
+            635
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "三週間たつて口和よき日を見定め、簀に揚げて、日に乾すのである、当座用には、",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            186,
+            183
+          ],
+          [
+            186,
+            639
+          ],
+          [
+            203,
+            183
+          ],
+          [
+            203,
+            639
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "一日か二日乾して器に貯へ、年久しく貯へるには、一日乾して夜は拘酢に漬け置き",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            166,
+            182
+          ],
+          [
+            166,
+            642
+          ],
+          [
+            181,
+            182
+          ],
+          [
+            181,
+            642
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "又翌日乾し、かうすることが三日で、それから四五日間に乾し上げて、枯びた位に",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            147,
+            219
+          ],
+          [
+            147,
+            291
+          ],
+          [
+            158,
+            219
+          ],
+          [
+            158,
+            291
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "技術",
+        "isTextline": "true",
+        "confidence": 0.535
+      },
+      {
+        "boundingBox": [
+          [
+            147,
+            279
+          ],
+          [
+            147,
+            290
+          ],
+          [
+            157,
+            279
+          ],
+          [
+            157,
+            290
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "物",
+        "isTextline": "true",
+        "confidence": 0.439
+      },
+      {
+        "boundingBox": [
+          [
+            144,
+            522
+          ],
+          [
+            144,
+            550
+          ],
+          [
+            155,
+            522
+          ],
+          [
+            155,
+            550
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "一八五",
+        "isTextline": "true",
+        "confidence": 0.494
+      },
+      {
+        "boundingBox": [
+          [
+            106,
+            76
+          ],
+          [
+            106,
+            639
+          ],
+          [
+            122,
+            76
+          ],
+          [
+            122,
+            639
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "第二二一年一月二十一一、一九、、、、、、七一、一二、一九一、一六、一九一、一九一、",
+        "isTextline": "true",
+        "confidence": 0.353
+      },
+      {
+        "boundingBox": [
+          [
+            103,
+            96
+          ],
+          [
+            103,
+            717
+          ],
+          [
+            120,
+            96
+          ],
+          [
+            120,
+            717
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.464
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_107.jpg",
+    "img_name": "page_107.jpg"
+  }
+}

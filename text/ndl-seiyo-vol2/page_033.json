@@ -1,0 +1,412 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3035,
+            953
+          ],
+          [
+            3035,
+            3038
+          ],
+          [
+            3093,
+            953
+          ],
+          [
+            3093,
+            3038
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一月月一日",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            2749,
+            921
+          ],
+          [
+            2749,
+            2433
+          ],
+          [
+            2860,
+            921
+          ],
+          [
+            2860,
+            2433
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "「マツチ」ヲ以テ火ヲ点シ滿皿火焔ヲ騰ラシメ",
+        "isTextline": "true",
+        "confidence": 0.725
+      },
+      {
+        "boundingBox": [
+          [
+            2607,
+            938
+          ],
+          [
+            2607,
+            1631
+          ],
+          [
+            2703,
+            938
+          ],
+          [
+            2703,
+            1631
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "ツヽ食案ニ上スベシ",
+        "isTextline": "true",
+        "confidence": 0.721
+      },
+      {
+        "boundingBox": [
+          [
+            1867,
+            1160
+          ],
+          [
+            1867,
+            1368
+          ],
+          [
+            1931,
+            1160
+          ],
+          [
+            1931,
+            1368
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "のもので",
+        "isTextline": "true",
+        "confidence": 0.522
+      },
+      {
+        "boundingBox": [
+          [
+            2027,
+            1502
+          ],
+          [
+            2027,
+            1555
+          ],
+          [
+            2076,
+            1502
+          ],
+          [
+            2076,
+            1555
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.394
+      },
+      {
+        "boundingBox": [
+          [
+            1486,
+            826
+          ],
+          [
+            1486,
+            2444
+          ],
+          [
+            1568,
+            826
+          ],
+          [
+            1568,
+            2444
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "「「五日月「マンント再ヱレト麥粉ヲ以",
+        "isTextline": "true",
+        "confidence": 0.339
+      },
+      {
+        "boundingBox": [
+          [
+            1454,
+            1773
+          ],
+          [
+            1454,
+            2447
+          ],
+          [
+            1546,
+            1773
+          ],
+          [
+            1546,
+            2447
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ト稱セル小菱粉ヲ以",
+        "isTextline": "true",
+        "confidence": 0.347
+      },
+      {
+        "boundingBox": [
+          [
+            1435,
+            815
+          ],
+          [
+            1435,
+            2436
+          ],
+          [
+            1534,
+            815
+          ],
+          [
+            1534,
+            2436
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○②我俗間ニ「ボツタラヤキ」ト稱セル小菱粉ヲ以",
+        "isTextline": "true",
+        "confidence": 0.722
+      },
+      {
+        "boundingBox": [
+          [
+            1300,
+            917
+          ],
+          [
+            1300,
+            2448
+          ],
+          [
+            1394,
+            917
+          ],
+          [
+            1394,
+            2448
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "テ製シタルモノヽ如キ物ナリ小皿状ノ大サ",
+        "isTextline": "true",
+        "confidence": 0.747
+      },
+      {
+        "boundingBox": [
+          [
+            1148,
+            935
+          ],
+          [
+            1148,
+            2450
+          ],
+          [
+            1257,
+            935
+          ],
+          [
+            1257,
+            2450
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ニ造リ表面ヘ鶏卵黄ヲ塗リ「スタフ」ニテ焙キ食ス",
+        "isTextline": "true",
+        "confidence": 0.754
+      },
+      {
+        "boundingBox": [
+          [
+            1001,
+            929
+          ],
+          [
+            1001,
+            2467
+          ],
+          [
+            1108,
+            929
+          ],
+          [
+            1108,
+            2467
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ルトキハ最上ノ砂糖蜜ヲ懸ケ用ユ此蜜ハ清人",
+        "isTextline": "true",
+        "confidence": 0.778
+      },
+      {
+        "boundingBox": [
+          [
+            855,
+            943
+          ],
+          [
+            855,
+            2471
+          ],
+          [
+            962,
+            943
+          ],
+          [
+            962,
+            2471
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ノ齎シ来ル所ロノ生姜漬ノ蜜ヲ用ユベシ生",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            713,
+            936
+          ],
+          [
+            713,
+            2463
+          ],
+          [
+            815,
+            936
+          ],
+          [
+            815,
+            2463
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "姜ノ味少クアリテ甚ダ美ナリ西人多ク此ヲ",
+        "isTextline": "true",
+        "confidence": 0.772
+      },
+      {
+        "boundingBox": [
+          [
+            581,
+            962
+          ],
+          [
+            581,
+            1103
+          ],
+          [
+            631,
+            962
+          ],
+          [
+            631,
+            1103
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "用ユ",
+        "isTextline": "true",
+        "confidence": 0.652
+      },
+      {
+        "boundingBox": [
+          [
+            446,
+            1150
+          ],
+          [
+            446,
+            1367
+          ],
+          [
+            502,
+            1150
+          ],
+          [
+            502,
+            1367
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.584
+      },
+      {
+        "boundingBox": [
+          [
+            369,
+            192
+          ],
+          [
+            369,
+            2459
+          ],
+          [
+            417,
+            192
+          ],
+          [
+            417,
+            2459
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.361
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_033.jpg",
+    "img_name": "page_033.jpg"
+  }
+}

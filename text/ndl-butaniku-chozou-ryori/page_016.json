@@ -1,0 +1,437 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            831,
+            83
+          ],
+          [
+            831,
+            664
+          ],
+          [
+            849,
+            83
+          ],
+          [
+            849,
+            664
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "奈良薬等に混ぜて酒醤油砂糖にて味を付け汁を多くに煮て米飯、麦飯、粟飯",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            829,
+            213
+          ],
+          [
+            829,
+            653
+          ],
+          [
+            846,
+            213
+          ],
+          [
+            846,
+            653
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "糸莚紫等に混ぜて酒醤油砂糖にて味を付け汁を多くに煮て米飯、麦飯、栗飯、",
+        "isTextline": "true",
+        "confidence": 0.737
+      },
+      {
+        "boundingBox": [
+          [
+            805,
+            214
+          ],
+          [
+            805,
+            651
+          ],
+          [
+            822,
+            214
+          ],
+          [
+            822,
+            651
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "等今火を引かんとする時釜の中に入れ飯櫃へ移すとき之れを脱き廻わせば如",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            793,
+            220
+          ],
+          [
+            793,
+            359
+          ],
+          [
+            802,
+            220
+          ],
+          [
+            802,
+            359
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "おほはんじゃ",
+        "isTextline": "true",
+        "confidence": 0.311
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            216
+          ],
+          [
+            781,
+            422
+          ],
+          [
+            795,
+            216
+          ],
+          [
+            795,
+            422
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "何なる素価も美味に食せらるゝなり",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            757,
+            233
+          ],
+          [
+            757,
+            485
+          ],
+          [
+            770,
+            233
+          ],
+          [
+            770,
+            485
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "其他は生肉料理の項を參照して作くらるべし",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            437,
+            206
+          ],
+          [
+            437,
+            333
+          ],
+          [
+            462,
+            206
+          ],
+          [
+            462,
+            333
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "豚肉料理法",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            394,
+            256
+          ],
+          [
+            394,
+            386
+          ],
+          [
+            412,
+            256
+          ],
+          [
+            412,
+            386
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "(一)煮物一",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            361,
+            211
+          ],
+          [
+            361,
+            650
+          ],
+          [
+            378,
+            211
+          ],
+          [
+            378,
+            650
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一、ごつた雀、豚の三枚肉或は並肉を賽の目に切り時の根菜類じやがいも、に",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            337,
+            215
+          ],
+          [
+            337,
+            644
+          ],
+          [
+            355,
+            215
+          ],
+          [
+            355,
+            644
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "んじん、南瓜、冬瓜、午蒡、蕪菁、大根、王菜、玉葱、葱、茗荷等好みのも",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            313,
+            211
+          ],
+          [
+            313,
+            648
+          ],
+          [
+            331,
+            211
+          ],
+          [
+            331,
+            648
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "のを成るべく数多ほく混入し分量は肉二分に根菜八分の割にて水を充分に入",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            289,
+            214
+          ],
+          [
+            289,
+            643
+          ],
+          [
+            306,
+            214
+          ],
+          [
+            306,
+            643
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "れ酒と砂糖とを加へ大凡一時間乃至一時間半位も煮立て肉も根菜もぐだ〳〵",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            266,
+            175
+          ],
+          [
+            266,
+            187
+          ],
+          [
+            277,
+            175
+          ],
+          [
+            277,
+            187
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "☆",
+        "isTextline": "true",
+        "confidence": 0.34
+      },
+      {
+        "boundingBox": [
+          [
+            265,
+            209
+          ],
+          [
+            265,
+            649
+          ],
+          [
+            282,
+            209
+          ],
+          [
+            282,
+            649
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "になりたる頃醤油をさして味を付け又煮立てゝ盛り出し胡椒又は七色唐辛子",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            243,
+            213
+          ],
+          [
+            243,
+            343
+          ],
+          [
+            256,
+            213
+          ],
+          [
+            256,
+            343
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "をふりかけて妙味あり",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            215,
+            204
+          ],
+          [
+            215,
+            643
+          ],
+          [
+            232,
+            204
+          ],
+          [
+            232,
+            643
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一、散り煑肉を刺身の形に切り最初鍋に入れて充分に煎り上げ、夫よりさゝ",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            188,
+            177
+          ],
+          [
+            188,
+            643
+          ],
+          [
+            205,
+            177
+          ],
+          [
+            205,
+            643
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "四十四日牛蒡、玉葱、菜、葱、筍、菊、焼豆腐等好みのものを入れ酒醤油砂糖にて",
+        "isTextline": "true",
+        "confidence": 0.522
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_016.jpg",
+    "img_name": "page_016.jpg"
+  }
+}

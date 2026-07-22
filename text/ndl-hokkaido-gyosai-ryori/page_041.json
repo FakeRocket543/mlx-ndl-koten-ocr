@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            871,
+            102
+          ],
+          [
+            871,
+            723
+          ],
+          [
+            889,
+            102
+          ],
+          [
+            889,
+            723
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+        "isTextline": "true",
+        "confidence": 0.632
+      },
+      {
+        "boundingBox": [
+          [
+            847,
+            231
+          ],
+          [
+            847,
+            299
+          ],
+          [
+            857,
+            231
+          ],
+          [
+            857,
+            299
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "社増料理",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            842,
+            523
+          ],
+          [
+            842,
+            543
+          ],
+          [
+            851,
+            523
+          ],
+          [
+            851,
+            543
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "五二",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            818,
+            197
+          ],
+          [
+            818,
+            639
+          ],
+          [
+            837,
+            197
+          ],
+          [
+            837,
+            639
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "牡蠣を洗ひ一旦湯煮をして笊に上げ、白味噌を撚り(専漉にすればなほよい)・",
+        "isTextline": "true",
+        "confidence": 0.719
+      },
+      {
+        "boundingBox": [
+          [
+            797,
+            193
+          ],
+          [
+            797,
+            642
+          ],
+          [
+            817,
+            193
+          ],
+          [
+            817,
+            642
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "れに辛子をかき、灰をぬいて味噌に加へ、砂糖を入れ、味加減をして、右の牡蠣を",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            783,
+            192
+          ],
+          [
+            783,
+            361
+          ],
+          [
+            797,
+            192
+          ],
+          [
+            797,
+            361
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "和へて、小丼に盛るのである。",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            748,
+            272
+          ],
+          [
+            748,
+            405
+          ],
+          [
+            766,
+            272
+          ],
+          [
+            766,
+            405
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○酢牡蠣",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            715,
+            197
+          ],
+          [
+            715,
+            647
+          ],
+          [
+            733,
+            197
+          ],
+          [
+            733,
+            647
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "牡蠣のいきのよいのをよく洗つて笊に上げて水をきり、二杯酢をかけて、柚子大",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            695,
+            184
+          ],
+          [
+            695,
+            561
+          ],
+          [
+            714,
+            184
+          ],
+          [
+            714,
+            561
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "根を添へて出す、又一旦乳県を茹でて三杯酢にしてもよい。",
+        "isTextline": "true",
+        "confidence": 0.589
+      },
+      {
+        "boundingBox": [
+          [
+            666,
+            271
+          ],
+          [
+            666,
+            403
+          ],
+          [
+            683,
+            271
+          ],
+          [
+            683,
+            403
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○牡蠣のスープ",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            631,
+            194
+          ],
+          [
+            631,
+            641
+          ],
+          [
+            651,
+            194
+          ],
+          [
+            651,
+            641
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "牡蠣五合に水三合の割にして、先づ鉛に水を入れ火に架け、沸騰したならば、他",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            184
+          ],
+          [
+            609,
+            645
+          ],
+          [
+            632,
+            184
+          ],
+          [
+            632,
+            645
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "銭を洗つてから砂などを取り、沸湯の中へ入れて三四十分間も煮て牡蠣をあげ、牛",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            189
+          ],
+          [
+            589,
+            644
+          ],
+          [
+            611,
+            189
+          ],
+          [
+            611,
+            644
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "乳を三合入れ、鹽に胡椒蕃椒を加へて、法をし、紅葉は一人前に三個斗りにバセリ",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            576,
+            191
+          ],
+          [
+            576,
+            358
+          ],
+          [
+            590,
+            191
+          ],
+          [
+            590,
+            358
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "を小さく切り浮かばして出す。",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            499,
+            94
+          ],
+          [
+            499,
+            770
+          ],
+          [
+            517,
+            94
+          ],
+          [
+            517,
+            770
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "同一一、一一、一一、一一、、一一、、、六一、、一六、、、六六、六、六六、六六六六",
+        "isTextline": "true",
+        "confidence": 0.435
+      },
+      {
+        "boundingBox": [
+          [
+            435,
+            268
+          ],
+          [
+            435,
+            504
+          ],
+          [
+            451,
+            268
+          ],
+          [
+            451,
+            504
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "○オイスターフライ(牡蠣)",
+        "isTextline": "true",
+        "confidence": 0.718
+      },
+      {
+        "boundingBox": [
+          [
+            404,
+            189
+          ],
+          [
+            404,
+            650
+          ],
+          [
+            420,
+            189
+          ],
+          [
+            420,
+            650
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "大なる社賊の剣肉を口笊に入れ、そのまゝ水の中にて揺動かして砂をよく洗ひ去",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            382,
+            192
+          ],
+          [
+            382,
+            643
+          ],
+          [
+            399,
+            192
+          ],
+          [
+            399,
+            643
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "り、そのまゝ二時間も水気をきり置き、井へ鷄卵の炎黄斗りを入れ、水を少し入れ",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            361,
+            191
+          ],
+          [
+            361,
+            643
+          ],
+          [
+            378,
+            191
+          ],
+          [
+            378,
+            643
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "てよくかきまぜ、水気をきつたる辻鰭を一個つヽメリケン粉にまぶして入れ、直ぐ",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            341,
+            187
+          ],
+          [
+            341,
+            646
+          ],
+          [
+            357,
+            187
+          ],
+          [
+            357,
+            646
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "引上げて、パン粉にまぶし、フライ鍋にヘツトを入れて火にかけ、煙が出だしたな",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            193
+          ],
+          [
+            321,
+            640
+          ],
+          [
+            336,
+            193
+          ],
+          [
+            336,
+            640
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "らば牡蠣を入れ、狐色になる迄揚げて新聞紙の上にとり、脂肪氣を取つて皿に盛り",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            301,
+            192
+          ],
+          [
+            301,
+            440
+          ],
+          [
+            314,
+            192
+          ],
+          [
+            314,
+            440
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "バセリを輸切りの袖とを附今して出せばよい。",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            268,
+            268
+          ],
+          [
+            268,
+            541
+          ],
+          [
+            284,
+            268
+          ],
+          [
+            284,
+            541
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○オイスター、コロツケー(社館)",
+        "isTextline": "true",
+        "confidence": 0.685
+      },
+      {
+        "boundingBox": [
+          [
+            236,
+            192
+          ],
+          [
+            236,
+            639
+          ],
+          [
+            253,
+            192
+          ],
+          [
+            253,
+            639
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "壮薬の麺肉五合を用笊に入れ、そのまゝ水につけ、ふりうごかして砂を洗ひ去り",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            189
+          ],
+          [
+            216,
+            641
+          ],
+          [
+            233,
+            189
+          ],
+          [
+            233,
+            641
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "水気を切つて鍋に入れ、水を少し加へ、中火で二百十分も煮て、注越のみをあげ、",
+        "isTextline": "true",
+        "confidence": 0.905
+      },
+      {
+        "boundingBox": [
+          [
+            194,
+            188
+          ],
+          [
+            194,
+            644
+          ],
+          [
+            211,
+            188
+          ],
+          [
+            211,
+            644
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "又水氣をよくさり、烈の上て細くきざみ、それから馬鈴薯を茹てゝ異瀧にして、社",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            174,
+            195
+          ],
+          [
+            174,
+            638
+          ],
+          [
+            190,
+            195
+          ],
+          [
+            190,
+            638
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "嬢のかさほどまぜ合せ、パタを大匙にかるく一杯と、甕と胡椒とを入れ、味をして",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            154,
+            226
+          ],
+          [
+            154,
+            296
+          ],
+          [
+            164,
+            226
+          ],
+          [
+            164,
+            296
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "監督監督",
+        "isTextline": "true",
+        "confidence": 0.778
+      },
+      {
+        "boundingBox": [
+          [
+            155,
+            520
+          ],
+          [
+            155,
+            541
+          ],
+          [
+            166,
+            520
+          ],
+          [
+            166,
+            541
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "三三",
+        "isTextline": "true",
+        "confidence": 0.431
+      },
+      {
+        "boundingBox": [
+          [
+            130,
+            107
+          ],
+          [
+            130,
+            615
+          ],
+          [
+            143,
+            107
+          ],
+          [
+            143,
+            615
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一、一一一一一一一一一一一一",
+        "isTextline": "true",
+        "confidence": 0.474
+      },
+      {
+        "boundingBox": [
+          [
+            128,
+            184
+          ],
+          [
+            128,
+            713
+          ],
+          [
+            140,
+            184
+          ],
+          [
+            140,
+            713
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "一一一、、、、一、、一、一一一一一一一一一一一一一一一一一、一、、、、、一六",
+        "isTextline": "true",
+        "confidence": 0.346
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_041.jpg",
+    "img_name": "page_041.jpg"
+  }
+}

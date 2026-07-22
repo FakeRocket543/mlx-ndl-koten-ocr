@@ -1,0 +1,537 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3005,
+            246
+          ],
+          [
+            3005,
+            2134
+          ],
+          [
+            3045,
+            246
+          ],
+          [
+            3045,
+            2134
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一一一一一一一、、一、、、、、、、、、、、一、、、、一、一",
+        "isTextline": "true",
+        "confidence": 0.42
+      },
+      {
+        "boundingBox": [
+          [
+            2833,
+            1893
+          ],
+          [
+            2833,
+            2171
+          ],
+          [
+            2901,
+            1893
+          ],
+          [
+            2901,
+            2171
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "上ニ同シ",
+        "isTextline": "true",
+        "confidence": 0.524
+      },
+      {
+        "boundingBox": [
+          [
+            2793,
+            897
+          ],
+          [
+            2793,
+            2193
+          ],
+          [
+            2851,
+            897
+          ],
+          [
+            2851,
+            2193
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "銕漿|",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            2781,
+            904
+          ],
+          [
+            2781,
+            1072
+          ],
+          [
+            2853,
+            904
+          ],
+          [
+            2853,
+            1072
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "銕葉",
+        "isTextline": "true",
+        "confidence": 0.669
+      },
+      {
+        "boundingBox": [
+          [
+            2682,
+            946
+          ],
+          [
+            2682,
+            1064
+          ],
+          [
+            2769,
+            946
+          ],
+          [
+            2769,
+            1064
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "焙",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            2676,
+            909
+          ],
+          [
+            2676,
+            1061
+          ],
+          [
+            2753,
+            909
+          ],
+          [
+            2753,
+            1061
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ハ焙",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            2575,
+            908
+          ],
+          [
+            2575,
+            1066
+          ],
+          [
+            2641,
+            908
+          ],
+          [
+            2641,
+            1066
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "牛ヲ",
+        "isTextline": "true",
+        "confidence": 0.619
+      },
+      {
+        "boundingBox": [
+          [
+            2457,
+            908
+          ],
+          [
+            2457,
+            1070
+          ],
+          [
+            2543,
+            908
+          ],
+          [
+            2543,
+            1070
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "製ス",
+        "isTextline": "true",
+        "confidence": 0.713
+      },
+      {
+        "boundingBox": [
+          [
+            2357,
+            906
+          ],
+          [
+            2357,
+            1066
+          ],
+          [
+            2418,
+            906
+          ],
+          [
+            2418,
+            1066
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ルト",
+        "isTextline": "true",
+        "confidence": 0.683
+      },
+      {
+        "boundingBox": [
+          [
+            2247,
+            903
+          ],
+          [
+            2247,
+            1055
+          ],
+          [
+            2302,
+            903
+          ],
+          [
+            2302,
+            1055
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "キ二",
+        "isTextline": "true",
+        "confidence": 0.581
+      },
+      {
+        "boundingBox": [
+          [
+            2134,
+            904
+          ],
+          [
+            2134,
+            1055
+          ],
+          [
+            2199,
+            904
+          ],
+          [
+            2199,
+            1055
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "用ユ",
+        "isTextline": "true",
+        "confidence": 0.673
+      },
+      {
+        "boundingBox": [
+          [
+            1468,
+            932
+          ],
+          [
+            1468,
+            1889
+          ],
+          [
+            1556,
+            932
+          ],
+          [
+            1556,
+            1889
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "膾食ノ始マラザル前ヨリ曽テ食",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            1357,
+            929
+          ],
+          [
+            1357,
+            1639
+          ],
+          [
+            1441,
+            929
+          ],
+          [
+            1441,
+            1639
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "蝶ノ真中即チ中央ニ",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            1263,
+            925
+          ],
+          [
+            1263,
+            1515
+          ],
+          [
+            1336,
+            925
+          ],
+          [
+            1336,
+            1515
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "置クベシ毎日三次",
+        "isTextline": "true",
+        "confidence": 0.757
+      },
+      {
+        "boundingBox": [
+          [
+            1144,
+            930
+          ],
+          [
+            1144,
+            1523
+          ],
+          [
+            1232,
+            930
+          ],
+          [
+            1232,
+            1523
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ノ親族相寄テ食",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            1027,
+            921
+          ],
+          [
+            1027,
+            1526
+          ],
+          [
+            1106,
+            921
+          ],
+          [
+            1106,
+            1526
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "スルニハ此如キモノヲ用",
+        "isTextline": "true",
+        "confidence": 0.769
+      },
+      {
+        "boundingBox": [
+          [
+            919,
+            926
+          ],
+          [
+            919,
+            1521
+          ],
+          [
+            998,
+            926
+          ],
+          [
+            998,
+            1521
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ヒズト雖若シ礼ヲ取ル",
+        "isTextline": "true",
+        "confidence": 0.78
+      },
+      {
+        "boundingBox": [
+          [
+            807,
+            926
+          ],
+          [
+            807,
+            1511
+          ],
+          [
+            890,
+            926
+          ],
+          [
+            890,
+            1511
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ベキ食案ヲ設ケントキ",
+        "isTextline": "true",
+        "confidence": 0.645
+      },
+      {
+        "boundingBox": [
+          [
+            694,
+            919
+          ],
+          [
+            694,
+            1494
+          ],
+          [
+            780,
+            919
+          ],
+          [
+            780,
+            1494
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ニハ此等ノ類ヲ用ユヘシ",
+        "isTextline": "true",
+        "confidence": 0.736
+      },
+      {
+        "boundingBox": [
+          [
+            594,
+            916
+          ],
+          [
+            594,
+            1762
+          ],
+          [
+            658,
+            916
+          ],
+          [
+            658,
+            1762
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "花モ葉モミナ真ノモノナリ",
+        "isTextline": "true",
+        "confidence": 0.71
+      },
+      {
+        "boundingBox": [
+          [
+            475,
+            1181
+          ],
+          [
+            475,
+            1399
+          ],
+          [
+            526,
+            1181
+          ],
+          [
+            526,
+            1399
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.616
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_016.jpg",
+    "img_name": "page_016.jpg"
+  }
+}

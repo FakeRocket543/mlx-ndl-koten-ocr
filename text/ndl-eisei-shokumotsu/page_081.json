@@ -1,0 +1,562 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            901,
+            39
+          ],
+          [
+            901,
+            729
+          ],
+          [
+            917,
+            39
+          ],
+          [
+            917,
+            729
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.371
+      },
+      {
+        "boundingBox": [
+          [
+            843,
+            225
+          ],
+          [
+            843,
+            314
+          ],
+          [
+            852,
+            225
+          ],
+          [
+            852,
+            314
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "撮影。左角物調理法",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            845,
+            585
+          ],
+          [
+            845,
+            622
+          ],
+          [
+            855,
+            585
+          ],
+          [
+            855,
+            622
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "・百三十六",
+        "isTextline": "true",
+        "confidence": 0.407
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            172
+          ],
+          [
+            819,
+            202
+          ],
+          [
+            832,
+            172
+          ],
+          [
+            832,
+            202
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "とす",
+        "isTextline": "true",
+        "confidence": 0.76
+      },
+      {
+        "boundingBox": [
+          [
+            797,
+            118
+          ],
+          [
+            797,
+            153
+          ],
+          [
+            806,
+            118
+          ],
+          [
+            806,
+            153
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "哺乳外の",
+        "isTextline": "true",
+        "confidence": 0.515
+      },
+      {
+        "boundingBox": [
+          [
+            788,
+            118
+          ],
+          [
+            788,
+            153
+          ],
+          [
+            798,
+            118
+          ],
+          [
+            798,
+            153
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "小児食物",
+        "isTextline": "true",
+        "confidence": 0.536
+      },
+      {
+        "boundingBox": [
+          [
+            790,
+            158
+          ],
+          [
+            790,
+            679
+          ],
+          [
+            810,
+            158
+          ],
+          [
+            810,
+            679
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "小児は満一ケ年間は哺乳の他一切他の物を食せしむべからず八",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            762,
+            160
+          ],
+          [
+            762,
+            678
+          ],
+          [
+            783,
+            160
+          ],
+          [
+            783,
+            678
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "枚の歯を生ぜざる間澱粉質の食物は宜からず満十二ケ月に達す",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            735,
+            166
+          ],
+          [
+            735,
+            675
+          ],
+          [
+            755,
+            166
+          ],
+          [
+            755,
+            675
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "れば鶏卵、牛乳、常、麥湯、などに浸したるビスケツト葛湯にて製した",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            707,
+            164
+          ],
+          [
+            707,
+            676
+          ],
+          [
+            727,
+            164
+          ],
+          [
+            727,
+            676
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "る牛熟卵、肉湯、などよろし十八ヶ月の後は能く叩きたる若き囃肉。",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            680,
+            166
+          ],
+          [
+            680,
+            588
+          ],
+          [
+            698,
+            166
+          ],
+          [
+            698,
+            588
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "羊肉など少量を與ふ又左の食品を調理して與ふべし",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            190
+          ],
+          [
+            652,
+            677
+          ],
+          [
+            671,
+            190
+          ],
+          [
+            671,
+            677
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一粥雑炊軟米飯饂飩蕎麦白麺包肉羹汁犢肉殻",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            197
+          ],
+          [
+            625,
+            680
+          ],
+          [
+            644,
+            197
+          ],
+          [
+            644,
+            680
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "き淡白なる魚類軟嫩なる菜類胡蘿蔔柔なる豆腐",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            597,
+            194
+          ],
+          [
+            597,
+            608
+          ],
+          [
+            616,
+            194
+          ],
+          [
+            616,
+            608
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "魚類は比目魚鰈鯉鮒鮎の類刺身又は燒きて",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            571,
+            200
+          ],
+          [
+            571,
+            660
+          ],
+          [
+            590,
+            200
+          ],
+          [
+            590,
+            660
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "禁物は酒類一切油つよき魚類乾物鹽物餅図子",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            545,
+            197
+          ],
+          [
+            545,
+            679
+          ],
+          [
+            565,
+            197
+          ],
+          [
+            565,
+            679
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "蒲鉾はんべん亥鶏卵雁鴨鶩胡椒芥子の類總",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            499,
+            178
+          ],
+          [
+            499,
+            596
+          ],
+          [
+            519,
+            178
+          ],
+          [
+            519,
+            596
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "・て辛きもの蓮根牛蒡茄子胡瓜などあしゝ",
+        "isTextline": "true",
+        "confidence": 0.696
+      },
+      {
+        "boundingBox": [
+          [
+            470,
+            156
+          ],
+          [
+            470,
+            661
+          ],
+          [
+            491,
+            156
+          ],
+          [
+            491,
+            661
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "菓子類は水飴煎餅おこし輕燒カステーラ羊羹ピ",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            441,
+            156
+          ],
+          [
+            441,
+            509
+          ],
+          [
+            461,
+            156
+          ],
+          [
+            461,
+            509
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "スケツト良く熟したる果實類などはよろし",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            202,
+            220
+          ],
+          [
+            202,
+            293
+          ],
+          [
+            212,
+            220
+          ],
+          [
+            212,
+            293
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "小児替銭の事",
+        "isTextline": "true",
+        "confidence": 0.716
+      },
+      {
+        "boundingBox": [
+          [
+            207,
+            577
+          ],
+          [
+            207,
+            612
+          ],
+          [
+            216,
+            577
+          ],
+          [
+            216,
+            612
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "百三十七",
+        "isTextline": "true",
+        "confidence": 0.567
+      },
+      {
+        "boundingBox": [
+          [
+            132,
+            35
+          ],
+          [
+            132,
+            740
+          ],
+          [
+            153,
+            35
+          ],
+          [
+            153,
+            740
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.655
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_081.jpg",
+    "img_name": "page_081.jpg"
+  }
+}

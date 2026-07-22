@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            464,
+            193
+          ],
+          [
+            464,
+            421
+          ],
+          [
+            476,
+            193
+          ],
+          [
+            476,
+            421
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "陸軍省人事局御編纂(毎年七月一日調)",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            453,
+            194
+          ],
+          [
+            453,
+            482
+          ],
+          [
+            462,
+            194
+          ],
+          [
+            462,
+            482
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "大阪市町村",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            435,
+            502
+          ],
+          [
+            435,
+            667
+          ],
+          [
+            448,
+            502
+          ],
+          [
+            448,
+            667
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "正價金壹圓",
+        "isTextline": "true",
+        "confidence": 0.531
+      },
+      {
+        "boundingBox": [
+          [
+            434,
+            248
+          ],
+          [
+            434,
+            316
+          ],
+          [
+            443,
+            248
+          ],
+          [
+            443,
+            316
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一現役特校一",
+        "isTextline": "true",
+        "confidence": 0.333
+      },
+      {
+        "boundingBox": [
+          [
+            432,
+            258
+          ],
+          [
+            432,
+            308
+          ],
+          [
+            443,
+            258
+          ],
+          [
+            443,
+            308
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "現役將校",
+        "isTextline": "true",
+        "confidence": 0.696
+      },
+      {
+        "boundingBox": [
+          [
+            429,
+            258
+          ],
+          [
+            429,
+            309
+          ],
+          [
+            440,
+            258
+          ],
+          [
+            440,
+            309
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "同郡著作",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            425,
+            212
+          ],
+          [
+            425,
+            255
+          ],
+          [
+            442,
+            212
+          ],
+          [
+            442,
+            255
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "陸軍",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            423,
+            309
+          ],
+          [
+            423,
+            447
+          ],
+          [
+            442,
+            309
+          ],
+          [
+            442,
+            447
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "實役停年名簿",
+        "isTextline": "true",
+        "confidence": 0.717
+      },
+      {
+        "boundingBox": [
+          [
+            422,
+            258
+          ],
+          [
+            422,
+            309
+          ],
+          [
+            431,
+            258
+          ],
+          [
+            431,
+            309
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "同相當官",
+        "isTextline": "true",
+        "confidence": 0.687
+      },
+      {
+        "boundingBox": [
+          [
+            419,
+            203
+          ],
+          [
+            419,
+            444
+          ],
+          [
+            444,
+            203
+          ],
+          [
+            444,
+            444
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "陸軍戦軍艦隊実役停年名簿",
+        "isTextline": "true",
+        "confidence": 0.472
+      },
+      {
+        "boundingBox": [
+          [
+            415,
+            501
+          ],
+          [
+            415,
+            665
+          ],
+          [
+            428,
+            501
+          ],
+          [
+            428,
+            665
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "郵税金貳拾錢",
+        "isTextline": "true",
+        "confidence": 0.536
+      },
+      {
+        "boundingBox": [
+          [
+            378,
+            193
+          ],
+          [
+            378,
+            420
+          ],
+          [
+            391,
+            193
+          ],
+          [
+            391,
+            420
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "陸軍省人事局御編纂(毎年七月一日調)",
+        "isTextline": "true",
+        "confidence": 0.737
+      },
+      {
+        "boundingBox": [
+          [
+            367,
+            195
+          ],
+          [
+            367,
+            479
+          ],
+          [
+            376,
+            195
+          ],
+          [
+            376,
+            479
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "}東京都市町村",
+        "isTextline": "true",
+        "confidence": 0.551
+      },
+      {
+        "boundingBox": [
+          [
+            337,
+            211
+          ],
+          [
+            337,
+            252
+          ],
+          [
+            355,
+            211
+          ],
+          [
+            355,
+            252
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "陸軍",
+        "isTextline": "true",
+        "confidence": 0.701
+      },
+      {
+        "boundingBox": [
+          [
+            348,
+            499
+          ],
+          [
+            348,
+            665
+          ],
+          [
+            362,
+            499
+          ],
+          [
+            362,
+            665
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "正價金壹圓",
+        "isTextline": "true",
+        "confidence": 0.578
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            255
+          ],
+          [
+            347,
+            316
+          ],
+          [
+            356,
+            255
+          ],
+          [
+            356,
+            316
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "操術發後備役",
+        "isTextline": "true",
+        "confidence": 0.766
+      },
+      {
+        "boundingBox": [
+          [
+            336,
+            255
+          ],
+          [
+            336,
+            316
+          ],
+          [
+            345,
+            255
+          ],
+          [
+            345,
+            316
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "新校同組都官官",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            336,
+            316
+          ],
+          [
+            336,
+            447
+          ],
+          [
+            355,
+            316
+          ],
+          [
+            355,
+            447
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "服役停年名簿",
+        "isTextline": "true",
+        "confidence": 0.713
+      },
+      {
+        "boundingBox": [
+          [
+            328,
+            498
+          ],
+          [
+            328,
+            663
+          ],
+          [
+            342,
+            498
+          ],
+          [
+            342,
+            663
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "郵税金貳拾錢",
+        "isTextline": "true",
+        "confidence": 0.589
+      },
+      {
+        "boundingBox": [
+          [
+            291,
+            193
+          ],
+          [
+            291,
+            392
+          ],
+          [
+            305,
+            193
+          ],
+          [
+            305,
+            392
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "陸軍二等主計法學士藤村守美君著",
+        "isTextline": "true",
+        "confidence": 0.724
+      },
+      {
+        "boundingBox": [
+          [
+            278,
+            194
+          ],
+          [
+            278,
+            477
+          ],
+          [
+            289,
+            194
+          ],
+          [
+            289,
+            477
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一十一月十一月二十一日本年一月十一日",
+        "isTextline": "true",
+        "confidence": 0.725
+      },
+      {
+        "boundingBox": [
+          [
+            261,
+            497
+          ],
+          [
+            261,
+            664
+          ],
+          [
+            274,
+            497
+          ],
+          [
+            274,
+            664
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "定價金貳拾錢",
+        "isTextline": "true",
+        "confidence": 0.563
+      },
+      {
+        "boundingBox": [
+          [
+            250,
+            202
+          ],
+          [
+            250,
+            441
+          ],
+          [
+            267,
+            202
+          ],
+          [
+            267,
+            441
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "國軍と國家",
+        "isTextline": "true",
+        "confidence": 0.595
+      },
+      {
+        "boundingBox": [
+          [
+            242,
+            498
+          ],
+          [
+            242,
+            663
+          ],
+          [
+            255,
+            498
+          ],
+          [
+            255,
+            663
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "郵税金四錢",
+        "isTextline": "true",
+        "confidence": 0.55
+      },
+      {
+        "boundingBox": [
+          [
+            206,
+            194
+          ],
+          [
+            206,
+            480
+          ],
+          [
+            216,
+            194
+          ],
+          [
+            216,
+            480
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "「ある」といふものである。そのことは、そのことをしてある。そのことをしている。",
+        "isTextline": "true",
+        "confidence": 0.631
+      },
+      {
+        "boundingBox": [
+          [
+            193,
+            499
+          ],
+          [
+            193,
+            593
+          ],
+          [
+            204,
+            499
+          ],
+          [
+            204,
+            593
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "(師管別一部地図添)",
+        "isTextline": "true",
+        "confidence": 0.644
+      },
+      {
+        "boundingBox": [
+          [
+            176,
+            215
+          ],
+          [
+            176,
+            440
+          ],
+          [
+            194,
+            215
+          ],
+          [
+            194,
+            440
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "陸軍軍隊官衙所在地一覧",
+        "isTextline": "true",
+        "confidence": 0.659
+      },
+      {
+        "boundingBox": [
+          [
+            174,
+            494
+          ],
+          [
+            174,
+            661
+          ],
+          [
+            187,
+            494
+          ],
+          [
+            187,
+            661
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "定價金拾錢",
+        "isTextline": "true",
+        "confidence": 0.449
+      },
+      {
+        "boundingBox": [
+          [
+            164,
+            273
+          ],
+          [
+            164,
+            457
+          ],
+          [
+            174,
+            273
+          ],
+          [
+            174,
+            457
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "大阪海軍官軍地方廳其他重要官衙所在地",
+        "isTextline": "true",
+        "confidence": 0.642
+      },
+      {
+        "boundingBox": [
+          [
+            156,
+            497
+          ],
+          [
+            156,
+            661
+          ],
+          [
+            169,
+            497
+          ],
+          [
+            169,
+            661
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "郵税金貳錢",
+        "isTextline": "true",
+        "confidence": 0.484
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_085.jpg",
+    "img_name": "page_085.jpg"
+  }
+}

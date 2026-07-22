@@ -1,0 +1,1562 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            876,
+            42
+          ],
+          [
+            876,
+            731
+          ],
+          [
+            896,
+            42
+          ],
+          [
+            896,
+            731
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・",
+        "isTextline": "true",
+        "confidence": 0.517
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            188
+          ],
+          [
+            819,
+            393
+          ],
+          [
+            825,
+            188
+          ],
+          [
+            825,
+            393
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "-------------------------------------------------------",
+        "isTextline": "true",
+        "confidence": 0.639
+      },
+      {
+        "boundingBox": [
+          [
+            806,
+            185
+          ],
+          [
+            806,
+            387
+          ],
+          [
+            814,
+            185
+          ],
+          [
+            814,
+            387
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "商馬撰込",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            790,
+            185
+          ],
+          [
+            790,
+            386
+          ],
+          [
+            798,
+            185
+          ],
+          [
+            798,
+            386
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "色紙百四〇六",
+        "isTextline": "true",
+        "confidence": 0.766
+      },
+      {
+        "boundingBox": [
+          [
+            774,
+            185
+          ],
+          [
+            774,
+            385
+          ],
+          [
+            782,
+            185
+          ],
+          [
+            782,
+            385
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "同〇〇",
+        "isTextline": "true",
+        "confidence": 0.778
+      },
+      {
+        "boundingBox": [
+          [
+            758,
+            185
+          ],
+          [
+            758,
+            386
+          ],
+          [
+            766,
+            185
+          ],
+          [
+            766,
+            386
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "牛肉乳乳一〇七・",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            741,
+            185
+          ],
+          [
+            741,
+            385
+          ],
+          [
+            749,
+            185
+          ],
+          [
+            749,
+            385
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "一常磐林宅一〇七",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            725,
+            185
+          ],
+          [
+            725,
+            386
+          ],
+          [
+            732,
+            185
+          ],
+          [
+            732,
+            386
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "小豆子一七",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            710,
+            185
+          ],
+          [
+            710,
+            386
+          ],
+          [
+            718,
+            185
+          ],
+          [
+            718,
+            386
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "同年代〇七",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            694,
+            186
+          ],
+          [
+            694,
+            385
+          ],
+          [
+            702,
+            186
+          ],
+          [
+            702,
+            385
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "小石餡一〇七",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            678,
+            186
+          ],
+          [
+            678,
+            386
+          ],
+          [
+            686,
+            186
+          ],
+          [
+            686,
+            386
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "輸入四十八",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            661,
+            186
+          ],
+          [
+            661,
+            386
+          ],
+          [
+            670,
+            186
+          ],
+          [
+            670,
+            386
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一〇〇",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            645,
+            185
+          ],
+          [
+            645,
+            386
+          ],
+          [
+            653,
+            185
+          ],
+          [
+            653,
+            386
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一〇六一",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            629,
+            185
+          ],
+          [
+            629,
+            386
+          ],
+          [
+            637,
+            185
+          ],
+          [
+            637,
+            386
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "茄子のひききさき一〇八",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            184
+          ],
+          [
+            612,
+            387
+          ],
+          [
+            620,
+            184
+          ],
+          [
+            620,
+            387
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一〇〇・・・八・八・八・八・",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            602,
+            187
+          ],
+          [
+            602,
+            223
+          ],
+          [
+            608,
+            187
+          ],
+          [
+            608,
+            223
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "たがいまいも",
+        "isTextline": "true",
+        "confidence": 0.343
+      },
+      {
+        "boundingBox": [
+          [
+            596,
+            184
+          ],
+          [
+            596,
+            387
+          ],
+          [
+            603,
+            184
+          ],
+          [
+            603,
+            387
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一〇六",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            595,
+            188
+          ],
+          [
+            595,
+            224
+          ],
+          [
+            601,
+            188
+          ],
+          [
+            601,
+            224
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "計畫誌",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            582,
+            117
+          ],
+          [
+            582,
+            195
+          ],
+          [
+            588,
+            117
+          ],
+          [
+            588,
+            195
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "一十一一日より",
+        "isTextline": "true",
+        "confidence": 0.343
+      },
+      {
+        "boundingBox": [
+          [
+            545,
+            197
+          ],
+          [
+            545,
+            370
+          ],
+          [
+            555,
+            197
+          ],
+          [
+            555,
+            370
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一十錢",
+        "isTextline": "true",
+        "confidence": 0.34
+      },
+      {
+        "boundingBox": [
+          [
+            542,
+            194
+          ],
+          [
+            542,
+            380
+          ],
+          [
+            553,
+            194
+          ],
+          [
+            553,
+            380
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一〇、、、、、、、、、、〇〇〇、、〇〇〇、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.411
+      },
+      {
+        "boundingBox": [
+          [
+            488,
+            189
+          ],
+          [
+            488,
+            384
+          ],
+          [
+            495,
+            189
+          ],
+          [
+            495,
+            384
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.552
+      },
+      {
+        "boundingBox": [
+          [
+            476,
+            186
+          ],
+          [
+            476,
+            390
+          ],
+          [
+            483,
+            186
+          ],
+          [
+            483,
+            390
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "花鞍にしきゞむ",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            460,
+            183
+          ],
+          [
+            460,
+            390
+          ],
+          [
+            467,
+            183
+          ],
+          [
+            467,
+            390
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "氣耳咽喉一〇一",
+        "isTextline": "true",
+        "confidence": 0.734
+      },
+      {
+        "boundingBox": [
+          [
+            444,
+            187
+          ],
+          [
+            444,
+            390
+          ],
+          [
+            451,
+            187
+          ],
+          [
+            451,
+            390
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "出来し豆腐〇",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            425,
+            187
+          ],
+          [
+            425,
+            389
+          ],
+          [
+            433,
+            187
+          ],
+          [
+            433,
+            389
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "包石豆腐一一",
+        "isTextline": "true",
+        "confidence": 0.73
+      },
+      {
+        "boundingBox": [
+          [
+            410,
+            186
+          ],
+          [
+            410,
+            388
+          ],
+          [
+            418,
+            186
+          ],
+          [
+            418,
+            388
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "霰豆腐一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+        "isTextline": "true",
+        "confidence": 0.772
+      },
+      {
+        "boundingBox": [
+          [
+            392,
+            181
+          ],
+          [
+            392,
+            387
+          ],
+          [
+            401,
+            181
+          ],
+          [
+            401,
+            387
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "豆腐拭ふかし",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            374,
+            146
+          ],
+          [
+            374,
+            392
+          ],
+          [
+            385,
+            146
+          ],
+          [
+            385,
+            392
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "五人躰營養の事一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+        "isTextline": "true",
+        "confidence": 0.608
+      },
+      {
+        "boundingBox": [
+          [
+            373,
+            130
+          ],
+          [
+            373,
+            235
+          ],
+          [
+            385,
+            130
+          ],
+          [
+            385,
+            235
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "二五人躰營養の事。",
+        "isTextline": "true",
+        "confidence": 0.36
+      },
+      {
+        "boundingBox": [
+          [
+            357,
+            166
+          ],
+          [
+            357,
+            390
+          ],
+          [
+            368,
+            166
+          ],
+          [
+            368,
+            390
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "保健健倉料一四一",
+        "isTextline": "true",
+        "confidence": 0.533
+      },
+      {
+        "boundingBox": [
+          [
+            339,
+            139
+          ],
+          [
+            339,
+            390
+          ],
+          [
+            351,
+            139
+          ],
+          [
+            351,
+            390
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "一六食物の消化吸收の事……………………一二三",
+        "isTextline": "true",
+        "confidence": 0.591
+      },
+      {
+        "boundingBox": [
+          [
+            320,
+            141
+          ],
+          [
+            320,
+            390
+          ],
+          [
+            331,
+            141
+          ],
+          [
+            331,
+            390
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "一七小兒營養の事一三〇一",
+        "isTextline": "true",
+        "confidence": 0.562
+      },
+      {
+        "boundingBox": [
+          [
+            319,
+            126
+          ],
+          [
+            319,
+            238
+          ],
+          [
+            333,
+            126
+          ],
+          [
+            333,
+            238
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "二七小兒營養の事",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            259,
+            190
+          ],
+          [
+            259,
+            224
+          ],
+          [
+            273,
+            190
+          ],
+          [
+            273,
+            224
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "次終",
+        "isTextline": "true",
+        "confidence": 0.407
+      },
+      {
+        "boundingBox": [
+          [
+            200,
+            134
+          ],
+          [
+            200,
+            206
+          ],
+          [
+            231,
+            134
+          ],
+          [
+            231,
+            206
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "□□□□□□",
+        "isTextline": "true",
+        "confidence": 0.447
+      },
+      {
+        "boundingBox": [
+          [
+            773,
+            528
+          ],
+          [
+            773,
+            541
+          ],
+          [
+            787,
+            528
+          ],
+          [
+            787,
+            541
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "金",
+        "isTextline": "true",
+        "confidence": 0.381
+      },
+      {
+        "boundingBox": [
+          [
+            734,
+            460
+          ],
+          [
+            734,
+            663
+          ],
+          [
+            743,
+            460
+          ],
+          [
+            743,
+            663
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "數十年等一八",
+        "isTextline": "true",
+        "confidence": 0.678
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            459
+          ],
+          [
+            718,
+            664
+          ],
+          [
+            727,
+            459
+          ],
+          [
+            727,
+            664
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "情板回樂一〇五",
+        "isTextline": "true",
+        "confidence": 0.637
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            459
+          ],
+          [
+            703,
+            663
+          ],
+          [
+            711,
+            459
+          ],
+          [
+            711,
+            663
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "甘陽物一〇八",
+        "isTextline": "true",
+        "confidence": 0.543
+      },
+      {
+        "boundingBox": [
+          [
+            687,
+            459
+          ],
+          [
+            687,
+            663
+          ],
+          [
+            696,
+            459
+          ],
+          [
+            696,
+            663
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "鹽井武…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.515
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            459
+          ],
+          [
+            670,
+            663
+          ],
+          [
+            679,
+            459
+          ],
+          [
+            679,
+            663
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "新茄子吸物一〇九",
+        "isTextline": "true",
+        "confidence": 0.634
+      },
+      {
+        "boundingBox": [
+          [
+            654,
+            459
+          ],
+          [
+            654,
+            663
+          ],
+          [
+            662,
+            459
+          ],
+          [
+            662,
+            663
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "同一〇九",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            637,
+            458
+          ],
+          [
+            637,
+            663
+          ],
+          [
+            646,
+            458
+          ],
+          [
+            646,
+            663
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "絹仔魚取扱物",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            622,
+            458
+          ],
+          [
+            622,
+            662
+          ],
+          [
+            630,
+            458
+          ],
+          [
+            630,
+            662
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "壁の六",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            605,
+            457
+          ],
+          [
+            605,
+            662
+          ],
+          [
+            614,
+            457
+          ],
+          [
+            614,
+            662
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "機関税増利九",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            457
+          ],
+          [
+            589,
+            662
+          ],
+          [
+            599,
+            457
+          ],
+          [
+            599,
+            662
+          ]
+        ],
+        "id": 46,
+        "isVertical": "true",
+        "text": "銀貨百十九",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            572,
+            456
+          ],
+          [
+            572,
+            661
+          ],
+          [
+            582,
+            456
+          ],
+          [
+            582,
+            661
+          ]
+        ],
+        "id": 47,
+        "isVertical": "true",
+        "text": "鶴の子細九一〇九",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            556,
+            456
+          ],
+          [
+            556,
+            661
+          ],
+          [
+            566,
+            456
+          ],
+          [
+            566,
+            661
+          ]
+        ],
+        "id": 48,
+        "isVertical": "true",
+        "text": "一一二〇一",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            539,
+            456
+          ],
+          [
+            539,
+            662
+          ],
+          [
+            548,
+            456
+          ],
+          [
+            548,
+            662
+          ]
+        ],
+        "id": 49,
+        "isVertical": "true",
+        "text": "拍子の硯鳥一〇",
+        "isTextline": "true",
+        "confidence": 0.743
+      },
+      {
+        "boundingBox": [
+          [
+            530,
+            461
+          ],
+          [
+            530,
+            485
+          ],
+          [
+            536,
+            461
+          ],
+          [
+            536,
+            485
+          ]
+        ],
+        "id": 50,
+        "isVertical": "true",
+        "text": "くるとうめ",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            523,
+            456
+          ],
+          [
+            523,
+            660
+          ],
+          [
+            530,
+            456
+          ],
+          [
+            530,
+            660
+          ]
+        ],
+        "id": 51,
+        "isVertical": "true",
+        "text": "電鈴槍一〇",
+        "isTextline": "true",
+        "confidence": 0.66
+      },
+      {
+        "boundingBox": [
+          [
+            522,
+            460
+          ],
+          [
+            522,
+            486
+          ],
+          [
+            531,
+            460
+          ],
+          [
+            531,
+            486
+          ]
+        ],
+        "id": 52,
+        "isVertical": "true",
+        "text": "匝診按",
+        "isTextline": "true",
+        "confidence": 0.35
+      },
+      {
+        "boundingBox": [
+          [
+            510,
+            452
+          ],
+          [
+            510,
+            663
+          ],
+          [
+            517,
+            452
+          ],
+          [
+            517,
+            663
+          ]
+        ],
+        "id": 53,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.402
+      },
+      {
+        "boundingBox": [
+          [
+            332,
+            417
+          ],
+          [
+            332,
+            429
+          ],
+          [
+            343,
+            417
+          ],
+          [
+            343,
+            429
+          ]
+        ],
+        "id": 54,
+        "isVertical": "true",
+        "text": "橋",
+        "isTextline": "true",
+        "confidence": 0.38
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            448
+          ],
+          [
+            355,
+            622
+          ],
+          [
+            365,
+            448
+          ],
+          [
+            365,
+            622
+          ]
+        ],
+        "id": 55,
+        "isVertical": "true",
+        "text": "●言語を少くして、内部を養ふ",
+        "isTextline": "true",
+        "confidence": 0.645
+      },
+      {
+        "boundingBox": [
+          [
+            336,
+            447
+          ],
+          [
+            336,
+            623
+          ],
+          [
+            347,
+            447
+          ],
+          [
+            347,
+            623
+          ]
+        ],
+        "id": 56,
+        "isVertical": "true",
+        "text": "●但芯を減しめて、糊氣を養ふ",
+        "isTextline": "true",
+        "confidence": 0.718
+      },
+      {
+        "boundingBox": [
+          [
+            317,
+            447
+          ],
+          [
+            317,
+            622
+          ],
+          [
+            328,
+            447
+          ],
+          [
+            328,
+            622
+          ]
+        ],
+        "id": 57,
+        "isVertical": "true",
+        "text": "●温味を弾くして、血氣を養ふ",
+        "isTextline": "true",
+        "confidence": 0.682
+      },
+      {
+        "boundingBox": [
+          [
+            300,
+            446
+          ],
+          [
+            300,
+            622
+          ],
+          [
+            310,
+            446
+          ],
+          [
+            310,
+            622
+          ]
+        ],
+        "id": 58,
+        "isVertical": "true",
+        "text": "●津波を呑んで、陰私を養ふ",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            282,
+            445
+          ],
+          [
+            282,
+            621
+          ],
+          [
+            291,
+            445
+          ],
+          [
+            291,
+            621
+          ]
+        ],
+        "id": 59,
+        "isVertical": "true",
+        "text": "●弘食を怖して、智氣を養ふ",
+        "isTextline": "true",
+        "confidence": 0.702
+      },
+      {
+        "boundingBox": [
+          [
+            262,
+            448
+          ],
+          [
+            262,
+            621
+          ],
+          [
+            272,
+            448
+          ],
+          [
+            272,
+            621
+          ]
+        ],
+        "id": 60,
+        "isVertical": "true",
+        "text": "●忿怒を忍んて、肝氣を慕ふ",
+        "isTextline": "true",
+        "confidence": 0.578
+      },
+      {
+        "boundingBox": [
+          [
+            244,
+            448
+          ],
+          [
+            244,
+            620
+          ],
+          [
+            254,
+            448
+          ],
+          [
+            254,
+            620
+          ]
+        ],
+        "id": 61,
+        "isVertical": "true",
+        "text": "●思慮を少くして、心氣を査せ",
+        "isTextline": "true",
+        "confidence": 0.687
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_012.jpg",
+    "img_name": "page_012.jpg"
+  }
+}

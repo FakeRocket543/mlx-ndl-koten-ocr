@@ -1,0 +1,812 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            873,
+            104
+          ],
+          [
+            873,
+            729
+          ],
+          [
+            889,
+            104
+          ],
+          [
+            889,
+            729
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一〇、、〇〇、〇〇〇〇、〇〇〇、〇〇〇",
+        "isTextline": "true",
+        "confidence": 0.531
+      },
+      {
+        "boundingBox": [
+          [
+            832,
+            234
+          ],
+          [
+            832,
+            304
+          ],
+          [
+            843,
+            234
+          ],
+          [
+            843,
+            304
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "鶏肉料理",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            828,
+            526
+          ],
+          [
+            828,
+            555
+          ],
+          [
+            839,
+            526
+          ],
+          [
+            839,
+            555
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "foo",
+        "isTextline": "true",
+        "confidence": 0.492
+      },
+      {
+        "boundingBox": [
+          [
+            804,
+            192
+          ],
+          [
+            804,
+            657
+          ],
+          [
+            822,
+            192
+          ],
+          [
+            822,
+            657
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "まで煎付て、スープとメツケン粉とを入れ、手早くかきまはしながら、鹽と胡椒と",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            784,
+            193
+          ],
+          [
+            784,
+            656
+          ],
+          [
+            802,
+            193
+          ],
+          [
+            802,
+            656
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "で味をつけ、胡蘿蔔を茹でゝ小さく切り、少し計りのハムを刻み混ぜて、更に五分",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            762,
+            190
+          ],
+          [
+            762,
+            658
+          ],
+          [
+            781,
+            190
+          ],
+          [
+            781,
+            658
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "間も煮て皿に盛る、此分量は、鶏肉百目もあらば、バターを大匙に一杯、玉葱一個、",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            742,
+            189
+          ],
+          [
+            742,
+            657
+          ],
+          [
+            760,
+            189
+          ],
+          [
+            760,
+            657
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "スーゾを大匙に四杯、メリケン粉を大匙に八分目もあればよい、甕胡椒は適宜でよ",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            729,
+            198
+          ],
+          [
+            729,
+            217
+          ],
+          [
+            739,
+            198
+          ],
+          [
+            739,
+            217
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "い。",
+        "isTextline": "true",
+        "confidence": 0.334
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            273
+          ],
+          [
+            691,
+            409
+          ],
+          [
+            711,
+            273
+          ],
+          [
+            711,
+            409
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○同別法",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            656,
+            193
+          ],
+          [
+            656,
+            656
+          ],
+          [
+            676,
+            193
+          ],
+          [
+            676,
+            656
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "警爽を細かに到り、鹽を少しふりかけ置き、スチユー鍋にバターを入れ中火で",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            636,
+            193
+          ],
+          [
+            636,
+            654
+          ],
+          [
+            655,
+            193
+          ],
+          [
+            655,
+            654
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "煮溶るまをまち玉葱を細かに切り、二三本の丁子と、右の渓肉とを入れ、軟かにな",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            614,
+            187
+          ],
+          [
+            614,
+            655
+          ],
+          [
+            635,
+            187
+          ],
+          [
+            635,
+            655
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "るまで取付け、別の鍋に、又バターを入れ、メリグン粉を加へてよくかきまはし、",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            594,
+            191
+          ],
+          [
+            594,
+            654
+          ],
+          [
+            612,
+            191
+          ],
+          [
+            612,
+            654
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "中火にかけ、赤葡萄酒とレモンの擦り汁とを少し滴し、とろ〳〵にして、右の鶏肉",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            573,
+            189
+          ],
+          [
+            573,
+            655
+          ],
+          [
+            592,
+            189
+          ],
+          [
+            592,
+            655
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "だけを皿に盛り、分け、小井に霧騨を割り込み、水を少し加へて、よくかきまはし",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            551,
+            190
+          ],
+          [
+            551,
+            653
+          ],
+          [
+            571,
+            190
+          ],
+          [
+            571,
+            653
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "て、右の鍋に入れ、又よくかきまはして、三四分間ほども煮込み、鶏肉の上にかけ",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            529,
+            186
+          ],
+          [
+            529,
+            654
+          ],
+          [
+            550,
+            186
+          ],
+          [
+            550,
+            654
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "て出す、此分量は、鶏肉二斤もあれば、はじめバターを大匙に一杯、玉葱二個、丁",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            467,
+            181
+          ],
+          [
+            467,
+            649
+          ],
+          [
+            484,
+            181
+          ],
+          [
+            484,
+            649
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "子三本、別の鍋にパターが大匙に一杯、メリケン粉大匙二杯をかるく、赤葡葡萄酒糸",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            449,
+            184
+          ],
+          [
+            449,
+            510
+          ],
+          [
+            464,
+            184
+          ],
+          [
+            464,
+            510
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "呑茶碗に一杯、鷄卵三個水が大匙に一杯、鹽は適宜でよい。",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            415,
+            264
+          ],
+          [
+            415,
+            486
+          ],
+          [
+            432,
+            264
+          ],
+          [
+            432,
+            486
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "○チツキンライス鶏肉飯〕",
+        "isTextline": "true",
+        "confidence": 0.675
+      },
+      {
+        "boundingBox": [
+          [
+            383,
+            190
+          ],
+          [
+            383,
+            645
+          ],
+          [
+            399,
+            190
+          ],
+          [
+            399,
+            645
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "鶏肉二日目を細かに切り、それに徴るるほどの水と共に、スチユー鍋に入れ、中",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            361,
+            185
+          ],
+          [
+            361,
+            644
+          ],
+          [
+            378,
+            185
+          ],
+          [
+            378,
+            644
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "火で二時間ほど茹で、それより、フテイ鉛に大匙に一杯のバターを入れ、中火で煮",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            341,
+            183
+          ],
+          [
+            341,
+            644
+          ],
+          [
+            357,
+            183
+          ],
+          [
+            357,
+            644
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "溶かし、右の鶏肉を移し入れ、狐色になるまで煎めて皿に掲げ、尚その鍋の中に大",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            320,
+            184
+          ],
+          [
+            320,
+            643
+          ],
+          [
+            337,
+            184
+          ],
+          [
+            337,
+            643
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "匙に二杯のバターを加へ、飯をよく水洗ひして、五合ほどを混ぜ、かきまはしなが",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            298,
+            184
+          ],
+          [
+            298,
+            640
+          ],
+          [
+            315,
+            184
+          ],
+          [
+            315,
+            640
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ら煎め、前の鶏肉の煎めたるを入れ、尚トサトを三個湯煮をし、黍薬にして加へ、",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            277,
+            178
+          ],
+          [
+            277,
+            645
+          ],
+          [
+            294,
+            178
+          ],
+          [
+            294,
+            645
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "賽と胡椒及びチツキンスープを混合せ、よくかきまはして、飯のパラ〳〵になるを",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            259,
+            183
+          ],
+          [
+            259,
+            415
+          ],
+          [
+            272,
+            183
+          ],
+          [
+            272,
+            415
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "度として皿に盛り、やがて出すのである。",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            226,
+            265
+          ],
+          [
+            226,
+            431
+          ],
+          [
+            241,
+            265
+          ],
+          [
+            241,
+            431
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "○プロイルド、チツキン",
+        "isTextline": "true",
+        "confidence": 0.334
+      },
+      {
+        "boundingBox": [
+          [
+            225,
+            263
+          ],
+          [
+            225,
+            538
+          ],
+          [
+            241,
+            263
+          ],
+          [
+            241,
+            538
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "○プロイルド、チツキン(燒き鶏肉)",
+        "isTextline": "true",
+        "confidence": 0.78
+      },
+      {
+        "boundingBox": [
+          [
+            192,
+            194
+          ],
+          [
+            192,
+            642
+          ],
+          [
+            210,
+            194
+          ],
+          [
+            210,
+            642
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "若き鶏肉一斤ほどを爼の上で、厚さ三寸三分四方ほどに切り、鹽胡椒を兩面にふ",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            173,
+            221
+          ],
+          [
+            173,
+            291
+          ],
+          [
+            184,
+            221
+          ],
+          [
+            184,
+            291
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "鶏肉料理",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            170,
+            514
+          ],
+          [
+            170,
+            543
+          ],
+          [
+            181,
+            514
+          ],
+          [
+            181,
+            543
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "一〇",
+        "isTextline": "true",
+        "confidence": 0.403
+      },
+      {
+        "boundingBox": [
+          [
+            122,
+            71
+          ],
+          [
+            122,
+            727
+          ],
+          [
+            139,
+            71
+          ],
+          [
+            139,
+            727
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "同十一日本社会会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社会社",
+        "isTextline": "true",
+        "confidence": 0.504
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_065.jpg",
+    "img_name": "page_065.jpg"
+  }
+}

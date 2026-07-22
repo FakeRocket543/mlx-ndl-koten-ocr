@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            889,
+            554
+          ],
+          [
+            889,
+            575
+          ],
+          [
+            900,
+            554
+          ],
+          [
+            900,
+            575
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "三",
+        "isTextline": "true",
+        "confidence": 0.392
+      },
+      {
+        "boundingBox": [
+          [
+            862,
+            149
+          ],
+          [
+            862,
+            698
+          ],
+          [
+            878,
+            149
+          ],
+          [
+            878,
+            698
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "鼠頭魚、魴肆首ノ方ヨリ一本ヲ刺シ其レヨリ横ニ四、五本ヲ刺スナリ是レ卸シ際ニ首",
+        "isTextline": "true",
+        "confidence": 0.577
+      },
+      {
+        "boundingBox": [
+          [
+            837,
+            171
+          ],
+          [
+            837,
+            343
+          ],
+          [
+            851,
+            171
+          ],
+          [
+            851,
+            343
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "コチ、ホウボウの串の刺し方",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            159
+          ],
+          [
+            771,
+            174
+          ],
+          [
+            785,
+            159
+          ],
+          [
+            785,
+            174
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "第",
+        "isTextline": "true",
+        "confidence": 0.535
+      },
+      {
+        "boundingBox": [
+          [
+            733,
+            159
+          ],
+          [
+            733,
+            175
+          ],
+          [
+            746,
+            159
+          ],
+          [
+            746,
+            175
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "二",
+        "isTextline": "true",
+        "confidence": 0.469
+      },
+      {
+        "boundingBox": [
+          [
+            694,
+            159
+          ],
+          [
+            694,
+            174
+          ],
+          [
+            708,
+            159
+          ],
+          [
+            708,
+            174
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "十",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            655,
+            160
+          ],
+          [
+            655,
+            175
+          ],
+          [
+            669,
+            160
+          ],
+          [
+            669,
+            175
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "三",
+        "isTextline": "true",
+        "confidence": 0.45
+      },
+      {
+        "boundingBox": [
+          [
+            617,
+            160
+          ],
+          [
+            617,
+            175
+          ],
+          [
+            630,
+            160
+          ],
+          [
+            630,
+            175
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.526
+      },
+      {
+        "boundingBox": [
+          [
+            708,
+            388
+          ],
+          [
+            708,
+            401
+          ],
+          [
+            721,
+            388
+          ],
+          [
+            721,
+            401
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "二",
+        "isTextline": "true",
+        "confidence": 0.412
+      },
+      {
+        "boundingBox": [
+          [
+            733,
+            387
+          ],
+          [
+            733,
+            404
+          ],
+          [
+            746,
+            387
+          ],
+          [
+            746,
+            404
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "第",
+        "isTextline": "true",
+        "confidence": 0.503
+      },
+      {
+        "boundingBox": [
+          [
+            682,
+            388
+          ],
+          [
+            682,
+            403
+          ],
+          [
+            695,
+            388
+          ],
+          [
+            695,
+            403
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "十",
+        "isTextline": "true",
+        "confidence": 0.382
+      },
+      {
+        "boundingBox": [
+          [
+            657,
+            387
+          ],
+          [
+            657,
+            402
+          ],
+          [
+            670,
+            387
+          ],
+          [
+            670,
+            402
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.47
+      },
+      {
+        "boundingBox": [
+          [
+            632,
+            388
+          ],
+          [
+            632,
+            404
+          ],
+          [
+            643,
+            388
+          ],
+          [
+            643,
+            404
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "図",
+        "isTextline": "true",
+        "confidence": 0.487
+      },
+      {
+        "boundingBox": [
+          [
+            511,
+            156
+          ],
+          [
+            511,
+            779
+          ],
+          [
+            524,
+            156
+          ],
+          [
+            524,
+            779
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "るものといふことなして、そのことである。このあつて、そのものである。",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            477,
+            160
+          ],
+          [
+            477,
+            278
+          ],
+          [
+            490,
+            160
+          ],
+          [
+            490,
+            278
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ノ落チサルタメナリ",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            452,
+            159
+          ],
+          [
+            452,
+            688
+          ],
+          [
+            470,
+            159
+          ],
+          [
+            470,
+            688
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ウネリ是ハ専ラ魚類ノ鹽燒ヲナス時ノ刺方ニシテ先ツ第二十四圖ノ如ク二本ノ串ヲ用",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            428,
+            160
+          ],
+          [
+            428,
+            238
+          ],
+          [
+            440,
+            160
+          ],
+          [
+            440,
+            238
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "井ルモノトス",
+        "isTextline": "true",
+        "confidence": 0.698
+      },
+      {
+        "boundingBox": [
+          [
+            401,
+            158
+          ],
+          [
+            401,
+            557
+          ],
+          [
+            416,
+            158
+          ],
+          [
+            416,
+            557
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "二ツ切リ魚第二十五圖ノ如ク二、三本ノ金申ヲ以テ横ニ刺スナリ",
+        "isTextline": "true",
+        "confidence": 0.704
+      },
+      {
+        "boundingBox": [
+          [
+            261,
+            184
+          ],
+          [
+            261,
+            198
+          ],
+          [
+            272,
+            184
+          ],
+          [
+            272,
+            198
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "圖",
+        "isTextline": "true",
+        "confidence": 0.368
+      },
+      {
+        "boundingBox": [
+          [
+            279,
+            185
+          ],
+          [
+            279,
+            198
+          ],
+          [
+            293,
+            185
+          ],
+          [
+            293,
+            198
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "五",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            300,
+            185
+          ],
+          [
+            300,
+            198
+          ],
+          [
+            314,
+            185
+          ],
+          [
+            314,
+            198
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "十",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            339,
+            185
+          ],
+          [
+            339,
+            200
+          ],
+          [
+            352,
+            185
+          ],
+          [
+            352,
+            200
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "第",
+        "isTextline": "true",
+        "confidence": 0.4
+      },
+      {
+        "boundingBox": [
+          [
+            319,
+            185
+          ],
+          [
+            319,
+            198
+          ],
+          [
+            333,
+            185
+          ],
+          [
+            333,
+            198
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "二",
+        "isTextline": "true",
+        "confidence": 0.346
+      },
+      {
+        "boundingBox": [
+          [
+            191,
+            161
+          ],
+          [
+            191,
+            680
+          ],
+          [
+            210,
+            161
+          ],
+          [
+            210,
+            680
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "尼鯛第二十六隊ノ如ク親申ハ竹ニテ元ヲ五分程ニ削リ小ナル串ヲ左右十文字ニ一ハ願",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            165,
+            156
+          ],
+          [
+            165,
+            585
+          ],
+          [
+            181,
+            156
+          ],
+          [
+            181,
+            585
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ノ方ヨリ脊鰭ノ下ヘ一ハ首ツネヨリ腹部ヲ縫ヒ脊鰭ノ下部ヘト刺スナリ",
+        "isTextline": "true",
+        "confidence": 0.779
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_022.jpg",
+    "img_name": "page_022.jpg"
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            750,
+            153
+          ],
+          [
+            750,
+            168
+          ],
+          [
+            764,
+            153
+          ],
+          [
+            764,
+            168
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "空",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            797,
+            152
+          ],
+          [
+            797,
+            167
+          ],
+          [
+            815,
+            152
+          ],
+          [
+            815,
+            167
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "146",
+        "isTextline": "true",
+        "confidence": 0.385
+      },
+      {
+        "boundingBox": [
+          [
+            700,
+            153
+          ],
+          [
+            700,
+            168
+          ],
+          [
+            713,
+            153
+          ],
+          [
+            713,
+            168
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.345
+      },
+      {
+        "boundingBox": [
+          [
+            810,
+            194
+          ],
+          [
+            810,
+            646
+          ],
+          [
+            833,
+            194
+          ],
+          [
+            833,
+            646
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "差支ないことは、諸大医の證明するところですが、たゞ",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            196
+          ],
+          [
+            778,
+            646
+          ],
+          [
+            802,
+            196
+          ],
+          [
+            802,
+            646
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "五月雨頃の、水道の水が濁つて居る時などは、生の儘飮",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            745,
+            196
+          ],
+          [
+            745,
+            646
+          ],
+          [
+            767,
+            196
+          ],
+          [
+            767,
+            646
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "んではよくないのです。斯う云ふ場合には申すまでもな",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            710,
+            210
+          ],
+          [
+            710,
+            513
+          ],
+          [
+            731,
+            210
+          ],
+          [
+            731,
+            513
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ゝ、一旦沸騰させて飮むのが安全です。",
+        "isTextline": "true",
+        "confidence": 0.716
+      },
+      {
+        "boundingBox": [
+          [
+            677,
+            210
+          ],
+          [
+            677,
+            642
+          ],
+          [
+            701,
+            210
+          ],
+          [
+            701,
+            642
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "併しいくら水道の水だからとて、充分注意が行き届い",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            645,
+            204
+          ],
+          [
+            645,
+            643
+          ],
+          [
+            668,
+            204
+          ],
+          [
+            668,
+            643
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "て居りませんと、隨分危險なことがあります。一體水道",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            201
+          ],
+          [
+            609,
+            630
+          ],
+          [
+            634,
+            201
+          ],
+          [
+            634,
+            630
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "の水ならば、その儘飮んでも差支へないと云ふことは、",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            575,
+            201
+          ],
+          [
+            575,
+            648
+          ],
+          [
+            600,
+            201
+          ],
+          [
+            600,
+            648
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "たゞ有害な黴菌や、その他一般の黴菌の数が少ないと云ふ",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            542,
+            204
+          ],
+          [
+            542,
+            645
+          ],
+          [
+            564,
+            204
+          ],
+          [
+            564,
+            645
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ふだけのことですから、その取扱ひ方が悪ければ、折角",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            277,
+            152
+          ],
+          [
+            277,
+            168
+          ],
+          [
+            293,
+            152
+          ],
+          [
+            293,
+            168
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "願",
+        "isTextline": "true",
+        "confidence": 0.324
+      },
+      {
+        "boundingBox": [
+          [
+            382,
+            153
+          ],
+          [
+            382,
+            170
+          ],
+          [
+            396,
+            153
+          ],
+          [
+            396,
+            170
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "麹",
+        "isTextline": "true",
+        "confidence": 0.38
+      },
+      {
+        "boundingBox": [
+          [
+            432,
+            201
+          ],
+          [
+            432,
+            641
+          ],
+          [
+            452,
+            201
+          ],
+          [
+            452,
+            641
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "の善良水も、再び黴菌だらけの水に變じて仕舞ひ、善良",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            398,
+            204
+          ],
+          [
+            398,
+            622
+          ],
+          [
+            419,
+            204
+          ],
+          [
+            419,
+            622
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "水の價値はなくなつて、却つて危險な水となります。",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            364,
+            207
+          ],
+          [
+            364,
+            642
+          ],
+          [
+            385,
+            207
+          ],
+          [
+            385,
+            642
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "例へば水道の水を手桶に移し、柄杓に移し、柄杓に汲み取り、更に",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            331,
+            199
+          ],
+          [
+            331,
+            641
+          ],
+          [
+            352,
+            199
+          ],
+          [
+            352,
+            641
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "茶碗に移して初めて口へ入るやうでは、それからそれへ",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            196
+          ],
+          [
+            297,
+            643
+          ],
+          [
+            317,
+            196
+          ],
+          [
+            317,
+            643
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "と水が転々する間に、器物に附着して居る黴菌や、空気",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            264,
+            198
+          ],
+          [
+            264,
+            639
+          ],
+          [
+            283,
+            198
+          ],
+          [
+            283,
+            639
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "中の黴菌が、水に澤山附着して仕舞ひます。これは肉眼",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            230,
+            198
+          ],
+          [
+            230,
+            637
+          ],
+          [
+            251,
+            198
+          ],
+          [
+            251,
+            637
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "では到底見分けることが出來ませんが、顯微鏡で照して",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            197,
+            191
+          ],
+          [
+            197,
+            642
+          ],
+          [
+            218,
+            191
+          ],
+          [
+            218,
+            642
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "見れば、必ず黴菌の数が増へて居るのですから、肉眼で",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            166,
+            191
+          ],
+          [
+            166,
+            644
+          ],
+          [
+            186,
+            191
+          ],
+          [
+            186,
+            644
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "見えないからと云つて、决して油斷は出來ないのであり",
+        "isTextline": "true",
+        "confidence": 0.854
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_078.jpg",
+    "img_name": "page_078.jpg"
+  }
+}

@@ -1,0 +1,17 @@
+568
+第 十二編 熱機関に関する実用 (1) FLOW OF STEAM INTO THE ATMOSPHERE: Absolute Initial Pressure per Square Inch Pounds Velocity of Outflow at Constant Density Feet per Second Actual Velocity of Discharge Per Minute Inches of Orifice per Minute Demand Horse Power per Square In. Foot or Outlet =20 Horse Power=357 869
+1401 2281 4-5 .57 807 1408 26·84 ·S37 874 1419 35.14 '784 (a) Liquid ...Liquid heat exchangers, etc...
+(b) Gas Hot-water radiators; cooling tower surfaces:
+(c) Boiling liquid Brine coolers hot-liquid evaporators.. .20~6 ·S· ~ S' 903 1529 44.88 '781 (d) Liquid ...Brine cooler in cold-storage rooms air-coolers with water or brine coils economizers...
+(e) Gas Steam superheaters; steam boilers direct-expansion ammonia motors.. .S~ S' ·6· ~ s" 905 1437 28.69 'OSZ (f) Boiling liquid ...Cooling towers feed water heaters: ..1SO-SSO
+(g) Gas Steam radiators... .s~ 4 "g" g" 8S' ·· S'SI IIS 505 37.S2 SS.69 'OSZ (a) Liquid Boiling liquid Vacuum evaporator.. ...4OO-SGO
+1SS 9IO IS'I 1SO-ISO .s~ s" "g" g" ISSS 8'· · S'SI IIS 505 37.S2 SS.69 'OSZ (a) Liquid Boiling liquid Vacuum evaporator.. ...4OO-SGO
+(g) Gas Steam radiators... ..1SO-SSO .s~ s" "g" g" ISSS 8'· · S'SI IIS 505 37.S2 SS.69 'OSZ (a) Liquid Boiling liquid Vacuum evaporator.. ...4OO-SGO
+(g) Gas Steam radiators... ..1SO-SSO .s~ s" "g" g" ISSS 8'· · S'SI IIS 505 37.S2 SS.69 'OSZ (a) Liquid Boiling liquid Vacuum evaporator.. ...4OO-SGO
+(g) Gas Steam radiators... ..1SO-SSO .s~ s" "g" g" ISSS 8'· · S'SI IIS 505 37.S2 SS.69 'OSZ (a) Liquid Boiling liquid Vacuum evaporator.. ...4OO-SGO
+(g) Gas Steam radiators... ..1SO-SSO .s~ s" "g" g" ISSS 8'· · S'SI IIS 505 37.S2 SS.69 'OSZ (a) Liquid Boiling liquid Vacuum evaporator.. ...4OO-SGO
+(g) Gas Steam radiators... ..1SO-SSO .s~ s" "g" g" ISSS 8'· · S'SI IIS 505 37.S2 SS.69 'OSZ (a) Liquid Boiling liquid Vacuum evaporator.. ...4OO-SGO
+(g) Gas Steam radiators... ..1SO-SSO .s~ s" "g" g" ISSS 8'· · S'SI IIS 505 37.S2 SS.69 'OSZ (a) Liquid Boiling liquid Vacuum evaporator.. ...4OO-SGO
+(g) Gas Steam radiators... ..1SO-SSO .s~ s" "g" g" ISSS 8'· · S'SI IIS 505 37.S2 SS.69 'OSZ (a) Liquid Boiling liquid Vacuum evaporator.. ...4OO-SGO
+(g) Gas Steam radiators... ..1SO-SSO .s~ s" "g" g" ISSS 8'· · S'SI IIS 505 37.S2 SS.69 'OSZ (a) Liquid Boiling liquid Vacuum evaporator.. ...4OO-SGO
+(g) Gas Steam radiators... ..1SO-SSO .s~ s" "g" g" ISSS 8'· · S'SI IIS 505 37.S2 SS.6

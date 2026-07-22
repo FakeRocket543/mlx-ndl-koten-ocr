@@ -1,0 +1,1087 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            907,
+            55
+          ],
+          [
+            907,
+            675
+          ],
+          [
+            923,
+            55
+          ],
+          [
+            923,
+            675
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "注意法は資は法律法違法には、その他の意識とあることを考えている。その他の法律を認めるものである。其のものである。",
+        "isTextline": "true",
+        "confidence": 0.526
+      },
+      {
+        "boundingBox": [
+          [
+            880,
+            551
+          ],
+          [
+            880,
+            564
+          ],
+          [
+            891,
+            551
+          ],
+          [
+            891,
+            564
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "六",
+        "isTextline": "true",
+        "confidence": 0.546
+      },
+      {
+        "boundingBox": [
+          [
+            879,
+            547
+          ],
+          [
+            879,
+            562
+          ],
+          [
+            891,
+            547
+          ],
+          [
+            891,
+            562
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "六",
+        "isTextline": "true",
+        "confidence": 0.308
+      },
+      {
+        "boundingBox": [
+          [
+            854,
+            497
+          ],
+          [
+            854,
+            666
+          ],
+          [
+            868,
+            497
+          ],
+          [
+            868,
+            666
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.699
+      },
+      {
+        "boundingBox": [
+          [
+            829,
+            499
+          ],
+          [
+            829,
+            666
+          ],
+          [
+            842,
+            499
+          ],
+          [
+            842,
+            666
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "獸肉類ヲ切ルニ使ヒ第二圖",
+        "isTextline": "true",
+        "confidence": 0.585
+      },
+      {
+        "boundingBox": [
+          [
+            804,
+            496
+          ],
+          [
+            804,
+            662
+          ],
+          [
+            818,
+            496
+          ],
+          [
+            818,
+            662
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "一ノ如ク拇指、中指、小指、",
+        "isTextline": "true",
+        "confidence": 0.553
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            499
+          ],
+          [
+            778,
+            665
+          ],
+          [
+            792,
+            499
+          ],
+          [
+            792,
+            665
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "の三本にて持を材料に強く",
+        "isTextline": "true",
+        "confidence": 0.52
+      },
+      {
+        "boundingBox": [
+          [
+            764,
+            361
+          ],
+          [
+            764,
+            375
+          ],
+          [
+            778,
+            361
+          ],
+          [
+            778,
+            375
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "筆",
+        "isTextline": "true",
+        "confidence": 0.438
+      },
+      {
+        "boundingBox": [
+          [
+            763,
+            159
+          ],
+          [
+            763,
+            175
+          ],
+          [
+            777,
+            159
+          ],
+          [
+            777,
+            175
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "第",
+        "isTextline": "true",
+        "confidence": 0.463
+      },
+      {
+        "boundingBox": [
+          [
+            752,
+            499
+          ],
+          [
+            752,
+            666
+          ],
+          [
+            766,
+            499
+          ],
+          [
+            766,
+            666
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "…當ラスヤウニシテ薄刀庖丁",
+        "isTextline": "true",
+        "confidence": 0.656
+      },
+      {
+        "boundingBox": [
+          [
+            698,
+            159
+          ],
+          [
+            698,
+            173
+          ],
+          [
+            712,
+            159
+          ],
+          [
+            712,
+            173
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "二、",
+        "isTextline": "true",
+        "confidence": 0.413
+      },
+      {
+        "boundingBox": [
+          [
+            698,
+            361
+          ],
+          [
+            698,
+            376
+          ],
+          [
+            712,
+            361
+          ],
+          [
+            712,
+            376
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "三",
+        "isTextline": "true",
+        "confidence": 0.499
+      },
+      {
+        "boundingBox": [
+          [
+            726,
+            504
+          ],
+          [
+            726,
+            624
+          ],
+          [
+            739,
+            504
+          ],
+          [
+            739,
+            624
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ヲ加減ニテ切ルナリ",
+        "isTextline": "true",
+        "confidence": 0.629
+      },
+      {
+        "boundingBox": [
+          [
+            713,
+            503
+          ],
+          [
+            713,
+            560
+          ],
+          [
+            721,
+            503
+          ],
+          [
+            721,
+            560
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "オン…ハ少チヤウ",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            498
+          ],
+          [
+            699,
+            667
+          ],
+          [
+            713,
+            498
+          ],
+          [
+            713,
+            667
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "・刺身庖丁第三圖ノ如ク小",
+        "isTextline": "true",
+        "confidence": 0.63
+      },
+      {
+        "boundingBox": [
+          [
+            675,
+            499
+          ],
+          [
+            675,
+            665
+          ],
+          [
+            690,
+            499
+          ],
+          [
+            690,
+            665
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "・指、人指指、拇指ニテ持チ",
+        "isTextline": "true",
+        "confidence": 0.526
+      },
+      {
+        "boundingBox": [
+          [
+            633,
+            159
+          ],
+          [
+            633,
+            173
+          ],
+          [
+            647,
+            159
+          ],
+          [
+            647,
+            173
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "図",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            649,
+            502
+          ],
+          [
+            649,
+            668
+          ],
+          [
+            662,
+            502
+          ],
+          [
+            662,
+            668
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "名ノ如ク刺身及香ノ物、寄",
+        "isTextline": "true",
+        "confidence": 0.492
+      },
+      {
+        "boundingBox": [
+          [
+            636,
+            361
+          ],
+          [
+            636,
+            375
+          ],
+          [
+            649,
+            361
+          ],
+          [
+            649,
+            375
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.426
+      },
+      {
+        "boundingBox": [
+          [
+            622,
+            502
+          ],
+          [
+            622,
+            667
+          ],
+          [
+            637,
+            502
+          ],
+          [
+            637,
+            667
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "物、鼠頭魚、針嘴魚等ノ如",
+        "isTextline": "true",
+        "confidence": 0.491
+      },
+      {
+        "boundingBox": [
+          [
+            598,
+            502
+          ],
+          [
+            598,
+            666
+          ],
+          [
+            610,
+            502
+          ],
+          [
+            610,
+            666
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "キ魚類ノ中骨ヲ拔クニ使フ",
+        "isTextline": "true",
+        "confidence": 0.574
+      },
+      {
+        "boundingBox": [
+          [
+            572,
+            503
+          ],
+          [
+            572,
+            666
+          ],
+          [
+            585,
+            503
+          ],
+          [
+            585,
+            666
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "モノニシテ何レモ輕ク持ツ",
+        "isTextline": "true",
+        "confidence": 0.459
+      },
+      {
+        "boundingBox": [
+          [
+            546,
+            507
+          ],
+          [
+            546,
+            532
+          ],
+          [
+            557,
+            507
+          ],
+          [
+            557,
+            532
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ヘシ",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            518,
+            30
+          ],
+          [
+            518,
+            68
+          ],
+          [
+            528,
+            30
+          ],
+          [
+            528,
+            68
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.339
+      },
+      {
+        "boundingBox": [
+          [
+            516,
+            712
+          ],
+          [
+            516,
+            743
+          ],
+          [
+            530,
+            712
+          ],
+          [
+            530,
+            743
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.331
+      },
+      {
+        "boundingBox": [
+          [
+            504,
+            33
+          ],
+          [
+            504,
+            713
+          ],
+          [
+            521,
+            33
+          ],
+          [
+            521,
+            713
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一一一一一一一一一一一一、、一一、一一、一九一一、一九一一、一九一一、一九一、一九一、一九、一九一、一九一一、一九、一九一、一六、一九一、一九、、一一一二、一九二、一一、一九、一九、一九、",
+        "isTextline": "true",
+        "confidence": 0.353
+      },
+      {
+        "boundingBox": [
+          [
+            387,
+            154
+          ],
+          [
+            387,
+            170
+          ],
+          [
+            401,
+            154
+          ],
+          [
+            401,
+            170
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "第",
+        "isTextline": "true",
+        "confidence": 0.471
+      },
+      {
+        "boundingBox": [
+          [
+            257,
+            152
+          ],
+          [
+            257,
+            167
+          ],
+          [
+            270,
+            152
+          ],
+          [
+            270,
+            167
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.418
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            154
+          ],
+          [
+            321,
+            167
+          ],
+          [
+            334,
+            154
+          ],
+          [
+            334,
+            167
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.418
+      },
+      {
+        "boundingBox": [
+          [
+            472,
+            511
+          ],
+          [
+            472,
+            668
+          ],
+          [
+            487,
+            511
+          ],
+          [
+            487,
+            668
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "材料の種類に依り其切方",
+        "isTextline": "true",
+        "confidence": 0.63
+      },
+      {
+        "boundingBox": [
+          [
+            447,
+            513
+          ],
+          [
+            447,
+            609
+          ],
+          [
+            461,
+            513
+          ],
+          [
+            461,
+            609
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "を左に示すへし",
+        "isTextline": "true",
+        "confidence": 0.528
+      },
+      {
+        "boundingBox": [
+          [
+            421,
+            508
+          ],
+          [
+            421,
+            665
+          ],
+          [
+            435,
+            508
+          ],
+          [
+            435,
+            665
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "野菜類大根、人參、牛",
+        "isTextline": "true",
+        "confidence": 0.482
+      },
+      {
+        "boundingBox": [
+          [
+            394,
+            509
+          ],
+          [
+            394,
+            662
+          ],
+          [
+            409,
+            509
+          ],
+          [
+            409,
+            662
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "勞類を切るには第四圖の",
+        "isTextline": "true",
+        "confidence": 0.489
+      },
+      {
+        "boundingBox": [
+          [
+            368,
+            509
+          ],
+          [
+            368,
+            662
+          ],
+          [
+            383,
+            509
+          ],
+          [
+            383,
+            662
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "如ク薄刄庖丁ヲ持チテ切",
+        "isTextline": "true",
+        "confidence": 0.423
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            513
+          ],
+          [
+            345,
+            554
+          ],
+          [
+            356,
+            513
+          ],
+          [
+            356,
+            554
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "ルナリ",
+        "isTextline": "true",
+        "confidence": 0.668
+      },
+      {
+        "boundingBox": [
+          [
+            317,
+            503
+          ],
+          [
+            317,
+            660
+          ],
+          [
+            331,
+            503
+          ],
+          [
+            331,
+            660
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "・丸キ形ノモノノ皮ヲ剃ク",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            291,
+            507
+          ],
+          [
+            291,
+            658
+          ],
+          [
+            306,
+            507
+          ],
+          [
+            306,
+            658
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "トニハ第五圖ノ如ク小指ニ",
+        "isTextline": "true",
+        "confidence": 0.554
+      },
+      {
+        "boundingBox": [
+          [
+            266,
+            503
+          ],
+          [
+            266,
+            657
+          ],
+          [
+            278,
+            503
+          ],
+          [
+            278,
+            657
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "ニテ庖丁ヲ持ツヤウニシ",
+        "isTextline": "true",
+        "confidence": 0.521
+      },
+      {
+        "boundingBox": [
+          [
+            238,
+            504
+          ],
+          [
+            238,
+            663
+          ],
+          [
+            253,
+            504
+          ],
+          [
+            253,
+            663
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "ニテ拇指ノ腹ヲ庖丁ノ柄元",
+        "isTextline": "true",
+        "confidence": 0.491
+      },
+      {
+        "boundingBox": [
+          [
+            213,
+            508
+          ],
+          [
+            213,
+            656
+          ],
+          [
+            228,
+            508
+          ],
+          [
+            228,
+            656
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "ノ脊裏ノ方へ當テ拇指、",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            187,
+            507
+          ],
+          [
+            187,
+            660
+          ],
+          [
+            203,
+            507
+          ],
+          [
+            203,
+            660
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "中指、人指指等ニテ材",
+        "isTextline": "true",
+        "confidence": 0.557
+      },
+      {
+        "boundingBox": [
+          [
+            162,
+            506
+          ],
+          [
+            162,
+            655
+          ],
+          [
+            177,
+            506
+          ],
+          [
+            177,
+            655
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "料ヲ輕ク持チ右ノ方へ",
+        "isTextline": "true",
+        "confidence": 0.527
+      },
+      {
+        "boundingBox": [
+          [
+            138,
+            545
+          ],
+          [
+            138,
+            556
+          ],
+          [
+            149,
+            545
+          ],
+          [
+            149,
+            556
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "七",
+        "isTextline": "true",
+        "confidence": 0.434
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_012.jpg",
+    "img_name": "page_012.jpg"
+  }
+}

@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            869,
+            91
+          ],
+          [
+            869,
+            722
+          ],
+          [
+            887,
+            91
+          ],
+          [
+            887,
+            722
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "上昇率一〇",
+        "isTextline": "true",
+        "confidence": 0.629
+      },
+      {
+        "boundingBox": [
+          [
+            833,
+            230
+          ],
+          [
+            833,
+            300
+          ],
+          [
+            843,
+            230
+          ],
+          [
+            843,
+            300
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "料用料理",
+        "isTextline": "true",
+        "confidence": 0.71
+      },
+      {
+        "boundingBox": [
+          [
+            829,
+            517
+          ],
+          [
+            829,
+            548
+          ],
+          [
+            843,
+            517
+          ],
+          [
+            843,
+            548
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一〇六",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            797,
+            273
+          ],
+          [
+            797,
+            406
+          ],
+          [
+            815,
+            273
+          ],
+          [
+            815,
+            406
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○鶏卵二色蒸",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            198
+          ],
+          [
+            765,
+            647
+          ],
+          [
+            782,
+            198
+          ],
+          [
+            782,
+            647
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "玉子五個、白身と黄身とを分けて、黄身の方へ出汁を入れる、黄身は三分一を入",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            744,
+            191
+          ],
+          [
+            744,
+            650
+          ],
+          [
+            761,
+            191
+          ],
+          [
+            761,
+            650
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "れ、食鹽少量に砂糖十匁を加へる、白身の方へは虫汁を入れずに、食類と砂糖十匁",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            723,
+            194
+          ],
+          [
+            723,
+            646
+          ],
+          [
+            740,
+            194
+          ],
+          [
+            740,
+            646
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "とを入れて能くかきませる、此も玉干豆腐の如くきづきの美濃紙を図なりに折つて",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            193
+          ],
+          [
+            703,
+            646
+          ],
+          [
+            720,
+            193
+          ],
+          [
+            720,
+            646
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "先きに黄身の方丈を入れて十五分間許り落し、一旦取り出して蒸せた黄身の上を布",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            682,
+            194
+          ],
+          [
+            682,
+            645
+          ],
+          [
+            698,
+            194
+          ],
+          [
+            698,
+            645
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "巾で水気をふき取り、自身を上に入れて、又蒸すのである、此時も十五分間蒸せば",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            661,
+            191
+          ],
+          [
+            661,
+            485
+          ],
+          [
+            675,
+            191
+          ],
+          [
+            675,
+            485
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "好い、此は適宜に切つて口取りの盛合せによろしい。",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            629,
+            274
+          ],
+          [
+            629,
+            401
+          ],
+          [
+            645,
+            274
+          ],
+          [
+            645,
+            401
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○鷄卵黄身鮓",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            597,
+            190
+          ],
+          [
+            597,
+            649
+          ],
+          [
+            613,
+            190
+          ],
+          [
+            613,
+            649
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "玉子を十二三分間湯煮をして、黄身と白身とを分け、白身の方を庖丁で小さく切",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            576,
+            192
+          ],
+          [
+            576,
+            647
+          ],
+          [
+            593,
+            192
+          ],
+          [
+            593,
+            647
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "つて黄身と共に糠鉢に入れ、食塩と砂糖とを少し入れて罹り、味をしてサヨリの類",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            554,
+            188
+          ],
+          [
+            554,
+            649
+          ],
+          [
+            571,
+            188
+          ],
+          [
+            571,
+            649
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "を落し、腹を助けて能く洗ひ、腹の方から開いて脊骨を取り、薄身の小骨も取つて",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            533,
+            191
+          ],
+          [
+            533,
+            644
+          ],
+          [
+            550,
+            191
+          ],
+          [
+            550,
+            644
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "鹽をして少時置き、更に酢に漬けて、一時間程おき、酢がよく浸みたならば、酢を",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            457,
+            186
+          ],
+          [
+            457,
+            640
+          ],
+          [
+            475,
+            186
+          ],
+          [
+            475,
+            640
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "切つて、布巾でよくふぎ、右の鶏卵を押框に入れる、押框の下の板には笹の葉を水",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            437,
+            189
+          ],
+          [
+            437,
+            640
+          ],
+          [
+            453,
+            189
+          ],
+          [
+            453,
+            640
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "につけてならべ、押板でおもりをして、二時間程して、框から抜き出し、鮓の大き",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            416,
+            188
+          ],
+          [
+            416,
+            641
+          ],
+          [
+            432,
+            188
+          ],
+          [
+            432,
+            641
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "さに切る。此も口取の盛合せ又は皿付けにして葉生姜をあしもつて好い、此は中々",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            396,
+            188
+          ],
+          [
+            396,
+            296
+          ],
+          [
+            410,
+            188
+          ],
+          [
+            410,
+            296
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "上等の料理である。",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            362,
+            265
+          ],
+          [
+            362,
+            400
+          ],
+          [
+            381,
+            265
+          ],
+          [
+            381,
+            400
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "○鯨玉子",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            190
+          ],
+          [
+            330,
+            644
+          ],
+          [
+            347,
+            190
+          ],
+          [
+            347,
+            644
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "玉子を拾個蛋黄と蛋白とを分け、蛋黄の方へ煎出汁を大匙に四杯と砂糖を大匙に",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            310,
+            186
+          ],
+          [
+            310,
+            646
+          ],
+          [
+            326,
+            186
+          ],
+          [
+            326,
+            646
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "二杯、鹽を小匙に半杯を加へ、よく攪拌して溶き、折画に美濃紙を折敷き、その中",
+        "isTextline": "true",
+        "confidence": 0.9
+      },
+      {
+        "boundingBox": [
+          [
+            289,
+            187
+          ],
+          [
+            289,
+            642
+          ],
+          [
+            306,
+            187
+          ],
+          [
+            306,
+            642
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "に蛋黄を入れ、蒸籠に入れて七分間許り蒸す、更にその中に蛋白の方へ煎出汁を大",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            267,
+            187
+          ],
+          [
+            267,
+            642
+          ],
+          [
+            285,
+            187
+          ],
+          [
+            285,
+            642
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "匙に一杯、砂糖鹽を前の通りに入れよく攪拌して裏漉にかけ、その内へ二分程残し",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            246,
+            183
+          ],
+          [
+            246,
+            646
+          ],
+          [
+            263,
+            183
+          ],
+          [
+            263,
+            646
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "前の雀典の蒸せたのを取出し、布巾で上にある水気をよく拭き取り、蛋白を入れて",
+        "isTextline": "true",
+        "confidence": 0.906
+      },
+      {
+        "boundingBox": [
+          [
+            225,
+            182
+          ],
+          [
+            225,
+            645
+          ],
+          [
+            242,
+            182
+          ],
+          [
+            242,
+            645
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "また七分間許も恭し、又その間に毒板昆布を黒焼きにし、小さな楕鉢に入れて摺り、",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            204,
+            183
+          ],
+          [
+            204,
+            646
+          ],
+          [
+            221,
+            183
+          ],
+          [
+            221,
+            646
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "残りの二分の蛋臼を入れ、よく褶合して、前の蛋白の蒸せたものを取出し、前のや",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            184,
+            189
+          ],
+          [
+            184,
+            643
+          ],
+          [
+            200,
+            189
+          ],
+          [
+            200,
+            643
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "うに水氣を拭き取り、黒の分を入れ、三四分間蒸せばそれで取り出し、折角をては",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            164,
+            225
+          ],
+          [
+            164,
+            294
+          ],
+          [
+            175,
+            225
+          ],
+          [
+            175,
+            294
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "井郡料理",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            163,
+            514
+          ],
+          [
+            163,
+            543
+          ],
+          [
+            173,
+            514
+          ],
+          [
+            173,
+            543
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "一〇七",
+        "isTextline": "true",
+        "confidence": 0.5
+      },
+      {
+        "boundingBox": [
+          [
+            124,
+            101
+          ],
+          [
+            124,
+            727
+          ],
+          [
+            138,
+            101
+          ],
+          [
+            138,
+            727
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.444
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_068.jpg",
+    "img_name": "page_068.jpg"
+  }
+}

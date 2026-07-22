@@ -1,0 +1,712 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            760,
+            144
+          ],
+          [
+            760,
+            161
+          ],
+          [
+            774,
+            144
+          ],
+          [
+            774,
+            161
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "控",
+        "isTextline": "true",
+        "confidence": 0.496
+      },
+      {
+        "boundingBox": [
+          [
+            812,
+            146
+          ],
+          [
+            812,
+            158
+          ],
+          [
+            825,
+            146
+          ],
+          [
+            825,
+            158
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "46",
+        "isTextline": "true",
+        "confidence": 0.411
+      },
+      {
+        "boundingBox": [
+          [
+            708,
+            145
+          ],
+          [
+            708,
+            161
+          ],
+          [
+            722,
+            145
+          ],
+          [
+            722,
+            161
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.47
+      },
+      {
+        "boundingBox": [
+          [
+            654,
+            145
+          ],
+          [
+            654,
+            161
+          ],
+          [
+            669,
+            145
+          ],
+          [
+            669,
+            161
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.413
+      },
+      {
+        "boundingBox": [
+          [
+            814,
+            206
+          ],
+          [
+            814,
+            639
+          ],
+          [
+            835,
+            206
+          ],
+          [
+            835,
+            639
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "これに使ひまする炭は、菓子などを焼きますには土釜",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            780,
+            192
+          ],
+          [
+            780,
+            539
+          ],
+          [
+            800,
+            192
+          ],
+          [
+            800,
+            539
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "が宜しいし、ロースなどには堅炭が宜しい。",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            748,
+            191
+          ],
+          [
+            748,
+            638
+          ],
+          [
+            769,
+            191
+          ],
+          [
+            769,
+            638
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ストーブ〕日本風の臺所ではストープは一寸不便のや",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            714,
+            187
+          ],
+          [
+            714,
+            635
+          ],
+          [
+            736,
+            187
+          ],
+          [
+            736,
+            635
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "うに考へられますが、少し広い臺所に一つ置ますと、ど",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            681,
+            187
+          ],
+          [
+            681,
+            639
+          ],
+          [
+            703,
+            187
+          ],
+          [
+            703,
+            639
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "んなに便利だか知れません。そしてこれを使ひ慣れます",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            647,
+            192
+          ],
+          [
+            647,
+            631
+          ],
+          [
+            669,
+            192
+          ],
+          [
+            669,
+            631
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "と、テンピや七輪は面倒臭くて迚も使へなくなります。",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            613,
+            190
+          ],
+          [
+            613,
+            634
+          ],
+          [
+            636,
+            190
+          ],
+          [
+            636,
+            634
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "何しろ一度火を起しますれば、その上へ五つも六つも鍋",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            580,
+            191
+          ],
+          [
+            580,
+            631
+          ],
+          [
+            602,
+            191
+          ],
+          [
+            602,
+            631
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "がかゝるし、中では菓子も燒ければロースも燒けますし、",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            547,
+            189
+          ],
+          [
+            547,
+            636
+          ],
+          [
+            569,
+            189
+          ],
+          [
+            569,
+            636
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "その上銅壺が附いて居れば湯も沸くのです。また石炭を",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            488,
+            92
+          ],
+          [
+            488,
+            680
+          ],
+          [
+            503,
+            92
+          ],
+          [
+            503,
+            680
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.622
+      },
+      {
+        "boundingBox": [
+          [
+            370,
+            145
+          ],
+          [
+            370,
+            161
+          ],
+          [
+            384,
+            145
+          ],
+          [
+            384,
+            161
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "控",
+        "isTextline": "true",
+        "confidence": 0.352
+      },
+      {
+        "boundingBox": [
+          [
+            425,
+            193
+          ],
+          [
+            425,
+            628
+          ],
+          [
+            445,
+            193
+          ],
+          [
+            445,
+            628
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "使用しますれば薪よりも非常に安くつて、七輪やテンピ",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            406,
+            207
+          ],
+          [
+            406,
+            329
+          ],
+          [
+            417,
+            207
+          ],
+          [
+            417,
+            329
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ならたせわ",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            389,
+            196
+          ],
+          [
+            389,
+            632
+          ],
+          [
+            409,
+            196
+          ],
+          [
+            409,
+            632
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "を並べ立てる世話がありませんから、どんなに仕事が樂",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            354,
+            195
+          ],
+          [
+            354,
+            326
+          ],
+          [
+            372,
+            195
+          ],
+          [
+            372,
+            326
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "だか分りません。",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            319,
+            146
+          ],
+          [
+            319,
+            160
+          ],
+          [
+            332,
+            146
+          ],
+          [
+            332,
+            160
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.358
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            198
+          ],
+          [
+            321,
+            632
+          ],
+          [
+            340,
+            198
+          ],
+          [
+            340,
+            632
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "〔肉挽器械〕牛肉でも何でも細かにしますには、この肉",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            288,
+            193
+          ],
+          [
+            288,
+            631
+          ],
+          [
+            308,
+            193
+          ],
+          [
+            308,
+            631
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "挽器械が最も便利です。よく爼板の上などで牛肉を叩く",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            267,
+            141
+          ],
+          [
+            267,
+            220
+          ],
+          [
+            282,
+            141
+          ],
+          [
+            282,
+            220
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "十分で、",
+        "isTextline": "true",
+        "confidence": 0.345
+      },
+      {
+        "boundingBox": [
+          [
+            256,
+            193
+          ],
+          [
+            256,
+            631
+          ],
+          [
+            275,
+            193
+          ],
+          [
+            275,
+            631
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "人がありますが、さうしますと板が削れて細かい木屑が",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            191
+          ],
+          [
+            221,
+            630
+          ],
+          [
+            242,
+            191
+          ],
+          [
+            242,
+            630
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "自然と肉へ混つて非常に毒なものです。たゞこの器械が",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            187,
+            191
+          ],
+          [
+            187,
+            632
+          ],
+          [
+            208,
+            191
+          ],
+          [
+            208,
+            632
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一つあれば、老人でも子供でも使用することが出來て、そ",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            156,
+            0
+          ],
+          [
+            156,
+            642
+          ],
+          [
+            177,
+            0
+          ],
+          [
+            177,
+            642
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "その上鐵の鑄物ですから亂暴なことをしない限りは何年で",
+        "isTextline": "true",
+        "confidence": 0.378
+      },
+      {
+        "boundingBox": [
+          [
+            154,
+            187
+          ],
+          [
+            154,
+            637
+          ],
+          [
+            174,
+            187
+          ],
+          [
+            174,
+            637
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "の上鐵の鑄物ですから亂暴なことをしない限りは何年で",
+        "isTextline": "true",
+        "confidence": 0.818
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_028.jpg",
+    "img_name": "page_028.jpg"
+  }
+}

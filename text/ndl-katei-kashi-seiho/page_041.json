@@ -1,0 +1,837 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            1906,
+            134
+          ],
+          [
+            1906,
+            352
+          ],
+          [
+            1948,
+            134
+          ],
+          [
+            1948,
+            352
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "十月廿一日",
+        "isTextline": "true",
+        "confidence": 0.36
+      },
+      {
+        "boundingBox": [
+          [
+            3110,
+            693
+          ],
+          [
+            3110,
+            2611
+          ],
+          [
+            3189,
+            693
+          ],
+          [
+            3189,
+            2611
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "位を程度とし火を去り、次に内部を清水で濕した桶中に前の狐色種を",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            3017,
+            772
+          ],
+          [
+            3017,
+            2588
+          ],
+          [
+            3097,
+            772
+          ],
+          [
+            3097,
+            2588
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "入れ種中に煑蜜を注ぎ込み濡杓子で徐々と手早く掻廻し交ぜ更に清",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            2923,
+            777
+          ],
+          [
+            2923,
+            2590
+          ],
+          [
+            3002,
+            777
+          ],
+          [
+            3002,
+            2590
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "水で手を濕し摘み取り細かく握り固め胡麻油を少々敷し葭簀上に列",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            2866,
+            682
+          ],
+          [
+            2866,
+            727
+          ],
+          [
+            2904,
+            682
+          ],
+          [
+            2904,
+            727
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "家",
+        "isTextline": "true",
+        "confidence": 0.382
+      },
+      {
+        "boundingBox": [
+          [
+            2835,
+            769
+          ],
+          [
+            2835,
+            2360
+          ],
+          [
+            2905,
+            769
+          ],
+          [
+            2905,
+            2360
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "べ入れ能く冷し堅め散々に取離し容器に詰入れ貯用すべし",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            2684,
+            679
+          ],
+          [
+            2684,
+            718
+          ],
+          [
+            2719,
+            679
+          ],
+          [
+            2719,
+            718
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "菓",
+        "isTextline": "true",
+        "confidence": 0.455
+      },
+      {
+        "boundingBox": [
+          [
+            2775,
+            680
+          ],
+          [
+            2775,
+            722
+          ],
+          [
+            2811,
+            680
+          ],
+          [
+            2811,
+            722
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "庭",
+        "isTextline": "true",
+        "confidence": 0.372
+      },
+      {
+        "boundingBox": [
+          [
+            2706,
+            1152
+          ],
+          [
+            2706,
+            1469
+          ],
+          [
+            2776,
+            1152
+          ],
+          [
+            2776,
+            1469
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "代用赤飯",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            2405,
+            677
+          ],
+          [
+            2405,
+            719
+          ],
+          [
+            2440,
+            677
+          ],
+          [
+            2440,
+            719
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.339
+      },
+      {
+        "boundingBox": [
+          [
+            2554,
+            756
+          ],
+          [
+            2554,
+            2588
+          ],
+          [
+            2630,
+            756
+          ],
+          [
+            2630,
+            2588
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一其原料調合分量一粗目糖四拾匁清水參勺三白全粒蒸種五",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            2460,
+            782
+          ],
+          [
+            2460,
+            2576
+          ],
+          [
+            2535,
+            782
+          ],
+          [
+            2535,
+            2576
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "合四合四五合納夏但し金時赤豆にても大納言豆にても大納言豆でもよ",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            2391,
+            834
+          ],
+          [
+            2391,
+            893
+          ],
+          [
+            2432,
+            834
+          ],
+          [
+            2432,
+            893
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "し",
+        "isTextline": "true",
+        "confidence": 0.508
+      },
+      {
+        "boundingBox": [
+          [
+            2286,
+            754
+          ],
+          [
+            2286,
+            2578
+          ],
+          [
+            2365,
+            754
+          ],
+          [
+            2365,
+            2578
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "先づ班那鍋に前記分量の砂糖と清水を投じ七輪火上に掛け杓子で交",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            2195,
+            763
+          ],
+          [
+            2195,
+            2579
+          ],
+          [
+            2272,
+            763
+          ],
+          [
+            2272,
+            2579
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ぜ溶かし稍沸騰し濃く煮詰まりたれば煮蜜を杓子で掬ひ取り更に滞",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            2101,
+            757
+          ],
+          [
+            2101,
+            2574
+          ],
+          [
+            2178,
+            757
+          ],
+          [
+            2178,
+            2574
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "指先に附け隣指頭と合せ引き離し見計り粘々と線を引続く位を良き",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            1735,
+            771
+          ],
+          [
+            1735,
+            2574
+          ],
+          [
+            1805,
+            771
+          ],
+          [
+            1805,
+            2574
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "加減とし火を去り其中に前述の白全粒熱種を投し更に紅空粉を火許",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            1641,
+            770
+          ],
+          [
+            1641,
+            2572
+          ],
+          [
+            1714,
+            770
+          ],
+          [
+            1714,
+            2572
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "加へ杓子で徐々と攪廻し混ぜ種粒に蚕衣を附着し稍冷し乾かし更に",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            1549,
+            764
+          ],
+          [
+            1549,
+            2588
+          ],
+          [
+            1622,
+            764
+          ],
+          [
+            1622,
+            2588
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "弱火に当て熱し濕気を発散せしめ冷まし其種八合に対し金時甘納豆",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            1457,
+            770
+          ],
+          [
+            1457,
+            2235
+          ],
+          [
+            1526,
+            770
+          ],
+          [
+            1526,
+            2235
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "二合の割合を以て加へ混ぜ壹升とし赤飯代用とすべし",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            990,
+            681
+          ],
+          [
+            990,
+            722
+          ],
+          [
+            1026,
+            681
+          ],
+          [
+            1026,
+            722
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.347
+      },
+      {
+        "boundingBox": [
+          [
+            1073,
+            679
+          ],
+          [
+            1073,
+            725
+          ],
+          [
+            1113,
+            679
+          ],
+          [
+            1113,
+            725
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.361
+      },
+      {
+        "boundingBox": [
+          [
+            1152,
+            679
+          ],
+          [
+            1152,
+            722
+          ],
+          [
+            1195,
+            679
+          ],
+          [
+            1195,
+            722
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "頗",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            1229,
+            679
+          ],
+          [
+            1229,
+            721
+          ],
+          [
+            1272,
+            679
+          ],
+          [
+            1272,
+            721
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "物",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            1303,
+            678
+          ],
+          [
+            1303,
+            718
+          ],
+          [
+            1343,
+            678
+          ],
+          [
+            1343,
+            718
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "詰",
+        "isTextline": "true",
+        "confidence": 0.35
+      },
+      {
+        "boundingBox": [
+          [
+            1366,
+            822
+          ],
+          [
+            1366,
+            1877
+          ],
+          [
+            1422,
+            822
+          ],
+          [
+            1422,
+            1877
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "但し此者は俗に於芽出糖とも云ふなり",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            1216,
+            1156
+          ],
+          [
+            1216,
+            1545
+          ],
+          [
+            1283,
+            1156
+          ],
+          [
+            1283,
+            1545
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "金時甘納豆",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            1079,
+            782
+          ],
+          [
+            1079,
+            2590
+          ],
+          [
+            1153,
+            782
+          ],
+          [
+            1153,
+            2590
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一其原料調合分量生金時赤豆參合二粗目糖二百廿匁三清水",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            990,
+            825
+          ],
+          [
+            990,
+            1922
+          ],
+          [
+            1051,
+            825
+          ],
+          [
+            1051,
+            1922
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "壹合五勺程外に篩漉した白砂糖を用意す",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            894,
+            755
+          ],
+          [
+            894,
+            2595
+          ],
+          [
+            968,
+            755
+          ],
+          [
+            968,
+            2595
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "先づ前記の金時赤豆を洗ひ鍋か釜に投じ清水を四合程入れ煮沸し吹",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            801,
+            764
+          ],
+          [
+            801,
+            2582
+          ],
+          [
+            873,
+            764
+          ],
+          [
+            873,
+            2582
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "上りたれば笊に汲揚げ煮汁を捨て釜にあげ清水を加へ煮やし沸騰し",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            706,
+            713
+          ],
+          [
+            706,
+            2591
+          ],
+          [
+            784,
+            713
+          ],
+          [
+            784,
+            2591
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "たれば更に煑汁を汲出し清水を仕換へ今度煑立ちたれば火力を減し",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            459,
+            337
+          ],
+          [
+            459,
+            2676
+          ],
+          [
+            519,
+            337
+          ],
+          [
+            519,
+            2676
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.331
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_041.jpg",
+    "img_name": "page_041.jpg"
+  }
+}

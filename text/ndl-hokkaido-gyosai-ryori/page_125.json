@@ -1,0 +1,837 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            486,
+            84
+          ],
+          [
+            486,
+            130
+          ],
+          [
+            496,
+            84
+          ],
+          [
+            496,
+            130
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            827,
+            223
+          ],
+          [
+            827,
+            234
+          ],
+          [
+            837,
+            223
+          ],
+          [
+            837,
+            234
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "北",
+        "isTextline": "true",
+        "confidence": 0.538
+      },
+      {
+        "boundingBox": [
+          [
+            826,
+            220
+          ],
+          [
+            826,
+            294
+          ],
+          [
+            836,
+            220
+          ],
+          [
+            836,
+            294
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.598
+      },
+      {
+        "boundingBox": [
+          [
+            818,
+            520
+          ],
+          [
+            818,
+            551
+          ],
+          [
+            828,
+            520
+          ],
+          [
+            828,
+            551
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "二三二",
+        "isTextline": "true",
+        "confidence": 0.421
+      },
+      {
+        "boundingBox": [
+          [
+            794,
+            187
+          ],
+          [
+            794,
+            642
+          ],
+          [
+            815,
+            187
+          ],
+          [
+            815,
+            642
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "是は糯米を五合程よ研ぎ、半日程水に漬け置いた後ち、笊に揚げ水を切り、蒸",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            772,
+            184
+          ],
+          [
+            772,
+            642
+          ],
+          [
+            794,
+            184
+          ],
+          [
+            794,
+            642
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "籠にあげ蒸して桶に移し、その中に水三合程加べてよく変ぜ、蓋をして柔かくする",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            750,
+            181
+          ],
+          [
+            750,
+            646
+          ],
+          [
+            775,
+            181
+          ],
+          [
+            775,
+            646
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "が、又は釜に水五合程を入れ、結木を投じ、苦通飯を焚くと同じ黍に煮立てゝ、吹",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            732,
+            185
+          ],
+          [
+            732,
+            641
+          ],
+          [
+            754,
+            185
+          ],
+          [
+            754,
+            641
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "上つたら火を去り、莟時むらしてよく略し、諸手にて適宜の大きさに摘み切り、ま",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            719,
+            184
+          ],
+          [
+            719,
+            328
+          ],
+          [
+            733,
+            184
+          ],
+          [
+            733,
+            328
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "るめて黄粉をまぶすこと。",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            700,
+            283
+          ],
+          [
+            700,
+            308
+          ],
+          [
+            707,
+            283
+          ],
+          [
+            707,
+            308
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.382
+      },
+      {
+        "boundingBox": [
+          [
+            683,
+            259
+          ],
+          [
+            683,
+            397
+          ],
+          [
+            700,
+            259
+          ],
+          [
+            700,
+            397
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○鶯お荻",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            180
+          ],
+          [
+            646,
+            645
+          ],
+          [
+            668,
+            180
+          ],
+          [
+            668,
+            645
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "是は湿気なき鉢に黄戔粉卅匁程と、塊なき白砂糖を三拾五匁を入れて、平のひら",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            626,
+            183
+          ],
+          [
+            626,
+            641
+          ],
+          [
+            648,
+            183
+          ],
+          [
+            648,
+            641
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "でよく揉み混合せ置き、次に前の楔に柔かき麻緞に添手にて適宜の大ききに切り、小",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            603,
+            177
+          ],
+          [
+            603,
+            644
+          ],
+          [
+            629,
+            177
+          ],
+          [
+            629,
+            644
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "到形にして濡布の上に列べて、後ち青黄粉をまぶし附け、更に上に厚く雑粉を掛け",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            594,
+            182
+          ],
+          [
+            594,
+            227
+          ],
+          [
+            608,
+            182
+          ],
+          [
+            608,
+            227
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "て用ふ。",
+        "isTextline": "true",
+        "confidence": 0.764
+      },
+      {
+        "boundingBox": [
+          [
+            556,
+            259
+          ],
+          [
+            556,
+            392
+          ],
+          [
+            575,
+            259
+          ],
+          [
+            575,
+            392
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "○胡麻お萩",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            517,
+            185
+          ],
+          [
+            517,
+            644
+          ],
+          [
+            543,
+            185
+          ],
+          [
+            543,
+            644
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "是は白胡麻黒胡麻何れにても一合程を水に入れ、浮身や塵芥をよく洗ひ流し、篩",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            441,
+            178
+          ],
+          [
+            441,
+            635
+          ],
+          [
+            459,
+            178
+          ],
+          [
+            459,
+            635
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ひの中にあげ、水気を搾りて焙烙又は胡麻熬にて強火で熬り、乾きたる摺鉢にてよ",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            420,
+            180
+          ],
+          [
+            420,
+            636
+          ],
+          [
+            436,
+            180
+          ],
+          [
+            436,
+            636
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "く摺り置し、謡ひにかけて櫓を捨て、その中に白砂鶏廿匁狩を加へてよく準手でも",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            399,
+            181
+          ],
+          [
+            399,
+            638
+          ],
+          [
+            416,
+            181
+          ],
+          [
+            416,
+            638
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "み混合せ、前と同じく諸手で総飯を適宜に切り囲めて、胡麻の中に入れ、まはりに",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            381,
+            177
+          ],
+          [
+            381,
+            401
+          ],
+          [
+            394,
+            177
+          ],
+          [
+            394,
+            401
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "よくまぶして、尚上に厚く附けて用ふ。",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            259
+          ],
+          [
+            347,
+            393
+          ],
+          [
+            364,
+            259
+          ],
+          [
+            364,
+            393
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○話衣お萩",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            314,
+            185
+          ],
+          [
+            314,
+            642
+          ],
+          [
+            331,
+            185
+          ],
+          [
+            331,
+            642
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "是以前と同じく横飯を濡手で鶏と揉み、適宜の大きさに摘み切り、濡布の上に列",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            294,
+            180
+          ],
+          [
+            294,
+            605
+          ],
+          [
+            310,
+            180
+          ],
+          [
+            310,
+            605
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "べ置き、次に置き、次に取り、縦飯を包み、小判形又は圓形にすればよい。",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            262,
+            260
+          ],
+          [
+            262,
+            394
+          ],
+          [
+            279,
+            260
+          ],
+          [
+            279,
+            394
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "○海苔掛お萩",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            227,
+            192
+          ],
+          [
+            227,
+            637
+          ],
+          [
+            243,
+            192
+          ],
+          [
+            243,
+            637
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "是は並白飴を掌に取り、例の如く柔かき繻飯の摘切つたものを包み、小判形にし",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            207,
+            185
+          ],
+          [
+            207,
+            559
+          ],
+          [
+            222,
+            185
+          ],
+          [
+            222,
+            559
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "て、其上に淺草瓶苔又は青海苔をあぶり、揉みくずし抜掛けて用ふ。",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            176,
+            261
+          ],
+          [
+            176,
+            391
+          ],
+          [
+            192,
+            261
+          ],
+          [
+            192,
+            391
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "○大豆粉お萩",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            219
+          ],
+          [
+            149,
+            230
+          ],
+          [
+            158,
+            219
+          ],
+          [
+            158,
+            230
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "薬",
+        "isTextline": "true",
+        "confidence": 0.464
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            266
+          ],
+          [
+            149,
+            275
+          ],
+          [
+            158,
+            266
+          ],
+          [
+            158,
+            275
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "于",
+        "isTextline": "true",
+        "confidence": 0.333
+      },
+      {
+        "boundingBox": [
+          [
+            148,
+            218
+          ],
+          [
+            148,
+            243
+          ],
+          [
+            159,
+            218
+          ],
+          [
+            159,
+            243
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "三十一",
+        "isTextline": "true",
+        "confidence": 0.324
+      },
+      {
+        "boundingBox": [
+          [
+            147,
+            516
+          ],
+          [
+            147,
+            546
+          ],
+          [
+            158,
+            516
+          ],
+          [
+            158,
+            546
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "二三三",
+        "isTextline": "true",
+        "confidence": 0.471
+      },
+      {
+        "boundingBox": [
+          [
+            98,
+            79
+          ],
+          [
+            98,
+            722
+          ],
+          [
+            114,
+            79
+          ],
+          [
+            114,
+            722
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+        "isTextline": "true",
+        "confidence": 0.536
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_125.jpg",
+    "img_name": "page_125.jpg"
+  }
+}

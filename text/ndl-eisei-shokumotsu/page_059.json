@@ -1,0 +1,887 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            898,
+            16
+          ],
+          [
+            898,
+            628
+          ],
+          [
+            912,
+            16
+          ],
+          [
+            912,
+            628
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            897,
+            158
+          ],
+          [
+            897,
+            741
+          ],
+          [
+            913,
+            158
+          ],
+          [
+            913,
+            741
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.466
+      },
+      {
+        "boundingBox": [
+          [
+            842,
+            229
+          ],
+          [
+            842,
+            318
+          ],
+          [
+            852,
+            229
+          ],
+          [
+            852,
+            318
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "同出食物調理法",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            837,
+            590
+          ],
+          [
+            837,
+            616
+          ],
+          [
+            847,
+            590
+          ],
+          [
+            847,
+            616
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "九十二",
+        "isTextline": "true",
+        "confidence": 0.321
+      },
+      {
+        "boundingBox": [
+          [
+            812,
+            173
+          ],
+          [
+            812,
+            676
+          ],
+          [
+            833,
+            173
+          ],
+          [
+            833,
+            676
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "の日本錫物は饂飩粉のみを澤山つけ生々に揚げ又は焦げて硬化",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            783,
+            170
+          ],
+          [
+            783,
+            676
+          ],
+          [
+            805,
+            170
+          ],
+          [
+            805,
+            676
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "し之の硬き皮に由り又は野菜、魚類、貝柱、鰕、鯣、など半変なる者に由",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            755,
+            164
+          ],
+          [
+            755,
+            681
+          ],
+          [
+            778,
+            164
+          ],
+          [
+            778,
+            681
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "りて腹痛下痢を發し生々のものは胃中に入りて囲塊を爲す故に",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            727,
+            162
+          ],
+          [
+            727,
+            682
+          ],
+          [
+            749,
+            162
+          ],
+          [
+            749,
+            682
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "胃液の滲透不充分なり其他の仕方は普通難卵三個に饂飩粉一升",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            701,
+            167
+          ],
+          [
+            701,
+            674
+          ],
+          [
+            721,
+            167
+          ],
+          [
+            721,
+            674
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "葛五勺位の割にて溶かし衣となす時は鰹飩粉ばかりよりは良し",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            167
+          ],
+          [
+            673,
+            674
+          ],
+          [
+            695,
+            167
+          ],
+          [
+            695,
+            674
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "次に鶏卵に葛少々入れたる衣は最良なり又饂飩粉に米粉を混じ",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            646,
+            166
+          ],
+          [
+            646,
+            673
+          ],
+          [
+            667,
+            166
+          ],
+          [
+            667,
+            673
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "又は葛粉に米粉を混じたるも良し揚油は脂肪最もよし次きは榧",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            619,
+            165
+          ],
+          [
+            619,
+            673
+          ],
+          [
+            640,
+            165
+          ],
+          [
+            640,
+            673
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "の油なり止を得ざれば胡麻の油を用ふ種ものは触、鉞、貝柱、章魚、な",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            591,
+            161
+          ],
+          [
+            591,
+            675
+          ],
+          [
+            613,
+            161
+          ],
+          [
+            613,
+            675
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "どは用ふべからず野菜は薄く切りて魚類は軟きものを選ぶべし",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            551,
+            317
+          ],
+          [
+            551,
+            398
+          ],
+          [
+            570,
+            317
+          ],
+          [
+            570,
+            398
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "鮨の製法",
+        "isTextline": "true",
+        "confidence": 0.611
+      },
+      {
+        "boundingBox": [
+          [
+            500,
+            113
+          ],
+          [
+            500,
+            149
+          ],
+          [
+            513,
+            113
+          ],
+          [
+            513,
+            149
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "十五名の",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            490,
+            151
+          ],
+          [
+            490,
+            676
+          ],
+          [
+            513,
+            151
+          ],
+          [
+            513,
+            676
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "鮪は衞生上不適當のものには非れども飯の加減並に具の加減に",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            463,
+            163
+          ],
+          [
+            463,
+            670
+          ],
+          [
+            485,
+            163
+          ],
+          [
+            485,
+            670
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "よりて又は時經たるものなど食して胃を害することあり米は鮪",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            436,
+            162
+          ],
+          [
+            436,
+            670
+          ],
+          [
+            457,
+            162
+          ],
+          [
+            457,
+            670
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "米とて上等米あり之を餘、強からざる様に炊ぐべし此炊加減は尤",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            408,
+            159
+          ],
+          [
+            408,
+            671
+          ],
+          [
+            429,
+            159
+          ],
+          [
+            429,
+            671
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "も大切なりたき込とて初より鹽と酢と味味を加へて炊くもあり",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            381,
+            157
+          ],
+          [
+            381,
+            668
+          ],
+          [
+            403,
+            157
+          ],
+          [
+            403,
+            668
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "又は鹽のみを入れて炊き飯の冷めぎはに酢を交ぜるもあり普通",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            353,
+            162
+          ],
+          [
+            353,
+            666
+          ],
+          [
+            375,
+            162
+          ],
+          [
+            375,
+            666
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "鮪店にては酢と砂糖と鹽とを沸騰させ冷し置きて炊立の飯を鉢",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            152
+          ],
+          [
+            325,
+            659
+          ],
+          [
+            348,
+            152
+          ],
+          [
+            348,
+            659
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "に移し團扇にて扇ぎ乍ら酢を混ぜるなり鮨の種類は握絹",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            301,
+            154
+          ],
+          [
+            301,
+            392
+          ],
+          [
+            321,
+            154
+          ],
+          [
+            321,
+            392
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "巻鮨ごもく絹歴鮨等なり",
+        "isTextline": "true",
+        "confidence": 0.622
+      },
+      {
+        "boundingBox": [
+          [
+            269,
+            105
+          ],
+          [
+            269,
+            142
+          ],
+          [
+            286,
+            105
+          ],
+          [
+            286,
+            142
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ずしの程",
+        "isTextline": "true",
+        "confidence": 0.37
+      },
+      {
+        "boundingBox": [
+          [
+            269,
+            157
+          ],
+          [
+            269,
+            212
+          ],
+          [
+            287,
+            157
+          ],
+          [
+            287,
+            212
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "○握錯",
+        "isTextline": "true",
+        "confidence": 0.572
+      },
+      {
+        "boundingBox": [
+          [
+            268,
+            105
+          ],
+          [
+            268,
+            121
+          ],
+          [
+            286,
+            105
+          ],
+          [
+            286,
+            121
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            274,
+            213
+          ],
+          [
+            274,
+            670
+          ],
+          [
+            292,
+            213
+          ],
+          [
+            292,
+            670
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "は手に誰を付けて紐り蝦のそぼろなど表につけ魚類は薄くへぎて髪と非",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            257,
+            225
+          ],
+          [
+            257,
+            434
+          ],
+          [
+            270,
+            225
+          ],
+          [
+            270,
+            434
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "に漬置き用ふ速は甘煮にして用ふ",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            229,
+            156
+          ],
+          [
+            229,
+            211
+          ],
+          [
+            247,
+            156
+          ],
+          [
+            247,
+            211
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "○巻鮨",
+        "isTextline": "true",
+        "confidence": 0.757
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            216
+          ],
+          [
+            235,
+            670
+          ],
+          [
+            251,
+            216
+          ],
+          [
+            251,
+            670
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "は費の上にぬれたる布巾をしき其上に海苔又は卵子の薄やきなどをしき",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            215,
+            179
+          ],
+          [
+            215,
+            563
+          ],
+          [
+            232,
+            179
+          ],
+          [
+            232,
+            563
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "て倭飯を平に少く厚く延ばし置き干頸椎茸、紅生姜、など",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            213,
+            212
+          ],
+          [
+            213,
+            672
+          ],
+          [
+            230,
+            212
+          ],
+          [
+            230,
+            672
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "て怪籠を平に少く厚く延ばし置き干瓢椎茸、紅生奏など細く長く如く長く切りて真",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            200,
+            214
+          ],
+          [
+            200,
+            263
+          ],
+          [
+            210,
+            214
+          ],
+          [
+            210,
+            263
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "飯の駒法",
+        "isTextline": "true",
+        "confidence": 0.703
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            569
+          ],
+          [
+            195,
+            603
+          ],
+          [
+            204,
+            569
+          ],
+          [
+            204,
+            603
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "一九十三",
+        "isTextline": "true",
+        "confidence": 0.3
+      },
+      {
+        "boundingBox": [
+          [
+            129,
+            24
+          ],
+          [
+            129,
+            735
+          ],
+          [
+            149,
+            24
+          ],
+          [
+            149,
+            735
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.384
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_059.jpg",
+    "img_name": "page_059.jpg"
+  }
+}

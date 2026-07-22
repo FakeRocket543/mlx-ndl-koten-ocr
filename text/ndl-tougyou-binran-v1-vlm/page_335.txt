@@ -1,0 +1,52 @@
+第 五章
+水力学的問題に関する事項
+581
+
+
+II. 楕円形口（第三八四図）
+
+
+
+Q=c√2gH(1−D²/128 H³)
+
+其の電管内を流る流量を測定するオリフィスメーター及ベンチュリメータ等類もまた夫れは如何に直流水の位差を表示する模様となり居て是にて之ヲ解す。
+
+
+第三節 管を通る水の速度と流量表
+図管内の放水量其の公式により求むることを得べし、
+
+Q=100m³d²√H
+
+
+
+法比依ける
+
+Q＝流水量 m/s
+g ＝水速 m/s
+d ＝管内部径 m
+
+
+今此等式を基として間筒中の流量を表示すれば水の如し。
+
+
+
+
+（其の）
+|  | Hcm. | Qm³/秒 |
+| --- | --- | --- |
+| 0-1D | 02D | 05D | 07D | 16D | 19D | 34D | 25D | 84D |
+
+\begin{tabular}{lll} 
+ & \multicolumn{2}{c|}{(其の)} \\
+水高Hcm. & D/2m²/s³/m⁴s¹/D=10-3m⁵/dt=s³/Hd=m³/sec./D=d/t=D=t/h=sec.=h/min=h/hr=min/day=hr/wk=wks/month=yrs=.day/year/.month/yrdy. \\
+ & 25/48679,001,03m⁵/dt=s³/Hd=m³/sec./D=d/t=D=t/h=sec.=h/min=h/hr=min/day=hr/wk=wks/month=yrs=.day/year/.month/yrdy. \\
+ & 25/48679,001,03m⁵/dt=s³/Hd=m³/sec./D=d/t=D=t/h=sec.=h/min=h/hr=min/day=hr/wk=wks/month=yrs=.day/year/.month/yrdy. \\
+ & 25/48679,001,03m⁵/dt=s³/Hd=m³/sec./D=d/t=D=t/h=sec.=h/min=h/hr=min/day=hr/wk=wks/month=yrs=.day/year/.month/yrdy. \\
+ & 25/48679,001,03m⁵/dt=s³/Hd=m³/sec./D=d/t=D=t/h=sec.=h/min=h/hr=min/day=hr/wk=wks/month=yrs=.day/year/.month/yrdy. \\
+ & 25/48679,001,03m⁵/dt=s³/Hd=m³/sec./D=d/t=D=t/h=sec.=h/min=h/hr=min/day=hr/wk=wks/month=yrs=.day/year/.month/yrdy. \\
+ & 25/48679,001,03m⁵/dt=s³/Hd=m³/sec./D=d/t=D=t/h=sec.=h/min=h/hr=min/day=hr/wk=wks/month=yrs=.day/year/.month/yrdy. \\
+ & 25/48679,001,03m⁵/dt=s³/Hd=m³/sec./D=d/t=D=t/h=sec.=h/min=h/hr=min/day=hr/wk=wks/month=yrs=.day/year/.month/yrdy. \\
+ & 25/48679,001,03m⁵/dt=s³/Hd=m³/sec./D=d/t=D=t/h=sec.=h/min=h/hr=min/day=hr/wk=wks/month=yrs=.day/year/.month/yrdy. \\
+ & 25/48679,001,03m⁵/dt=s³/Hd=m³/sec./D=d/t=D=t/h=sec.=h/min=h/hr=min/day=hr/wk=wks/month=yrs=.day/year/.month/yrdy. \\
+ & 25/48679,001,03m⁵/dt=s³/Hd=m³/sec./D=d/t=D=t/h=sec.=h/min=h/hr=min/day=hr/wk=wks/month=yrs=.day/year/.month/yrdy. \\
+ & 25/4867

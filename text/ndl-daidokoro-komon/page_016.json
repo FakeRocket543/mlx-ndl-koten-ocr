@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            787,
+            138
+          ],
+          [
+            787,
+            155
+          ],
+          [
+            801,
+            138
+          ],
+          [
+            801,
+            155
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "十四",
+        "isTextline": "true",
+        "confidence": 0.411
+      },
+      {
+        "boundingBox": [
+          [
+            838,
+            140
+          ],
+          [
+            838,
+            154
+          ],
+          [
+            854,
+            140
+          ],
+          [
+            854,
+            154
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "22",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            735,
+            139
+          ],
+          [
+            735,
+            154
+          ],
+          [
+            747,
+            139
+          ],
+          [
+            747,
+            154
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.435
+      },
+      {
+        "boundingBox": [
+          [
+            632,
+            137
+          ],
+          [
+            632,
+            153
+          ],
+          [
+            644,
+            137
+          ],
+          [
+            644,
+            153
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.391
+      },
+      {
+        "boundingBox": [
+          [
+            845,
+            183
+          ],
+          [
+            845,
+            626
+          ],
+          [
+            867,
+            183
+          ],
+          [
+            867,
+            626
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "溜り易いものですから、その隅々まで綺麗に描き、臺所",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            811,
+            181
+          ],
+          [
+            811,
+            628
+          ],
+          [
+            833,
+            181
+          ],
+          [
+            833,
+            628
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "道具の大きいものは、一々取り除けて掃くことが出來な",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            777,
+            182
+          ],
+          [
+            777,
+            627
+          ],
+          [
+            798,
+            182
+          ],
+          [
+            798,
+            627
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "いまでも、雑作なく連べるものは、是非共除けて掃くや",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            745,
+            185
+          ],
+          [
+            745,
+            623
+          ],
+          [
+            764,
+            185
+          ],
+          [
+            764,
+            623
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "うにしなければなりません。そして除けたものは、必ず",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            708,
+            179
+          ],
+          [
+            708,
+            624
+          ],
+          [
+            729,
+            179
+          ],
+          [
+            729,
+            624
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "舊の位置へ直して置くことは申すまでもないことです。",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            675,
+            189
+          ],
+          [
+            675,
+            627
+          ],
+          [
+            696,
+            189
+          ],
+          [
+            696,
+            627
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "また佛塵を懸ける時分には、成るべく物品を日光に曝",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            642,
+            182
+          ],
+          [
+            642,
+            626
+          ],
+          [
+            662,
+            182
+          ],
+          [
+            662,
+            626
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "して拂うやうにするのです。この日光に照すと云ふこと",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            183
+          ],
+          [
+            609,
+            620
+          ],
+          [
+            630,
+            183
+          ],
+          [
+            630,
+            620
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "は、消毒法に適した最も善良なる掃除の方法ですから、",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            576,
+            183
+          ],
+          [
+            576,
+            627
+          ],
+          [
+            596,
+            183
+          ],
+          [
+            596,
+            627
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "毎日實行が出來なければ、日割を定めて置いてするやう",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            350,
+            139
+          ],
+          [
+            350,
+            156
+          ],
+          [
+            364,
+            139
+          ],
+          [
+            364,
+            156
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "機",
+        "isTextline": "true",
+        "confidence": 0.415
+      },
+      {
+        "boundingBox": [
+          [
+            297,
+            140
+          ],
+          [
+            297,
+            155
+          ],
+          [
+            311,
+            140
+          ],
+          [
+            311,
+            155
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "街",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            245,
+            140
+          ],
+          [
+            245,
+            157
+          ],
+          [
+            259,
+            140
+          ],
+          [
+            259,
+            157
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "園",
+        "isTextline": "true",
+        "confidence": 0.334
+      },
+      {
+        "boundingBox": [
+          [
+            406,
+            181
+          ],
+          [
+            406,
+            635
+          ],
+          [
+            432,
+            181
+          ],
+          [
+            432,
+            635
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "にしたいものです。また雑巾懸けは、塵芥を去り、微菌一",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            371,
+            183
+          ],
+          [
+            371,
+            631
+          ],
+          [
+            399,
+            183
+          ],
+          [
+            399,
+            631
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "を除いて清潔にする方法ですから、決して疎略にしては",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            339,
+            182
+          ],
+          [
+            339,
+            633
+          ],
+          [
+            365,
+            182
+          ],
+          [
+            365,
+            633
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "なりません。即ち雑巾の絞り方にも充分注意しなければ",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            306,
+            188
+          ],
+          [
+            306,
+            285
+          ],
+          [
+            322,
+            188
+          ],
+          [
+            322,
+            285
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "なりません。",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            196
+          ],
+          [
+            271,
+            631
+          ],
+          [
+            297,
+            196
+          ],
+          [
+            297,
+            631
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "天井から室の隅々、地底懸けから雜座懸けから雜申懸けから雜申懸けまですれば、",
+        "isTextline": "true",
+        "confidence": 0.746
+      },
+      {
+        "boundingBox": [
+          [
+            238,
+            188
+          ],
+          [
+            238,
+            628
+          ],
+          [
+            265,
+            188
+          ],
+          [
+            265,
+            628
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "もうこれで豪所の掃除は済んだやうですが、まだ床下の",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            204,
+            186
+          ],
+          [
+            204,
+            628
+          ],
+          [
+            232,
+            186
+          ],
+          [
+            232,
+            628
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "掃除もしなければなりません。それは一年に二度なり三",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            186
+          ],
+          [
+            171,
+            628
+          ],
+          [
+            197,
+            186
+          ],
+          [
+            197,
+            628
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "度なり、義務的に實施することになつて居りますが、そ",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            137,
+            191
+          ],
+          [
+            137,
+            628
+          ],
+          [
+            163,
+            191
+          ],
+          [
+            163,
+            628
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ればかりでば平常迚も清潔を保つことは出來ませんから",
+        "isTextline": "true",
+        "confidence": 0.798
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_016.jpg",
+    "img_name": "page_016.jpg"
+  }
+}

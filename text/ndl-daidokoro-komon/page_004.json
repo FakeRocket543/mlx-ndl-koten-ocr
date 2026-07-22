@@ -1,0 +1,662 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            851,
+            503
+          ],
+          [
+            851,
+            517
+          ],
+          [
+            863,
+            503
+          ],
+          [
+            863,
+            517
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.337
+      },
+      {
+        "boundingBox": [
+          [
+            800,
+            396
+          ],
+          [
+            800,
+            600
+          ],
+          [
+            823,
+            396
+          ],
+          [
+            823,
+            600
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一．著者はそれで満足致すの",
+        "isTextline": "true",
+        "confidence": 0.465
+      },
+      {
+        "boundingBox": [
+          [
+            799,
+            177
+          ],
+          [
+            799,
+            604
+          ],
+          [
+            819,
+            177
+          ],
+          [
+            819,
+            604
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "するところがありましたら、著者はそれで滿足致すの",
+        "isTextline": "true",
+        "confidence": 0.754
+      },
+      {
+        "boundingBox": [
+          [
+            761,
+            180
+          ],
+          [
+            761,
+            298
+          ],
+          [
+            777,
+            180
+          ],
+          [
+            777,
+            298
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "でございます。",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            720,
+            215
+          ],
+          [
+            720,
+            354
+          ],
+          [
+            736,
+            215
+          ],
+          [
+            736,
+            354
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "明治四十四年五月末日",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            409
+          ],
+          [
+            673,
+            567
+          ],
+          [
+            696,
+            409
+          ],
+          [
+            696,
+            567
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "著者識",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            497,
+            684
+          ],
+          [
+            497,
+            771
+          ],
+          [
+            507,
+            684
+          ],
+          [
+            507,
+            771
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            399,
+            257
+          ],
+          [
+            399,
+            407
+          ],
+          [
+            417,
+            257
+          ],
+          [
+            417,
+            407
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "臺所顧問目次",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            372,
+            188
+          ],
+          [
+            372,
+            611
+          ],
+          [
+            382,
+            188
+          ],
+          [
+            382,
+            611
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "臺所一",
+        "isTextline": "true",
+        "confidence": 0.642
+      },
+      {
+        "boundingBox": [
+          [
+            350,
+            185
+          ],
+          [
+            350,
+            616
+          ],
+          [
+            361,
+            185
+          ],
+          [
+            361,
+            616
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "臺所衛生及び掃除",
+        "isTextline": "true",
+        "confidence": 0.481
+      },
+      {
+        "boundingBox": [
+          [
+            349,
+            183
+          ],
+          [
+            349,
+            353
+          ],
+          [
+            362,
+            183
+          ],
+          [
+            362,
+            353
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "臺所衛生及び掃除…",
+        "isTextline": "true",
+        "confidence": 0.644
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            183
+          ],
+          [
+            330,
+            614
+          ],
+          [
+            341,
+            183
+          ],
+          [
+            341,
+            614
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "臺所の臭氣二六",
+        "isTextline": "true",
+        "confidence": 0.664
+      },
+      {
+        "boundingBox": [
+          [
+            307,
+            186
+          ],
+          [
+            307,
+            612
+          ],
+          [
+            320,
+            186
+          ],
+          [
+            320,
+            612
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "臺所用具の取扱ひ方三五",
+        "isTextline": "true",
+        "confidence": 0.668
+      },
+      {
+        "boundingBox": [
+          [
+            286,
+            190
+          ],
+          [
+            286,
+            609
+          ],
+          [
+            298,
+            190
+          ],
+          [
+            298,
+            609
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "改良すべき臺所道具五五五",
+        "isTextline": "true",
+        "confidence": 0.479
+      },
+      {
+        "boundingBox": [
+          [
+            285,
+            183
+          ],
+          [
+            285,
+            363
+          ],
+          [
+            298,
+            183
+          ],
+          [
+            298,
+            363
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "改良すべき臺所道具",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            265,
+            187
+          ],
+          [
+            265,
+            612
+          ],
+          [
+            276,
+            187
+          ],
+          [
+            276,
+            612
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "日常食品の注意一十二",
+        "isTextline": "true",
+        "confidence": 0.639
+      },
+      {
+        "boundingBox": [
+          [
+            263,
+            185
+          ],
+          [
+            263,
+            325
+          ],
+          [
+            276,
+            185
+          ],
+          [
+            276,
+            325
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "日常食品の注意",
+        "isTextline": "true",
+        "confidence": 0.714
+      },
+      {
+        "boundingBox": [
+          [
+            243,
+            190
+          ],
+          [
+            243,
+            609
+          ],
+          [
+            255,
+            190
+          ],
+          [
+            255,
+            609
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "お米の善惡と磨き方九一",
+        "isTextline": "true",
+        "confidence": 0.668
+      },
+      {
+        "boundingBox": [
+          [
+            224,
+            193
+          ],
+          [
+            224,
+            606
+          ],
+          [
+            234,
+            193
+          ],
+          [
+            234,
+            606
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "四版の缺き方一〇三",
+        "isTextline": "true",
+        "confidence": 0.551
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            186
+          ],
+          [
+            221,
+            312
+          ],
+          [
+            235,
+            186
+          ],
+          [
+            235,
+            312
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "御飯の炊き方…",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            201,
+            183
+          ],
+          [
+            201,
+            615
+          ],
+          [
+            212,
+            183
+          ],
+          [
+            212,
+            615
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "魚及び肉類一五",
+        "isTextline": "true",
+        "confidence": 0.685
+      },
+      {
+        "boundingBox": [
+          [
+            199,
+            188
+          ],
+          [
+            199,
+            285
+          ],
+          [
+            213,
+            188
+          ],
+          [
+            213,
+            285
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "魚及び肉類",
+        "isTextline": "true",
+        "confidence": 0.591
+      },
+      {
+        "boundingBox": [
+          [
+            179,
+            176
+          ],
+          [
+            179,
+            618
+          ],
+          [
+            190,
+            176
+          ],
+          [
+            190,
+            618
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "野菜類の心得一一二七",
+        "isTextline": "true",
+        "confidence": 0.691
+      },
+      {
+        "boundingBox": [
+          [
+            177,
+            182
+          ],
+          [
+            177,
+            314
+          ],
+          [
+            191,
+            182
+          ],
+          [
+            191,
+            314
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "野菜類の心得…",
+        "isTextline": "true",
+        "confidence": 0.394
+      },
+      {
+        "boundingBox": [
+          [
+            156,
+            181
+          ],
+          [
+            156,
+            618
+          ],
+          [
+            169,
+            181
+          ],
+          [
+            169,
+            618
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "漬物の心得一三七",
+        "isTextline": "true",
+        "confidence": 0.702
+      },
+      {
+        "boundingBox": [
+          [
+            155,
+            185
+          ],
+          [
+            155,
+            285
+          ],
+          [
+            170,
+            185
+          ],
+          [
+            170,
+            285
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "漬物の心得",
+        "isTextline": "true",
+        "confidence": 0.395
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_004.jpg",
+    "img_name": "page_004.jpg"
+  }
+}

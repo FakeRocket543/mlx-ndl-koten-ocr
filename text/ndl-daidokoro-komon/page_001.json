@@ -1,0 +1,212 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            483,
+            15
+          ],
+          [
+            483,
+            90
+          ],
+          [
+            501,
+            15
+          ],
+          [
+            501,
+            90
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一九一",
+        "isTextline": "true",
+        "confidence": 0.534
+      },
+      {
+        "boundingBox": [
+          [
+            395,
+            155
+          ],
+          [
+            395,
+            269
+          ],
+          [
+            404,
+            155
+          ],
+          [
+            404,
+            269
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "同十一月十一日",
+        "isTextline": "true",
+        "confidence": 0.623
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            147
+          ],
+          [
+            271,
+            158
+          ],
+          [
+            284,
+            147
+          ],
+          [
+            284,
+            158
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "二",
+        "isTextline": "true",
+        "confidence": 0.324
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            117
+          ],
+          [
+            290,
+            281
+          ],
+          [
+            319,
+            117
+          ],
+          [
+            319,
+            281
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "武田桜桃著",
+        "isTextline": "true",
+        "confidence": 0.71
+      },
+      {
+        "boundingBox": [
+          [
+            218,
+            166
+          ],
+          [
+            218,
+            301
+          ],
+          [
+            259,
+            166
+          ],
+          [
+            259,
+            301
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "台所",
+        "isTextline": "true",
+        "confidence": 0.605
+      },
+      {
+        "boundingBox": [
+          [
+            160,
+            280
+          ],
+          [
+            160,
+            402
+          ],
+          [
+            206,
+            280
+          ],
+          [
+            206,
+            402
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "顧問",
+        "isTextline": "true",
+        "confidence": 0.602
+      },
+      {
+        "boundingBox": [
+          [
+            485,
+            668
+          ],
+          [
+            485,
+            772
+          ],
+          [
+            502,
+            668
+          ],
+          [
+            502,
+            772
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.664
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            587
+          ],
+          [
+            345,
+            608
+          ],
+          [
+            360,
+            587
+          ],
+          [
+            360,
+            608
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "寸",
+        "isTextline": "true",
+        "confidence": 0.377
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_001.jpg",
+    "img_name": "page_001.jpg"
+  }
+}

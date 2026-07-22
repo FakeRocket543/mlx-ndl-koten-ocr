@@ -1,0 +1,13 @@
+752
+第十三章 電気に関する事項 (1) 磁気総比抵抗及比重表 
+| | | |全長名(英字)|比較値|重量|| ||金類名（日）|直近計量值(mm²/Ωm)||電阻率(mcm³/g·ft)/g/cm3|m2/mkmg/mmkg/kgmm/kMgm/MGkm/GKGMKg/KMGKm|M |
+|---|---|---|-||-||||--|--||----|------|-----|-------|--------|---------|----------|-----------|------------|-----------------------------|-----------------------------------------------|--------------------------------------------------------------|-----------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|                                                                                                    ||銅(Cu)|109.8576234(純度) | 銀(Ag)||||金(Gold)(Au)|(Gold, Gold alloyed with copper or silver.)||||
+|(Cu+Ag)=Copper-Silver Alloy (CSA), Copper-Nickel-Zinc Alloys(CNZ)|109.8576234(純度) | 銀(Ag)||||金(Gold)(Au)|(Gold, Gold alloyed with copper or silver.)||||
+|銅合金（Cu+Ag）=Copper-Silver Alloy (CSA), Copper-Nickel-Zinc Alloys(CNZ)|109.8576234(純度) | 銀(Ag)||||金(Gold)(Au)|(Gold, Gold alloyed with copper or silver.)||||
+|銅合金（Cu+Ag）=Copper-Silver Alloy (CSA), Copper-Nickel-Zinc Alloys(CNZ)|109.8576234(純度) | 銀(Ag)||||金(Gold)(Au)|(Gold, Gold alloyed with copper or silver.)||||
+|銅合金（Cu+Ag）=Copper-Silver Alloy (CSA), Copper-Nickel-Zinc Alloys(CNZ)|109.8576234(純度) | 銀(Ag)||||金(Gold)(Au)|(Gold, Gold alloyed with copper or silver.)||||
+|銅合金（Cu+Ag）=Copper-Silver Alloy (CSA), Copper-Nickel-Zinc Alloys(CNZ)|109.8576234(純度) | 銀(Ag)||||金(Gold)(Au)|(Gold, Gold alloyed with copper or silver.)||||
+|銅合金（Cu+Ag）=Copper-Silver Alloy (CSA), Copper-Nickel-Zinc Alloys(CNZ)|109.8576234(純度) | 銀(Ag)||||金(Gold)(Au)|(Gold, Gold alloyed with copper or silver.)||||
+|銅合金（Cu+Ag）=Copper-Silver Alloy (CSA), Copper-Nickel-Zinc Alloys(CNZ)|109.8576234(純度) | 銀(Ag)||||金(Gold)(Au)|(Gold, Gold alloyed with copper or silver.)||||
+|銅合金（Cu+Ag）=Copper-Silver Alloy (CSA), Copper-Nickel-Zinc Alloys(CNZ)|109.8576234(純度) | 銀(Ag)||||金(Gold)(Au)|(Gold, Gold alloyed with copper or silver.)||||
+|銅合金（Cu+Ag）=Copper-Silver Alloy (CSA), Copper-Nickel-Z

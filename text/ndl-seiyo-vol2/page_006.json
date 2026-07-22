@@ -1,0 +1,412 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2773,
+            870
+          ],
+          [
+            2773,
+            2438
+          ],
+          [
+            2877,
+            870
+          ],
+          [
+            2877,
+            2438
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "○生蠣ノ半片ヲ離シ能ク洗ヒ凡ソ廿箇ヲ皿ヘ",
+        "isTextline": "true",
+        "confidence": 0.749
+      },
+      {
+        "boundingBox": [
+          [
+            2635,
+            915
+          ],
+          [
+            2635,
+            2454
+          ],
+          [
+            2733,
+            915
+          ],
+          [
+            2733,
+            2454
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "盛リ柚子三枚ヲ各半断シ係テ案上ニ出ス又",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            2500,
+            935
+          ],
+          [
+            2500,
+            1885
+          ],
+          [
+            2586,
+            935
+          ],
+          [
+            2586,
+            1885
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "貝ト俱ニ盛ルヿアリ其時ハ",
+        "isTextline": "true",
+        "confidence": 0.764
+      },
+      {
+        "boundingBox": [
+          [
+            2364,
+            1339
+          ],
+          [
+            2364,
+            1563
+          ],
+          [
+            2396,
+            1339
+          ],
+          [
+            2396,
+            1563
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "自己ニ",
+        "isTextline": "true",
+        "confidence": 0.539
+      },
+      {
+        "boundingBox": [
+          [
+            2328,
+            1342
+          ],
+          [
+            2328,
+            1508
+          ],
+          [
+            2356,
+            1342
+          ],
+          [
+            2356,
+            1508
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一二三",
+        "isTextline": "true",
+        "confidence": 0.618
+      },
+      {
+        "boundingBox": [
+          [
+            2073,
+            1002
+          ],
+          [
+            2073,
+            2360
+          ],
+          [
+            2154,
+            1002
+          ],
+          [
+            2154,
+            2360
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "一蛎ハ貝ヲ離スヿ至テ難シ故ニ別ニ此ノ如キ形チノ三文ヲ用ユ",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            1928,
+            943
+          ],
+          [
+            1928,
+            2042
+          ],
+          [
+            2011,
+            943
+          ],
+          [
+            2011,
+            2042
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "圖ノ如クノ三文ヲ以テ食フヘシ",
+        "isTextline": "true",
+        "confidence": 0.764
+      },
+      {
+        "boundingBox": [
+          [
+            1358,
+            864
+          ],
+          [
+            1358,
+            2434
+          ],
+          [
+            1451,
+            864
+          ],
+          [
+            1451,
+            2434
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "○魚ヲ煮ルトキハ鱗ヲ除キ膓ヲ去リ塩少許ヲ",
+        "isTextline": "true",
+        "confidence": 0.737
+      },
+      {
+        "boundingBox": [
+          [
+            1229,
+            941
+          ],
+          [
+            1229,
+            2109
+          ],
+          [
+            1305,
+            941
+          ],
+          [
+            1305,
+            2109
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "加ヘタル湯ノ中ヘ入レテ煮ルベシ",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            1075,
+            858
+          ],
+          [
+            1075,
+            2440
+          ],
+          [
+            1168,
+            858
+          ],
+          [
+            1168,
+            2440
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○又牛酪ヲ以テ恰モ煮ル如ク銕鍋ニ入レテ焼",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            951,
+            958
+          ],
+          [
+            951,
+            1177
+          ],
+          [
+            1000,
+            958
+          ],
+          [
+            1000,
+            1177
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "クアリ",
+        "isTextline": "true",
+        "confidence": 0.673
+      },
+      {
+        "boundingBox": [
+          [
+            793,
+            856
+          ],
+          [
+            793,
+            2433
+          ],
+          [
+            877,
+            856
+          ],
+          [
+            877,
+            2433
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "○又塩ヲ付ケテ焼クヿアリ此ノ如クスルトキハ",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            650,
+            932
+          ],
+          [
+            650,
+            1636
+          ],
+          [
+            738,
+            932
+          ],
+          [
+            738,
+            1636
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "牛酪ヲ解キ洗グベシ",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            500,
+            878
+          ],
+          [
+            500,
+            2427
+          ],
+          [
+            587,
+            878
+          ],
+          [
+            587,
+            2427
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○鮭ハ生ノトキニハ鱗ヲ除キ膓胃ヲ去リ牛酪",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            1164
+          ],
+          [
+            380,
+            1384
+          ],
+          [
+            437,
+            1164
+          ],
+          [
+            437,
+            1384
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            358,
+            962
+          ],
+          [
+            358,
+            2769
+          ],
+          [
+            410,
+            962
+          ],
+          [
+            410,
+            2769
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.4
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_006.jpg",
+    "img_name": "page_006.jpg"
+  }
+}

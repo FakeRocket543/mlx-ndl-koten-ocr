@@ -1,0 +1,712 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            872,
+            557
+          ],
+          [
+            872,
+            578
+          ],
+          [
+            882,
+            557
+          ],
+          [
+            882,
+            578
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "六八",
+        "isTextline": "true",
+        "confidence": 0.413
+      },
+      {
+        "boundingBox": [
+          [
+            842,
+            163
+          ],
+          [
+            842,
+            454
+          ],
+          [
+            858,
+            163
+          ],
+          [
+            858,
+            454
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "鰕、鰤、鮎、芋莖、慈姑、蕪菁菁等ニ用ヰルナリ",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            817,
+            159
+          ],
+          [
+            817,
+            520
+          ],
+          [
+            834,
+            159
+          ],
+          [
+            834,
+            520
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "甘酢甘酢に鹽、醤油、煮切味淋或は砂糖ヲ混シタルものなり",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            792,
+            162
+          ],
+          [
+            792,
+            681
+          ],
+          [
+            810,
+            162
+          ],
+          [
+            810,
+            681
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "山葵酢煑切味淋或ハ砂糖一杯ニ酢一杯ト少量ノ食鹽及醤油トヲ加ヘ得善ク味ヲ加減シ",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            767,
+            163
+          ],
+          [
+            767,
+            388
+          ],
+          [
+            780,
+            163
+          ],
+          [
+            780,
+            388
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "タル中へ下シ山葵ヲ混セタルモノナリ",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            740,
+            162
+          ],
+          [
+            740,
+            349
+          ],
+          [
+            755,
+            162
+          ],
+          [
+            755,
+            349
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "生姜酢ハ山葵酢の製法に同じ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            714,
+            156
+          ],
+          [
+            714,
+            666
+          ],
+          [
+            732,
+            156
+          ],
+          [
+            732,
+            666
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "紬酢粕ヲ割リテ汁ヲ絞リ布ニテ漉シ汁一杯ニ生酢一杯ト食鹽トヲ混セタルモノナリ",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            689,
+            164
+          ],
+          [
+            689,
+            676
+          ],
+          [
+            707,
+            164
+          ],
+          [
+            707,
+            676
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "胡麻酢炒リタル胡麻ヲ褶リ浸シ之レニ砂糖、食鹽、酢ヲ混セタルモノナリ獨活、大根、",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            663,
+            162
+          ],
+          [
+            663,
+            680
+          ],
+          [
+            682,
+            162
+          ],
+          [
+            682,
+            680
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "小蕪菁、芋莖、莢際元豆、蓮芋、椎茸、焼数、乾涎、紫蕨、若菜、玉葱等ニ用キルナリ",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            638,
+            168
+          ],
+          [
+            638,
+            678
+          ],
+          [
+            655,
+            168
+          ],
+          [
+            655,
+            678
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "注意ノ腐放シ易キニ依リザツト煮立テテ用ヰルヘシ又野菜ハ玉灰ノ外総テ蝶テ",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            615,
+            184
+          ],
+          [
+            615,
+            257
+          ],
+          [
+            626,
+            184
+          ],
+          [
+            626,
+            257
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "用井ルナリ",
+        "isTextline": "true",
+        "confidence": 0.762
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            267
+          ],
+          [
+            589,
+            350
+          ],
+          [
+            603,
+            267
+          ],
+          [
+            603,
+            350
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "二同蒸物",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            563,
+            162
+          ],
+          [
+            563,
+            677
+          ],
+          [
+            580,
+            162
+          ],
+          [
+            580,
+            677
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "蒸物ハ蒸籠ヲ湯ノ沸騰シタル釜ニ掛ケ蓋ヲ細目ニ明ケ置キ蒸氣ヲ拔キツツ作ルナリ又蓋",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            160
+          ],
+          [
+            537,
+            679
+          ],
+          [
+            555,
+            160
+          ],
+          [
+            555,
+            679
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ヲ密閉シテ蒸スコトモアリ火加減ハ材料ニ依リ強火或ハ文火トナスナリ普連祭物ハ茶碗",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            499,
+            150
+          ],
+          [
+            499,
+            756
+          ],
+          [
+            514,
+            150
+          ],
+          [
+            514,
+            756
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            455,
+            165
+          ],
+          [
+            455,
+            686
+          ],
+          [
+            473,
+            165
+          ],
+          [
+            473,
+            686
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "蒸、丼善、岩総、小田卷落、吉野蒸其他魚類野菜ノ蒸物アリ今左ニ其仕方ノ二、三ヲ示",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            432,
+            170
+          ],
+          [
+            432,
+            206
+          ],
+          [
+            443,
+            170
+          ],
+          [
+            443,
+            206
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "すへし",
+        "isTextline": "true",
+        "confidence": 0.643
+      },
+      {
+        "boundingBox": [
+          [
+            405,
+            166
+          ],
+          [
+            405,
+            680
+          ],
+          [
+            421,
+            166
+          ],
+          [
+            421,
+            680
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "茶碗器清汁ニテ仕立ツルナリ先ク清汁ヲ少シ鹹鹽梅ニ煮立テ冷マシ之ニ一人半個宛ノ",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            379,
+            161
+          ],
+          [
+            379,
+            485
+          ],
+          [
+            395,
+            161
+          ],
+          [
+            395,
+            485
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "生卵を攪せ合セ茶碗に罹りたる材料に加へて蒸すなり",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            164
+          ],
+          [
+            355,
+            535
+          ],
+          [
+            370,
+            164
+          ],
+          [
+            370,
+            535
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "材料ハ大概三種又ハ五種トス今之ヲ四季ニ區別スレハ左ノ如シ",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            166
+          ],
+          [
+            330,
+            207
+          ],
+          [
+            343,
+            166
+          ],
+          [
+            343,
+            207
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "春期",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            304,
+            169
+          ],
+          [
+            304,
+            645
+          ],
+          [
+            319,
+            169
+          ],
+          [
+            319,
+            645
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "鋼、鮎鰌、針嘴魚ト鍜ト烏賊、乾海鼠ノ類ニ椎茸、ハンベン、礁蕨、嫁菜ノ類",
+        "isTextline": "true",
+        "confidence": 0.754
+      },
+      {
+        "boundingBox": [
+          [
+            279,
+            165
+          ],
+          [
+            279,
+            207
+          ],
+          [
+            291,
+            165
+          ],
+          [
+            291,
+            207
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "夏期",
+        "isTextline": "true",
+        "confidence": 0.728
+      },
+      {
+        "boundingBox": [
+          [
+            250,
+            168
+          ],
+          [
+            250,
+            681
+          ],
+          [
+            269,
+            168
+          ],
+          [
+            269,
+            681
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "罎、海鰻、鉱類ノ蒲焼又ハ膿、牛馬魚等ノ照焼ニ木耳、銀杏、長芋、割菜、茗荷ノ類",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            227,
+            164
+          ],
+          [
+            227,
+            205
+          ],
+          [
+            240,
+            164
+          ],
+          [
+            240,
+            205
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "秋期",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            200,
+            166
+          ],
+          [
+            200,
+            640
+          ],
+          [
+            217,
+            166
+          ],
+          [
+            217,
+            640
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "鼠頭魚、鰯、鮎ノ類ト鮑ノ柔煮ニ松茸、初茸、粟、慈姑、苣萵、新蓮根ノ類、",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            176,
+            164
+          ],
+          [
+            176,
+            206
+          ],
+          [
+            191,
+            164
+          ],
+          [
+            191,
+            206
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "冬期",
+        "isTextline": "true",
+        "confidence": 0.669
+      },
+      {
+        "boundingBox": [
+          [
+            148,
+            172
+          ],
+          [
+            148,
+            679
+          ],
+          [
+            167,
+            172
+          ],
+          [
+            167,
+            679
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "鶏肉、鮃ノ類ト伊勢蝦、貝ノ柱、蒲鉾ノ類ニ椎茸、銀杏、百合根、野蜀美、獨活ノ類」",
+        "isTextline": "true",
+        "confidence": 0.792
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_045.jpg",
+    "img_name": "page_045.jpg"
+  }
+}

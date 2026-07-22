@@ -1,0 +1,662 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3119,
+            652
+          ],
+          [
+            3119,
+            1403
+          ],
+          [
+            3195,
+            652
+          ],
+          [
+            3195,
+            1403
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "玉筒",
+        "isTextline": "true",
+        "confidence": 0.385
+      },
+      {
+        "boundingBox": [
+          [
+            3099,
+            1174
+          ],
+          [
+            3099,
+            1406
+          ],
+          [
+            3172,
+            1174
+          ],
+          [
+            3172,
+            1406
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "玉菊",
+        "isTextline": "true",
+        "confidence": 0.616
+      },
+      {
+        "boundingBox": [
+          [
+            2923,
+            743
+          ],
+          [
+            2923,
+            2604
+          ],
+          [
+            3009,
+            743
+          ],
+          [
+            3009,
+            2604
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "是は薄紅色練切循種を拵へ上皮とし湯掌で押延べ其中に中割箔玉を",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            2758,
+            780
+          ],
+          [
+            2758,
+            1931
+          ],
+          [
+            2835,
+            780
+          ],
+          [
+            2835,
+            1931
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "隠元豆を段々に差込み花瓣とし飾用すべし",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            2834,
+            767
+          ],
+          [
+            2834,
+            2594
+          ],
+          [
+            2915,
+            767
+          ],
+          [
+            2915,
+            2594
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "徐々と押詰入れ底を能く寄せ括り稍平たき圓形と為し其上面に蜜漬",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            2658,
+            826
+          ],
+          [
+            2658,
+            2575
+          ],
+          [
+            2732,
+            826
+          ],
+          [
+            2732,
+            2575
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "但し蜜漬隠元豆製法は煎じ諸物類製法内にある隠元甘納豆中に記",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            2573,
+            823
+          ],
+          [
+            2573,
+            1984
+          ],
+          [
+            2644,
+            823
+          ],
+          [
+            2644,
+            1984
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "逃あり又豆は中央より斜に切り差込むべし",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            2418,
+            669
+          ],
+          [
+            2418,
+            716
+          ],
+          [
+            2461,
+            669
+          ],
+          [
+            2461,
+            716
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.331
+      },
+      {
+        "boundingBox": [
+          [
+            2442,
+            1148
+          ],
+          [
+            2442,
+            1382
+          ],
+          [
+            2520,
+            1148
+          ],
+          [
+            2520,
+            1382
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "林檎",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            2279,
+            742
+          ],
+          [
+            2279,
+            2586
+          ],
+          [
+            2361,
+            742
+          ],
+          [
+            2361,
+            2586
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "是は練ズミと青練色を合し薄緑色に染めた練切箱種を小さく切り二",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            2190,
+            764
+          ],
+          [
+            2190,
+            2564
+          ],
+          [
+            2270,
+            764
+          ],
+          [
+            2270,
+            2564
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "枚を別々に掌で薄く押展べ其二枚の間に厚き紅練切鎖種を少々入れ",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            2092,
+            751
+          ],
+          [
+            2092,
+            2566
+          ],
+          [
+            2179,
+            751
+          ],
+          [
+            2179,
+            2566
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "更に押延ばし紅をぼかし出し其中に御膳銘玉を徐々押詰入れ底を寄",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            1742,
+            777
+          ],
+          [
+            1742,
+            2586
+          ],
+          [
+            1824,
+            777
+          ],
+          [
+            1824,
+            2586
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "せ括り腰高く囲め更に上面中央に指先を押凹ませ其凹所に生葉附の",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            1647,
+            783
+          ],
+          [
+            1647,
+            2588
+          ],
+          [
+            1732,
+            783
+          ],
+          [
+            1732,
+            2588
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "小枝を突走入れ尚周囲に寒天糖汁を刷毛に浸し塗引き冷し固め用ゆ",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            1551,
+            781
+          ],
+          [
+            1551,
+            916
+          ],
+          [
+            1600,
+            781
+          ],
+          [
+            1600,
+            916
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "べし",
+        "isTextline": "true",
+        "confidence": 0.64
+      },
+      {
+        "boundingBox": [
+          [
+            1454,
+            692
+          ],
+          [
+            1454,
+            751
+          ],
+          [
+            1497,
+            692
+          ],
+          [
+            1497,
+            751
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "練一",
+        "isTextline": "true",
+        "confidence": 0.312
+      },
+      {
+        "boundingBox": [
+          [
+            1362,
+            694
+          ],
+          [
+            1362,
+            745
+          ],
+          [
+            1403,
+            694
+          ],
+          [
+            1403,
+            745
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "切",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            1419,
+            1174
+          ],
+          [
+            1419,
+            1402
+          ],
+          [
+            1486,
+            1174
+          ],
+          [
+            1486,
+            1402
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "春雨",
+        "isTextline": "true",
+        "confidence": 0.708
+      },
+      {
+        "boundingBox": [
+          [
+            1272,
+            775
+          ],
+          [
+            1272,
+            2611
+          ],
+          [
+            1356,
+            775
+          ],
+          [
+            1356,
+            2611
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白並飴百匁二微塵粉六匁三茶挽粉少許外",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            1183,
+            854
+          ],
+          [
+            1183,
+            1754
+          ],
+          [
+            1242,
+            854
+          ],
+          [
+            1242,
+            1754
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "に白並餡玉と白並餡玉と白意すべし",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            1084,
+            760
+          ],
+          [
+            1084,
+            2609
+          ],
+          [
+            1170,
+            760
+          ],
+          [
+            1170,
+            2609
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "先づ前記の分量の白並餡を琺瑯鋼に長じ七輪烈火に掛け杓子で絶へ",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            994,
+            763
+          ],
+          [
+            994,
+            2587
+          ],
+          [
+            1073,
+            763
+          ],
+          [
+            1073,
+            2587
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ず掻廻しつゝ熱し堅目に煉揚げ下ろし直に毛篩裏漉上に揚げ杓子で",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            898,
+            779
+          ],
+          [
+            898,
+            2592
+          ],
+          [
+            982,
+            779
+          ],
+          [
+            982,
+            2592
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "擦漉出し糖を除け稍冷し其中に挽茶粉を入れ交ぜ着色し更に微塵粉",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            808,
+            792
+          ],
+          [
+            808,
+            2590
+          ],
+          [
+            886,
+            792
+          ],
+          [
+            886,
+            2590
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "を加へ充分揉練合し次に荒き角目の臓漉上に載せ掌で擦漉落し朦飴",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            713,
+            750
+          ],
+          [
+            713,
+            2607
+          ],
+          [
+            797,
+            750
+          ],
+          [
+            797,
+            2607
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "を作り更に内部の乾きし花葉の如き茶碗又は彫刻木型中に少々金箆",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            499,
+            1105
+          ],
+          [
+            499,
+            1509
+          ],
+          [
+            542,
+            1105
+          ],
+          [
+            542,
+            1509
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.382
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_056.jpg",
+    "img_name": "page_056.jpg"
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            856,
+            544
+          ],
+          [
+            856,
+            570
+          ],
+          [
+            868,
+            544
+          ],
+          [
+            868,
+            570
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "三〇",
+        "isTextline": "true",
+        "confidence": 0.388
+      },
+      {
+        "boundingBox": [
+          [
+            827,
+            153
+          ],
+          [
+            827,
+            589
+          ],
+          [
+            844,
+            153
+          ],
+          [
+            844,
+            589
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "ルナリ又洗際ニ塩ヲ少シ入レ揉ム時ハ其儘湯ヲ用ヰルコトヲ得ルモノナリ",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            801,
+            154
+          ],
+          [
+            801,
+            272
+          ],
+          [
+            815,
+            154
+          ],
+          [
+            815,
+            272
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "氷蒟蔔乾乳に同じ",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            777,
+            244
+          ],
+          [
+            777,
+            354
+          ],
+          [
+            791,
+            244
+          ],
+          [
+            791,
+            354
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "其二魚鳥獸肉類",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            750,
+            151
+          ],
+          [
+            750,
+            669
+          ],
+          [
+            768,
+            151
+          ],
+          [
+            768,
+            669
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "魚鳥獣肉ノ類ハ一般ニ其組織軟弱ナルヲ以テ多クハ其儘用ユルモ中ニハ焼テ用ユルモノ",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            725,
+            156
+          ],
+          [
+            725,
+            246
+          ],
+          [
+            737,
+            156
+          ],
+          [
+            737,
+            246
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "アリ即次ノ如シ",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            700,
+            154
+          ],
+          [
+            700,
+            657
+          ],
+          [
+            717,
+            154
+          ],
+          [
+            717,
+            657
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "鷄魚適宜ニ庖丁シテ熱湯中ニ投シザツト攪キ廻シテ直ニ笊ニ取リ好ク水洗スルナリ・",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            155
+          ],
+          [
+            673,
+            665
+          ],
+          [
+            690,
+            155
+          ],
+          [
+            690,
+            665
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "棒鱈一夜水ニ浸シ藁ダハシニテ表裏共ニ好ク洗ヒ適宜ニ庖丁シテ煑揚笊ニ並ヘ中火ニ",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            649,
+            154
+          ],
+          [
+            649,
+            458
+          ],
+          [
+            664,
+            154
+          ],
+          [
+            664,
+            458
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "テ七分間程煤だ煑汁を棄て更に味を付けて煮るなり",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            623,
+            155
+          ],
+          [
+            623,
+            668
+          ],
+          [
+            640,
+            155
+          ],
+          [
+            640,
+            668
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "身欠鯡(鰊)米糠ヲ混シタル水ニ一晝夜浸シ置キ蘗タハシエラ好ク洗ヒ煮揚笊ニ並ヘテ",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            597,
+            151
+          ],
+          [
+            597,
+            561
+          ],
+          [
+            614,
+            151
+          ],
+          [
+            614,
+            561
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "多量ノ水ヲ加ヘ中火ニ掛ケ一ト沸シシタル後更ニ二分間程盤ヲ可ナリ",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            571,
+            162
+          ],
+          [
+            571,
+            669
+          ],
+          [
+            589,
+            162
+          ],
+          [
+            589,
+            669
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "夏季ハ一晝夜冬季ハ二晝晝夜水ニ浸シ灰ヲ混シタル水ニテ燦テモ可ナリ然レト",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            545,
+            177
+          ],
+          [
+            545,
+            670
+          ],
+          [
+            563,
+            177
+          ],
+          [
+            563,
+            670
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "モ斯クスル時ハ好ク水ニテ其灰気ヲ取去ルコトヲ要ス又鯡ノ渋味ハ銭ノ焼火箸ヲ",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            521,
+            181
+          ],
+          [
+            521,
+            500
+          ],
+          [
+            536,
+            181
+          ],
+          [
+            536,
+            500
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "五、六囘入レテ攪拌すルトキハ之ヲ去ルコトヲ得ヘシ",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            456,
+            154
+          ],
+          [
+            456,
+            681
+          ],
+          [
+            474,
+            154
+          ],
+          [
+            474,
+            681
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "館乾蝗ハ米ノ清水ニ一夜程浸シ置キ更ニ微湿湯ヲ加ヘテ汁ノ煮減ル程燥テ可ナリ又生",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            431,
+            155
+          ],
+          [
+            431,
+            558
+          ],
+          [
+            448,
+            155
+          ],
+          [
+            448,
+            558
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "蛸ハ大根ヲ切リ込ミ喋テ軟カニスヘシ豫メ鹽ニテ能ク洗フヲ可トス",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            405,
+            152
+          ],
+          [
+            405,
+            675
+          ],
+          [
+            423,
+            152
+          ],
+          [
+            423,
+            675
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "乾海鼠能ク水洗シテ藁ヲ入シ一時間程煤デ縱ニ二ツ割ニナシ腹内及外部ノ砂ヲ指頭ニ",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            158
+          ],
+          [
+            380,
+            674
+          ],
+          [
+            398,
+            158
+          ],
+          [
+            398,
+            674
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "テ擦リ取リ再ヒ前ノ煤汁中ニ投シ三時間程文火ニテ燃デ軟カニナリタル時冷水ニ浸シ後",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            354,
+            159
+          ],
+          [
+            354,
+            330
+          ],
+          [
+            367,
+            159
+          ],
+          [
+            367,
+            330
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "三、四時間ヲ經テ用ヰルナリ",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            155
+          ],
+          [
+            326,
+            673
+          ],
+          [
+            346,
+            155
+          ],
+          [
+            346,
+            673
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "烏賊鯣ハ米ノ甘水中ニ一晝夜浸シ置キ其表裏ヲ好ク洗ヒ焼デタル後適宜ニ庖丁スルナ",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            302,
+            161
+          ],
+          [
+            302,
+            289
+          ],
+          [
+            316,
+            161
+          ],
+          [
+            316,
+            289
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "り生烏賊は生殖に同し",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            276,
+            151
+          ],
+          [
+            276,
+            683
+          ],
+          [
+            294,
+            151
+          ],
+          [
+            294,
+            683
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "乾沙魚タハシニテ外面ヲ能ク水洗シ煮湯笊ニ並ヘテ直ニ鍋ニ入レ材料ヲ掩フ程ノ水ヲ",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            250,
+            153
+          ],
+          [
+            250,
+            612
+          ],
+          [
+            267,
+            153
+          ],
+          [
+            267,
+            612
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "加ヘ半日程浸シ置キテ後中火ニ掛ケテ其汁ノ煮減ルヲ度トシテ鍋ヲ下スナリ",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            224,
+            158
+          ],
+          [
+            224,
+            674
+          ],
+          [
+            242,
+            158
+          ],
+          [
+            242,
+            674
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "皮鯨皮鯨ハ薄ク切リテ糠ニテ揉ミ能ク攪拌シテ湯ニテザツト焼デ更ニ水ニテ酒スナリ",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            199,
+            160
+          ],
+          [
+            199,
+            331
+          ],
+          [
+            213,
+            160
+          ],
+          [
+            213,
+            331
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "又食用曹達ヲ加フルモ可ナリ",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            173,
+            158
+          ],
+          [
+            173,
+            672
+          ],
+          [
+            192,
+            158
+          ],
+          [
+            192,
+            672
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "吸物ニ用ユル生魚類鯛、鼠頭魚、蘇身魚、尼鰓、鯖、鰺、蝶、蝦ノ類ハ皆少量ノ鹽ヲ",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            147,
+            153
+          ],
+          [
+            147,
+            679
+          ],
+          [
+            165,
+            153
+          ],
+          [
+            165,
+            679
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "撒キ三分間程ヲ經テ水洗ヲナシ原量ト同量ノ熱湯中ニ投シ烈火ニ掛ケテ一ト沸シシタル",
+        "isTextline": "true",
+        "confidence": 0.832
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_026.jpg",
+    "img_name": "page_026.jpg"
+  }
+}

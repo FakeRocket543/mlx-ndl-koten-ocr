@@ -1,0 +1,812 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3072,
+            678
+          ],
+          [
+            3072,
+            740
+          ],
+          [
+            3143,
+            678
+          ],
+          [
+            3143,
+            740
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(四2",
+        "isTextline": "true",
+        "confidence": 0.397
+      },
+      {
+        "boundingBox": [
+          [
+            3024,
+            1163
+          ],
+          [
+            3024,
+            1478
+          ],
+          [
+            3095,
+            1163
+          ],
+          [
+            3095,
+            1478
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "乾栗納糖",
+        "isTextline": "true",
+        "confidence": 0.787
+      },
+      {
+        "boundingBox": [
+          [
+            2819,
+            679
+          ],
+          [
+            2819,
+            723
+          ],
+          [
+            2858,
+            679
+          ],
+          [
+            2858,
+            723
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "家",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            2869,
+            765
+          ],
+          [
+            2869,
+            2589
+          ],
+          [
+            2948,
+            765
+          ],
+          [
+            2948,
+            2589
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一其原料調合分量一粗目粗目糖貳百五拾匁三清水壱合",
+        "isTextline": "true",
+        "confidence": 0.784
+      },
+      {
+        "boundingBox": [
+          [
+            2795,
+            774
+          ],
+          [
+            2795,
+            1681
+          ],
+          [
+            2851,
+            774
+          ],
+          [
+            2851,
+            1681
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "五勺外に篩分けし白砂糖を用意す",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            2731,
+            679
+          ],
+          [
+            2731,
+            720
+          ],
+          [
+            2767,
+            679
+          ],
+          [
+            2767,
+            720
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "庭",
+        "isTextline": "true",
+        "confidence": 0.381
+      },
+      {
+        "boundingBox": [
+          [
+            2691,
+            747
+          ],
+          [
+            2691,
+            2593
+          ],
+          [
+            2766,
+            747
+          ],
+          [
+            2766,
+            2593
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "先づ前記分量の乾粟を洗ひ鍋か釜に投じ清水を加へ煑沸し吹上がり",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2633,
+            676
+          ],
+          [
+            2633,
+            718
+          ],
+          [
+            2673,
+            676
+          ],
+          [
+            2673,
+            718
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            2595,
+            756
+          ],
+          [
+            2595,
+            2579
+          ],
+          [
+            2671,
+            756
+          ],
+          [
+            2671,
+            2579
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "たれは栗汁共に笊に汲み揚げ煮汁を捨て再び清水と共に釜に戻し入",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            2501,
+            740
+          ],
+          [
+            2501,
+            2592
+          ],
+          [
+            2579,
+            740
+          ],
+          [
+            2579,
+            2592
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "れ暫時煮沸し充分柔かく煮揚げ冷水を掛け冷し置き次に鍋に前述の",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2409,
+            737
+          ],
+          [
+            2409,
+            2590
+          ],
+          [
+            2489,
+            737
+          ],
+          [
+            2489,
+            2590
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "砂糖と清水を入れ七輪烈火に載せ煑沸し濃く煮詰め其中に前の煮栗",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            2321,
+            757
+          ],
+          [
+            2321,
+            2569
+          ],
+          [
+            2396,
+            757
+          ],
+          [
+            2396,
+            2569
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "を投し杓子で掻廻しつゝ雑と煑沸し火を去り煑栗共に。下に器を受け",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            2226,
+            736
+          ],
+          [
+            2226,
+            2589
+          ],
+          [
+            2305,
+            736
+          ],
+          [
+            2305,
+            2589
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ある笊中にあけ蜜を絞り其蜜を鍋に移し再び强火にて移渋く煮詰め",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            2137,
+            752
+          ],
+          [
+            2137,
+            2574
+          ],
+          [
+            2214,
+            752
+          ],
+          [
+            2214,
+            2574
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "其中に栗を投し交合して火を離れ壺か桶中に注き入れ一兩日蜜漬し",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            2044,
+            750
+          ],
+          [
+            2044,
+            2564
+          ],
+          [
+            2119,
+            750
+          ],
+          [
+            2119,
+            2564
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "置き後更に鍋に其蜜栗共にあけ七輪火に掛け掻廻し熱し解し笊に注",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            1703,
+            759
+          ],
+          [
+            1703,
+            2570
+          ],
+          [
+            1774,
+            759
+          ],
+          [
+            1774,
+            2570
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ぎ蜜のみを絞取り前の鍋に入れ煮沸し濃く煮詰め試みに其蜜を杓子",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            1613,
+            741
+          ],
+          [
+            1613,
+            2597
+          ],
+          [
+            1684,
+            741
+          ],
+          [
+            1684,
+            2597
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "先に附け冷水に浸し見計りピンと固まる位に成たれば粟を入れ掻廻",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            1520,
+            755
+          ],
+          [
+            1520,
+            2587
+          ],
+          [
+            1592,
+            755
+          ],
+          [
+            1592,
+            2587
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "しつゝ雑と煑沸し火を去り笊にあけ蜜は下受器に滴し切り則器に塊",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            1429,
+            676
+          ],
+          [
+            1429,
+            716
+          ],
+          [
+            1464,
+            676
+          ],
+          [
+            1464,
+            716
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "煎",
+        "isTextline": "true",
+        "confidence": 0.341
+      },
+      {
+        "boundingBox": [
+          [
+            1428,
+            746
+          ],
+          [
+            1428,
+            2580
+          ],
+          [
+            1499,
+            746
+          ],
+          [
+            1499,
+            2580
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "なき白砂糖を少々投し其中に栗を入れ杓子で徐々と撹交合し周囲に",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            1359,
+            675
+          ],
+          [
+            1359,
+            715
+          ],
+          [
+            1391,
+            675
+          ],
+          [
+            1391,
+            715
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "じ",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            1337,
+            738
+          ],
+          [
+            1337,
+            2347
+          ],
+          [
+            1403,
+            738
+          ],
+          [
+            1403,
+            2347
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "砂糖を移し附着し能く乾し冷まし瓶類に詰入れ貯用すべし",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            1202,
+            675
+          ],
+          [
+            1202,
+            717
+          ],
+          [
+            1240,
+            675
+          ],
+          [
+            1240,
+            717
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "物",
+        "isTextline": "true",
+        "confidence": 0.427
+      },
+      {
+        "boundingBox": [
+          [
+            1277,
+            675
+          ],
+          [
+            1277,
+            716
+          ],
+          [
+            1316,
+            675
+          ],
+          [
+            1316,
+            716
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "詰",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            1201,
+            1144
+          ],
+          [
+            1201,
+            1539
+          ],
+          [
+            1267,
+            1144
+          ],
+          [
+            1267,
+            1539
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "香色於こし",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            1044,
+            674
+          ],
+          [
+            1044,
+            718
+          ],
+          [
+            1083,
+            674
+          ],
+          [
+            1083,
+            718
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.409
+      },
+      {
+        "boundingBox": [
+          [
+            1126,
+            676
+          ],
+          [
+            1126,
+            714
+          ],
+          [
+            1164,
+            676
+          ],
+          [
+            1164,
+            714
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "類",
+        "isTextline": "true",
+        "confidence": 0.423
+      },
+      {
+        "boundingBox": [
+          [
+            1051,
+            747
+          ],
+          [
+            1051,
+            2599
+          ],
+          [
+            1127,
+            747
+          ],
+          [
+            1127,
+            2599
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白砂糖卅五匁二上水飴拾五匁三清水參勺",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            963,
+            823
+          ],
+          [
+            963,
+            1380
+          ],
+          [
+            1018,
+            823
+          ],
+          [
+            1018,
+            1380
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一種四巻四巻",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            867,
+            732
+          ],
+          [
+            867,
+            2593
+          ],
+          [
+            942,
+            732
+          ],
+          [
+            942,
+            2593
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "是は先づ琉瑯塗鍋か銅鍋に前記分量の砂糖と水飴、清水等を投じ七輪",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            779,
+            755
+          ],
+          [
+            779,
+            2578
+          ],
+          [
+            848,
+            755
+          ],
+          [
+            848,
+            2578
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "烈火に掛け揺交ぜ煮溶かし暫時沸騰せしめ濃く養詰まりたれば煮蜜",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            704
+          ],
+          [
+            686,
+            2570
+          ],
+          [
+            757,
+            704
+          ],
+          [
+            757,
+            2570
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "を杓子で掬ひ垂し見計り煮泡が直に潰れ消へずして連がり滴落つる",
+        "isTextline": "true",
+        "confidence": 0.807
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_040.jpg",
+    "img_name": "page_040.jpg"
+  }
+}

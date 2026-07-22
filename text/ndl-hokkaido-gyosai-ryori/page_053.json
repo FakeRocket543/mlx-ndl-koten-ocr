@@ -1,0 +1,812 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            876,
+            173
+          ],
+          [
+            876,
+            732
+          ],
+          [
+            891,
+            173
+          ],
+          [
+            891,
+            732
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}}",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            869,
+            99
+          ],
+          [
+            869,
+            727
+          ],
+          [
+            888,
+            99
+          ],
+          [
+            888,
+            727
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一一一、、、、、、、、、、、、、、、〇",
+        "isTextline": "true",
+        "confidence": 0.553
+      },
+      {
+        "boundingBox": [
+          [
+            834,
+            239
+          ],
+          [
+            834,
+            308
+          ],
+          [
+            844,
+            239
+          ],
+          [
+            844,
+            308
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "豚肉料理",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            827,
+            534
+          ],
+          [
+            827,
+            555
+          ],
+          [
+            838,
+            534
+          ],
+          [
+            838,
+            555
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "七六",
+        "isTextline": "true",
+        "confidence": 0.458
+      },
+      {
+        "boundingBox": [
+          [
+            803,
+            200
+          ],
+          [
+            803,
+            658
+          ],
+          [
+            824,
+            200
+          ],
+          [
+            824,
+            658
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "豚肉百匁、玉葱一個、小胡羅萄一本、ポラート(馬鈴薯三個、出し昆布一尺許り",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            783,
+            198
+          ],
+          [
+            783,
+            654
+          ],
+          [
+            803,
+            198
+          ],
+          [
+            803,
+            654
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "メリケン粉三十目、醤油三勺、砂糖小匙に一杯、鹽小匙に一杯、カレー粉小匙に一",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            767,
+            197
+          ],
+          [
+            767,
+            378
+          ],
+          [
+            784,
+            197
+          ],
+          [
+            784,
+            378
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "杯、胡椒少量、これで六人前分。",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            739,
+            193
+          ],
+          [
+            739,
+            661
+          ],
+          [
+            761,
+            193
+          ],
+          [
+            761,
+            661
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "豚肉を小切りに切り、玉葱、馬鈴薯、胡蘿腐を微塵に切り、出し昆布は啜に五つ程",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            198
+          ],
+          [
+            718,
+            657
+          ],
+          [
+            740,
+            198
+          ],
+          [
+            740,
+            657
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "に引き裂き、右の品を同時に入れて、水五合許り入れ、三十分間程煮て出し昆布丈",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            197
+          ],
+          [
+            699,
+            655
+          ],
+          [
+            719,
+            197
+          ],
+          [
+            719,
+            655
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "を引き上げる、そこへ舞油、鹽、砂糖、胡椒を共に入れて味を試み、メリケン粉と",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            677,
+            195
+          ],
+          [
+            677,
+            656
+          ],
+          [
+            699,
+            195
+          ],
+          [
+            699,
+            656
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "カレー粉どを井に入れ、水で能く解き、右の汁の中へ入れてトロ〳〵にして、釜取",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            655,
+            191
+          ],
+          [
+            655,
+            659
+          ],
+          [
+            677,
+            191
+          ],
+          [
+            677,
+            659
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "りの飯を皿に盛つて、その上へ掛けるのである、此のライスカレーは桟梗で味も亦",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            645,
+            197
+          ],
+          [
+            645,
+            230
+          ],
+          [
+            658,
+            197
+          ],
+          [
+            658,
+            230
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "善い。",
+        "isTextline": "true",
+        "confidence": 0.694
+      },
+      {
+        "boundingBox": [
+          [
+            607,
+            273
+          ],
+          [
+            607,
+            520
+          ],
+          [
+            627,
+            273
+          ],
+          [
+            627,
+            520
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○白扁肉豚肉の刺身)",
+        "isTextline": "true",
+        "confidence": 0.759
+      },
+      {
+        "boundingBox": [
+          [
+            573,
+            199
+          ],
+          [
+            573,
+            649
+          ],
+          [
+            593,
+            199
+          ],
+          [
+            593,
+            649
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "豚の白身許り百H、白味噌五十日、上等酒五勺、日本忽五十日、砂糖二十日生",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            558,
+            192
+          ],
+          [
+            558,
+            326
+          ],
+          [
+            574,
+            192
+          ],
+          [
+            574,
+            326
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "妾二十目、以上五人前。",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            530,
+            189
+          ],
+          [
+            530,
+            644
+          ],
+          [
+            552,
+            189
+          ],
+          [
+            552,
+            644
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "豚の自身を水素するのである、その儘切らずに三十分間許り煮、上げて能く塞し、",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            460,
+            186
+          ],
+          [
+            460,
+            642
+          ],
+          [
+            477,
+            186
+          ],
+          [
+            477,
+            642
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "刺身の樣に薄く切る、別に白味噌を擂鉢で能く揺り、裏漉にして又擂鉢に入れ、酢",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            439,
+            181
+          ],
+          [
+            439,
+            647
+          ],
+          [
+            456,
+            181
+          ],
+          [
+            456,
+            647
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "砂糖を入れて又揺りて皿に敷き、其味噌の上に豚の水蒸した白身を置き、日本葱を",
+        "isTextline": "true",
+        "confidence": 0.896
+      },
+      {
+        "boundingBox": [
+          [
+            419,
+            182
+          ],
+          [
+            419,
+            646
+          ],
+          [
+            436,
+            182
+          ],
+          [
+            436,
+            646
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "湯煮して水を搾り、一寸程に切つて、又その脇に置く、生姜は皮を剥いて細く切り",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            398,
+            188
+          ],
+          [
+            398,
+            642
+          ],
+          [
+            414,
+            188
+          ],
+          [
+            414,
+            642
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "肉と欲との上に粗々と置いて出すがよい、これは支那料理の一つではあるけれども",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            378,
+            186
+          ],
+          [
+            378,
+            409
+          ],
+          [
+            391,
+            186
+          ],
+          [
+            391,
+            409
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "日本の酒の肴には中々善いものである。",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            343,
+            268
+          ],
+          [
+            343,
+            405
+          ],
+          [
+            359,
+            268
+          ],
+          [
+            359,
+            405
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "○豚しんじよ焼",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            312,
+            186
+          ],
+          [
+            312,
+            650
+          ],
+          [
+            328,
+            186
+          ],
+          [
+            328,
+            650
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "豚肉の脂肪のない所を引肉又は薄く切り、それを庖刀でよくたゝき、摺鉢に白味",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            183
+          ],
+          [
+            290,
+            648
+          ],
+          [
+            307,
+            183
+          ],
+          [
+            307,
+            648
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "噌を少し入れてよくすり、そこへ豚肉を入れ、砂糖少しを加へて、十分に預りて裏",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            270,
+            187
+          ],
+          [
+            270,
+            643
+          ],
+          [
+            286,
+            187
+          ],
+          [
+            286,
+            643
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "漉にかけ、テンパンにヘツト又はラードを敷き、その中に平たく入れて薄くのばし",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            249,
+            186
+          ],
+          [
+            249,
+            642
+          ],
+          [
+            266,
+            186
+          ],
+          [
+            266,
+            642
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "テンビで凡三十分間許り焼いて取り出し、適宜に切り、皿に盛つて出すのである、",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            230,
+            188
+          ],
+          [
+            230,
+            346
+          ],
+          [
+            243,
+            188
+          ],
+          [
+            243,
+            346
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "又口取りに盛合せゐもよい。",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            196,
+            270
+          ],
+          [
+            196,
+            403
+          ],
+          [
+            211,
+            270
+          ],
+          [
+            211,
+            403
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "○つくね黄",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            170,
+            227
+          ],
+          [
+            170,
+            297
+          ],
+          [
+            181,
+            227
+          ],
+          [
+            181,
+            297
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "豚肉料理",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            169,
+            523
+          ],
+          [
+            169,
+            546
+          ],
+          [
+            180,
+            523
+          ],
+          [
+            180,
+            546
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "七七",
+        "isTextline": "true",
+        "confidence": 0.356
+      },
+      {
+        "boundingBox": [
+          [
+            130,
+            79
+          ],
+          [
+            130,
+            632
+          ],
+          [
+            142,
+            79
+          ],
+          [
+            142,
+            632
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "一一二二、、、、、、、一、一九、、九九一、一九、一、、、一九一、一九、一九六、一六、一九、一九六、一九、一九、一九、",
+        "isTextline": "true",
+        "confidence": 0.467
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_053.jpg",
+    "img_name": "page_053.jpg"
+  }
+}

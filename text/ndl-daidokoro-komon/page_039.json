@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            790,
+            140
+          ],
+          [
+            790,
+            156
+          ],
+          [
+            804,
+            140
+          ],
+          [
+            804,
+            156
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "内",
+        "isTextline": "true",
+        "confidence": 0.439
+      },
+      {
+        "boundingBox": [
+          [
+            738,
+            140
+          ],
+          [
+            738,
+            158
+          ],
+          [
+            754,
+            140
+          ],
+          [
+            754,
+            158
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.514
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            141
+          ],
+          [
+            686,
+            159
+          ],
+          [
+            701,
+            141
+          ],
+          [
+            701,
+            159
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.467
+      },
+      {
+        "boundingBox": [
+          [
+            633,
+            142
+          ],
+          [
+            633,
+            160
+          ],
+          [
+            647,
+            142
+          ],
+          [
+            647,
+            160
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "郡",
+        "isTextline": "true",
+        "confidence": 0.461
+      },
+      {
+        "boundingBox": [
+          [
+            581,
+            143
+          ],
+          [
+            581,
+            161
+          ],
+          [
+            593,
+            143
+          ],
+          [
+            593,
+            161
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            799,
+            186
+          ],
+          [
+            799,
+            635
+          ],
+          [
+            824,
+            186
+          ],
+          [
+            824,
+            635
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "いたのでは、裾を引つかけたり、塵芥が降りかゝつたり",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            190
+          ],
+          [
+            765,
+            558
+          ],
+          [
+            788,
+            190
+          ],
+          [
+            788,
+            558
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "して、衞生上甚だ不都合だらうと思ひます。",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            733,
+            194
+          ],
+          [
+            733,
+            630
+          ],
+          [
+            755,
+            194
+          ],
+          [
+            755,
+            630
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "第六〔布巾掛〕布巾を始終綺麗にして置かなければなら",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            715,
+            277
+          ],
+          [
+            715,
+            315
+          ],
+          [
+            726,
+            277
+          ],
+          [
+            726,
+            315
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "べつこう",
+        "isTextline": "true",
+        "confidence": 0.374
+      },
+      {
+        "boundingBox": [
+          [
+            697,
+            187
+          ],
+          [
+            697,
+            635
+          ],
+          [
+            722,
+            187
+          ],
+          [
+            722,
+            635
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ぬことは、別頁『臺所用具の取扱ひ方』のところに述べて",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            687,
+            577
+          ],
+          [
+            687,
+            630
+          ],
+          [
+            697,
+            577
+          ],
+          [
+            697,
+            630
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "さんぞくせい",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            663,
+            191
+          ],
+          [
+            663,
+            633
+          ],
+          [
+            686,
+            191
+          ],
+          [
+            686,
+            633
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "置きましたが、この布巾掛けは、竹の竿でもまた金屬製",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            635,
+            194
+          ],
+          [
+            635,
+            630
+          ],
+          [
+            656,
+            194
+          ],
+          [
+            656,
+            630
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "り市日卦すでも、命力の一面のみ出るやうな位置では宜",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            627,
+            187
+          ],
+          [
+            627,
+            636
+          ],
+          [
+            652,
+            187
+          ],
+          [
+            652,
+            636
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "の布巾掛けでも、布巾の一面のみ出るやうな位置では宜",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            594,
+            188
+          ],
+          [
+            594,
+            636
+          ],
+          [
+            618,
+            188
+          ],
+          [
+            618,
+            636
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "くありませんから、周圍に邪魔物のない光線の能く透す",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            559,
+            191
+          ],
+          [
+            559,
+            522
+          ],
+          [
+            581,
+            191
+          ],
+          [
+            581,
+            522
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "位置へ下げて置くやうにしたいものです。",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            527,
+            204
+          ],
+          [
+            527,
+            635
+          ],
+          [
+            549,
+            204
+          ],
+          [
+            549,
+            635
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "またこの布巾掛けにもいろ〳〵ありますが、最も便利",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            469,
+            80
+          ],
+          [
+            469,
+            683
+          ],
+          [
+            484,
+            80
+          ],
+          [
+            484,
+            683
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一〇〇〇〇、、、、、、、、、、、、、、、、、、、、、、〇〇、〇〇、〇〇、〇〇、、、、、、、、、、、、、、、、、〇〇、〇〇〇、〇〇、、、〇〇、〇〇、〇〇、〇〇〇、〇〇、〇〇、〇〇、〇〇、〇〇〇〇、〇〇、",
+        "isTextline": "true",
+        "confidence": 0.432
+      },
+      {
+        "boundingBox": [
+          [
+            239,
+            148
+          ],
+          [
+            239,
+            165
+          ],
+          [
+            254,
+            148
+          ],
+          [
+            254,
+            165
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.358
+      },
+      {
+        "boundingBox": [
+          [
+            391,
+            195
+          ],
+          [
+            391,
+            643
+          ],
+          [
+            416,
+            195
+          ],
+          [
+            416,
+            643
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "なのは、中央に竪に一本棒を立てるなり、或は上から下",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            374,
+            565
+          ],
+          [
+            374,
+            637
+          ],
+          [
+            384,
+            565
+          ],
+          [
+            384,
+            637
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ふだんしよう",
+        "isTextline": "true",
+        "confidence": 0.386
+      },
+      {
+        "boundingBox": [
+          [
+            358,
+            195
+          ],
+          [
+            358,
+            645
+          ],
+          [
+            381,
+            195
+          ],
+          [
+            381,
+            645
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "げるなりして、その周圍に針金を幾個もつけ、平常使用",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            195
+          ],
+          [
+            325,
+            632
+          ],
+          [
+            347,
+            195
+          ],
+          [
+            347,
+            632
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "しない時は丁度一本のやうになり、掛ける場合にはその",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            288,
+            191
+          ],
+          [
+            288,
+            640
+          ],
+          [
+            312,
+            191
+          ],
+          [
+            312,
+            640
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "針金を横に伸して掛けるやうなものにすれば、さう大し",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            255,
+            193
+          ],
+          [
+            255,
+            595
+          ],
+          [
+            277,
+            193
+          ],
+          [
+            277,
+            595
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "て邪魔にもならず、非常に便利だらうと思ひます。",
+        "isTextline": "true",
+        "confidence": 0.787
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            201
+          ],
+          [
+            221,
+            631
+          ],
+          [
+            243,
+            201
+          ],
+          [
+            243,
+            631
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "第七〔鼠不入及び戸棚〕食物を貯藏する從來の鼠不入や",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            188,
+            193
+          ],
+          [
+            188,
+            633
+          ],
+          [
+            211,
+            193
+          ],
+          [
+            211,
+            633
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "戸棚は、兎角不衛生的の構造が多いのです。第一その戸",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            154,
+            194
+          ],
+          [
+            154,
+            631
+          ],
+          [
+            176,
+            194
+          ],
+          [
+            176,
+            631
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "が、多くは板になつて居りますから、その中は、白晝で",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            120,
+            189
+          ],
+          [
+            120,
+            637
+          ],
+          [
+            143,
+            189
+          ],
+          [
+            143,
+            637
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "も眞暗で、光線が通りませんから、自然黴菌が發生し易",
+        "isTextline": "true",
+        "confidence": 0.777
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_039.jpg",
+    "img_name": "page_039.jpg"
+  }
+}

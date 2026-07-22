@@ -1,0 +1,612 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            834,
+            212
+          ],
+          [
+            834,
+            648
+          ],
+          [
+            852,
+            212
+          ],
+          [
+            852,
+            648
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "テンピは焼き物に最も必要なる庖厨具にして之れ一個さへ用意し置かばパン",
+        "isTextline": "true",
+        "confidence": 0.746
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            216
+          ],
+          [
+            809,
+            650
+          ],
+          [
+            827,
+            216
+          ],
+          [
+            827,
+            650
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "を焼き魚肉を焼き或は其他有用のこと甚だ多し何處の金物居にも有りて價は",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            788,
+            219
+          ],
+          [
+            788,
+            336
+          ],
+          [
+            802,
+            219
+          ],
+          [
+            802,
+            336
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "大凡貳圓四五拾錢位",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            763,
+            215
+          ],
+          [
+            763,
+            645
+          ],
+          [
+            779,
+            215
+          ],
+          [
+            779,
+            645
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一、つけ焼豚の赤肉を薄切りにしたるものを潤醤油砂糖にて作くりたる汁に",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            738,
+            213
+          ],
+          [
+            738,
+            650
+          ],
+          [
+            756,
+            213
+          ],
+          [
+            756,
+            650
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "漬け置くこと四五時間充分浸み込たる頃を見計からひ之れをテンピ或はフラ",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            714,
+            214
+          ],
+          [
+            714,
+            651
+          ],
+          [
+            731,
+            214
+          ],
+          [
+            731,
+            651
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "に油をひきて油をひきて両面薄狐色になる位に焼き附合には煮で馬齢",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            219
+          ],
+          [
+            691,
+            373
+          ],
+          [
+            705,
+            219
+          ],
+          [
+            705,
+            373
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "草、サラダ、林檎等よろし",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            665,
+            224
+          ],
+          [
+            665,
+            648
+          ],
+          [
+            682,
+            224
+          ],
+          [
+            682,
+            648
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "テンピ、フライパン無き場合には普通の土竈の中に針金を二三本がけ渡し",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            642,
+            226
+          ],
+          [
+            642,
+            565
+          ],
+          [
+            657,
+            226
+          ],
+          [
+            657,
+            565
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "下に金屬製の油受け皿を置き肉をその針金にのせて燒くなり",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            617,
+            211
+          ],
+          [
+            617,
+            646
+          ],
+          [
+            635,
+            211
+          ],
+          [
+            635,
+            646
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一、小判焼豚の赤肉を厚さ二三分位宛の小何形に切り前の如く酒樽油砂糖に",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            592,
+            216
+          ],
+          [
+            592,
+            643
+          ],
+          [
+            610,
+            216
+          ],
+          [
+            610,
+            643
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "て作くりたる汁に漬け之れに胡椒粉又は七色唐辛子をふりかけて串差しにし",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            212
+          ],
+          [
+            568,
+            648
+          ],
+          [
+            585,
+            212
+          ],
+          [
+            585,
+            648
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "金絹又は火邊にかざして燒き、附合に甘藷金柑、茹で王菜(食酢をかけ)林",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            464,
+            221
+          ],
+          [
+            464,
+            287
+          ],
+          [
+            476,
+            221
+          ],
+          [
+            476,
+            287
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "捨等よろし",
+        "isTextline": "true",
+        "confidence": 0.683
+      },
+      {
+        "boundingBox": [
+          [
+            439,
+            227
+          ],
+          [
+            439,
+            648
+          ],
+          [
+            456,
+            227
+          ],
+          [
+            456,
+            648
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "此の焼き肉は一週間内外保存し得るを以つて不時の来客等には更らに之れ",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            415,
+            231
+          ],
+          [
+            415,
+            559
+          ],
+          [
+            430,
+            231
+          ],
+          [
+            430,
+            559
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "を一回火にかけ或は煮て他の菜蔬とあしろふても美味なり",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            391,
+            219
+          ],
+          [
+            391,
+            645
+          ],
+          [
+            407,
+            219
+          ],
+          [
+            407,
+            645
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "、がんもとき豚の三枚肉又は並肉をカツタ(肉磨り器械)又は摺り鉢にて",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            366,
+            221
+          ],
+          [
+            366,
+            644
+          ],
+          [
+            383,
+            221
+          ],
+          [
+            383,
+            644
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "よく摺り潰ぶし之れに茹でたる馬齢薯と小口切りにしたる王葱乃至は葱を加",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            341,
+            216
+          ],
+          [
+            341,
+            649
+          ],
+          [
+            359,
+            216
+          ],
+          [
+            359,
+            649
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "はへて叮嚀に捏ね合はせ、之れをがんもどき形に拵へて焼き鍋に油をひきて",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            318,
+            219
+          ],
+          [
+            318,
+            645
+          ],
+          [
+            334,
+            219
+          ],
+          [
+            334,
+            645
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "焼き附合に好みの青物、茹で王菜、サラグ、三ツ葉等を添しソースをかけて",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            294,
+            221
+          ],
+          [
+            294,
+            274
+          ],
+          [
+            307,
+            221
+          ],
+          [
+            307,
+            274
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "出すべし",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            269,
+            222
+          ],
+          [
+            269,
+            611
+          ],
+          [
+            285,
+            222
+          ],
+          [
+            285,
+            611
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "之れに肉一斤に付き王子二個の割にて交ぜ合はすれば一層上等なり",
+        "isTextline": "true",
+        "confidence": 0.755
+      },
+      {
+        "boundingBox": [
+          [
+            245,
+            209
+          ],
+          [
+            245,
+            643
+          ],
+          [
+            263,
+            209
+          ],
+          [
+            263,
+            643
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一、味噌つけ焼赤肉を厚さ二三分横長に切り此れを赤味噌に酒と砂糖とにて",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            219,
+            215
+          ],
+          [
+            219,
+            644
+          ],
+          [
+            237,
+            215
+          ],
+          [
+            237,
+            644
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "味を付けてどろ〳〵の汁にしたるものに漬け込むこと三四時間、ざツと味噌",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            212
+          ],
+          [
+            195,
+            642
+          ],
+          [
+            213,
+            212
+          ],
+          [
+            213,
+            642
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "を落とし金網又たはフライバンに油をひきて焼き附合には冬は橙実、蜜柑、",
+        "isTextline": "true",
+        "confidence": 0.83
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_018.jpg",
+    "img_name": "page_018.jpg"
+  }
+}

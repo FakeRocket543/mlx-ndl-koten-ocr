@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3014,
+            705
+          ],
+          [
+            3014,
+            2562
+          ],
+          [
+            3085,
+            705
+          ],
+          [
+            3085,
+            2562
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一ひ取り揚げ周囲に麺粉を振掛け一寸折混ぜて円形と為し上を押平め",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            2921,
+            724
+          ],
+          [
+            2921,
+            2579
+          ],
+          [
+            2994,
+            724
+          ],
+          [
+            2994,
+            2579
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "尚其生種面を麺棒を以縦横と次第に押轉ばし厚身壹分均一位で大き",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            2831,
+            755
+          ],
+          [
+            2831,
+            2561
+          ],
+          [
+            2903,
+            755
+          ],
+          [
+            2903,
+            2561
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "く延べ擴げ、直に三階松輪型で(但し錻力製の展べ種を押拔き取り後例",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            2745,
+            747
+          ],
+          [
+            2745,
+            2564
+          ],
+          [
+            2813,
+            747
+          ],
+          [
+            2813,
+            2564
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "の如く角火鉢の貯火上に鉄板鍋を掛け能く熱焼し、鍋面に胡麻油を塗",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            2650,
+            744
+          ],
+          [
+            2650,
+            2556
+          ],
+          [
+            2721,
+            744
+          ],
+          [
+            2721,
+            2556
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "引き其上に前の拔種を載せ列べ焼き下面が焼色着きなば金箆先て掬",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2556,
+            726
+          ],
+          [
+            2556,
+            2573
+          ],
+          [
+            2627,
+            726
+          ],
+          [
+            2627,
+            2573
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "い裏返し焼く等順次に操返し行ひ程良く焼揚げ後小鍋に擦蜜糖を入",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            2462,
+            734
+          ],
+          [
+            2462,
+            2549
+          ],
+          [
+            2532,
+            734
+          ],
+          [
+            2532,
+            2549
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "れ弱火に掛け暖めて溶き解し水数滴加へ延べて毛足長き刷毛に浸し",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            2369,
+            725
+          ],
+          [
+            2369,
+            2549
+          ],
+          [
+            2440,
+            725
+          ],
+          [
+            2440,
+            2549
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "前の焼物の片面に軽く拠て引き蜜粒を塗附け列べ冷し其蜜粒が冷め",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            2279,
+            727
+          ],
+          [
+            2279,
+            2545
+          ],
+          [
+            2345,
+            727
+          ],
+          [
+            2345,
+            2545
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "固まりなば尚片面にも前同様に蜜粒を撫で塗り能く乾かして瓶内に",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            2195,
+            733
+          ],
+          [
+            2195,
+            1177
+          ],
+          [
+            2242,
+            733
+          ],
+          [
+            2242,
+            1177
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "詰め貯用すべし",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            2053,
+            1133
+          ],
+          [
+            2053,
+            1365
+          ],
+          [
+            2118,
+            1133
+          ],
+          [
+            2118,
+            1365
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "東雲焼",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            1868,
+            93
+          ],
+          [
+            1868,
+            2725
+          ],
+          [
+            1933,
+            93
+          ],
+          [
+            1933,
+            2725
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "同十二月廿一日",
+        "isTextline": "true",
+        "confidence": 0.383
+      },
+      {
+        "boundingBox": [
+          [
+            1714,
+            766
+          ],
+          [
+            1714,
+            2547
+          ],
+          [
+            1800,
+            766
+          ],
+          [
+            1800,
+            2547
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白砂糖五拾匁二上水飴拾匁三清",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            1625,
+            780
+          ],
+          [
+            1625,
+            2572
+          ],
+          [
+            1707,
+            780
+          ],
+          [
+            1707,
+            2572
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "四イスパタ薬粉一匁五蕎麦粉卅匁六米利堅麺粉卅匁外に白胡",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            1030,
+            679
+          ],
+          [
+            1030,
+            725
+          ],
+          [
+            1072,
+            679
+          ],
+          [
+            1072,
+            725
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            1530,
+            836
+          ],
+          [
+            1530,
+            955
+          ],
+          [
+            1582,
+            836
+          ],
+          [
+            1582,
+            955
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "麻種、",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            1452,
+            762
+          ],
+          [
+            1452,
+            2568
+          ],
+          [
+            1533,
+            762
+          ],
+          [
+            1533,
+            2568
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "是も先づ深鉢内に前記分量の塊なき白糖を投じ次に清水と水飴を人",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            1353,
+            739
+          ],
+          [
+            1353,
+            2593
+          ],
+          [
+            1442,
+            739
+          ],
+          [
+            1442,
+            2593
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "れ手頭で能く溶き解し其中にイスバタ薬粉と蕎麦粉小麦粉等を順次",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            1259,
+            756
+          ],
+          [
+            1259,
+            2594
+          ],
+          [
+            1355,
+            756
+          ],
+          [
+            1355,
+            2594
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "に篩漉入れ杓子を以て徐々と揉練交ぜ合し堅く捏ね固めて生種を拵",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            1167,
+            740
+          ],
+          [
+            1167,
+            2596
+          ],
+          [
+            1261,
+            740
+          ],
+          [
+            1261,
+            2596
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "へ、平面板上に掬ひ揚げ裏表に麺粉を篩掛け雑と折返し揉み囲め沸く",
+        "isTextline": "true",
+        "confidence": 0.901
+      },
+      {
+        "boundingBox": [
+          [
+            1075,
+            750
+          ],
+          [
+            1075,
+            2597
+          ],
+          [
+            1166,
+            750
+          ],
+          [
+            1166,
+            2597
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "押潰し次に麺棒を以て前後兩横と順次に押轉ばし厚身壹分平均位て、",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            985,
+            761
+          ],
+          [
+            985,
+            2583
+          ],
+          [
+            1072,
+            761
+          ],
+          [
+            1072,
+            2583
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "大きく延べ拡げて錻力製の小判輪型を以て展し種を押拔取り後前者",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            892,
+            757
+          ],
+          [
+            892,
+            2580
+          ],
+          [
+            985,
+            757
+          ],
+          [
+            985,
+            2580
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "等と同じく火鉢の貯火上に鐡板鍋を掛け能く熱焼して鍋面に胡麻油",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            799,
+            766
+          ],
+          [
+            799,
+            2588
+          ],
+          [
+            889,
+            766
+          ],
+          [
+            889,
+            2588
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "を塗引き其上に前の抜種を載せ列べ焼き下面に焼色着きなば金箆で",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            752
+          ],
+          [
+            703,
+            2590
+          ],
+          [
+            798,
+            752
+          ],
+          [
+            798,
+            2590
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "掬ひ裏返して焼く等操返して行ひ程良く焼揚げ更に其焼物の兩面に",
+        "isTextline": "true",
+        "confidence": 0.861
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_020.jpg",
+    "img_name": "page_020.jpg"
+  }
+}

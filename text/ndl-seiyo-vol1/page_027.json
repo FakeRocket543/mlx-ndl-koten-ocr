@@ -1,0 +1,562 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2834,
+            785
+          ],
+          [
+            2834,
+            2314
+          ],
+          [
+            2956,
+            785
+          ],
+          [
+            2956,
+            2314
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "○西洋ノ式ニテモ賓客ヲ饗應スルニ當テハ我",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            2691,
+            818
+          ],
+          [
+            2691,
+            2318
+          ],
+          [
+            2809,
+            818
+          ],
+          [
+            2809,
+            2318
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "國ノ二十五某ノ調理ト異ナラズ甚ダ多分ノ",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            2544,
+            819
+          ],
+          [
+            2544,
+            2341
+          ],
+          [
+            2663,
+            819
+          ],
+          [
+            2663,
+            2341
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "食膳ヲ布列ス所謂大牢精膳ナリ其精膳ノ如",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            2417,
+            841
+          ],
+          [
+            2417,
+            2340
+          ],
+          [
+            2527,
+            841
+          ],
+          [
+            2527,
+            2340
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "キハ一小冊ノ能ク得テ尽ス所ニ非ス乃チ我",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            2258,
+            834
+          ],
+          [
+            2258,
+            2348
+          ],
+          [
+            2382,
+            834
+          ],
+          [
+            2382,
+            2348
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "會席料理ニ比較スベキ食素ノ趣ヲ示ス若シ",
+        "isTextline": "true",
+        "confidence": 0.758
+      },
+      {
+        "boundingBox": [
+          [
+            2113,
+            831
+          ],
+          [
+            2113,
+            2357
+          ],
+          [
+            2234,
+            831
+          ],
+          [
+            2234,
+            2357
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "一家毎日三次ノ食料ノ如キハ簡易ヲ要シテ",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            1964,
+            830
+          ],
+          [
+            1964,
+            2363
+          ],
+          [
+            2096,
+            830
+          ],
+          [
+            2096,
+            2363
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "各好ミニ従フベシ略三次常食ノ區分ヲ示ス",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            1405,
+            858
+          ],
+          [
+            1405,
+            1168
+          ],
+          [
+            1488,
+            858
+          ],
+          [
+            1488,
+            1168
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "左ノ如シ",
+        "isTextline": "true",
+        "confidence": 0.761
+      },
+      {
+        "boundingBox": [
+          [
+            996,
+            905
+          ],
+          [
+            996,
+            992
+          ],
+          [
+            1089,
+            905
+          ],
+          [
+            1089,
+            992
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "朝",
+        "isTextline": "true",
+        "confidence": 0.506
+      },
+      {
+        "boundingBox": [
+          [
+            842,
+            911
+          ],
+          [
+            842,
+            995
+          ],
+          [
+            921,
+            911
+          ],
+          [
+            921,
+            995
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "鐐",
+        "isTextline": "true",
+        "confidence": 0.579
+      },
+      {
+        "boundingBox": [
+          [
+            1230,
+            1213
+          ],
+          [
+            1230,
+            1297
+          ],
+          [
+            1294,
+            1213
+          ],
+          [
+            1294,
+            1297
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "マン",
+        "isTextline": "true",
+        "confidence": 0.414
+      },
+      {
+        "boundingBox": [
+          [
+            1221,
+            1130
+          ],
+          [
+            1221,
+            1829
+          ],
+          [
+            1300,
+            1130
+          ],
+          [
+            1300,
+            1829
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "○「バン或、ヒスナリト牛酪",
+        "isTextline": "true",
+        "confidence": 0.483
+      },
+      {
+        "boundingBox": [
+          [
+            1214,
+            1272
+          ],
+          [
+            1214,
+            1834
+          ],
+          [
+            1290,
+            1272
+          ],
+          [
+            1290,
+            1834
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ン或ハヒスケツト牛酪",
+        "isTextline": "true",
+        "confidence": 0.308
+      },
+      {
+        "boundingBox": [
+          [
+            1206,
+            1285
+          ],
+          [
+            1206,
+            1546
+          ],
+          [
+            1249,
+            1285
+          ],
+          [
+            1249,
+            1546
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "或ハヒスケツト",
+        "isTextline": "true",
+        "confidence": 0.635
+      },
+      {
+        "boundingBox": [
+          [
+            1142,
+            1255
+          ],
+          [
+            1142,
+            1475
+          ],
+          [
+            1179,
+            1255
+          ],
+          [
+            1179,
+            1475
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "マネクマゴ",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            1076,
+            1133
+          ],
+          [
+            1076,
+            1536
+          ],
+          [
+            1139,
+            1133
+          ],
+          [
+            1139,
+            1536
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "○半烹鶏卵",
+        "isTextline": "true",
+        "confidence": 0.761
+      },
+      {
+        "boundingBox": [
+          [
+            1017,
+            1227
+          ],
+          [
+            1017,
+            1410
+          ],
+          [
+            1043,
+            1227
+          ],
+          [
+            1043,
+            1410
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ツメタキニク",
+        "isTextline": "true",
+        "confidence": 0.395
+      },
+      {
+        "boundingBox": [
+          [
+            930,
+            1177
+          ],
+          [
+            930,
+            1745
+          ],
+          [
+            1001,
+            1177
+          ],
+          [
+            1001,
+            1745
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一冷肉等ヲ用ユベシ",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            788,
+            1178
+          ],
+          [
+            788,
+            2244
+          ],
+          [
+            860,
+            1178
+          ],
+          [
+            860,
+            2244
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "「ナヱー」茶ニ牛乳ヲ加ヘ砂糖ヲ加ヘ用",
+        "isTextline": "true",
+        "confidence": 0.734
+      },
+      {
+        "boundingBox": [
+          [
+            644,
+            1217
+          ],
+          [
+            644,
+            2268
+          ],
+          [
+            733,
+            1217
+          ],
+          [
+            733,
+            2268
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ユベシ即チ飲物ニシテ我カ茶ト等シ",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            407,
+            1110
+          ],
+          [
+            407,
+            1335
+          ],
+          [
+            469,
+            1110
+          ],
+          [
+            469,
+            1335
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "巻之上",
+        "isTextline": "true",
+        "confidence": 0.402
+      },
+      {
+        "boundingBox": [
+          [
+            1713,
+            2618
+          ],
+          [
+            1713,
+            2688
+          ],
+          [
+            1738,
+            2618
+          ],
+          [
+            1738,
+            2688
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "第二十二一",
+        "isTextline": "true",
+        "confidence": 0.422
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3403,
+    "img_height": 2972,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol1/page_027.jpg",
+    "img_name": "page_027.jpg"
+  }
+}

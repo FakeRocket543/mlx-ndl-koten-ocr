@@ -1,0 +1,462 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            915,
+            267
+          ],
+          [
+            915,
+            290
+          ],
+          [
+            929,
+            267
+          ],
+          [
+            929,
+            290
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "8",
+        "isTextline": "true",
+        "confidence": 0.4
+      },
+      {
+        "boundingBox": [
+          [
+            863,
+            254
+          ],
+          [
+            863,
+            610
+          ],
+          [
+            891,
+            254
+          ],
+          [
+            891,
+            610
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "100",
+        "isTextline": "true",
+        "confidence": 0.395
+      },
+      {
+        "boundingBox": [
+          [
+            853,
+            259
+          ],
+          [
+            853,
+            555
+          ],
+          [
+            878,
+            259
+          ],
+          [
+            878,
+            555
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "0庖編8",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            852,
+            -10
+          ],
+          [
+            852,
+            592
+          ],
+          [
+            875,
+            -10
+          ],
+          [
+            875,
+            592
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.418
+      },
+      {
+        "boundingBox": [
+          [
+            828,
+            -6
+          ],
+          [
+            828,
+            593
+          ],
+          [
+            849,
+            -6
+          ],
+          [
+            849,
+            593
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            689,
+            -1
+          ],
+          [
+            689,
+            510
+          ],
+          [
+            711,
+            -1
+          ],
+          [
+            711,
+            510
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            306
+          ],
+          [
+            822,
+            580
+          ],
+          [
+            851,
+            306
+          ],
+          [
+            851,
+            580
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "席{",
+        "isTextline": "true",
+        "confidence": 0.312
+      },
+      {
+        "boundingBox": [
+          [
+            819,
+            257
+          ],
+          [
+            819,
+            613
+          ],
+          [
+            848,
+            257
+          ],
+          [
+            848,
+            613
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "(10",
+        "isTextline": "true",
+        "confidence": 0.465
+      },
+      {
+        "boundingBox": [
+          [
+            805,
+            259
+          ],
+          [
+            805,
+            615
+          ],
+          [
+            824,
+            259
+          ],
+          [
+            824,
+            615
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "印文|",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            789,
+            260
+          ],
+          [
+            789,
+            614
+          ],
+          [
+            810,
+            260
+          ],
+          [
+            810,
+            614
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "60円切",
+        "isTextline": "true",
+        "confidence": 0.469
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            270
+          ],
+          [
+            765,
+            615
+          ],
+          [
+            791,
+            270
+          ],
+          [
+            791,
+            615
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "22客干P",
+        "isTextline": "true",
+        "confidence": 0.487
+      },
+      {
+        "boundingBox": [
+          [
+            740,
+            270
+          ],
+          [
+            740,
+            611
+          ],
+          [
+            767,
+            270
+          ],
+          [
+            767,
+            611
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "95珍二〇",
+        "isTextline": "true",
+        "confidence": 0.504
+      },
+      {
+        "boundingBox": [
+          [
+            723,
+            264
+          ],
+          [
+            723,
+            612
+          ],
+          [
+            748,
+            264
+          ],
+          [
+            748,
+            612
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "⑧一寺",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            269
+          ],
+          [
+            718,
+            607
+          ],
+          [
+            742,
+            269
+          ],
+          [
+            742,
+            607
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "一時",
+        "isTextline": "true",
+        "confidence": 0.469
+      },
+      {
+        "boundingBox": [
+          [
+            707,
+            272
+          ],
+          [
+            707,
+            610
+          ],
+          [
+            731,
+            272
+          ],
+          [
+            731,
+            610
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "625.62.",
+        "isTextline": "true",
+        "confidence": 0.422
+      },
+      {
+        "boundingBox": [
+          [
+            689,
+            341
+          ],
+          [
+            689,
+            463
+          ],
+          [
+            715,
+            341
+          ],
+          [
+            715,
+            463
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "5不原",
+        "isTextline": "true",
+        "confidence": 0.386
+      },
+      {
+        "boundingBox": [
+          [
+            668,
+            338
+          ],
+          [
+            668,
+            363
+          ],
+          [
+            689,
+            338
+          ],
+          [
+            689,
+            363
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "特",
+        "isTextline": "true",
+        "confidence": 0.533
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            335
+          ],
+          [
+            660,
+            467
+          ],
+          [
+            690,
+            335
+          ],
+          [
+            690,
+            467
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "特石",
+        "isTextline": "true",
+        "confidence": 0.557
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 855,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/fuji-chinkyaku-hocho/page_026.jpg",
+    "img_name": "page_026.jpg"
+  }
+}

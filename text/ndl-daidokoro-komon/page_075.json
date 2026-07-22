@@ -1,0 +1,612 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            707,
+            161
+          ],
+          [
+            707,
+            176
+          ],
+          [
+            720,
+            161
+          ],
+          [
+            720,
+            176
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.312
+      },
+      {
+        "boundingBox": [
+          [
+            818,
+            207
+          ],
+          [
+            818,
+            655
+          ],
+          [
+            843,
+            207
+          ],
+          [
+            843,
+            655
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "水を取る最も便法は、小さな細長い窟のやうなものを入",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            787,
+            208
+          ],
+          [
+            787,
+            654
+          ],
+          [
+            809,
+            208
+          ],
+          [
+            809,
+            654
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "れて置いて、その中に溜つて來るのを掻い出せばよいの",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            753,
+            203
+          ],
+          [
+            753,
+            657
+          ],
+          [
+            775,
+            203
+          ],
+          [
+            775,
+            657
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "です。又物を漬ける度毎に、よく底の方から隅々まで揺",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            719,
+            208
+          ],
+          [
+            719,
+            639
+          ],
+          [
+            741,
+            208
+          ],
+          [
+            741,
+            639
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "き混ぜて、上表をならして置かないと味が變ります。",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            685,
+            217
+          ],
+          [
+            685,
+            657
+          ],
+          [
+            706,
+            217
+          ],
+          [
+            706,
+            657
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "この糖味噌の中へは、御飯の少し腐んだのとか、醤油",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            668,
+            228
+          ],
+          [
+            668,
+            283
+          ],
+          [
+            678,
+            228
+          ],
+          [
+            678,
+            283
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ちんでんぶつ",
+        "isTextline": "true",
+        "confidence": 0.335
+      },
+      {
+        "boundingBox": [
+          [
+            650,
+            207
+          ],
+          [
+            650,
+            657
+          ],
+          [
+            673,
+            207
+          ],
+          [
+            673,
+            657
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "の沈澱物とか、或は味噌漬の味噌とか若しくは爛冷しの",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            204
+          ],
+          [
+            618,
+            659
+          ],
+          [
+            641,
+            204
+          ],
+          [
+            641,
+            659
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "お酒などのやうなものを入れますと、甘くなつて味が好",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            583,
+            205
+          ],
+          [
+            583,
+            658
+          ],
+          [
+            605,
+            205
+          ],
+          [
+            605,
+            658
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "くなります。殊に新らしい中は、猶更さういふものを入",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            550,
+            203
+          ],
+          [
+            550,
+            658
+          ],
+          [
+            570,
+            203
+          ],
+          [
+            570,
+            658
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "れて、よく掻き混ぜますと、早くなれて、好い味がつく",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            368,
+            163
+          ],
+          [
+            368,
+            180
+          ],
+          [
+            383,
+            163
+          ],
+          [
+            383,
+            180
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "空",
+        "isTextline": "true",
+        "confidence": 0.358
+      },
+      {
+        "boundingBox": [
+          [
+            442,
+            439
+          ],
+          [
+            442,
+            609
+          ],
+          [
+            453,
+            439
+          ],
+          [
+            453,
+            609
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "かすづけかすかかた",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            424,
+            210
+          ],
+          [
+            424,
+            654
+          ],
+          [
+            443,
+            210
+          ],
+          [
+            443,
+            654
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ものであります。また、よく粕漬の粕を入れる方があり",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            205
+          ],
+          [
+            388,
+            650
+          ],
+          [
+            411,
+            205
+          ],
+          [
+            411,
+            650
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ますが、それは入れました當座だけ味を好くしますが、",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            353,
+            205
+          ],
+          [
+            353,
+            659
+          ],
+          [
+            379,
+            205
+          ],
+          [
+            379,
+            659
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一直きに酸敗して、糠味噌を酸くしますから餘程氣をつけ",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            320,
+            213
+          ],
+          [
+            320,
+            380
+          ],
+          [
+            337,
+            213
+          ],
+          [
+            337,
+            380
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "なければなりません。",
+        "isTextline": "true",
+        "confidence": 0.745
+      },
+      {
+        "boundingBox": [
+          [
+            316,
+            163
+          ],
+          [
+            316,
+            181
+          ],
+          [
+            331,
+            163
+          ],
+          [
+            331,
+            181
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.391
+      },
+      {
+        "boundingBox": [
+          [
+            285,
+            232
+          ],
+          [
+            285,
+            657
+          ],
+          [
+            308,
+            232
+          ],
+          [
+            308,
+            657
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "一體どうすれば糠味噌の味を一年中好くして居ること",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            262,
+            164
+          ],
+          [
+            262,
+            181
+          ],
+          [
+            276,
+            164
+          ],
+          [
+            276,
+            181
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.308
+      },
+      {
+        "boundingBox": [
+          [
+            250,
+            209
+          ],
+          [
+            250,
+            661
+          ],
+          [
+            273,
+            209
+          ],
+          [
+            273,
+            661
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "が出來るかと申しますと、新らしい中は猶更のことです",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            208
+          ],
+          [
+            216,
+            662
+          ],
+          [
+            240,
+            208
+          ],
+          [
+            240,
+            662
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "が、古くなつても毎日よく底の方まで手を入れて、充分",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            182,
+            210
+          ],
+          [
+            182,
+            664
+          ],
+          [
+            206,
+            210
+          ],
+          [
+            206,
+            664
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "に掻き廻して置くことを怠らなかつたならば、決して味",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            213
+          ],
+          [
+            149,
+            526
+          ],
+          [
+            169,
+            213
+          ],
+          [
+            169,
+            526
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "の變るやうなことは無いのであります。",
+        "isTextline": "true",
+        "confidence": 0.838
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_075.jpg",
+    "img_name": "page_075.jpg"
+  }
+}

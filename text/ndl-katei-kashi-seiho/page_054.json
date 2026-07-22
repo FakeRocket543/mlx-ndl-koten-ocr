@@ -1,0 +1,587 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3124,
+            729
+          ],
+          [
+            3124,
+            2554
+          ],
+          [
+            3196,
+            729
+          ],
+          [
+            3196,
+            2554
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "枚を重ね抱合せ尚一度麺棒を転ばし壱分五厘均一位の厚サと為し白",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            3030,
+            744
+          ],
+          [
+            3030,
+            2561
+          ],
+          [
+            3102,
+            744
+          ],
+          [
+            3102,
+            2561
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "地を上向にし其上に白鉛棒を載せ飴壹杯にぐるりと捲附け卷餘は切",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2937,
+            721
+          ],
+          [
+            2937,
+            2569
+          ],
+          [
+            3009,
+            721
+          ],
+          [
+            3009,
+            2569
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "除け続目を能く附合し其一端を斜に断ち横に箆腹で筋を押凹ませ節",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2845,
+            712
+          ],
+          [
+            2845,
+            2571
+          ],
+          [
+            2918,
+            712
+          ],
+          [
+            2918,
+            2571
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "と為し上面に寒天糖汁を刷毛で塗引き漆塗板上に列べ冷し固め後雲",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            2757,
+            704
+          ],
+          [
+            2757,
+            2311
+          ],
+          [
+            2824,
+            704
+          ],
+          [
+            2824,
+            2311
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "平製の三枚か五枚重ねの笹葉を節に載せ附け飾り用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            2590,
+            647
+          ],
+          [
+            2590,
+            685
+          ],
+          [
+            2626,
+            647
+          ],
+          [
+            2626,
+            685
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "子",
+        "isTextline": "true",
+        "confidence": 0.403
+      },
+      {
+        "boundingBox": [
+          [
+            2680,
+            645
+          ],
+          [
+            2680,
+            685
+          ],
+          [
+            2719,
+            645
+          ],
+          [
+            2719,
+            685
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "二",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            2624,
+            1128
+          ],
+          [
+            2624,
+            1362
+          ],
+          [
+            2684,
+            1128
+          ],
+          [
+            2684,
+            1362
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "裏梅",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            2472,
+            713
+          ],
+          [
+            2472,
+            2563
+          ],
+          [
+            2542,
+            713
+          ],
+          [
+            2542,
+            2563
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "是は薄紅地煉切鍋種を上皮とし中に御膳箔玉を徐々と押詰入れ底を",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            2380,
+            733
+          ],
+          [
+            2380,
+            2550
+          ],
+          [
+            2450,
+            733
+          ],
+          [
+            2450,
+            2550
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "寄せ括り囲め稍押平め更に右の人差指腹で五辨に押出し辨端に圓身",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            2291,
+            725
+          ],
+          [
+            2291,
+            2561
+          ],
+          [
+            2362,
+            725
+          ],
+          [
+            2362,
+            2561
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "を持たせ格好良く為し尚一辨毎に箆腹で筋を押凹ませ後其真中に紅",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            2202,
+            737
+          ],
+          [
+            2202,
+            2394
+          ],
+          [
+            2269,
+            737
+          ],
+          [
+            2269,
+            2394
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "空色地と緑色の煉切箔を抱合せ帯葉を造り載せ附け飾るべし",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            1751,
+            1129
+          ],
+          [
+            1751,
+            1370
+          ],
+          [
+            1825,
+            1129
+          ],
+          [
+            1825,
+            1370
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "常磐",
+        "isTextline": "true",
+        "confidence": 0.701
+      },
+      {
+        "boundingBox": [
+          [
+            1588,
+            724
+          ],
+          [
+            1588,
+            2579
+          ],
+          [
+            1667,
+            724
+          ],
+          [
+            1667,
+            2579
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "是は練ズミと練青色を交合し緑色に染めし煉切飴種を拵へ上皮とし",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            1496,
+            748
+          ],
+          [
+            1496,
+            2565
+          ],
+          [
+            1575,
+            748
+          ],
+          [
+            1575,
+            2565
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "掌て薄く押延べ其中に後膳館玉を入れ徐々と押詰め底を寄せ括り次",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            1400,
+            727
+          ],
+          [
+            1400,
+            2581
+          ],
+          [
+            1481,
+            727
+          ],
+          [
+            1481,
+            2581
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "に細長く轉ばし延ばし更に雨手の拇指と人差指腹を以て中央を大き",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            1308,
+            730
+          ],
+          [
+            1308,
+            2565
+          ],
+          [
+            1383,
+            730
+          ],
+          [
+            1383,
+            2565
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "く兩端を稍小さく三片に摘み出し内向に反身を附け三階仮形に擬し",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            1218,
+            723
+          ],
+          [
+            1218,
+            2223
+          ],
+          [
+            1288,
+            723
+          ],
+          [
+            1288,
+            2223
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "後一片に一筋宛箆腹で押し三又の線を引附け飾るべし",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            1120,
+            660
+          ],
+          [
+            1120,
+            723
+          ],
+          [
+            1166,
+            660
+          ],
+          [
+            1166,
+            723
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "製{",
+        "isTextline": "true",
+        "confidence": 0.302
+      },
+      {
+        "boundingBox": [
+          [
+            1082,
+            1145
+          ],
+          [
+            1082,
+            1452
+          ],
+          [
+            1145,
+            1145
+          ],
+          [
+            1145,
+            1452
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "山吹金頓",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            940,
+            724
+          ],
+          [
+            940,
+            2586
+          ],
+          [
+            1012,
+            724
+          ],
+          [
+            1012,
+            2586
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一其原料調合分量一茹長薯漉肉五拾匁二黄金粉少許三粗目糖",
+        "isTextline": "true",
+        "confidence": 0.652
+      },
+      {
+        "boundingBox": [
+          [
+            843,
+            812
+          ],
+          [
+            843,
+            1792
+          ],
+          [
+            905,
+            812
+          ],
+          [
+            905,
+            1792
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "二拾五匁、外に並白餡玉を用意すべし",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            748,
+            658
+          ],
+          [
+            748,
+            2576
+          ],
+          [
+            821,
+            658
+          ],
+          [
+            821,
+            2576
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "m先づ長薯の上皮を剥き壹夜清水に漬け悪水抜し細かく切り土鍋に投",
+        "isTextline": "true",
+        "confidence": 0.74
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_054.jpg",
+    "img_name": "page_054.jpg"
+  }
+}

@@ -1,0 +1,887 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3432,
+            400
+          ],
+          [
+            3432,
+            2722
+          ],
+          [
+            3484,
+            400
+          ],
+          [
+            3484,
+            2722
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一〇、〇、、、、〇〇〇、〇〇、、、〇、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇、、、、、〇、、、〇〇、〇〇、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇〇〇〇〇",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            3170,
+            769
+          ],
+          [
+            3170,
+            2585
+          ],
+          [
+            3252,
+            769
+          ],
+          [
+            3252,
+            2585
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白並飴百五拾匁",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            3075,
+            801
+          ],
+          [
+            3075,
+            2580
+          ],
+          [
+            3153,
+            801
+          ],
+          [
+            3153,
+            2580
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "拾匁四黄金粉少々五玉子二個六微塵粉拾匁七重炭酸壹分",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            3005,
+            841
+          ],
+          [
+            3005,
+            958
+          ],
+          [
+            3060,
+            841
+          ],
+          [
+            3060,
+            958
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "目程",
+        "isTextline": "true",
+        "confidence": 0.716
+      },
+      {
+        "boundingBox": [
+          [
+            2935,
+            676
+          ],
+          [
+            2935,
+            718
+          ],
+          [
+            2970,
+            676
+          ],
+          [
+            2970,
+            718
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "家",
+        "isTextline": "true",
+        "confidence": 0.332
+      },
+      {
+        "boundingBox": [
+          [
+            2840,
+            675
+          ],
+          [
+            2840,
+            718
+          ],
+          [
+            2879,
+            675
+          ],
+          [
+            2879,
+            718
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "庭",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            2746,
+            674
+          ],
+          [
+            2746,
+            719
+          ],
+          [
+            2783,
+            674
+          ],
+          [
+            2783,
+            719
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.331
+      },
+      {
+        "boundingBox": [
+          [
+            2650,
+            672
+          ],
+          [
+            2650,
+            716
+          ],
+          [
+            2689,
+            672
+          ],
+          [
+            2689,
+            716
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "子",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            2894,
+            763
+          ],
+          [
+            2894,
+            2581
+          ],
+          [
+            2971,
+            763
+          ],
+          [
+            2971,
+            2581
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "是は先づ琺瑯塗鍋中に前記分量の白並餡と砂糖を投じ更に黄金粉を",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            2796,
+            761
+          ],
+          [
+            2796,
+            2576
+          ],
+          [
+            2874,
+            761
+          ],
+          [
+            2874,
+            2576
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "少許入れ七輪強火に掛け杓子で絶へず掻交ぜ練返し燃付せぬ様堅く",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            2706,
+            762
+          ],
+          [
+            2706,
+            2579
+          ],
+          [
+            2783,
+            762
+          ],
+          [
+            2783,
+            2579
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "練り次に水飴を投じ練合し火を去り前記の玉子を割落し手早く混ぜ",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            2614,
+            756
+          ],
+          [
+            2614,
+            2579
+          ],
+          [
+            2690,
+            756
+          ],
+          [
+            2690,
+            2579
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "練合し再び弱火に当て練り返へし堅く為し火を去り鍋中に擴げ延べ",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            2521,
+            758
+          ],
+          [
+            2521,
+            2576
+          ],
+          [
+            2598,
+            758
+          ],
+          [
+            2598,
+            2576
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "充分熱気を発散し後其中に記述の微塵粉と炭酸粉を篩漉入れ手頭で",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            2428,
+            738
+          ],
+          [
+            2428,
+            2589
+          ],
+          [
+            2506,
+            738
+          ],
+          [
+            2506,
+            2589
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "充分揉練混ぜ合し濡板上に揚げ暫時掌で折返してつち捏ね闘く切分",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            2336,
+            751
+          ],
+          [
+            2336,
+            2579
+          ],
+          [
+            2410,
+            751
+          ],
+          [
+            2410,
+            2579
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "け次に雲中に浮出の月形を彫刻せる木型面に載せ薄手に押平め型を",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            2243,
+            737
+          ],
+          [
+            2243,
+            2588
+          ],
+          [
+            2320,
+            737
+          ],
+          [
+            2320,
+            2588
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "裏返し叩き落し抜取り例の胡麻油を少々塗布したる鉄板鍋面に間を",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            2149,
+            736
+          ],
+          [
+            2149,
+            2583
+          ],
+          [
+            2227,
+            736
+          ],
+          [
+            2227,
+            2583
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "稍離して列べ入れ其儘前記粟焼饅頭より尚一層高熱度の火蓋内に差",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            1742,
+            743
+          ],
+          [
+            1742,
+            2561
+          ],
+          [
+            1814,
+            743
+          ],
+          [
+            1814,
+            2561
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "込み出入口を閉ぢ暫時油断なく焼膨脹し表裏に稈良く焼色を着けて",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            1657,
+            730
+          ],
+          [
+            1657,
+            2572
+          ],
+          [
+            1732,
+            730
+          ],
+          [
+            1732,
+            2572
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "引出し一寸冷し直に金箆で掬ひ取り葭簀上に列べ冷し後箱に詰め蓋",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            1562,
+            736
+          ],
+          [
+            1562,
+            2268
+          ],
+          [
+            1632,
+            736
+          ],
+          [
+            1632,
+            2268
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "を被せ一日間程置き柔やかに戻して食用する方風味床し",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            1464,
+            660
+          ],
+          [
+            1464,
+            709
+          ],
+          [
+            1508,
+            660
+          ],
+          [
+            1508,
+            709
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "火",
+        "isTextline": "true",
+        "confidence": 0.374
+      },
+      {
+        "boundingBox": [
+          [
+            1390,
+            658
+          ],
+          [
+            1390,
+            716
+          ],
+          [
+            1435,
+            658
+          ],
+          [
+            1435,
+            716
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "盖",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            1412,
+            1138
+          ],
+          [
+            1412,
+            1449
+          ],
+          [
+            1478,
+            1138
+          ],
+          [
+            1478,
+            1449
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "滋養房留",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            1312,
+            661
+          ],
+          [
+            1312,
+            713
+          ],
+          [
+            1353,
+            661
+          ],
+          [
+            1353,
+            713
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "焼",
+        "isTextline": "true",
+        "confidence": 0.351
+      },
+      {
+        "boundingBox": [
+          [
+            1238,
+            662
+          ],
+          [
+            1238,
+            710
+          ],
+          [
+            1280,
+            662
+          ],
+          [
+            1280,
+            710
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "物",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            1154,
+            662
+          ],
+          [
+            1154,
+            714
+          ],
+          [
+            1198,
+            662
+          ],
+          [
+            1198,
+            714
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "類{",
+        "isTextline": "true",
+        "confidence": 0.438
+      },
+      {
+        "boundingBox": [
+          [
+            1077,
+            661
+          ],
+          [
+            1077,
+            715
+          ],
+          [
+            1121,
+            661
+          ],
+          [
+            1121,
+            715
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.46
+      },
+      {
+        "boundingBox": [
+          [
+            1279,
+            741
+          ],
+          [
+            1279,
+            2580
+          ],
+          [
+            1355,
+            741
+          ],
+          [
+            1355,
+            2580
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一其原料調合分量白砂糖四拾五匁玉子蛋白泡汁二勺分三勺分三勺",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            1186,
+            815
+          ],
+          [
+            1186,
+            1854
+          ],
+          [
+            1248,
+            815
+          ],
+          [
+            1248,
+            1854
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "イスパタ薬粉五分目四片粟粉八拾匁",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            1091,
+            759
+          ],
+          [
+            1091,
+            2583
+          ],
+          [
+            1170,
+            759
+          ],
+          [
+            1170,
+            2583
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "先づ鉢内に前記分量の塊なき白砂糖を投じ次に別鉢で玉子白身二勺",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            999,
+            733
+          ],
+          [
+            999,
+            2575
+          ],
+          [
+            1077,
+            733
+          ],
+          [
+            1077,
+            2575
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "を箸先て揺廻し堅く白泡に立殖やし砂糖内に入れ摺交ぜ合し、後片栗",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            904,
+            725
+          ],
+          [
+            904,
+            2569
+          ],
+          [
+            984,
+            725
+          ],
+          [
+            984,
+            2569
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "粉とイスパタ薬粉を毛篩で漉入れ手頭で折返し堅く捏ね固め板上に",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            812,
+            719
+          ],
+          [
+            812,
+            2583
+          ],
+          [
+            891,
+            719
+          ],
+          [
+            891,
+            2583
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "揚げ細くげ出し延ばし庖丁を以て小さく霰に切離し更に掌で丸め例",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            680
+          ],
+          [
+            718,
+            2592
+          ],
+          [
+            800,
+            680
+          ],
+          [
+            800,
+            2592
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "の胡麻油を塗敷し鉄板鍋面に密接せぬ様に離し列べ上面に刷毛に清",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            498,
+            361
+          ],
+          [
+            498,
+            535
+          ],
+          [
+            517,
+            361
+          ],
+          [
+            517,
+            535
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.303
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_086.jpg",
+    "img_name": "page_086.jpg"
+  }
+}

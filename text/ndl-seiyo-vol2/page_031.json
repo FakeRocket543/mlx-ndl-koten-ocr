@@ -1,0 +1,437 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2803,
+            925
+          ],
+          [
+            2803,
+            2394
+          ],
+          [
+            2905,
+            925
+          ],
+          [
+            2905,
+            2394
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "灌ギ第二魚ノ羹汁凡一合ヲ加ヘ第三ニ小菱",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            2650,
+            923
+          ],
+          [
+            2650,
+            2399
+          ],
+          [
+            2762,
+            923
+          ],
+          [
+            2762,
+            2399
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "粉大一半匙ヲ水少許ヲ以テ溶解セシメ小時",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            2509,
+            917
+          ],
+          [
+            2509,
+            2393
+          ],
+          [
+            2615,
+            917
+          ],
+          [
+            2615,
+            2393
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "問烹ルベシ然レ然レ魚ニ大小アリ宜ク此量ニ",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            2373,
+            936
+          ],
+          [
+            2373,
+            1216
+          ],
+          [
+            2452,
+            936
+          ],
+          [
+            2452,
+            1216
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "準フヘシ",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            2222,
+            852
+          ],
+          [
+            2222,
+            2412
+          ],
+          [
+            2339,
+            852
+          ],
+          [
+            2339,
+            2412
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "○牛酪ヲ溶解セシメ他物ヲ加ヘズンテ用ユル",
+        "isTextline": "true",
+        "confidence": 0.711
+      },
+      {
+        "boundingBox": [
+          [
+            2085,
+            944
+          ],
+          [
+            2085,
+            1181
+          ],
+          [
+            2142,
+            944
+          ],
+          [
+            2142,
+            1181
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ヿアリ",
+        "isTextline": "true",
+        "confidence": 0.537
+      },
+      {
+        "boundingBox": [
+          [
+            1941,
+            872
+          ],
+          [
+            1941,
+            2427
+          ],
+          [
+            2050,
+            872
+          ],
+          [
+            2050,
+            2427
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○焙タル牛又ハ鳥ニハ零タレタル汁ヘ湯少許",
+        "isTextline": "true",
+        "confidence": 0.72
+      },
+      {
+        "boundingBox": [
+          [
+            1937,
+            2171
+          ],
+          [
+            1937,
+            2380
+          ],
+          [
+            1973,
+            2171
+          ],
+          [
+            1973,
+            2380
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ユスコレバカリ",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            1470,
+            956
+          ],
+          [
+            1470,
+            2008
+          ],
+          [
+            1546,
+            956
+          ],
+          [
+            1546,
+            2008
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ヲ加ヘテ用ユヘシ羊モ之ニ同シ",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            1319,
+            877
+          ],
+          [
+            1319,
+            2437
+          ],
+          [
+            1419,
+            877
+          ],
+          [
+            1419,
+            2437
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○「カレー」ノ製法ハ葱一茎生姜半箇蒜少許ヲ細",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            1176,
+            924
+          ],
+          [
+            1176,
+            2413
+          ],
+          [
+            1274,
+            924
+          ],
+          [
+            1274,
+            2413
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一末ニシ牛酪大一匙ヲ以テ煎リ水一合五タヲ",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            1034,
+            929
+          ],
+          [
+            1034,
+            2430
+          ],
+          [
+            1135,
+            929
+          ],
+          [
+            1135,
+            2430
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "加ヘ鶏、海老、鯛、蠣赤蛙等ノモノヲ入テ能ク者、",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            898,
+            921
+          ],
+          [
+            898,
+            2433
+          ],
+          [
+            995,
+            921
+          ],
+          [
+            995,
+            2433
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "後ニ「カレー」ノ粉小一匙ヲ入煮ルヿ西洋一字",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            753,
+            929
+          ],
+          [
+            753,
+            2418
+          ],
+          [
+            850,
+            929
+          ],
+          [
+            850,
+            2418
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "間已ニ熟シタルトモ塩ニ加ヘ又小菱粉大匙二",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            941
+          ],
+          [
+            612,
+            1858
+          ],
+          [
+            692,
+            941
+          ],
+          [
+            692,
+            1858
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ツヲ水ニテ解キテ入ルベシ",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            480,
+            1142
+          ],
+          [
+            480,
+            1355
+          ],
+          [
+            536,
+            1142
+          ],
+          [
+            536,
+            1355
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.408
+      },
+      {
+        "boundingBox": [
+          [
+            378,
+            111
+          ],
+          [
+            378,
+            2417
+          ],
+          [
+            423,
+            111
+          ],
+          [
+            423,
+            2417
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一一一一",
+        "isTextline": "true",
+        "confidence": 0.304
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_031.jpg",
+    "img_name": "page_031.jpg"
+  }
+}

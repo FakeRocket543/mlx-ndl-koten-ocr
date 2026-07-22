@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            837,
+            220
+          ],
+          [
+            837,
+            310
+          ],
+          [
+            846,
+            220
+          ],
+          [
+            846,
+            310
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "・操作食物調理説",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            841,
+            581
+          ],
+          [
+            841,
+            617
+          ],
+          [
+            849,
+            581
+          ],
+          [
+            849,
+            617
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一百一",
+        "isTextline": "true",
+        "confidence": 0.394
+      },
+      {
+        "boundingBox": [
+          [
+            813,
+            161
+          ],
+          [
+            813,
+            404
+          ],
+          [
+            828,
+            161
+          ],
+          [
+            828,
+            404
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一七六、五人豆粉一一〇、二人、",
+        "isTextline": "true",
+        "confidence": 0.76
+      },
+      {
+        "boundingBox": [
+          [
+            786,
+            166
+          ],
+          [
+            786,
+            673
+          ],
+          [
+            804,
+            166
+          ],
+          [
+            804,
+            673
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "オヅペン、ハイム氏は研究の結果小兒生後一ケ年間の乳量を左の",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            758,
+            163
+          ],
+          [
+            758,
+            275
+          ],
+          [
+            772,
+            163
+          ],
+          [
+            772,
+            275
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "如く定めたり",
+        "isTextline": "true",
+        "confidence": 0.759
+      },
+      {
+        "boundingBox": [
+          [
+            730,
+            197
+          ],
+          [
+            730,
+            671
+          ],
+          [
+            748,
+            197
+          ],
+          [
+            748,
+            671
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "生後一週間より二ケ月間二時間毎に乳量三〇、〇瓦よ",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            711,
+            346
+          ],
+          [
+            711,
+            455
+          ],
+          [
+            721,
+            346
+          ],
+          [
+            721,
+            455
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "十瓦ハ大凡二匁五分",
+        "isTextline": "true",
+        "confidence": 0.672
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            202
+          ],
+          [
+            703,
+            344
+          ],
+          [
+            717,
+            202
+          ],
+          [
+            717,
+            344
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "り七五瓦一日十回",
+        "isTextline": "true",
+        "confidence": 0.377
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            345
+          ],
+          [
+            703,
+            447
+          ],
+          [
+            712,
+            345
+          ],
+          [
+            712,
+            447
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "二百五ハ大凡一合",
+        "isTextline": "true",
+        "confidence": 0.562
+      },
+      {
+        "boundingBox": [
+          [
+            675,
+            193
+          ],
+          [
+            675,
+            679
+          ],
+          [
+            692,
+            193
+          ],
+          [
+            692,
+            679
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "二ヶ月半より三ヶ月まで二時半毎に一回量九十瓦より",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            647,
+            199
+          ],
+          [
+            647,
+            403
+          ],
+          [
+            662,
+            199
+          ],
+          [
+            662,
+            403
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "百〇五瓦まで一日八九回",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            619,
+            200
+          ],
+          [
+            619,
+            672
+          ],
+          [
+            636,
+            200
+          ],
+          [
+            636,
+            672
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "四ヶ月より七ヶ月まで三時間毎に一回量百二十四五よ",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            593,
+            200
+          ],
+          [
+            593,
+            437
+          ],
+          [
+            608,
+            200
+          ],
+          [
+            608,
+            437
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "り百九十五瓦まで一日六七回",
+        "isTextline": "true",
+        "confidence": 0.775
+      },
+      {
+        "boundingBox": [
+          [
+            564,
+            197
+          ],
+          [
+            564,
+            672
+          ],
+          [
+            583,
+            197
+          ],
+          [
+            583,
+            672
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "八ヶ月より十二ヶ月まで三時半毎に一回量二百十五より",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            538,
+            197
+          ],
+          [
+            538,
+            426
+          ],
+          [
+            553,
+            197
+          ],
+          [
+            553,
+            426
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "二百七十瓦まで一日五六回",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            495,
+            164
+          ],
+          [
+            495,
+            669
+          ],
+          [
+            514,
+            164
+          ],
+          [
+            514,
+            669
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "さりながら此表は西洋人の定め故日本人には少く多きが故に斟",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            467,
+            158
+          ],
+          [
+            467,
+            673
+          ],
+          [
+            487,
+            158
+          ],
+          [
+            487,
+            673
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "酌を加へて與ふべし西洋の初生兒は躰重平均三、二基瓦「一基瓦は",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            440,
+            159
+          ],
+          [
+            440,
+            674
+          ],
+          [
+            460,
+            159
+          ],
+          [
+            460,
+            674
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "千瓦にて大凡二百五十匁)にて日本小児は平均三、〇基瓦なり西洋",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            412,
+            163
+          ],
+          [
+            412,
+            672
+          ],
+          [
+            432,
+            163
+          ],
+          [
+            432,
+            672
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "初生兒は其養量水分を除けば大凡蛋白質二十四瓦脂肪四十瓦乳",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            385,
+            162
+          ],
+          [
+            385,
+            657
+          ],
+          [
+            404,
+            162
+          ],
+          [
+            404,
+            657
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "糖六十四瓦合計百二十八瓦を要し日本初生兒は蛋白二十二、五",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            357,
+            158
+          ],
+          [
+            357,
+            671
+          ],
+          [
+            377,
+            158
+          ],
+          [
+            377,
+            671
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "脂肪三十七、五瓦乳糖六十瓦合計百二十瓦なれども蛋白分日本乳",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            163
+          ],
+          [
+            330,
+            668
+          ],
+          [
+            349,
+            163
+          ],
+          [
+            349,
+            668
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "に少きが故に乳糖に換へ七十八、四五にて足れり躰量一基瓦に付",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            304,
+            163
+          ],
+          [
+            304,
+            362
+          ],
+          [
+            319,
+            163
+          ],
+          [
+            319,
+            362
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "き一日の養量四十瓦なり",
+        "isTextline": "true",
+        "confidence": 0.719
+      },
+      {
+        "boundingBox": [
+          [
+            274,
+            165
+          ],
+          [
+            274,
+            667
+          ],
+          [
+            293,
+            165
+          ],
+          [
+            293,
+            667
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "然れども右の如き正確なることは牛乳の外に實際行はれ難きこ",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            246,
+            161
+          ],
+          [
+            246,
+            674
+          ],
+          [
+            266,
+            161
+          ],
+          [
+            266,
+            674
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "と多ければ嬰児の極空腹に至りたるときを見計ひ此を標準とし",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            219,
+            161
+          ],
+          [
+            219,
+            671
+          ],
+          [
+            238,
+            161
+          ],
+          [
+            238,
+            671
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "て與れば誤ることなし或生母は兒の泣毎に乳を與ふるものあり",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            201,
+            222
+          ],
+          [
+            201,
+            296
+          ],
+          [
+            211,
+            222
+          ],
+          [
+            211,
+            296
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "小兒監督監督監督",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            203,
+            580
+          ],
+          [
+            203,
+            615
+          ],
+          [
+            212,
+            580
+          ],
+          [
+            212,
+            615
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "百三十三",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            136,
+            35
+          ],
+          [
+            136,
+            715
+          ],
+          [
+            152,
+            35
+          ],
+          [
+            152,
+            715
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.508
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_079.jpg",
+    "img_name": "page_079.jpg"
+  }
+}

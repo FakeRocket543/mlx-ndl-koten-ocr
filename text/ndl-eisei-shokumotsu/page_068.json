@@ -1,0 +1,1012 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            892,
+            25
+          ],
+          [
+            892,
+            726
+          ],
+          [
+            909,
+            25
+          ],
+          [
+            909,
+            726
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.466
+      },
+      {
+        "boundingBox": [
+          [
+            840,
+            230
+          ],
+          [
+            840,
+            317
+          ],
+          [
+            849,
+            230
+          ],
+          [
+            849,
+            317
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "衛生食物調理法",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            817,
+            173
+          ],
+          [
+            817,
+            525
+          ],
+          [
+            832,
+            173
+          ],
+          [
+            832,
+            525
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "○林檎のせんせんに切り砂糖又は梅肉すりて利とる",
+        "isTextline": "true",
+        "confidence": 0.615
+      },
+      {
+        "boundingBox": [
+          [
+            814,
+            171
+          ],
+          [
+            814,
+            279
+          ],
+          [
+            830,
+            171
+          ],
+          [
+            830,
+            279
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○林檎のせん",
+        "isTextline": "true",
+        "confidence": 0.312
+      },
+      {
+        "boundingBox": [
+          [
+            796,
+            293
+          ],
+          [
+            796,
+            675
+          ],
+          [
+            811,
+            293
+          ],
+          [
+            811,
+            675
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "袖子を二つに割り種子を去り半月に切りて井に入れ沸湯を充分",
+        "isTextline": "true",
+        "confidence": 0.745
+      },
+      {
+        "boundingBox": [
+          [
+            784,
+            172
+          ],
+          [
+            784,
+            280
+          ],
+          [
+            801,
+            172
+          ],
+          [
+            801,
+            280
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○柚子の朧月。",
+        "isTextline": "true",
+        "confidence": 0.646
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            292
+          ],
+          [
+            775,
+            676
+          ],
+          [
+            789,
+            292
+          ],
+          [
+            789,
+            676
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "注け暫く置き白砂糖をかけて再ひ湯を注け盃を爲し置けば砂糖",
+        "isTextline": "true",
+        "confidence": 0.709
+      },
+      {
+        "boundingBox": [
+          [
+            753,
+            176
+          ],
+          [
+            753,
+            464
+          ],
+          [
+            767,
+            176
+          ],
+          [
+            767,
+            464
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "は溶て汁となる柚子を皿に入れ此汁を注ける",
+        "isTextline": "true",
+        "confidence": 0.769
+      },
+      {
+        "boundingBox": [
+          [
+            732,
+            174
+          ],
+          [
+            732,
+            675
+          ],
+          [
+            747,
+            174
+          ],
+          [
+            747,
+            675
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ーユニュン梅肉を皮と共に酸き白砂糖を入れ擂りて塩漬の紫蒸蒸業を細に刻み混",
+        "isTextline": "true",
+        "confidence": 0.62
+      },
+      {
+        "boundingBox": [
+          [
+            721,
+            173
+          ],
+          [
+            721,
+            244
+          ],
+          [
+            738,
+            173
+          ],
+          [
+            738,
+            244
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○更紗梅",
+        "isTextline": "true",
+        "confidence": 0.744
+      },
+      {
+        "boundingBox": [
+          [
+            712,
+            267
+          ],
+          [
+            712,
+            321
+          ],
+          [
+            721,
+            267
+          ],
+          [
+            721,
+            321
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "せるなり",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            689,
+            304
+          ],
+          [
+            689,
+            670
+          ],
+          [
+            704,
+            304
+          ],
+          [
+            704,
+            670
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "更紗梅の如く爲し紫蘇を入れず別に山葵を摺り花がつをと共",
+        "isTextline": "true",
+        "confidence": 0.664
+      },
+      {
+        "boundingBox": [
+          [
+            678,
+            171
+          ],
+          [
+            678,
+            286
+          ],
+          [
+            694,
+            171
+          ],
+          [
+            694,
+            286
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○花鰹にしぎゝ",
+        "isTextline": "true",
+        "confidence": 0.514
+      },
+      {
+        "boundingBox": [
+          [
+            675,
+            157
+          ],
+          [
+            675,
+            663
+          ],
+          [
+            692,
+            157
+          ],
+          [
+            692,
+            663
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○花鯛にしき、赤葉、",
+        "isTextline": "true",
+        "confidence": 0.409
+      },
+      {
+        "boundingBox": [
+          [
+            668,
+            304
+          ],
+          [
+            668,
+            674
+          ],
+          [
+            682,
+            304
+          ],
+          [
+            682,
+            674
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "に梅肉に混ぜ醤油を加へ沸湯を入れて吸物又は皿に盛りて取",
+        "isTextline": "true",
+        "confidence": 0.767
+      },
+      {
+        "boundingBox": [
+          [
+            648,
+            186
+          ],
+          [
+            648,
+            227
+          ],
+          [
+            658,
+            186
+          ],
+          [
+            658,
+            227
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "呑とす",
+        "isTextline": "true",
+        "confidence": 0.623
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            172
+          ],
+          [
+            612,
+            244
+          ],
+          [
+            630,
+            172
+          ],
+          [
+            630,
+            244
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "○奴豆腐",
+        "isTextline": "true",
+        "confidence": 0.712
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            256
+          ],
+          [
+            625,
+            678
+          ],
+          [
+            639,
+            256
+          ],
+          [
+            639,
+            678
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "之れは生の儘にては食傷することあり必ずざつと煮て煮奴と為すか",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            603,
+            261
+          ],
+          [
+            603,
+            674
+          ],
+          [
+            618,
+            261
+          ],
+          [
+            618,
+            674
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "又は沸湯を注け暫く乾き湯を捨て冷水に入れ食すべし切り方発の目",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            579,
+            163
+          ],
+          [
+            579,
+            607
+          ],
+          [
+            596,
+            163
+          ],
+          [
+            596,
+            607
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "○摺流し豆腐豆腐に葛粉を入すり煮立ちたる味噌汁に流込むなり",
+        "isTextline": "true",
+        "confidence": 0.779
+      },
+      {
+        "boundingBox": [
+          [
+            560,
+            278
+          ],
+          [
+            560,
+            674
+          ],
+          [
+            574,
+            278
+          ],
+          [
+            574,
+            674
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "豆腐を布巾に包み搾りすりて又布に包み沸湯にて煮たる後、吸物仕",
+        "isTextline": "true",
+        "confidence": 0.681
+      },
+      {
+        "boundingBox": [
+          [
+            549,
+            171
+          ],
+          [
+            549,
+            263
+          ],
+          [
+            566,
+            171
+          ],
+          [
+            566,
+            263
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○包み豆腐",
+        "isTextline": "true",
+        "confidence": 0.696
+      },
+      {
+        "boundingBox": [
+          [
+            540,
+            278
+          ],
+          [
+            540,
+            457
+          ],
+          [
+            552,
+            278
+          ],
+          [
+            552,
+            457
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "立とし奇菜。三つ葉など取合す。",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            492,
+            172
+          ],
+          [
+            492,
+            246
+          ],
+          [
+            507,
+            172
+          ],
+          [
+            507,
+            246
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "○霰豆腐",
+        "isTextline": "true",
+        "confidence": 0.658
+      },
+      {
+        "boundingBox": [
+          [
+            498,
+            266
+          ],
+          [
+            498,
+            673
+          ],
+          [
+            514,
+            266
+          ],
+          [
+            514,
+            673
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "大根おろし四分豆腐六分を混ぜ布にて擦りすりまぜ沸湯に入れば能",
+        "isTextline": "true",
+        "confidence": 0.743
+      },
+      {
+        "boundingBox": [
+          [
+            476,
+            267
+          ],
+          [
+            476,
+            672
+          ],
+          [
+            492,
+            267
+          ],
+          [
+            492,
+            672
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "くよるなり金杓子にて掬へ椀に盛り注け醤油とし海苔など添ふべし",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            456,
+            166
+          ],
+          [
+            456,
+            616
+          ],
+          [
+            473,
+            166
+          ],
+          [
+            473,
+            616
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "○豆腐揚ぶかし適宜に切りざつと油成りして水に入油を去るべし",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            425,
+            118
+          ],
+          [
+            425,
+            158
+          ],
+          [
+            437,
+            118
+          ],
+          [
+            437,
+            158
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "大臣の答",
+        "isTextline": "true",
+        "confidence": 0.401
+      },
+      {
+        "boundingBox": [
+          [
+            421,
+            259
+          ],
+          [
+            421,
+            440
+          ],
+          [
+            439,
+            259
+          ],
+          [
+            439,
+            440
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "二五人體營養の事",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            420,
+            325
+          ],
+          [
+            420,
+            436
+          ],
+          [
+            441,
+            325
+          ],
+          [
+            441,
+            436
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "人體營養の事",
+        "isTextline": "true",
+        "confidence": 0.431
+      },
+      {
+        "boundingBox": [
+          [
+            383,
+            171
+          ],
+          [
+            383,
+            666
+          ],
+          [
+            403,
+            171
+          ],
+          [
+            403,
+            666
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "此章に記す所のものは衛生調理上最も必要の事柄なれば少し高",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            170
+          ],
+          [
+            355,
+            667
+          ],
+          [
+            376,
+            170
+          ],
+          [
+            376,
+            667
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "尚に渉るの嫌あれども抂ても記さねばならぬ事共なり人々繰り",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            332,
+            166
+          ],
+          [
+            332,
+            401
+          ],
+          [
+            349,
+            166
+          ],
+          [
+            349,
+            401
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "返しよく読みて会得せられよ",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            302,
+            170
+          ],
+          [
+            302,
+            666
+          ],
+          [
+            322,
+            170
+          ],
+          [
+            322,
+            666
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "人飢れば食し渇すれは飲む、こは自然の理りにて體中養分と水分",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            274,
+            169
+          ],
+          [
+            274,
+            664
+          ],
+          [
+            295,
+            169
+          ],
+          [
+            295,
+            664
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "の欠乏を訴るなり之を補はざれば速には死するなるべし犬猫の",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            249,
+            161
+          ],
+          [
+            249,
+            667
+          ],
+          [
+            269,
+            161
+          ],
+          [
+            269,
+            667
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "類は己れの體量半分減ずれば死す幼稚なる動物は霞の目方百分",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            222,
+            165
+          ],
+          [
+            222,
+            662
+          ],
+          [
+            242,
+            165
+          ],
+          [
+            242,
+            662
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "の二十を失ひば死すと云へり日々の食物生活體を養ひ了れば不",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            208,
+            224
+          ],
+          [
+            208,
+            295
+          ],
+          [
+            217,
+            224
+          ],
+          [
+            217,
+            295
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "春春養の事",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            202,
+            573
+          ],
+          [
+            202,
+            599
+          ],
+          [
+            212,
+            573
+          ],
+          [
+            212,
+            599
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "六十一",
+        "isTextline": "true",
+        "confidence": 0.338
+      },
+      {
+        "boundingBox": [
+          [
+            139,
+            42
+          ],
+          [
+            139,
+            719
+          ],
+          [
+            156,
+            42
+          ],
+          [
+            156,
+            719
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.519
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 791,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/eisei-shokumotsu/page_068.jpg",
+    "img_name": "page_068.jpg"
+  }
+}

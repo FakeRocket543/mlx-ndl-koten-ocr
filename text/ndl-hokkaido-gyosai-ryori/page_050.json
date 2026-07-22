@@ -1,0 +1,812 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            874,
+            84
+          ],
+          [
+            874,
+            679
+          ],
+          [
+            892,
+            84
+          ],
+          [
+            892,
+            679
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同一一一一一一一一一一",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            870,
+            87
+          ],
+          [
+            870,
+            722
+          ],
+          [
+            888,
+            87
+          ],
+          [
+            888,
+            722
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一一一一一一一一一、、、、、一一、、、一",
+        "isTextline": "true",
+        "confidence": 0.603
+      },
+      {
+        "boundingBox": [
+          [
+            840,
+            241
+          ],
+          [
+            840,
+            310
+          ],
+          [
+            850,
+            241
+          ],
+          [
+            850,
+            310
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "金取料超",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            804,
+            281
+          ],
+          [
+            804,
+            416
+          ],
+          [
+            822,
+            281
+          ],
+          [
+            822,
+            416
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○金頭の味噌吸物",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            832,
+            533
+          ],
+          [
+            832,
+            558
+          ],
+          [
+            842,
+            533
+          ],
+          [
+            842,
+            558
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "七〇",
+        "isTextline": "true",
+        "confidence": 0.424
+      },
+      {
+        "boundingBox": [
+          [
+            768,
+            201
+          ],
+          [
+            768,
+            662
+          ],
+          [
+            792,
+            201
+          ],
+          [
+            792,
+            662
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "中位の金頭を三枚におろし、流身の骨を取り、身の中の小骨を毛抜きで浅き取り",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            748,
+            203
+          ],
+          [
+            748,
+            659
+          ],
+          [
+            770,
+            203
+          ],
+          [
+            770,
+            659
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "又眞中に庖丁を入れ、端の方七八分を発し、二つに割つた分を結び、腹をして一時",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            727,
+            201
+          ],
+          [
+            727,
+            656
+          ],
+          [
+            748,
+            201
+          ],
+          [
+            748,
+            656
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "間をおき、出汁に合味噌を解き、面取り大根を別に湯煮して、金頭の結んだものと",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            706,
+            197
+          ],
+          [
+            706,
+            640
+          ],
+          [
+            728,
+            197
+          ],
+          [
+            728,
+            640
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一所に入れて煮るのである、吸口には袖の皮、蕗の菜、木の芽などが宜しい。",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            678,
+            278
+          ],
+          [
+            678,
+            427
+          ],
+          [
+            695,
+            278
+          ],
+          [
+            695,
+            427
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "○金頭と豆腐のチリ",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            644,
+            198
+          ],
+          [
+            644,
+            660
+          ],
+          [
+            665,
+            198
+          ],
+          [
+            665,
+            660
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "金頭を三枚におろし、刺身大程に皮共に切り、其儘鉢に盛り、豆腐もその儘出し",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            621,
+            196
+          ],
+          [
+            621,
+            659
+          ],
+          [
+            645,
+            196
+          ],
+          [
+            645,
+            659
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "おき、なほ七雑に火を用意し、台鍋に水七分目に変を少量入れて掛け煮立つたなら",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            602,
+            196
+          ],
+          [
+            602,
+            653
+          ],
+          [
+            623,
+            196
+          ],
+          [
+            623,
+            653
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ば、先きに切つてある金頭を入れて一煮え立ちしならば、豆腐を金杓子で綯入れ、",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            581,
+            194
+          ],
+          [
+            581,
+            653
+          ],
+          [
+            603,
+            194
+          ],
+          [
+            603,
+            653
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "又一煮立て、やがて網杓子で掬つて皿に入れ、橙酢に醤油をかけて、蒸い内に食べ",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            561,
+            195
+          ],
+          [
+            561,
+            653
+          ],
+          [
+            581,
+            195
+          ],
+          [
+            581,
+            653
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "るのである、此は関西地方の料理であるけれども、酒の肴には中々妙である、一つ",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            547,
+            194
+          ],
+          [
+            547,
+            376
+          ],
+          [
+            561,
+            194
+          ],
+          [
+            561,
+            376
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "試みて見るも確にその値はある。",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            496,
+            218
+          ],
+          [
+            496,
+            748
+          ],
+          [
+            510,
+            218
+          ],
+          [
+            510,
+            748
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "〇〇、小麥〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇、〇、〇、、、、、、、、、、、、、、、〇〇〇〇、〇、〇〇〇〇、〇〇〇〇〇、、、、、、〇〇、、〇、、、、〇、〇、、〇、〇、〇〇、、〇〇、〇〇、〇、〇〇〇〇〇〇〇",
+        "isTextline": "true",
+        "confidence": 0.333
+      },
+      {
+        "boundingBox": [
+          [
+            467,
+            198
+          ],
+          [
+            467,
+            649
+          ],
+          [
+            483,
+            198
+          ],
+          [
+            483,
+            649
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "その他金頭は、陸焼き、フライ、燈汁、吸物、挽物などあるけれども、普通知ら",
+        "isTextline": "true",
+        "confidence": 0.745
+      },
+      {
+        "boundingBox": [
+          [
+            450,
+            194
+          ],
+          [
+            450,
+            299
+          ],
+          [
+            463,
+            194
+          ],
+          [
+            463,
+            299
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "れてゐるから略す。",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            408,
+            0
+          ],
+          [
+            408,
+            400
+          ],
+          [
+            427,
+            0
+          ],
+          [
+            427,
+            400
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "十六リイ料{",
+        "isTextline": "true",
+        "confidence": 0.3
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            242
+          ],
+          [
+            409,
+            421
+          ],
+          [
+            425,
+            242
+          ],
+          [
+            425,
+            421
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "十六、ソイ料理",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            377,
+            271
+          ],
+          [
+            377,
+            404
+          ],
+          [
+            394,
+            271
+          ],
+          [
+            394,
+            404
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○ソイのうしを煮",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            343,
+            191
+          ],
+          [
+            343,
+            650
+          ],
+          [
+            362,
+            191
+          ],
+          [
+            362,
+            650
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "リイの鱗を能く取り、二枚におろし、骨付きは其儘切り、甕を十分にして二時間",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            323,
+            191
+          ],
+          [
+            323,
+            645
+          ],
+          [
+            339,
+            191
+          ],
+          [
+            339,
+            645
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "程おいて、鹽のきいた時分に、水を二三度かへて能く洗ひ、昆布を細く引き裂いて",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            301,
+            193
+          ],
+          [
+            301,
+            644
+          ],
+          [
+            320,
+            193
+          ],
+          [
+            320,
+            644
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "鍋に入れ、煮立つたならば、昆布を上げて引イを入れ、食鹽、味餌を少量で味を付",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            281,
+            189
+          ],
+          [
+            281,
+            568
+          ],
+          [
+            298,
+            189
+          ],
+          [
+            298,
+            568
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "け、醤油はほんの少しで好い、吸口には木の芽、柚、生姜等が結構。",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            251,
+            271
+          ],
+          [
+            251,
+            405
+          ],
+          [
+            265,
+            271
+          ],
+          [
+            265,
+            405
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "○ソイのそぼろ",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            217,
+            195
+          ],
+          [
+            217,
+            644
+          ],
+          [
+            234,
+            195
+          ],
+          [
+            234,
+            644
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ウイを三枚におろし、薄身の骨を取つて皮を引き、身許りに鹽を入れて茄で、布",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            188
+          ],
+          [
+            195,
+            648
+          ],
+          [
+            213,
+            188
+          ],
+          [
+            213,
+            648
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "巾に入れて一旦水に洒して能く搾り、擂鉢で擂り、鍋に味熱、砂糖、鹽を少量宛入",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            179,
+            228
+          ],
+          [
+            179,
+            296
+          ],
+          [
+            188,
+            228
+          ],
+          [
+            188,
+            296
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "タイ終述",
+        "isTextline": "true",
+        "confidence": 0.66
+      },
+      {
+        "boundingBox": [
+          [
+            175,
+            523
+          ],
+          [
+            175,
+            542
+          ],
+          [
+            185,
+            523
+          ],
+          [
+            185,
+            542
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "七一",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            130,
+            83
+          ],
+          [
+            130,
+            626
+          ],
+          [
+            142,
+            83
+          ],
+          [
+            142,
+            626
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "一〇〇、、〇〇、〇〇、〇〇〇〇、〇〇、、、、、、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇〇、〇〇、〇〇、〇〇、",
+        "isTextline": "true",
+        "confidence": 0.444
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_050.jpg",
+    "img_name": "page_050.jpg"
+  }
+}

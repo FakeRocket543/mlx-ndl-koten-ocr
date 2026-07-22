@@ -1,0 +1,37 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            1875,
+            2713
+          ],
+          [
+            1875,
+            2987
+          ],
+          [
+            1940,
+            2713
+          ],
+          [
+            1940,
+            2987
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同一",
+        "isTextline": "true",
+        "confidence": 0.624
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_164.jpg",
+    "img_name": "page_164.jpg"
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            826,
+            217
+          ],
+          [
+            826,
+            558
+          ],
+          [
+            844,
+            217
+          ],
+          [
+            844,
+            558
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "し、醤油や味淋で煮ても美味しく出來ます。",
+        "isTextline": "true",
+        "confidence": 0.767
+      },
+      {
+        "boundingBox": [
+          [
+            814,
+            163
+          ],
+          [
+            814,
+            179
+          ],
+          [
+            836,
+            163
+          ],
+          [
+            836,
+            179
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "136",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            790,
+            218
+          ],
+          [
+            790,
+            661
+          ],
+          [
+            810,
+            218
+          ],
+          [
+            810,
+            661
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "第六、午蒡を柔らかく煮ますには、糠でゆでゆでるのが第",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            768,
+            162
+          ],
+          [
+            768,
+            179
+          ],
+          [
+            782,
+            162
+          ],
+          [
+            782,
+            179
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "鰹",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            756,
+            209
+          ],
+          [
+            756,
+            660
+          ],
+          [
+            776,
+            209
+          ],
+          [
+            776,
+            660
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一です。若し糠がありませんでしたら、お米を洗つた白",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            723,
+            210
+          ],
+          [
+            723,
+            543
+          ],
+          [
+            741,
+            210
+          ],
+          [
+            741,
+            543
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "水の濃い處でゆでても宜いのであります。",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            661,
+            160
+          ],
+          [
+            661,
+            177
+          ],
+          [
+            676,
+            160
+          ],
+          [
+            676,
+            177
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.303
+      },
+      {
+        "boundingBox": [
+          [
+            687,
+            214
+          ],
+          [
+            687,
+            660
+          ],
+          [
+            707,
+            214
+          ],
+          [
+            707,
+            660
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "以上は煮方ですが、一體野菜類には油虫などが澤山附",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            653,
+            211
+          ],
+          [
+            653,
+            654
+          ],
+          [
+            673,
+            211
+          ],
+          [
+            673,
+            654
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "いて居ることがありますが、さう云ふのは決して食べて",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            619,
+            203
+          ],
+          [
+            619,
+            659
+          ],
+          [
+            640,
+            203
+          ],
+          [
+            640,
+            659
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "はなりません。油虫などはまだ目に見えるから宜しいけ",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            585,
+            202
+          ],
+          [
+            585,
+            655
+          ],
+          [
+            607,
+            202
+          ],
+          [
+            607,
+            655
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "れども、人のお腹へ入ると十二支膓病と申しまして、重い",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            569,
+            204
+          ],
+          [
+            569,
+            320
+          ],
+          [
+            579,
+            204
+          ],
+          [
+            579,
+            320
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "びやうきおここと",
+        "isTextline": "true",
+        "confidence": 0.302
+      },
+      {
+        "boundingBox": [
+          [
+            552,
+            208
+          ],
+          [
+            552,
+            652
+          ],
+          [
+            571,
+            208
+          ],
+          [
+            571,
+            652
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "病氣を起す事があります、頃十二支膓虫は、人間の目で",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            378,
+            157
+          ],
+          [
+            378,
+            174
+          ],
+          [
+            393,
+            157
+          ],
+          [
+            393,
+            174
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.41
+      },
+      {
+        "boundingBox": [
+          [
+            324,
+            -4
+          ],
+          [
+            324,
+            180
+          ],
+          [
+            340,
+            -4
+          ],
+          [
+            340,
+            180
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.402
+      },
+      {
+        "boundingBox": [
+          [
+            273,
+            157
+          ],
+          [
+            273,
+            174
+          ],
+          [
+            289,
+            157
+          ],
+          [
+            289,
+            174
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.419
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            156
+          ],
+          [
+            171,
+            171
+          ],
+          [
+            188,
+            156
+          ],
+          [
+            188,
+            171
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "137",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            220,
+            157
+          ],
+          [
+            220,
+            173
+          ],
+          [
+            234,
+            157
+          ],
+          [
+            234,
+            173
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "間",
+        "isTextline": "true",
+        "confidence": 0.392
+      },
+      {
+        "boundingBox": [
+          [
+            448,
+            206
+          ],
+          [
+            448,
+            648
+          ],
+          [
+            458,
+            206
+          ],
+          [
+            458,
+            648
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "みできくらのちひむし海花やさしろゐ",
+        "isTextline": "true",
+        "confidence": 0.416
+      },
+      {
+        "boundingBox": [
+          [
+            430,
+            204
+          ],
+          [
+            430,
+            651
+          ],
+          [
+            450,
+            204
+          ],
+          [
+            450,
+            651
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "見ることの出來ない位小さい虫で、多く野菜類に附いて",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            397,
+            205
+          ],
+          [
+            397,
+            652
+          ],
+          [
+            417,
+            205
+          ],
+          [
+            417,
+            652
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "居りますから、よく氣をつけて見ことが必要であります。",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            342,
+            256
+          ],
+          [
+            342,
+            423
+          ],
+          [
+            363,
+            256
+          ],
+          [
+            363,
+            423
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "1漬物の心得",
+        "isTextline": "true",
+        "confidence": 0.628
+      },
+      {
+        "boundingBox": [
+          [
+            293,
+            218
+          ],
+          [
+            293,
+            651
+          ],
+          [
+            314,
+            218
+          ],
+          [
+            314,
+            651
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "糠味噌を新らしく拵へまするには、先づ一升の糠を使",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            260,
+            208
+          ],
+          [
+            260,
+            649
+          ],
+          [
+            280,
+            208
+          ],
+          [
+            280,
+            649
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ふといたしますれば、成るべく古い糠を買つて、篩でよ",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            226,
+            207
+          ],
+          [
+            226,
+            649
+          ],
+          [
+            247,
+            207
+          ],
+          [
+            247,
+            649
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "くふるひ、炮烙で煎つて、それへ一合の鹽を混ぜるので",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            192,
+            204
+          ],
+          [
+            192,
+            651
+          ],
+          [
+            212,
+            204
+          ],
+          [
+            212,
+            651
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "す。お米を磨いだ白水の濃い處を、一旦沸立てゝ冷まし",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            159,
+            204
+          ],
+          [
+            159,
+            650
+          ],
+          [
+            179,
+            204
+          ],
+          [
+            179,
+            650
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "たものを程よく糠の中へ注して、桶の中でよく捏ね混ぜ",
+        "isTextline": "true",
+        "confidence": 0.83
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_073.jpg",
+    "img_name": "page_073.jpg"
+  }
+}

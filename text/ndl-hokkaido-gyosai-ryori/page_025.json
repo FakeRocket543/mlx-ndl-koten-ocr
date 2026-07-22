@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            865,
+            104
+          ],
+          [
+            865,
+            734
+          ],
+          [
+            887,
+            104
+          ],
+          [
+            887,
+            734
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.556
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            239
+          ],
+          [
+            831,
+            306
+          ],
+          [
+            841,
+            239
+          ],
+          [
+            841,
+            306
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "豆腐料理",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            825,
+            530
+          ],
+          [
+            825,
+            552
+          ],
+          [
+            834,
+            530
+          ],
+          [
+            834,
+            552
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "二〇",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            199
+          ],
+          [
+            798,
+            641
+          ],
+          [
+            822,
+            199
+          ],
+          [
+            822,
+            641
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "て、豆腐の中に入れ、又よく摺つて絹の上二分に詰め、蒸籠で四十分間浸蒸して気",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            779,
+            198
+          ],
+          [
+            779,
+            634
+          ],
+          [
+            800,
+            198
+          ],
+          [
+            800,
+            634
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "を破りやがて、取り出して薄く切り、胡麻油で揚げて、吸物又は平椀物にする。",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            739,
+            246
+          ],
+          [
+            739,
+            526
+          ],
+          [
+            758,
+            246
+          ],
+          [
+            758,
+            526
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "二、鮮料理用鮮料理",
+        "isTextline": "true",
+        "confidence": 0.772
+      },
+      {
+        "boundingBox": [
+          [
+            695,
+            204
+          ],
+          [
+            695,
+            650
+          ],
+          [
+            716,
+            204
+          ],
+          [
+            716,
+            650
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "平目は北海道土沼ではテワタイといつて到る處に獲れる、普通刺身、蒲鉾、生",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            692,
+            522
+          ],
+          [
+            692,
+            650
+          ],
+          [
+            706,
+            522
+          ],
+          [
+            706,
+            650
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "普通、刺身、蒲鉾、生",
+        "isTextline": "true",
+        "confidence": 0.302
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            197
+          ],
+          [
+            674,
+            650
+          ],
+          [
+            695,
+            197
+          ],
+          [
+            695,
+            650
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "酢、煮付などにするが内地では中々上等の魚としてをつて、北海道人が考へる程の",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            653,
+            195
+          ],
+          [
+            653,
+            650
+          ],
+          [
+            675,
+            195
+          ],
+          [
+            675,
+            650
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "妄つぽいものではない、これも畢竟は料理法の完全を得んからであらう、いでやま",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            629,
+            192
+          ],
+          [
+            629,
+            652
+          ],
+          [
+            655,
+            192
+          ],
+          [
+            655,
+            652
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "づかゝる、普通のものゝ外に、もつと上品に、しかも軽便に出來る料理法を初傳へ",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            623,
+            199
+          ],
+          [
+            623,
+            242
+          ],
+          [
+            634,
+            199
+          ],
+          [
+            634,
+            242
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "しやう。",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            585,
+            273
+          ],
+          [
+            585,
+            387
+          ],
+          [
+            602,
+            273
+          ],
+          [
+            602,
+            387
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○平目菊形作り",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            570,
+            209
+          ],
+          [
+            570,
+            227
+          ],
+          [
+            577,
+            209
+          ],
+          [
+            577,
+            227
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ひとめ",
+        "isTextline": "true",
+        "confidence": 0.36
+      },
+      {
+        "boundingBox": [
+          [
+            548,
+            195
+          ],
+          [
+            548,
+            652
+          ],
+          [
+            572,
+            195
+          ],
+          [
+            572,
+            652
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "餌を三枚におろし、皮を引き、その一枚を更に三四枚に桁ぎ、三寸程の長さに即",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            528,
+            197
+          ],
+          [
+            528,
+            646
+          ],
+          [
+            549,
+            197
+          ],
+          [
+            549,
+            646
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "つて、巾に二分位にするそこで、細長い刺身になる、此を皿の中へ菊の花形に瓦中",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            493,
+            131
+          ],
+          [
+            493,
+            758
+          ],
+          [
+            511,
+            131
+          ],
+          [
+            511,
+            758
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "右同一番組合同一番組合同",
+        "isTextline": "true",
+        "confidence": 0.424
+      },
+      {
+        "boundingBox": [
+          [
+            461,
+            187
+          ],
+          [
+            461,
+            646
+          ],
+          [
+            478,
+            187
+          ],
+          [
+            478,
+            646
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "を集めて周囲を開くやうに駢べ、三つ葉の若いのを其の両側に一本宛挿し敷き、五",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            440,
+            187
+          ],
+          [
+            440,
+            645
+          ],
+          [
+            458,
+            187
+          ],
+          [
+            458,
+            645
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "予を煮湯して黄身丈けを楽渡の中へ入れて、指先きで押し、菊形盛の刺身の眞中へ",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            420,
+            188
+          ],
+          [
+            420,
+            645
+          ],
+          [
+            437,
+            188
+          ],
+          [
+            437,
+            645
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ばつと匂はせたやうに置く、魚身は白く、匂は黄、葉は青い、宛ら白菊のやうであ",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            403,
+            195
+          ],
+          [
+            403,
+            359
+          ],
+          [
+            415,
+            195
+          ],
+          [
+            415,
+            359
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "る醤油は山葵醤油が面白いや",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            369,
+            271
+          ],
+          [
+            369,
+            400
+          ],
+          [
+            384,
+            271
+          ],
+          [
+            384,
+            400
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○鮃の山掛け",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            336,
+            194
+          ],
+          [
+            336,
+            646
+          ],
+          [
+            354,
+            194
+          ],
+          [
+            354,
+            646
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "平目の身を五分角に切り塩をあて、酢に三十分間程漬けおき、ネマリ芋の皮を剥",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            314,
+            189
+          ],
+          [
+            314,
+            647
+          ],
+          [
+            333,
+            189
+          ],
+          [
+            333,
+            647
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "き線子金でおろし、棉銘で橋り、此に酢と玉子とを入れて延ばし、右の酢に漬けた",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            292,
+            187
+          ],
+          [
+            292,
+            648
+          ],
+          [
+            311,
+            187
+          ],
+          [
+            311,
+            648
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "平口を皿に盛つて、上から掛けるのである、別に酢醤油味醂の三杯酢をしいて、上に",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            272,
+            191
+          ],
+          [
+            272,
+            643
+          ],
+          [
+            290,
+            191
+          ],
+          [
+            290,
+            643
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "当身生姜を微塵に切つて振り掛けたのが平目の山掛けである、夏向きの料理として",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            258,
+            194
+          ],
+          [
+            258,
+            310
+          ],
+          [
+            270,
+            194
+          ],
+          [
+            270,
+            310
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "は結構のものである。",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            271
+          ],
+          [
+            221,
+            403
+          ],
+          [
+            238,
+            271
+          ],
+          [
+            238,
+            403
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "○平目子付作り",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            188,
+            202
+          ],
+          [
+            188,
+            644
+          ],
+          [
+            206,
+            202
+          ],
+          [
+            206,
+            644
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "承目の身を薄く広く刺身のやうに切り、棒紙の眞子を腹を入れて湯煮をし、鍋の",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            224
+          ],
+          [
+            171,
+            298
+          ],
+          [
+            183,
+            224
+          ],
+          [
+            183,
+            298
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            168,
+            521
+          ],
+          [
+            168,
+            538
+          ],
+          [
+            177,
+            521
+          ],
+          [
+            177,
+            538
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "二一",
+        "isTextline": "true",
+        "confidence": 0.322
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_025.jpg",
+    "img_name": "page_025.jpg"
+  }
+}

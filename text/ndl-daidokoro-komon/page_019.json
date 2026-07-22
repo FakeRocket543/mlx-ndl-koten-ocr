@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            822,
+            193
+          ],
+          [
+            822,
+            619
+          ],
+          [
+            841,
+            193
+          ],
+          [
+            841,
+            619
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "ても去ることの出来ない一種の厭な臭ひを生じます。",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            816,
+            149
+          ],
+          [
+            816,
+            164
+          ],
+          [
+            830,
+            149
+          ],
+          [
+            830,
+            164
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "28",
+        "isTextline": "true",
+        "confidence": 0.376
+      },
+      {
+        "boundingBox": [
+          [
+            788,
+            209
+          ],
+          [
+            788,
+            634
+          ],
+          [
+            808,
+            209
+          ],
+          [
+            808,
+            634
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "さう云ふ時には、鹽で洗つて熱湯をかけるのが一番で",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            763,
+            149
+          ],
+          [
+            763,
+            164
+          ],
+          [
+            777,
+            149
+          ],
+          [
+            777,
+            164
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "全",
+        "isTextline": "true",
+        "confidence": 0.393
+      },
+      {
+        "boundingBox": [
+          [
+            754,
+            193
+          ],
+          [
+            754,
+            634
+          ],
+          [
+            775,
+            193
+          ],
+          [
+            775,
+            634
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "す。また杉の鋸屑もよく洗へば取れますし、石灰を撒い",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            712,
+            148
+          ],
+          [
+            712,
+            164
+          ],
+          [
+            725,
+            148
+          ],
+          [
+            725,
+            164
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.36
+      },
+      {
+        "boundingBox": [
+          [
+            661,
+            147
+          ],
+          [
+            661,
+            165
+          ],
+          [
+            675,
+            147
+          ],
+          [
+            675,
+            165
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "頭",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            610,
+            147
+          ],
+          [
+            610,
+            162
+          ],
+          [
+            624,
+            147
+          ],
+          [
+            624,
+            162
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.304
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            198
+          ],
+          [
+            722,
+            445
+          ],
+          [
+            738,
+            198
+          ],
+          [
+            738,
+            445
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "て洗つても宜しいのです。次に。",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            687,
+            199
+          ],
+          [
+            687,
+            638
+          ],
+          [
+            707,
+            199
+          ],
+          [
+            707,
+            638
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "〔炭の臭ひ〕鼠や猫の小便がかゝつた臭ひのする時には、",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            654,
+            198
+          ],
+          [
+            654,
+            614
+          ],
+          [
+            674,
+            198
+          ],
+          [
+            674,
+            614
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "その炭に醤油を少しかけて燃せば、直き止まります。",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            620,
+            197
+          ],
+          [
+            620,
+            626
+          ],
+          [
+            641,
+            197
+          ],
+          [
+            641,
+            626
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "〔油の臭ひ〕天麩雑などの油の臭ひを消しますのは、ヒ",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            588,
+            192
+          ],
+          [
+            588,
+            637
+          ],
+          [
+            609,
+            192
+          ],
+          [
+            609,
+            637
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ネ生姜を入れて揚げますと、天麩羅へも油の匂ひがつき",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            558,
+            197
+          ],
+          [
+            558,
+            259
+          ],
+          [
+            573,
+            197
+          ],
+          [
+            573,
+            259
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "ません。",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            307,
+            151
+          ],
+          [
+            307,
+            169
+          ],
+          [
+            321,
+            151
+          ],
+          [
+            321,
+            169
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            256,
+            152
+          ],
+          [
+            256,
+            168
+          ],
+          [
+            271,
+            152
+          ],
+          [
+            271,
+            168
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.399
+      },
+      {
+        "boundingBox": [
+          [
+            414,
+            202
+          ],
+          [
+            414,
+            639
+          ],
+          [
+            440,
+            202
+          ],
+          [
+            440,
+            639
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "〔目刺類の臭ひ〕めざしなどを焼きました時に發する臭",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            198
+          ],
+          [
+            380,
+            642
+          ],
+          [
+            408,
+            198
+          ],
+          [
+            408,
+            642
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ひを消しますには、側の火鉢で醤油を焦がすと、その臭",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            200
+          ],
+          [
+            347,
+            632
+          ],
+          [
+            372,
+            200
+          ],
+          [
+            372,
+            632
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ひに消されて、いやな臭氣はいたしません。その他の一",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            313,
+            198
+          ],
+          [
+            313,
+            640
+          ],
+          [
+            339,
+            198
+          ],
+          [
+            339,
+            640
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "寸した臭気は、すべて醤油を焦がすのが一番簡便な方法",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            279,
+            199
+          ],
+          [
+            279,
+            298
+          ],
+          [
+            295,
+            199
+          ],
+          [
+            295,
+            298
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "であります。",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            245,
+            203
+          ],
+          [
+            245,
+            642
+          ],
+          [
+            272,
+            203
+          ],
+          [
+            272,
+            642
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "〔濕氣の臭ひ〕戸棚などを開けますと、微臭いやうな臭",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            212,
+            201
+          ],
+          [
+            212,
+            638
+          ],
+          [
+            238,
+            201
+          ],
+          [
+            238,
+            638
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ひがするものですが、それには珈琲を戸棚の中で燃すと",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            179,
+            199
+          ],
+          [
+            179,
+            637
+          ],
+          [
+            205,
+            199
+          ],
+          [
+            205,
+            637
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "取れます。珈琲がない時にはソウジユツ(藥名)を焚いて",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            146,
+            196
+          ],
+          [
+            146,
+            652
+          ],
+          [
+            173,
+            196
+          ],
+          [
+            173,
+            652
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "も宜しいし、常に粉炭をお皿に入れて置くのも一法です。",
+        "isTextline": "true",
+        "confidence": 0.873
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_019.jpg",
+    "img_name": "page_019.jpg"
+  }
+}

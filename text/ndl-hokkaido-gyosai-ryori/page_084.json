@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            825,
+            233
+          ],
+          [
+            825,
+            303
+          ],
+          [
+            835,
+            233
+          ],
+          [
+            835,
+            303
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "野菜料理",
+        "isTextline": "true",
+        "confidence": 0.752
+      },
+      {
+        "boundingBox": [
+          [
+            801,
+            197
+          ],
+          [
+            801,
+            453
+          ],
+          [
+            815,
+            197
+          ],
+          [
+            815,
+            453
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "間許り蒸し、右の味噌を掛げて出すのである。",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            776,
+            281
+          ],
+          [
+            776,
+            408
+          ],
+          [
+            790,
+            281
+          ],
+          [
+            790,
+            408
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "}無省郡",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            768,
+            278
+          ],
+          [
+            768,
+            410
+          ],
+          [
+            787,
+            278
+          ],
+          [
+            787,
+            410
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○蕪餡掛",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            825,
+            534
+          ],
+          [
+            825,
+            563
+          ],
+          [
+            836,
+            534
+          ],
+          [
+            836,
+            563
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一三八",
+        "isTextline": "true",
+        "confidence": 0.49
+      },
+      {
+        "boundingBox": [
+          [
+            736,
+            208
+          ],
+          [
+            736,
+            650
+          ],
+          [
+            753,
+            208
+          ],
+          [
+            753,
+            650
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "大蔵の皮を剥き四角にして二つ三つに切り、三十分間湯煮をすれば柔かになるか",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            715,
+            196
+          ],
+          [
+            715,
+            652
+          ],
+          [
+            732,
+            196
+          ],
+          [
+            732,
+            652
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ら、之を椀に二つ盛りにして、出汁に醤油味醂で味をし、葛又は片栗を水に煎き、",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            694,
+            192
+          ],
+          [
+            694,
+            657
+          ],
+          [
+            711,
+            192
+          ],
+          [
+            711,
+            657
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "前にある通りの餅に煉つて壁にかけ、上に水辛子、山葵、生姜の類を少し置いて出",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            199
+          ],
+          [
+            674,
+            654
+          ],
+          [
+            690,
+            199
+          ],
+          [
+            690,
+            654
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "す、鰌の加減は普通の流汁よりは飴目にするが好い、葛や片栗は小匙に二杯程で澤",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            654,
+            199
+          ],
+          [
+            654,
+            220
+          ],
+          [
+            667,
+            199
+          ],
+          [
+            667,
+            220
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "山。",
+        "isTextline": "true",
+        "confidence": 0.648
+      },
+      {
+        "boundingBox": [
+          [
+            620,
+            276
+          ],
+          [
+            620,
+            410
+          ],
+          [
+            637,
+            276
+          ],
+          [
+            637,
+            410
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "○蕪アチヤラ漬",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            590,
+            202
+          ],
+          [
+            590,
+            658
+          ],
+          [
+            607,
+            202
+          ],
+          [
+            607,
+            658
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一貫目程を色々に切り方は梅、櫻など、櫻など、色々ある、総て一分厚味位が適",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            569,
+            201
+          ],
+          [
+            569,
+            656
+          ],
+          [
+            586,
+            201
+          ],
+          [
+            586,
+            656
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "宜)又胡蘿蔔中の分二本(切方亦色々を五厘",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            548,
+            199
+          ],
+          [
+            548,
+            653
+          ],
+          [
+            564,
+            199
+          ],
+          [
+            564,
+            653
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "二時間より遣け置いて、長さ一寸巾三分位に切り、鹽漬鈴豆五本を薄く切り、更に",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            527,
+            198
+          ],
+          [
+            527,
+            648
+          ],
+          [
+            543,
+            198
+          ],
+          [
+            543,
+            648
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "袖三個の皮を細く切り、赤い色の好い碁桜五本を輪切りに刻み、曩の蕪、胡蘿蔔、",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            450,
+            198
+          ],
+          [
+            450,
+            655
+          ],
+          [
+            469,
+            198
+          ],
+          [
+            469,
+            655
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "昆布、鉈豆を煮立てたる湯の中へ入れて、クル〳〵淆ぜて直に笊に引き上げて水を",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            429,
+            199
+          ],
+          [
+            429,
+            656
+          ],
+          [
+            449,
+            199
+          ],
+          [
+            449,
+            656
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "切り、鍋に降一斤砂糖七十目許り塩一合を入れて火にかけ、煮立つた處で鍋を下し",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            199
+          ],
+          [
+            409,
+            658
+          ],
+          [
+            428,
+            199
+          ],
+          [
+            428,
+            658
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "さまし置いて右の三品を変に入れ、上から柚、碁桜の切つたのを入れ、更にその上",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            201
+          ],
+          [
+            388,
+            657
+          ],
+          [
+            407,
+            201
+          ],
+          [
+            407,
+            657
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "から右のさめた砂糖酢をかけこみ、手で下から掻きませて漬ける、四五日経てば洵",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            368,
+            202
+          ],
+          [
+            368,
+            343
+          ],
+          [
+            381,
+            202
+          ],
+          [
+            381,
+            343
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "に結構な味になつて居る。",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            328,
+            246
+          ],
+          [
+            328,
+            399
+          ],
+          [
+            345,
+            246
+          ],
+          [
+            345,
+            399
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "(九)馬鈴薯料理",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            293,
+            280
+          ],
+          [
+            293,
+            413
+          ],
+          [
+            307,
+            280
+          ],
+          [
+            307,
+            413
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "○カステーラ",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            261,
+            202
+          ],
+          [
+            261,
+            663
+          ],
+          [
+            281,
+            202
+          ],
+          [
+            281,
+            663
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "馬鈴薯百目の皮を剥き、適宜に切つて湯煮をし、熱い内に変濃にして擂鉢に入れ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            241,
+            204
+          ],
+          [
+            241,
+            659
+          ],
+          [
+            260,
+            204
+          ],
+          [
+            260,
+            659
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "白砂糖七十目を篩ひこみ、鹽小匙に一杯玉子三個を割込み、メリケン柿三十目許り",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            219,
+            198
+          ],
+          [
+            219,
+            659
+          ],
+          [
+            239,
+            198
+          ],
+          [
+            239,
+            659
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "をふるひこみ、共に独り合せて、玉子焼で上火を強くして焼くのである、焼く時間",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            198,
+            197
+          ],
+          [
+            198,
+            580
+          ],
+          [
+            216,
+            197
+          ],
+          [
+            216,
+            580
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "は大抵二十五分以上三十分間位で十分口取には、結構の料理である。",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            157,
+            239
+          ],
+          [
+            157,
+            309
+          ],
+          [
+            166,
+            239
+          ],
+          [
+            166,
+            309
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "野菜料理",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            160,
+            538
+          ],
+          [
+            160,
+            568
+          ],
+          [
+            172,
+            538
+          ],
+          [
+            172,
+            568
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一三九",
+        "isTextline": "true",
+        "confidence": 0.376
+      },
+      {
+        "boundingBox": [
+          [
+            117,
+            88
+          ],
+          [
+            117,
+            723
+          ],
+          [
+            135,
+            88
+          ],
+          [
+            135,
+            723
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "同一一一一一一一一一一二",
+        "isTextline": "true",
+        "confidence": 0.575
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_084.jpg",
+    "img_name": "page_084.jpg"
+  }
+}

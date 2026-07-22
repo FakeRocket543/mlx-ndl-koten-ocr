@@ -1,0 +1,162 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            490,
+            75
+          ],
+          [
+            490,
+            150
+          ],
+          [
+            505,
+            75
+          ],
+          [
+            505,
+            150
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.311
+      },
+      {
+        "boundingBox": [
+          [
+            463,
+            69
+          ],
+          [
+            463,
+            145
+          ],
+          [
+            492,
+            69
+          ],
+          [
+            492,
+            145
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "清三郎",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            331,
+            203
+          ],
+          [
+            331,
+            253
+          ],
+          [
+            346,
+            203
+          ],
+          [
+            346,
+            253
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "手輕",
+        "isTextline": "true",
+        "confidence": 0.641
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            273
+          ],
+          [
+            309,
+            417
+          ],
+          [
+            327,
+            273
+          ],
+          [
+            327,
+            417
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "甘藷百珍",
+        "isTextline": "true",
+        "confidence": 0.648
+      },
+      {
+        "boundingBox": [
+          [
+            302,
+            203
+          ],
+          [
+            302,
+            254
+          ],
+          [
+            317,
+            203
+          ],
+          [
+            317,
+            254
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "料理",
+        "isTextline": "true",
+        "confidence": 0.469
+      },
+      {
+        "boundingBox": [
+          [
+            291,
+            441
+          ],
+          [
+            291,
+            455
+          ],
+          [
+            300,
+            441
+          ],
+          [
+            300,
+            455
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "一三・",
+        "isTextline": "true",
+        "confidence": 0.303
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 731,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/kansho-hyakuchin/page_001.jpg",
+    "img_name": "page_001.jpg"
+  }
+}

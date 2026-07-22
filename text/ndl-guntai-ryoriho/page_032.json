@@ -1,0 +1,762 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            912,
+            145
+          ],
+          [
+            912,
+            748
+          ],
+          [
+            925,
+            145
+          ],
+          [
+            925,
+            748
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "同七十一日",
+        "isTextline": "true",
+        "confidence": 0.557
+      },
+      {
+        "boundingBox": [
+          [
+            877,
+            554
+          ],
+          [
+            877,
+            575
+          ],
+          [
+            888,
+            554
+          ],
+          [
+            888,
+            575
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "四二",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            851,
+            153
+          ],
+          [
+            851,
+            488
+          ],
+          [
+            867,
+            153
+          ],
+          [
+            867,
+            488
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "大豆粉一貫匁より普通大の豆腐約四十丁を得るものとす",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            826,
+            245
+          ],
+          [
+            826,
+            452
+          ],
+          [
+            841,
+            245
+          ],
+          [
+            841,
+            452
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "其六蒟蒻粉にて蒟蒻を製する法",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            811,
+            262
+          ],
+          [
+            811,
+            279
+          ],
+          [
+            818,
+            262
+          ],
+          [
+            818,
+            279
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.461
+      },
+      {
+        "boundingBox": [
+          [
+            801,
+            259
+          ],
+          [
+            801,
+            331
+          ],
+          [
+            816,
+            259
+          ],
+          [
+            816,
+            331
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "一練リ方",
+        "isTextline": "true",
+        "confidence": 0.576
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            261
+          ],
+          [
+            798,
+            281
+          ],
+          [
+            809,
+            261
+          ],
+          [
+            809,
+            281
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "十一",
+        "isTextline": "true",
+        "confidence": 0.332
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            150
+          ],
+          [
+            775,
+            684
+          ],
+          [
+            792,
+            150
+          ],
+          [
+            792,
+            684
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "約四斗入リノ箱ニ水二斗ヲ入レ之ニ蒟蒻粉一升ヲ加ヘテ充分ニ攪キ交ゼ適当ノ固サニ練",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            753,
+            157
+          ],
+          [
+            753,
+            222
+          ],
+          [
+            765,
+            157
+          ],
+          [
+            765,
+            222
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "リ置クヘシ",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            725,
+            259
+          ],
+          [
+            725,
+            372
+          ],
+          [
+            741,
+            259
+          ],
+          [
+            741,
+            372
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "二石灰ノ用ヒ方",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            693,
+            160
+          ],
+          [
+            693,
+            684
+          ],
+          [
+            710,
+            160
+          ],
+          [
+            710,
+            684
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "次ニ石灰又ハ石殻又ハ塵芥灰ニテノ水ニ溶キ水面ニ浮フ塵埃及水底ニ沈澱スル砂粒ヲ除",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            667,
+            153
+          ],
+          [
+            667,
+            543
+          ],
+          [
+            683,
+            153
+          ],
+          [
+            683,
+            543
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "キタル後之ヲ前ニ練リ置キタル粉ニ加ヘ更ニ速カニ捏ネ交スヘシ",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            642,
+            259
+          ],
+          [
+            642,
+            357
+          ],
+          [
+            657,
+            259
+          ],
+          [
+            657,
+            357
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "三型ニ詰メ方",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            615,
+            152
+          ],
+          [
+            615,
+            682
+          ],
+          [
+            632,
+            152
+          ],
+          [
+            632,
+            682
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "右ノ如クニシテ練リ交ヅル時ハ円クナル故ニ之ヲ箱等ニ詰メ込ミ内部ニ空洞ノ出來サル",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            156
+          ],
+          [
+            589,
+            641
+          ],
+          [
+            606,
+            156
+          ],
+          [
+            606,
+            641
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "様其表面ヲ掌ニテ能ク壓シ平ラシ五、六分間ヲ經タル後適宜ノ大サニ庖丁スヘシ",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            564,
+            260
+          ],
+          [
+            564,
+            358
+          ],
+          [
+            580,
+            260
+          ],
+          [
+            580,
+            358
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "湯煮ノ仕方",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            157
+          ],
+          [
+            537,
+            689
+          ],
+          [
+            554,
+            157
+          ],
+          [
+            554,
+            689
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "右ノ如クニシテ切リタル蒟蒻ヲ水五斗ニ付キ石灰約三勺ノ割ニ混シテ沸湯中ニ投入シ約",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            508,
+            144
+          ],
+          [
+            508,
+            764
+          ],
+          [
+            524,
+            144
+          ],
+          [
+            524,
+            764
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一十一年十一月二十七日、大阪大阪市場所ニ於テハ十十年度ハ三年ニ於テハ年十三年二二十九日、其年二二廿九日",
+        "isTextline": "true",
+        "confidence": 0.33
+      },
+      {
+        "boundingBox": [
+          [
+            480,
+            152
+          ],
+          [
+            480,
+            274
+          ],
+          [
+            495,
+            152
+          ],
+          [
+            495,
+            274
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "十分間許リ煑ルヘシ",
+        "isTextline": "true",
+        "confidence": 0.779
+      },
+      {
+        "boundingBox": [
+          [
+            455,
+            257
+          ],
+          [
+            455,
+            328
+          ],
+          [
+            471,
+            257
+          ],
+          [
+            471,
+            328
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "五階へ方",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            431,
+            151
+          ],
+          [
+            431,
+            448
+          ],
+          [
+            446,
+            151
+          ],
+          [
+            446,
+            448
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "前項湯煮したる蒟蒻は之を冷水中に漬け置くへし",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            404,
+            259
+          ],
+          [
+            404,
+            329
+          ],
+          [
+            420,
+            259
+          ],
+          [
+            420,
+            329
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "六製産高",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            379,
+            147
+          ],
+          [
+            379,
+            518
+          ],
+          [
+            395,
+            147
+          ],
+          [
+            395,
+            518
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "蒟蒻粉一升にて普通大の蒟蒻約百五十個を得らるるものとす",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            245
+          ],
+          [
+            355,
+            368
+          ],
+          [
+            368,
+            245
+          ],
+          [
+            368,
+            368
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "其七煮汁ノ使用法",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            328,
+            150
+          ],
+          [
+            328,
+            681
+          ],
+          [
+            345,
+            150
+          ],
+          [
+            345,
+            681
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "煮汁トハ牛肉罐詰製造ノ際副生スル牛肉ノ煮汁ヲ濃ク煮詰メタルモノヲ云フ此煮汁ハ煮",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            301,
+            154
+          ],
+          [
+            301,
+            677
+          ],
+          [
+            318,
+            154
+          ],
+          [
+            318,
+            677
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "乾魚又ハ鰹節等ノ代用トシテ調味ニ適ス其量ハ汁物ニアリテハ水一升ニ付キ二勺野菜物",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            300,
+            7
+          ],
+          [
+            300,
+            441
+          ],
+          [
+            317,
+            7
+          ],
+          [
+            317,
+            441
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "乾魚又ハ鰹節等ノ代用トシテ調味ニ適ス其量ハ汁",
+        "isTextline": "true",
+        "confidence": 0.332
+      },
+      {
+        "boundingBox": [
+          [
+            275,
+            154
+          ],
+          [
+            275,
+            672
+          ],
+          [
+            293,
+            154
+          ],
+          [
+            293,
+            672
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ノ中芋類ノ如キ濃キモノニハ水一升ニ付キ二合、並根、牛蒡、人参ノ如キ淡キモノ又ハ",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            250,
+            153
+          ],
+          [
+            250,
+            676
+          ],
+          [
+            266,
+            153
+          ],
+          [
+            266,
+            676
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "豆腐ナトニハ水一升ニ付キ一合五勺ヲ用ヰルヲ適度トス煮汁ハ其使用量多キニ過クルト",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            225,
+            153
+          ],
+          [
+            225,
+            354
+          ],
+          [
+            239,
+            153
+          ],
+          [
+            239,
+            354
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "キハ却テ其風味ヲ損スルモノナリ",
+        "isTextline": "true",
+        "confidence": 0.805
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_032.jpg",
+    "img_name": "page_032.jpg"
+  }
+}

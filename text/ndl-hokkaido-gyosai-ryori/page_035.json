@@ -1,0 +1,812 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            878,
+            103
+          ],
+          [
+            878,
+            722
+          ],
+          [
+            891,
+            103
+          ],
+          [
+            891,
+            722
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一一一一一一一一一一一一一一一一一一一一一、一一、、、、六六、六六六、六六六、六六、六六、六六、六六",
+        "isTextline": "true",
+        "confidence": 0.427
+      },
+      {
+        "boundingBox": [
+          [
+            846,
+            235
+          ],
+          [
+            846,
+            304
+          ],
+          [
+            856,
+            235
+          ],
+          [
+            856,
+            304
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "同料理",
+        "isTextline": "true",
+        "confidence": 0.725
+      },
+      {
+        "boundingBox": [
+          [
+            836,
+            200
+          ],
+          [
+            836,
+            232
+          ],
+          [
+            843,
+            200
+          ],
+          [
+            843,
+            232
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "さしつかへ",
+        "isTextline": "true",
+        "confidence": 0.431
+      },
+      {
+        "boundingBox": [
+          [
+            826,
+            199
+          ],
+          [
+            826,
+            256
+          ],
+          [
+            837,
+            199
+          ],
+          [
+            837,
+            256
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "差支ない。",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            840,
+            527
+          ],
+          [
+            840,
+            549
+          ],
+          [
+            850,
+            527
+          ],
+          [
+            850,
+            549
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "四〇",
+        "isTextline": "true",
+        "confidence": 0.383
+      },
+      {
+        "boundingBox": [
+          [
+            789,
+            276
+          ],
+          [
+            789,
+            407
+          ],
+          [
+            806,
+            276
+          ],
+          [
+            806,
+            407
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "○鱒の荒の飛龍頭",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            754,
+            197
+          ],
+          [
+            754,
+            650
+          ],
+          [
+            773,
+            197
+          ],
+          [
+            773,
+            650
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "これは鯰の身の善い所を顚焼又は前の様な刺身代りにし、其餘りの骨や頭を用ひ",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            733,
+            194
+          ],
+          [
+            733,
+            650
+          ],
+          [
+            753,
+            194
+          ],
+          [
+            753,
+            650
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "て飛発頭を拵へるのである、飛竜頭といふのは、東京などでの壁もどきである、先",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            713,
+            194
+          ],
+          [
+            713,
+            650
+          ],
+          [
+            733,
+            194
+          ],
+          [
+            733,
+            650
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "だけを除き、或、皮、頭、尾など悉く悪料とするのである、尤も頂",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            690,
+            189
+          ],
+          [
+            690,
+            653
+          ],
+          [
+            714,
+            189
+          ],
+          [
+            714,
+            653
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "は口嘴と眼球とは取り除き、尾に先きの薄い鋸楼の庭は除き、なとは庖丁で丁真に",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            671,
+            194
+          ],
+          [
+            671,
+            648
+          ],
+          [
+            691,
+            194
+          ],
+          [
+            691,
+            648
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "刄打をして、それを擂鉢ですり、木耳、胡蘿椹の細く緑にしたのを象香などを加へ",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            651,
+            193
+          ],
+          [
+            651,
+            645
+          ],
+          [
+            670,
+            193
+          ],
+          [
+            670,
+            645
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "てよく猛き着せ、そこへ味噌溜りと鹽少量とを入れ、更に砂糖少量をまぜて栗をつ",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            629,
+            187
+          ],
+          [
+            629,
+            648
+          ],
+          [
+            651,
+            187
+          ],
+          [
+            651,
+            648
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "け、適宜の大さに切つて、油で揚げ、揚げたならば油抜きをする、油揚きは熱島の",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            607,
+            188
+          ],
+          [
+            607,
+            648
+          ],
+          [
+            630,
+            188
+          ],
+          [
+            630,
+            648
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "中へ入れて煮立つてゐる内に取り揚げるのである、若し鍋をおろしてから揚けると",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            588,
+            192
+          ],
+          [
+            588,
+            647
+          ],
+          [
+            608,
+            192
+          ],
+          [
+            608,
+            647
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一旦抜けた油が、又澄みこむ恐れがあるから、必ず煮立つてゐるうちに絹杓子で揚",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            192
+          ],
+          [
+            568,
+            646
+          ],
+          [
+            588,
+            192
+          ],
+          [
+            588,
+            646
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "げるのである、此の飛蒸肌は清汁で椀種ともなるし、筍とか蕗とかと一緒に煮麦め",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            545,
+            190
+          ],
+          [
+            545,
+            640
+          ],
+          [
+            567,
+            190
+          ],
+          [
+            567,
+            640
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ても好いのである、又その儘生姜醤油で食べても、酒の肴にしても結構である。",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            501,
+            108
+          ],
+          [
+            501,
+            752
+          ],
+          [
+            519,
+            108
+          ],
+          [
+            519,
+            752
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "金銀一枚",
+        "isTextline": "true",
+        "confidence": 0.446
+      },
+      {
+        "boundingBox": [
+          [
+            449,
+            270
+          ],
+          [
+            449,
+            402
+          ],
+          [
+            465,
+            270
+          ],
+          [
+            465,
+            402
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "○鱒の荒の酢漬",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            416,
+            194
+          ],
+          [
+            416,
+            640
+          ],
+          [
+            433,
+            194
+          ],
+          [
+            433,
+            640
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "鯰の殻を庖丁で能く叩いて插鉢で貼り(此場合、脊骨を除く)。鹽を少量入れて、",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            395,
+            189
+          ],
+          [
+            395,
+            647
+          ],
+          [
+            411,
+            189
+          ],
+          [
+            411,
+            647
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "小さく丸めて二時間許も酢に漬けて置き、やがて引き揚げて皿に盛り、別に酢をか",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            376,
+            189
+          ],
+          [
+            376,
+            483
+          ],
+          [
+            390,
+            189
+          ],
+          [
+            390,
+            483
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "けて上に生姜の線に切つたのをまばらに置いて出す。",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            352,
+            191
+          ],
+          [
+            352,
+            651
+          ],
+          [
+            369,
+            191
+          ],
+          [
+            369,
+            651
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "爵の料理は健と餘り違つた處はない、けれども家庭で拵へる簡易な料理には、尤",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            331,
+            191
+          ],
+          [
+            331,
+            643
+          ],
+          [
+            347,
+            191
+          ],
+          [
+            347,
+            643
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "も能く適してをる、殊に飛籠頭は肉許りでもするが、骨を入れた方が面白味もあり",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            311,
+            187
+          ],
+          [
+            311,
+            651
+          ],
+          [
+            327,
+            187
+          ],
+          [
+            327,
+            651
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "味も好いものである、これ等は一面から考へると經済の地法にも叶つてゐる譯であ",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            192
+          ],
+          [
+            290,
+            647
+          ],
+          [
+            306,
+            192
+          ],
+          [
+            306,
+            647
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "る、家庭料理は経済といふことを忘れてはならぬ、抑も鱒の骨は軟かなもので、外",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            268,
+            189
+          ],
+          [
+            268,
+            370
+          ],
+          [
+            282,
+            189
+          ],
+          [
+            282,
+            370
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "の魚の様に決して苦にはならぬ。",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            235,
+            236
+          ],
+          [
+            235,
+            396
+          ],
+          [
+            254,
+            236
+          ],
+          [
+            254,
+            396
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "七、鱈料理",
+        "isTextline": "true",
+        "confidence": 0.772
+      },
+      {
+        "boundingBox": [
+          [
+            195,
+            270
+          ],
+          [
+            195,
+            401
+          ],
+          [
+            212,
+            270
+          ],
+          [
+            212,
+            401
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "○鮮塩煮",
+        "isTextline": "true",
+        "confidence": 0.703
+      },
+      {
+        "boundingBox": [
+          [
+            167,
+            228
+          ],
+          [
+            167,
+            299
+          ],
+          [
+            178,
+            228
+          ],
+          [
+            178,
+            299
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "燃料理",
+        "isTextline": "true",
+        "confidence": 0.525
+      },
+      {
+        "boundingBox": [
+          [
+            170,
+            522
+          ],
+          [
+            170,
+            541
+          ],
+          [
+            180,
+            522
+          ],
+          [
+            180,
+            541
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "四一",
+        "isTextline": "true",
+        "confidence": 0.427
+      },
+      {
+        "boundingBox": [
+          [
+            129,
+            83
+          ],
+          [
+            129,
+            628
+          ],
+          [
+            140,
+            83
+          ],
+          [
+            140,
+            628
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "代表代表のようという。その他の大きない。",
+        "isTextline": "true",
+        "confidence": 0.352
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_035.jpg",
+    "img_name": "page_035.jpg"
+  }
+}

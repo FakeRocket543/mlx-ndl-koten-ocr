@@ -1,0 +1,287 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2738,
+            953
+          ],
+          [
+            2738,
+            2479
+          ],
+          [
+            2841,
+            953
+          ],
+          [
+            2841,
+            2479
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "ハ大匙ヲ以テ表面ノ衣ヲ破リ各皿ニ盛リ衣",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            2588,
+            958
+          ],
+          [
+            2588,
+            2486
+          ],
+          [
+            2686,
+            958
+          ],
+          [
+            2686,
+            2486
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "ヲ匙ヲ以テ切リ副テ進ムベシ「スタフ」ヨリ出",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            2456,
+            974
+          ],
+          [
+            2456,
+            1740
+          ],
+          [
+            2536,
+            974
+          ],
+          [
+            2536,
+            1740
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "シタル所ノ圖左ノ如シ",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            1462,
+            884
+          ],
+          [
+            1462,
+            2505
+          ],
+          [
+            1573,
+            884
+          ],
+          [
+            1573,
+            2505
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "㊁②又牛ノ冷肉ヲ細ニシテ前法ノ如ク小萎粉ヲ",
+        "isTextline": "true",
+        "confidence": 0.71
+      },
+      {
+        "boundingBox": [
+          [
+            1320,
+            981
+          ],
+          [
+            1320,
+            2527
+          ],
+          [
+            1417,
+            981
+          ],
+          [
+            1417,
+            2527
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "以テ製シタルモノヲ均平ニ延シ丸キ形チ或",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            1179,
+            980
+          ],
+          [
+            1179,
+            2516
+          ],
+          [
+            1282,
+            980
+          ],
+          [
+            1282,
+            2516
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ハ花ノ形チ等摸ヲ以テ壓シ切リ細カナル焙",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            1031,
+            977
+          ],
+          [
+            1031,
+            2523
+          ],
+          [
+            1132,
+            977
+          ],
+          [
+            1132,
+            2523
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "牛肉ヲ中ヘ籠メ已ニ切リタル丸形或ハ花形",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            886,
+            991
+          ],
+          [
+            886,
+            2507
+          ],
+          [
+            986,
+            991
+          ],
+          [
+            986,
+            2507
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ノ物ヲ左右ヨリ合セテ「スタフ」ヘ入焙クベシ",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            762,
+            1004
+          ],
+          [
+            762,
+            1164
+          ],
+          [
+            834,
+            1004
+          ],
+          [
+            834,
+            1164
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "即チ",
+        "isTextline": "true",
+        "confidence": 0.739
+      },
+      {
+        "boundingBox": [
+          [
+            603,
+            1328
+          ],
+          [
+            603,
+            1536
+          ],
+          [
+            685,
+            1328
+          ],
+          [
+            685,
+            1536
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一金二",
+        "isTextline": "true",
+        "confidence": 0.374
+      },
+      {
+        "boundingBox": [
+          [
+            474,
+            1208
+          ],
+          [
+            474,
+            1427
+          ],
+          [
+            531,
+            1208
+          ],
+          [
+            531,
+            1427
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "巻之下",
+        "isTextline": "true",
+        "confidence": 0.627
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_026.jpg",
+    "img_name": "page_026.jpg"
+  }
+}

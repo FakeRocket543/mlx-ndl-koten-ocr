@@ -1,0 +1,187 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            478,
+            91
+          ],
+          [
+            478,
+            170
+          ],
+          [
+            486,
+            91
+          ],
+          [
+            486,
+            170
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "十月に引替被上候以上",
+        "isTextline": "true",
+        "confidence": 0.473
+      },
+      {
+        "boundingBox": [
+          [
+            468,
+            92
+          ],
+          [
+            468,
+            169
+          ],
+          [
+            477,
+            92
+          ],
+          [
+            477,
+            169
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "二十二日本所",
+        "isTextline": "true",
+        "confidence": 0.54
+      },
+      {
+        "boundingBox": [
+          [
+            413,
+            78
+          ],
+          [
+            413,
+            168
+          ],
+          [
+            423,
+            78
+          ],
+          [
+            423,
+            168
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一同七月一日",
+        "isTextline": "true",
+        "confidence": 0.381
+      },
+      {
+        "boundingBox": [
+          [
+            474,
+            452
+          ],
+          [
+            474,
+            701
+          ],
+          [
+            494,
+            452
+          ],
+          [
+            494,
+            701
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "同十二月一日",
+        "isTextline": "true",
+        "confidence": 0.402
+      },
+      {
+        "boundingBox": [
+          [
+            316,
+            141
+          ],
+          [
+            316,
+            248
+          ],
+          [
+            335,
+            141
+          ],
+          [
+            335,
+            248
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "・陸軍省檢閲濟",
+        "isTextline": "true",
+        "confidence": 0.65
+      },
+      {
+        "boundingBox": [
+          [
+            278,
+            154
+          ],
+          [
+            278,
+            437
+          ],
+          [
+            306,
+            154
+          ],
+          [
+            306,
+            437
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "軍隊料理法",
+        "isTextline": "true",
+        "confidence": 0.7
+      },
+      {
+        "boundingBox": [
+          [
+            79,
+            69
+          ],
+          [
+            79,
+            698
+          ],
+          [
+            101,
+            69
+          ],
+          [
+            101,
+            698
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "一一一、、九、、、、、、、一九一、一九六、一九六、一九九一、五六、七九、七六、七六、七九、",
+        "isTextline": "true",
+        "confidence": 0.498
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_001.jpg",
+    "img_name": "page_001.jpg"
+  }
+}

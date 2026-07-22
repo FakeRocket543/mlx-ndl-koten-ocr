@@ -1,0 +1,87 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3055,
+            114
+          ],
+          [
+            3055,
+            397
+          ],
+          [
+            3097,
+            114
+          ],
+          [
+            3097,
+            397
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一一一、、、、、一一、一一、一一、一一一一一、一一、一一、一一、一一、一一、一一、一一、一一、一一、一一、一一",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            1835,
+            137
+          ],
+          [
+            1835,
+            325
+          ],
+          [
+            1853,
+            137
+          ],
+          [
+            1853,
+            325
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.419
+      },
+      {
+        "boundingBox": [
+          [
+            1736,
+            154
+          ],
+          [
+            1736,
+            344
+          ],
+          [
+            1761,
+            154
+          ],
+          [
+            1761,
+            344
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "同一二九七七七七",
+        "isTextline": "true",
+        "confidence": 0.54
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3437,
+    "img_height": 3105,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/seiyo-ryori-shinan/vol2/page_046.jpg",
+    "img_name": "page_046.jpg"
+  }
+}

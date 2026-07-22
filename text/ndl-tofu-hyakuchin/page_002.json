@@ -1,0 +1,1237 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            1500,
+            633
+          ],
+          [
+            1500,
+            745
+          ],
+          [
+            1543,
+            633
+          ],
+          [
+            1543,
+            745
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "手輕",
+        "isTextline": "true",
+        "confidence": 0.398
+      },
+      {
+        "boundingBox": [
+          [
+            1451,
+            632
+          ],
+          [
+            1451,
+            737
+          ],
+          [
+            1492,
+            632
+          ],
+          [
+            1492,
+            737
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "書肆",
+        "isTextline": "true",
+        "confidence": 0.326
+      },
+      {
+        "boundingBox": [
+          [
+            1465,
+            665
+          ],
+          [
+            1465,
+            1326
+          ],
+          [
+            1541,
+            665
+          ],
+          [
+            1541,
+            1326
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "千里豆腐百珍目録",
+        "isTextline": "true",
+        "confidence": 0.555
+      },
+      {
+        "boundingBox": [
+          [
+            1443,
+            609
+          ],
+          [
+            1443,
+            1116
+          ],
+          [
+            1483,
+            609
+          ],
+          [
+            1483,
+            1116
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "○同断廿十日",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            1401,
+            840
+          ],
+          [
+            1401,
+            1061
+          ],
+          [
+            1433,
+            840
+          ],
+          [
+            1433,
+            1061
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一五十四ときる",
+        "isTextline": "true",
+        "confidence": 0.352
+      },
+      {
+        "boundingBox": [
+          [
+            1381,
+            1663
+          ],
+          [
+            1381,
+            2455
+          ],
+          [
+            1428,
+            1663
+          ],
+          [
+            1428,
+            2455
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "十五階とうふ",
+        "isTextline": "true",
+        "confidence": 0.327
+      },
+      {
+        "boundingBox": [
+          [
+            1378,
+            1621
+          ],
+          [
+            1378,
+            2024
+          ],
+          [
+            1426,
+            1621
+          ],
+          [
+            1426,
+            2024
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "第十五階とうふ",
+        "isTextline": "true",
+        "confidence": 0.385
+      },
+      {
+        "boundingBox": [
+          [
+            1372,
+            1290
+          ],
+          [
+            1372,
+            1772
+          ],
+          [
+            1419,
+            1290
+          ],
+          [
+            1419,
+            1772
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一丁第十五",
+        "isTextline": "true",
+        "confidence": 0.356
+      },
+      {
+        "boundingBox": [
+          [
+            1332,
+            2243
+          ],
+          [
+            1332,
+            2450
+          ],
+          [
+            1372,
+            2243
+          ],
+          [
+            1372,
+            2450
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "仝丁",
+        "isTextline": "true",
+        "confidence": 0.345
+      },
+      {
+        "boundingBox": [
+          [
+            1317,
+            1611
+          ],
+          [
+            1317,
+            2495
+          ],
+          [
+            1367,
+            1611
+          ],
+          [
+            1367,
+            2495
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "第十六兩でんがく",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            1313,
+            1599
+          ],
+          [
+            1313,
+            2054
+          ],
+          [
+            1363,
+            1599
+          ],
+          [
+            1363,
+            2054
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "第十六凾でんがく",
+        "isTextline": "true",
+        "confidence": 0.444
+      },
+      {
+        "boundingBox": [
+          [
+            1305,
+            1292
+          ],
+          [
+            1305,
+            1838
+          ],
+          [
+            1358,
+            1292
+          ],
+          [
+            1358,
+            1838
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "同丁第十六番",
+        "isTextline": "true",
+        "confidence": 0.333
+      },
+      {
+        "boundingBox": [
+          [
+            1201,
+            627
+          ],
+          [
+            1201,
+            1106
+          ],
+          [
+            1266,
+            627
+          ],
+          [
+            1266,
+            1106
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一消三鑛石豆腐",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            1249,
+            2240
+          ],
+          [
+            1249,
+            2450
+          ],
+          [
+            1299,
+            2240
+          ],
+          [
+            1299,
+            2450
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "仝丁",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            1237,
+            1602
+          ],
+          [
+            1237,
+            2065
+          ],
+          [
+            1290,
+            1602
+          ],
+          [
+            1290,
+            2065
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "第十七煮熟とうふ",
+        "isTextline": "true",
+        "confidence": 0.392
+      },
+      {
+        "boundingBox": [
+          [
+            1226,
+            1256
+          ],
+          [
+            1226,
+            1799
+          ],
+          [
+            1284,
+            1256
+          ],
+          [
+            1284,
+            1799
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "同同三十七",
+        "isTextline": "true",
+        "confidence": 0.373
+      },
+      {
+        "boundingBox": [
+          [
+            1161,
+            1597
+          ],
+          [
+            1161,
+            2112
+          ],
+          [
+            1213,
+            1597
+          ],
+          [
+            1213,
+            2112
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "第十八すり流し豆腐",
+        "isTextline": "true",
+        "confidence": 0.386
+      },
+      {
+        "boundingBox": [
+          [
+            1143,
+            622
+          ],
+          [
+            1143,
+            2425
+          ],
+          [
+            1206,
+            622
+          ],
+          [
+            1206,
+            2425
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "第四白玉豆腐一第十八すり流し豆腐全丁",
+        "isTextline": "true",
+        "confidence": 0.364
+      },
+      {
+        "boundingBox": [
+          [
+            1091,
+            1589
+          ],
+          [
+            1091,
+            2459
+          ],
+          [
+            1146,
+            1589
+          ],
+          [
+            1146,
+            2459
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "第十九光悦とうふ四丁",
+        "isTextline": "true",
+        "confidence": 0.441
+      },
+      {
+        "boundingBox": [
+          [
+            1072,
+            569
+          ],
+          [
+            1072,
+            2540
+          ],
+          [
+            1142,
+            569
+          ],
+          [
+            1142,
+            2540
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "第五結びとう六一仝丁第十九光悦とうふ四丁",
+        "isTextline": "true",
+        "confidence": 0.346
+      },
+      {
+        "boundingBox": [
+          [
+            1028,
+            1648
+          ],
+          [
+            1028,
+            2475
+          ],
+          [
+            1080,
+            1648
+          ],
+          [
+            1080,
+            2475
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "第二十喫茶のにぬき豆腐仝丁",
+        "isTextline": "true",
+        "confidence": 0.477
+      },
+      {
+        "boundingBox": [
+          [
+            1013,
+            650
+          ],
+          [
+            1013,
+            2465
+          ],
+          [
+            1074,
+            650
+          ],
+          [
+            1074,
+            2465
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "第六號專具全丁第二十喫素のにぬき豆腐仝丁",
+        "isTextline": "true",
+        "confidence": 0.35
+      },
+      {
+        "boundingBox": [
+          [
+            960,
+            1594
+          ],
+          [
+            960,
+            2478
+          ],
+          [
+            1018,
+            1594
+          ],
+          [
+            1018,
+            2478
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "第廿一眞のケンチヱン全丁",
+        "isTextline": "true",
+        "confidence": 0.566
+      },
+      {
+        "boundingBox": [
+          [
+            935,
+            635
+          ],
+          [
+            935,
+            2457
+          ],
+          [
+            1016,
+            635
+          ],
+          [
+            1016,
+            2457
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "第七木の才田袋仝丁第廿一貝のケンチヱン仝丁",
+        "isTextline": "true",
+        "confidence": 0.34
+      },
+      {
+        "boundingBox": [
+          [
+            885,
+            1598
+          ],
+          [
+            885,
+            2478
+          ],
+          [
+            948,
+            1598
+          ],
+          [
+            948,
+            2478
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "第廿二草のケンチヱン仝丁",
+        "isTextline": "true",
+        "confidence": 0.563
+      },
+      {
+        "boundingBox": [
+          [
+            862,
+            661
+          ],
+          [
+            862,
+            1733
+          ],
+          [
+            923,
+            661
+          ],
+          [
+            923,
+            1733
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "第一二第十丁",
+        "isTextline": "true",
+        "confidence": 0.443
+      },
+      {
+        "boundingBox": [
+          [
+            648,
+            674
+          ],
+          [
+            648,
+            814
+          ],
+          [
+            691,
+            674
+          ],
+          [
+            691,
+            814
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "第十一",
+        "isTextline": "true",
+        "confidence": 0.389
+      },
+      {
+        "boundingBox": [
+          [
+            808,
+            1610
+          ],
+          [
+            808,
+            2445
+          ],
+          [
+            861,
+            1610
+          ],
+          [
+            861,
+            2445
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "第廿三骨董乳五丁",
+        "isTextline": "true",
+        "confidence": 0.495
+      },
+      {
+        "boundingBox": [
+          [
+            783,
+            706
+          ],
+          [
+            783,
+            1711
+          ],
+          [
+            842,
+            706
+          ],
+          [
+            842,
+            1711
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "第九高津湯とうふ仝丁第廿",
+        "isTextline": "true",
+        "confidence": 0.428
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            657
+          ],
+          [
+            778,
+            1180
+          ],
+          [
+            832,
+            657
+          ],
+          [
+            832,
+            1180
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "第九高津湯とうふ",
+        "isTextline": "true",
+        "confidence": 0.311
+      },
+      {
+        "boundingBox": [
+          [
+            736,
+            1596
+          ],
+          [
+            736,
+            2469
+          ],
+          [
+            792,
+            1596
+          ],
+          [
+            792,
+            2469
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "第廿四簑でんがく仝丁",
+        "isTextline": "true",
+        "confidence": 0.57
+      },
+      {
+        "boundingBox": [
+          [
+            716,
+            670
+          ],
+          [
+            716,
+            1674
+          ],
+          [
+            774,
+            670
+          ],
+          [
+            774,
+            1674
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "第十梨子とうふ三丁第",
+        "isTextline": "true",
+        "confidence": 0.473
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            1605
+          ],
+          [
+            674,
+            2476
+          ],
+          [
+            719,
+            1605
+          ],
+          [
+            719,
+            2476
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "第廿五六方焦若とうふ仝丁",
+        "isTextline": "true",
+        "confidence": 0.581
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            724
+          ],
+          [
+            659,
+            1557
+          ],
+          [
+            705,
+            724
+          ],
+          [
+            705,
+            1557
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "十一男染とうふ仝丁",
+        "isTextline": "true",
+        "confidence": 0.465
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            862
+          ],
+          [
+            625,
+            1075
+          ],
+          [
+            657,
+            862
+          ],
+          [
+            657,
+            1075
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "さきてんがく",
+        "isTextline": "true",
+        "confidence": 0.417
+      },
+      {
+        "boundingBox": [
+          [
+            600,
+            1595
+          ],
+          [
+            600,
+            2473
+          ],
+          [
+            664,
+            1595
+          ],
+          [
+            664,
+            2473
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "第廿六淨饌の海膽でんかく仝丁",
+        "isTextline": "true",
+        "confidence": 0.535
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            672
+          ],
+          [
+            589,
+            2373
+          ],
+          [
+            657,
+            672
+          ],
+          [
+            657,
+            2373
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "第十二浅茅田樂仝丁第廿六津喉の海膽でんかく仝",
+        "isTextline": "true",
+        "confidence": 0.407
+      },
+      {
+        "boundingBox": [
+          [
+            581,
+            697
+          ],
+          [
+            581,
+            1494
+          ],
+          [
+            636,
+            697
+          ],
+          [
+            636,
+            1494
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "第十二淺茅田樂仝丁",
+        "isTextline": "true",
+        "confidence": 0.347
+      },
+      {
+        "boundingBox": [
+          [
+            572,
+            674
+          ],
+          [
+            572,
+            824
+          ],
+          [
+            618,
+            674
+          ],
+          [
+            618,
+            824
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "第十二",
+        "isTextline": "true",
+        "confidence": 0.374
+      },
+      {
+        "boundingBox": [
+          [
+            544,
+            860
+          ],
+          [
+            544,
+            967
+          ],
+          [
+            575,
+            860
+          ],
+          [
+            575,
+            967
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "うに",
+        "isTextline": "true",
+        "confidence": 0.3
+      },
+      {
+        "boundingBox": [
+          [
+            520,
+            1594
+          ],
+          [
+            520,
+            2479
+          ],
+          [
+            586,
+            1594
+          ],
+          [
+            586,
+            2479
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "第廿七交趾でんがく仝丁",
+        "isTextline": "true",
+        "confidence": 0.586
+      },
+      {
+        "boundingBox": [
+          [
+            507,
+            649
+          ],
+          [
+            507,
+            2388
+          ],
+          [
+            568,
+            649
+          ],
+          [
+            568,
+            2388
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "第十三海藩田樂仝丁第廿七交趾でんがく生",
+        "isTextline": "true",
+        "confidence": 0.448
+      },
+      {
+        "boundingBox": [
+          [
+            496,
+            673
+          ],
+          [
+            496,
+            822
+          ],
+          [
+            541,
+            673
+          ],
+          [
+            541,
+            822
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "第十三",
+        "isTextline": "true",
+        "confidence": 0.446
+      },
+      {
+        "boundingBox": [
+          [
+            477,
+            863
+          ],
+          [
+            477,
+            982
+          ],
+          [
+            506,
+            863
+          ],
+          [
+            506,
+            982
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "せんめん",
+        "isTextline": "true",
+        "confidence": 0.345
+      },
+      {
+        "boundingBox": [
+          [
+            451,
+            1602
+          ],
+          [
+            451,
+            2498
+          ],
+          [
+            515,
+            1602
+          ],
+          [
+            515,
+            2498
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "第廿八雉卯でんがく仝丁",
+        "isTextline": "true",
+        "confidence": 0.581
+      },
+      {
+        "boundingBox": [
+          [
+            436,
+            635
+          ],
+          [
+            436,
+            2486
+          ],
+          [
+            499,
+            635
+          ],
+          [
+            499,
+            2486
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "第十四箇所と言ふ仝丁第廿八錢卵でんがく",
+        "isTextline": "true",
+        "confidence": 0.436
+      },
+      {
+        "boundingBox": [
+          [
+            427,
+            716
+          ],
+          [
+            427,
+            1536
+          ],
+          [
+            484,
+            716
+          ],
+          [
+            484,
+            1536
+          ]
+        ],
+        "id": 46,
+        "isVertical": "true",
+        "text": "第十四線麪と言ふ仝丁",
+        "isTextline": "true",
+        "confidence": 0.409
+      },
+      {
+        "boundingBox": [
+          [
+            422,
+            667
+          ],
+          [
+            422,
+            832
+          ],
+          [
+            468,
+            667
+          ],
+          [
+            468,
+            832
+          ]
+        ],
+        "id": 47,
+        "isVertical": "true",
+        "text": "第十四",
+        "isTextline": "true",
+        "confidence": 0.315
+      },
+      {
+        "boundingBox": [
+          [
+            310,
+            631
+          ],
+          [
+            310,
+            2605
+          ],
+          [
+            363,
+            631
+          ],
+          [
+            363,
+            2605
+          ]
+        ],
+        "id": 48,
+        "isVertical": "true",
+        "text": "十四日の人においている。それをしている。",
+        "isTextline": "true",
+        "confidence": 0.374
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3769,
+    "img_height": 2988,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/tofu-hyakuchin/page_002.jpg",
+    "img_name": "page_002.jpg"
+  }
+}

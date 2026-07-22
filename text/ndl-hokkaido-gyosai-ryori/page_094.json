@@ -1,0 +1,737 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            840,
+            227
+          ],
+          [
+            840,
+            297
+          ],
+          [
+            850,
+            227
+          ],
+          [
+            850,
+            297
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "網羅荷料理",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            837,
+            530
+          ],
+          [
+            837,
+            557
+          ],
+          [
+            848,
+            530
+          ],
+          [
+            848,
+            557
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一五八",
+        "isTextline": "true",
+        "confidence": 0.523
+      },
+      {
+        "boundingBox": [
+          [
+            813,
+            192
+          ],
+          [
+            813,
+            647
+          ],
+          [
+            829,
+            192
+          ],
+          [
+            829,
+            647
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "宜の大きさに切り、軟かに茹でゝ異鍋に大匙に一杯のバターと、多量の牛乳とを加",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            792,
+            184
+          ],
+          [
+            792,
+            656
+          ],
+          [
+            809,
+            184
+          ],
+          [
+            809,
+            656
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "へ、前の勘薬荷を入れ、中火に架け、国間籾に味をつけ、十五分間程煮込みて、直",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            770,
+            189
+          ],
+          [
+            770,
+            652
+          ],
+          [
+            787,
+            189
+          ],
+          [
+            787,
+            652
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "に胡蘿蔔だけ皿に盛り、残りの汁に、大匙に一杯のメリケン粉と、鶏卵一個を割込",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            750,
+            187
+          ],
+          [
+            750,
+            651
+          ],
+          [
+            766,
+            187
+          ],
+          [
+            766,
+            651
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "みよく、攪拌して、又中火に架け、もろ〳〵にして、皿の剤綴蔔へかけて出すので",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            732,
+            190
+          ],
+          [
+            732,
+            223
+          ],
+          [
+            743,
+            190
+          ],
+          [
+            743,
+            223
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ある。",
+        "isTextline": "true",
+        "confidence": 0.752
+      },
+      {
+        "boundingBox": [
+          [
+            696,
+            239
+          ],
+          [
+            696,
+            408
+          ],
+          [
+            714,
+            239
+          ],
+          [
+            714,
+            408
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "(一五)葱料理",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            662,
+            269
+          ],
+          [
+            662,
+            405
+          ],
+          [
+            680,
+            269
+          ],
+          [
+            680,
+            405
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "○葱田楽",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            631,
+            188
+          ],
+          [
+            631,
+            647
+          ],
+          [
+            647,
+            188
+          ],
+          [
+            647,
+            647
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "忽を能く洗ひ、上皮を取つて白い處の中位なものを揃へて、一寸五分位に切り、",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            610,
+            185
+          ],
+          [
+            610,
+            650
+          ],
+          [
+            627,
+            185
+          ],
+          [
+            627,
+            650
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "竹畠又は金巾にさし、火にかけて少し焼けた上に、白味噌に生姜の汁に砂糖を入れ",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            588,
+            187
+          ],
+          [
+            588,
+            652
+          ],
+          [
+            605,
+            187
+          ],
+          [
+            605,
+            652
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "て、前にある通りの生姜味噌にして、一面に塗りつけ、一寸焼いて要返して又焼き",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            569,
+            187
+          ],
+          [
+            569,
+            526
+          ],
+          [
+            583,
+            187
+          ],
+          [
+            583,
+            526
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "焼き上がつた處で串のまゝ皿に付ける、酒の肴として珍妙。",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            542,
+            271
+          ],
+          [
+            542,
+            388
+          ],
+          [
+            557,
+            271
+          ],
+          [
+            557,
+            388
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○ぬた",
+        "isTextline": "true",
+        "confidence": 0.65
+      },
+      {
+        "boundingBox": [
+          [
+            438,
+            189
+          ],
+          [
+            438,
+            652
+          ],
+          [
+            455,
+            189
+          ],
+          [
+            455,
+            652
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "葱を能く洗ひ、上皮を網き、長の塩湯煮をして一寸位に切り、之に如章魚の皮を",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            417,
+            188
+          ],
+          [
+            417,
+            649
+          ],
+          [
+            434,
+            188
+          ],
+          [
+            434,
+            649
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "剥き、身を小口切りに小さく切り、酢味噌であへる、酢味噌は白又は赤味噌を擂り",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            395,
+            183
+          ],
+          [
+            395,
+            653
+          ],
+          [
+            413,
+            183
+          ],
+          [
+            413,
+            653
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "裏漉にして、酢に砂糖を少し入れて擂合したもの、又、肴は必ずしも醋に限つたこ",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            377,
+            190
+          ],
+          [
+            377,
+            249
+          ],
+          [
+            388,
+            190
+          ],
+          [
+            388,
+            249
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "とはない。",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            336,
+            238
+          ],
+          [
+            336,
+            408
+          ],
+          [
+            355,
+            238
+          ],
+          [
+            355,
+            408
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "(一六)豆料理",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            302,
+            271
+          ],
+          [
+            302,
+            405
+          ],
+          [
+            318,
+            271
+          ],
+          [
+            318,
+            405
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "○お福豆金團",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            201
+          ],
+          [
+            271,
+            479
+          ],
+          [
+            286,
+            201
+          ],
+          [
+            286,
+            479
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "上等のお酒豆一升、白砂糖壹斤(貳百目)鹽十匁。",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            249,
+            190
+          ],
+          [
+            249,
+            654
+          ],
+          [
+            267,
+            190
+          ],
+          [
+            267,
+            654
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "豆を廿四時間位水に漬け置き、やがて水から上げて湯煮をする、柔かになるまで三",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            228,
+            190
+          ],
+          [
+            228,
+            653
+          ],
+          [
+            245,
+            190
+          ],
+          [
+            245,
+            653
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "茂許りも水をかへて色を白くし、能く柔かになつたならば、笊に上げて水気を切り",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            207,
+            190
+          ],
+          [
+            207,
+            656
+          ],
+          [
+            225,
+            190
+          ],
+          [
+            225,
+            656
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "半分を擂鉢に入れて潰し、裏漉にする、残り半分の中へは砂糖半斤に水一合計り鹽",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            185,
+            190
+          ],
+          [
+            185,
+            657
+          ],
+          [
+            202,
+            190
+          ],
+          [
+            202,
+            657
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "五匁を入れて味をつけ、四五十分間能く煮る、かうして味が付いたならば、笊に上",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            165,
+            192
+          ],
+          [
+            165,
+            655
+          ],
+          [
+            182,
+            192
+          ],
+          [
+            182,
+            655
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "げて煮汁をたらし置き、前の漉した豆の中へ砂糖半斤四五匁と垂らした汁とを入れ",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            143,
+            229
+          ],
+          [
+            143,
+            300
+          ],
+          [
+            153,
+            229
+          ],
+          [
+            153,
+            300
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "豆料理",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            145,
+            533
+          ],
+          [
+            145,
+            563
+          ],
+          [
+            156,
+            533
+          ],
+          [
+            156,
+            563
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一五九",
+        "isTextline": "true",
+        "confidence": 0.425
+      },
+      {
+        "boundingBox": [
+          [
+            104,
+            93
+          ],
+          [
+            104,
+            727
+          ],
+          [
+            121,
+            93
+          ],
+          [
+            121,
+            727
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.53
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_094.jpg",
+    "img_name": "page_094.jpg"
+  }
+}

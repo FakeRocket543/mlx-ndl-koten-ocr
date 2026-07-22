@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            864,
+            69
+          ],
+          [
+            864,
+            650
+          ],
+          [
+            876,
+            69
+          ],
+          [
+            876,
+            650
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "isTextline": "true",
+        "confidence": 0.448
+      },
+      {
+        "boundingBox": [
+          [
+            827,
+            219
+          ],
+          [
+            827,
+            236
+          ],
+          [
+            838,
+            219
+          ],
+          [
+            838,
+            236
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一蝶",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            826,
+            214
+          ],
+          [
+            826,
+            294
+          ],
+          [
+            838,
+            214
+          ],
+          [
+            838,
+            294
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.511
+      },
+      {
+        "boundingBox": [
+          [
+            804,
+            184
+          ],
+          [
+            804,
+            269
+          ],
+          [
+            816,
+            184
+          ],
+          [
+            816,
+            269
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "燒くのである。",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            824,
+            524
+          ],
+          [
+            824,
+            555
+          ],
+          [
+            835,
+            524
+          ],
+          [
+            835,
+            555
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "二四四",
+        "isTextline": "true",
+        "confidence": 0.563
+      },
+      {
+        "boundingBox": [
+          [
+            767,
+            248
+          ],
+          [
+            767,
+            404
+          ],
+          [
+            785,
+            248
+          ],
+          [
+            785,
+            404
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "(二)西洋菓子",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            734,
+            265
+          ],
+          [
+            734,
+            397
+          ],
+          [
+            750,
+            265
+          ],
+          [
+            750,
+            397
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "○ピスケツト",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            702,
+            189
+          ],
+          [
+            702,
+            641
+          ],
+          [
+            719,
+            189
+          ],
+          [
+            719,
+            641
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "砂糖六拾匁を篩ひにかけ、これに三拾匁のラートをよく混和せ、百二拾匁のメリ",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            681,
+            185
+          ],
+          [
+            681,
+            642
+          ],
+          [
+            698,
+            185
+          ],
+          [
+            698,
+            642
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ケン粉を加へ、四個の鶏卵の蛋黄と蛋白とを分け、蛋白の泡立てたのを入れ、同時",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            659,
+            179
+          ],
+          [
+            659,
+            649
+          ],
+          [
+            678,
+            179
+          ],
+          [
+            678,
+            649
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "に小匙に三杯のペーキング粉を加へ、大匙に六杯の水を注ぎて軽く捏て、板の上に",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            638,
+            182
+          ],
+          [
+            638,
+            643
+          ],
+          [
+            657,
+            182
+          ],
+          [
+            657,
+            643
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "オリケン粉をふつて其上に移し、棒で延ばし、四ツ折にして又延し、色々の歴型で",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            617,
+            177
+          ],
+          [
+            617,
+            649
+          ],
+          [
+            635,
+            177
+          ],
+          [
+            635,
+            649
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "壓し抜き、テンパンに油を塗つて其中に列べ、テンビに入れ、焼く時間は十二三分",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            601,
+            183
+          ],
+          [
+            601,
+            241
+          ],
+          [
+            614,
+            183
+          ],
+          [
+            614,
+            241
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "間でよい。",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            567,
+            261
+          ],
+          [
+            567,
+            404
+          ],
+          [
+            582,
+            261
+          ],
+          [
+            582,
+            404
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "○ヒーナ、ケーキ",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            528,
+            191
+          ],
+          [
+            528,
+            643
+          ],
+          [
+            545,
+            191
+          ],
+          [
+            545,
+            643
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "炒つた落花生の皮を剥き、一斤程を褶鉢で摺つて置いて、別に大匙に四杯の砂糖",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            432,
+            176
+          ],
+          [
+            432,
+            636
+          ],
+          [
+            449,
+            176
+          ],
+          [
+            449,
+            636
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "と大匙に一杯のバターとをよく捏ねて、右の落花生に混和せ、更に鷄卵の蛋黄を加",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            170
+          ],
+          [
+            409,
+            641
+          ],
+          [
+            427,
+            170
+          ],
+          [
+            427,
+            641
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "へ、メリケン粉大匙に三杯を入れ、小匙に一杯のペーキング粉を加へ、蛋白の泡立",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            388,
+            169
+          ],
+          [
+            388,
+            641
+          ],
+          [
+            406,
+            169
+          ],
+          [
+            406,
+            641
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "つたのを入れて、軽く攪拌し、ランパンに油を引きて其中にたらし入れ、十五分間",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            382,
+            175
+          ],
+          [
+            382,
+            195
+          ],
+          [
+            389,
+            175
+          ],
+          [
+            389,
+            195
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "五七七",
+        "isTextline": "true",
+        "confidence": 0.335
+      },
+      {
+        "boundingBox": [
+          [
+            370,
+            175
+          ],
+          [
+            370,
+            271
+          ],
+          [
+            383,
+            175
+          ],
+          [
+            383,
+            271
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "程燒くのである。",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            335,
+            254
+          ],
+          [
+            335,
+            473
+          ],
+          [
+            352,
+            254
+          ],
+          [
+            352,
+            473
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "○ストロベリージヤトケーキ",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            304,
+            176
+          ],
+          [
+            304,
+            636
+          ],
+          [
+            320,
+            176
+          ],
+          [
+            320,
+            636
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "苺にて製したものである、まづ、パター大匙に四杯を摺鉢に入れ、これに大匙に",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            282,
+            176
+          ],
+          [
+            282,
+            636
+          ],
+          [
+            299,
+            176
+          ],
+          [
+            299,
+            636
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "二杯の砂糖を加へて、よく摺混ぜ、後ち、八個の鶏卵の蛋黄を加へ、大匙に八杯の",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            261,
+            171
+          ],
+          [
+            261,
+            641
+          ],
+          [
+            279,
+            171
+          ],
+          [
+            279,
+            641
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "メリケン粉を篩ひ込み、ベーキング粉小匙に一杯半とバニヱル三滴とを入れ、別に",
+        "isTextline": "true",
+        "confidence": 0.91
+      },
+      {
+        "boundingBox": [
+          [
+            241,
+            174
+          ],
+          [
+            241,
+            636
+          ],
+          [
+            257,
+            174
+          ],
+          [
+            257,
+            636
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ブリキ製のテンバンに油を引き、紙を載せて其の中に、右の材料を入れて焼いたも",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            220,
+            173
+          ],
+          [
+            220,
+            637
+          ],
+          [
+            237,
+            173
+          ],
+          [
+            237,
+            637
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "のを二個製し、ストロペリーの粉の揃ひたるを、その二個の中間に列べて挾み、軽",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            199,
+            167
+          ],
+          [
+            199,
+            642
+          ],
+          [
+            216,
+            167
+          ],
+          [
+            216,
+            642
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "き壓石をして上にパウター砂糖が、クリームの泡を立て、其の中に苺を混ぜたのを",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            183,
+            172
+          ],
+          [
+            183,
+            282
+          ],
+          [
+            195,
+            172
+          ],
+          [
+            195,
+            282
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "塗つたものである。",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            140,
+            210
+          ],
+          [
+            140,
+            281
+          ],
+          [
+            151,
+            210
+          ],
+          [
+            151,
+            281
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "洋菓子",
+        "isTextline": "true",
+        "confidence": 0.743
+      },
+      {
+        "boundingBox": [
+          [
+            138,
+            512
+          ],
+          [
+            138,
+            545
+          ],
+          [
+            149,
+            512
+          ],
+          [
+            149,
+            545
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "二四五",
+        "isTextline": "true",
+        "confidence": 0.409
+      },
+      {
+        "boundingBox": [
+          [
+            97,
+            78
+          ],
+          [
+            97,
+            709
+          ],
+          [
+            113,
+            78
+          ],
+          [
+            113,
+            709
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.445
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 795,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_131.jpg",
+    "img_name": "page_131.jpg"
+  }
+}

@@ -1,0 +1,662 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            824,
+            187
+          ],
+          [
+            824,
+            639
+          ],
+          [
+            847,
+            187
+          ],
+          [
+            847,
+            639
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "ば、臭ひは抜けます。さもない時には、玉葱を代用する",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            765,
+            147
+          ],
+          [
+            765,
+            164
+          ],
+          [
+            779,
+            147
+          ],
+          [
+            779,
+            164
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.375
+      },
+      {
+        "boundingBox": [
+          [
+            714,
+            148
+          ],
+          [
+            714,
+            163
+          ],
+          [
+            726,
+            148
+          ],
+          [
+            726,
+            163
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.307
+      },
+      {
+        "boundingBox": [
+          [
+            663,
+            147
+          ],
+          [
+            663,
+            163
+          ],
+          [
+            676,
+            147
+          ],
+          [
+            676,
+            163
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "癩",
+        "isTextline": "true",
+        "confidence": 0.335
+      },
+      {
+        "boundingBox": [
+          [
+            611,
+            145
+          ],
+          [
+            611,
+            159
+          ],
+          [
+            623,
+            145
+          ],
+          [
+            623,
+            159
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "問",
+        "isTextline": "true",
+        "confidence": 0.389
+      },
+      {
+        "boundingBox": [
+          [
+            791,
+            198
+          ],
+          [
+            791,
+            454
+          ],
+          [
+            810,
+            198
+          ],
+          [
+            810,
+            454
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "か、糠で洗つても宜しいのです。",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            756,
+            193
+          ],
+          [
+            756,
+            636
+          ],
+          [
+            781,
+            193
+          ],
+          [
+            781,
+            636
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "〔肉類の臭ひ〕器物に肉の臭ひが附いた場合は、矢張り",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            189
+          ],
+          [
+            722,
+            638
+          ],
+          [
+            746,
+            189
+          ],
+          [
+            746,
+            638
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "生姜を用ひるのが宜しいのですが、生姜の無い時には炭",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            691,
+            189
+          ],
+          [
+            691,
+            574
+          ],
+          [
+            712,
+            189
+          ],
+          [
+            712,
+            574
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "酸曹達を熱湯で溶かして洗つても宜しいのです。",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            657,
+            193
+          ],
+          [
+            657,
+            633
+          ],
+          [
+            680,
+            193
+          ],
+          [
+            680,
+            633
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "〔石油の臭ひ〕手や衣服その他のものに石油の移り香の",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            624,
+            192
+          ],
+          [
+            624,
+            638
+          ],
+          [
+            646,
+            192
+          ],
+          [
+            646,
+            638
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "した時は、番茶を火へ燻べて、その烟で蒸しますと、す",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            195
+          ],
+          [
+            589,
+            397
+          ],
+          [
+            607,
+            195
+          ],
+          [
+            607,
+            397
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "つかり取れてしまひます。",
+        "isTextline": "true",
+        "confidence": 0.695
+      },
+      {
+        "boundingBox": [
+          [
+            555,
+            197
+          ],
+          [
+            555,
+            632
+          ],
+          [
+            578,
+            197
+          ],
+          [
+            578,
+            632
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "〔糠味噌の臭ひ〕糠味噌を掻き廻して、手が臭くなつた",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            483,
+            74
+          ],
+          [
+            483,
+            668
+          ],
+          [
+            497,
+            74
+          ],
+          [
+            497,
+            668
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "}(",
+        "isTextline": "true",
+        "confidence": 0.33
+      },
+      {
+        "boundingBox": [
+          [
+            359,
+            147
+          ],
+          [
+            359,
+            164
+          ],
+          [
+            374,
+            147
+          ],
+          [
+            374,
+            164
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "捌",
+        "isTextline": "true",
+        "confidence": 0.316
+      },
+      {
+        "boundingBox": [
+          [
+            307,
+            148
+          ],
+          [
+            307,
+            165
+          ],
+          [
+            321,
+            148
+          ],
+          [
+            321,
+            165
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.345
+      },
+      {
+        "boundingBox": [
+          [
+            255,
+            149
+          ],
+          [
+            255,
+            165
+          ],
+          [
+            270,
+            149
+          ],
+          [
+            270,
+            165
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "願",
+        "isTextline": "true",
+        "confidence": 0.355
+      },
+      {
+        "boundingBox": [
+          [
+            415,
+            193
+          ],
+          [
+            415,
+            591
+          ],
+          [
+            438,
+            193
+          ],
+          [
+            438,
+            591
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "時には、炭酸曹達を手へつけて洗ふのが一番です。",
+        "isTextline": "true",
+        "confidence": 0.744
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            197
+          ],
+          [
+            380,
+            633
+          ],
+          [
+            405,
+            197
+          ],
+          [
+            405,
+            633
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "〔鰯の臭ひ〕鰯を煮ますと、いかにも生臭い臭ひがする",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            192
+          ],
+          [
+            347,
+            636
+          ],
+          [
+            371,
+            192
+          ],
+          [
+            371,
+            636
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ものですが、煮る時に、梅干を一つ入れますと、臭味が",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            314,
+            190
+          ],
+          [
+            314,
+            636
+          ],
+          [
+            337,
+            190
+          ],
+          [
+            337,
+            636
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "取れます。鰯ばかりではない、その外の生臭い魚を煮ま",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            280,
+            190
+          ],
+          [
+            280,
+            587
+          ],
+          [
+            303,
+            190
+          ],
+          [
+            303,
+            587
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "すのには、この梅干を入れて煮ますが最も妙です。",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            246,
+            196
+          ],
+          [
+            246,
+            637
+          ],
+          [
+            269,
+            196
+          ],
+          [
+            269,
+            637
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "玉葱の臭ひ〕玉葱や葱を切つた庖丁や爼板は、そのま",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            213,
+            195
+          ],
+          [
+            213,
+            632
+          ],
+          [
+            237,
+            195
+          ],
+          [
+            237,
+            632
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "まで使ふことは出来ません。直ぐによく水で洗つて拭か",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            180,
+            194
+          ],
+          [
+            180,
+            633
+          ],
+          [
+            203,
+            194
+          ],
+          [
+            203,
+            633
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "なくてはなりません。若し又手について困る時は、パセ",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            146,
+            190
+          ],
+          [
+            146,
+            595
+          ],
+          [
+            169,
+            190
+          ],
+          [
+            169,
+            595
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "リーかセロリー、或は生姜の汁で洗ふと取れます。",
+        "isTextline": "true",
+        "confidence": 0.747
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_021.jpg",
+    "img_name": "page_021.jpg"
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            843,
+            147
+          ],
+          [
+            843,
+            668
+          ],
+          [
+            862,
+            147
+          ],
+          [
+            862,
+            668
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "行木切リシタル魚行木切リトハ第十八図ニ示ス如ク魚肉ヲ濾キ長方形ニ切リタルモノ",
+        "isTextline": "true",
+        "confidence": 0.769
+      },
+      {
+        "boundingBox": [
+          [
+            816,
+            155
+          ],
+          [
+            816,
+            650
+          ],
+          [
+            835,
+            155
+          ],
+          [
+            835,
+            650
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "ニシテ之ニ二本又ハ三本ノ串ヲ用ヰ又肉ノ小片ナル時ハ四片程ヲ一刺シトナスナリ",
+        "isTextline": "true",
+        "confidence": 0.78
+      },
+      {
+        "boundingBox": [
+          [
+            795,
+            172
+          ],
+          [
+            795,
+            180
+          ],
+          [
+            803,
+            172
+          ],
+          [
+            803,
+            180
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "八十七",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            773,
+            245
+          ],
+          [
+            773,
+            396
+          ],
+          [
+            787,
+            245
+          ],
+          [
+            787,
+            396
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "行木切り魚の串の刺し方",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            736,
+            182
+          ],
+          [
+            736,
+            197
+          ],
+          [
+            749,
+            182
+          ],
+          [
+            749,
+            197
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "第四",
+        "isTextline": "true",
+        "confidence": 0.406
+      },
+      {
+        "boundingBox": [
+          [
+            717,
+            182
+          ],
+          [
+            717,
+            197
+          ],
+          [
+            730,
+            182
+          ],
+          [
+            730,
+            197
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "十",
+        "isTextline": "true",
+        "confidence": 0.359
+      },
+      {
+        "boundingBox": [
+          [
+            679,
+            182
+          ],
+          [
+            679,
+            198
+          ],
+          [
+            692,
+            182
+          ],
+          [
+            692,
+            198
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.344
+      },
+      {
+        "boundingBox": [
+          [
+            612,
+            150
+          ],
+          [
+            612,
+            676
+          ],
+          [
+            630,
+            150
+          ],
+          [
+            630,
+            676
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "小魚類専ラ鯰、姑等ノ如キ小ナル魚類ニ用井ル法ニシテ先ツ第十九円ノ如ク魚ヲ列ヘリ",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            152
+          ],
+          [
+            586,
+            672
+          ],
+          [
+            605,
+            152
+          ],
+          [
+            605,
+            672
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "二本又ハ三本ノ串ヲ以テ頭ヲ右ニ尾ヲ左ノ方へ向ケ串ヲ魚ノ頭ノ「ツネ」ノ邊ヨリ刺スナ",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            560,
+            159
+          ],
+          [
+            560,
+            379
+          ],
+          [
+            575,
+            159
+          ],
+          [
+            575,
+            379
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "リ是レ仕上中ニ首ノ落チサルタメナリ",
+        "isTextline": "true",
+        "confidence": 0.808
+      },
+      {
+        "boundingBox": [
+          [
+            535,
+            164
+          ],
+          [
+            535,
+            437
+          ],
+          [
+            550,
+            164
+          ],
+          [
+            550,
+            437
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "「ツネ」トハ魚ノ肩ト首トノ間ヲ云フ",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            499,
+            142
+          ],
+          [
+            499,
+            758
+          ],
+          [
+            513,
+            142
+          ],
+          [
+            513,
+            758
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "第一部分の一部の一部は、その他の一部の一部の一部の一部の一部の一部の一部の一部の",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            430,
+            180
+          ],
+          [
+            430,
+            196
+          ],
+          [
+            444,
+            180
+          ],
+          [
+            444,
+            196
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "第",
+        "isTextline": "true",
+        "confidence": 0.476
+      },
+      {
+        "boundingBox": [
+          [
+            441,
+            273
+          ],
+          [
+            441,
+            431
+          ],
+          [
+            459,
+            273
+          ],
+          [
+            459,
+            431
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "▼七五七五",
+        "isTextline": "true",
+        "confidence": 0.571
+      },
+      {
+        "boundingBox": [
+          [
+            406,
+            180
+          ],
+          [
+            406,
+            195
+          ],
+          [
+            418,
+            180
+          ],
+          [
+            418,
+            195
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "十",
+        "isTextline": "true",
+        "confidence": 0.367
+      },
+      {
+        "boundingBox": [
+          [
+            400,
+            428
+          ],
+          [
+            400,
+            546
+          ],
+          [
+            407,
+            428
+          ],
+          [
+            407,
+            546
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一一一一一一一一一一一一一一一一一一一、一一一一、一一一一、一九一一、一九一、一九一、一九、、一一、、一一一",
+        "isTextline": "true",
+        "confidence": 0.394
+      },
+      {
+        "boundingBox": [
+          [
+            381,
+            422
+          ],
+          [
+            381,
+            550
+          ],
+          [
+            388,
+            422
+          ],
+          [
+            388,
+            550
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            380,
+            181
+          ],
+          [
+            380,
+            195
+          ],
+          [
+            393,
+            181
+          ],
+          [
+            393,
+            195
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "九",
+        "isTextline": "true",
+        "confidence": 0.395
+      },
+      {
+        "boundingBox": [
+          [
+            355,
+            179
+          ],
+          [
+            355,
+            195
+          ],
+          [
+            367,
+            179
+          ],
+          [
+            367,
+            195
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "四",
+        "isTextline": "true",
+        "confidence": 0.384
+      },
+      {
+        "boundingBox": [
+          [
+            298,
+            149
+          ],
+          [
+            298,
+            675
+          ],
+          [
+            315,
+            149
+          ],
+          [
+            315,
+            675
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "蝦類車製ハ頭ヲ去リ皮付ノ儘脊ヨリ腹ノ方ヘ二ツニ割リ掛ケ第二十間ノ如ク二、三本",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            274,
+            155
+          ],
+          [
+            274,
+            246
+          ],
+          [
+            287,
+            155
+          ],
+          [
+            287,
+            246
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ノ串ニ刺スナリ",
+        "isTextline": "true",
+        "confidence": 0.73
+      },
+      {
+        "boundingBox": [
+          [
+            232,
+            180
+          ],
+          [
+            232,
+            195
+          ],
+          [
+            246,
+            180
+          ],
+          [
+            246,
+            195
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "第",
+        "isTextline": "true",
+        "confidence": 0.33
+      },
+      {
+        "boundingBox": [
+          [
+            202,
+            432
+          ],
+          [
+            202,
+            546
+          ],
+          [
+            210,
+            432
+          ],
+          [
+            210,
+            546
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "十一十二日本国内部屋",
+        "isTextline": "true",
+        "confidence": 0.35
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_020.jpg",
+    "img_name": "page_020.jpg"
+  }
+}

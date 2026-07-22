@@ -1,0 +1,37 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            869,
+            190
+          ],
+          [
+            869,
+            210
+          ],
+          [
+            874,
+            190
+          ],
+          [
+            874,
+            210
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "}",
+        "isTextline": "true",
+        "confidence": 0.342
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_034.jpg",
+    "img_name": "page_034.jpg"
+  }
+}

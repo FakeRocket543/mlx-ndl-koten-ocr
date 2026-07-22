@@ -1,0 +1,662 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            819,
+            134
+          ],
+          [
+            819,
+            151
+          ],
+          [
+            840,
+            134
+          ],
+          [
+            840,
+            151
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "202",
+        "isTextline": "true",
+        "confidence": 0.316
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            138
+          ],
+          [
+            722,
+            156
+          ],
+          [
+            739,
+            138
+          ],
+          [
+            739,
+            156
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.458
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            140
+          ],
+          [
+            670,
+            157
+          ],
+          [
+            685,
+            140
+          ],
+          [
+            685,
+            157
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.377
+      },
+      {
+        "boundingBox": [
+          [
+            619,
+            140
+          ],
+          [
+            619,
+            159
+          ],
+          [
+            635,
+            140
+          ],
+          [
+            635,
+            159
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.352
+      },
+      {
+        "boundingBox": [
+          [
+            836,
+            180
+          ],
+          [
+            836,
+            626
+          ],
+          [
+            866,
+            180
+          ],
+          [
+            866,
+            626
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "に心掛けたいものです。要するに道理の上からは充分に",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            802,
+            181
+          ],
+          [
+            802,
+            628
+          ],
+          [
+            831,
+            181
+          ],
+          [
+            831,
+            628
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "責めて改悟させても、感情の上からは一言たりとも責め",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            189
+          ],
+          [
+            771,
+            625
+          ],
+          [
+            796,
+            189
+          ],
+          [
+            796,
+            625
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ぬやうにしたいものです。また食物などには、わけて注",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            737,
+            181
+          ],
+          [
+            737,
+            632
+          ],
+          [
+            765,
+            181
+          ],
+          [
+            765,
+            632
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "意し、つとめて家族と同一の食事をさせるやうに心掛け",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            701,
+            187
+          ],
+          [
+            701,
+            305
+          ],
+          [
+            719,
+            187
+          ],
+          [
+            719,
+            305
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "たいものです。",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            667,
+            203
+          ],
+          [
+            667,
+            630
+          ],
+          [
+            696,
+            203
+          ],
+          [
+            696,
+            630
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "また人を使はうと思へば、先づ自分から進んでやる麗",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            634,
+            187
+          ],
+          [
+            634,
+            632
+          ],
+          [
+            663,
+            187
+          ],
+          [
+            663,
+            632
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "悟がなくてはなりません。主婦は長火鉢の向ふに座つ",
+        "isTextline": "true",
+        "confidence": 0.831
+      },
+      {
+        "boundingBox": [
+          [
+            601,
+            190
+          ],
+          [
+            601,
+            632
+          ],
+          [
+            630,
+            190
+          ],
+          [
+            630,
+            632
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "て、ぞろ〳〵した着物を着、長煙管で煙草を燻かしながら",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            566,
+            187
+          ],
+          [
+            566,
+            635
+          ],
+          [
+            597,
+            187
+          ],
+          [
+            597,
+            635
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "女中ばかり小言を云つたところで、能く命令を守るもの",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            484,
+            14
+          ],
+          [
+            484,
+            98
+          ],
+          [
+            500,
+            14
+          ],
+          [
+            500,
+            98
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            393,
+            187
+          ],
+          [
+            393,
+            633
+          ],
+          [
+            421,
+            187
+          ],
+          [
+            421,
+            633
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ではありません。それよりも主婦自ら臺所へ出て來て率",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            360,
+            184
+          ],
+          [
+            360,
+            625
+          ],
+          [
+            389,
+            184
+          ],
+          [
+            389,
+            625
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "先して働き、よくその模範を示すやうに致しますれば、",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            188
+          ],
+          [
+            326,
+            613
+          ],
+          [
+            354,
+            188
+          ],
+          [
+            354,
+            613
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "女中は、自然に立働くやうになるのは自然の情です。",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            285,
+            144
+          ],
+          [
+            285,
+            161
+          ],
+          [
+            298,
+            144
+          ],
+          [
+            298,
+            161
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.317
+      },
+      {
+        "boundingBox": [
+          [
+            231,
+            146
+          ],
+          [
+            231,
+            164
+          ],
+          [
+            246,
+            146
+          ],
+          [
+            246,
+            164
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "職",
+        "isTextline": "true",
+        "confidence": 0.353
+      },
+      {
+        "boundingBox": [
+          [
+            128,
+            148
+          ],
+          [
+            128,
+            165
+          ],
+          [
+            148,
+            148
+          ],
+          [
+            148,
+            165
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "203",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            293,
+            289
+          ],
+          [
+            293,
+            377
+          ],
+          [
+            302,
+            289
+          ],
+          [
+            302,
+            377
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "だいきころこいちえ",
+        "isTextline": "true",
+        "confidence": 0.622
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            244
+          ],
+          [
+            271,
+            385
+          ],
+          [
+            293,
+            244
+          ],
+          [
+            293,
+            385
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "181臺所心得",
+        "isTextline": "true",
+        "confidence": 0.559
+      },
+      {
+        "boundingBox": [
+          [
+            221,
+            202
+          ],
+          [
+            221,
+            634
+          ],
+          [
+            250,
+            202
+          ],
+          [
+            250,
+            634
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "一臺所にて爲すべきことは、何から何までよく心得て置",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            187,
+            198
+          ],
+          [
+            187,
+            634
+          ],
+          [
+            217,
+            198
+          ],
+          [
+            217,
+            634
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "かなければなりませんが、そのうちでも殊に心得て置か",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            153,
+            193
+          ],
+          [
+            153,
+            574
+          ],
+          [
+            180,
+            193
+          ],
+          [
+            180,
+            574
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "なければならぬことの二三を上げて見ますれば、",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            120,
+            200
+          ],
+          [
+            120,
+            641
+          ],
+          [
+            147,
+            200
+          ],
+          [
+            147,
+            641
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "第一〔火の用火〕これは無論不慮の災難ですが、注意に",
+        "isTextline": "true",
+        "confidence": 0.842
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_106.jpg",
+    "img_name": "page_106.jpg"
+  }
+}

@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3397,
+            413
+          ],
+          [
+            3397,
+            1287
+          ],
+          [
+            3424,
+            413
+          ],
+          [
+            3424,
+            1287
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇〇、〇",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            1868,
+            132
+          ],
+          [
+            1868,
+            206
+          ],
+          [
+            1998,
+            132
+          ],
+          [
+            1998,
+            206
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一月月十一日",
+        "isTextline": "true",
+        "confidence": 0.471
+      },
+      {
+        "boundingBox": [
+          [
+            3104,
+            680
+          ],
+          [
+            3104,
+            730
+          ],
+          [
+            3165,
+            680
+          ],
+          [
+            3165,
+            730
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "(4)",
+        "isTextline": "true",
+        "confidence": 0.446
+      },
+      {
+        "boundingBox": [
+          [
+            3060,
+            1154
+          ],
+          [
+            3060,
+            1552
+          ],
+          [
+            3138,
+            1154
+          ],
+          [
+            3138,
+            1552
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "蒸物の加減",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            2898,
+            743
+          ],
+          [
+            2898,
+            2583
+          ],
+          [
+            2970,
+            743
+          ],
+          [
+            2970,
+            2583
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "蒸物は縛じて上面周囲より蒸化まして底中央等に至るなり。されば優",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            2804,
+            713
+          ],
+          [
+            2804,
+            2584
+          ],
+          [
+            2879,
+            713
+          ],
+          [
+            2879,
+            2584
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "頭は釜に掛け充分膨脹ましめ、釜を去り、先づ周囲を押しても凹形が忽",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            2712,
+            741
+          ],
+          [
+            2712,
+            2578
+          ],
+          [
+            2784,
+            741
+          ],
+          [
+            2784,
+            2578
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ち弾力を以て舊形に戻るを良しとす、又蒸物の浪松風燒物の粕亭羅等",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            2618,
+            729
+          ],
+          [
+            2618,
+            2586
+          ],
+          [
+            2688,
+            729
+          ],
+          [
+            2688,
+            2586
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "の如き厚き蒸、焼物は充分膨脹しなば真中程に小揚子を突差し見計り",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            2533,
+            760
+          ],
+          [
+            2533,
+            1620
+          ],
+          [
+            2596,
+            760
+          ],
+          [
+            2596,
+            1620
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "生種状の粘物が附かぬを佳とす",
+        "isTextline": "true",
+        "confidence": 0.772
+      },
+      {
+        "boundingBox": [
+          [
+            2456,
+            678
+          ],
+          [
+            2456,
+            727
+          ],
+          [
+            2498,
+            678
+          ],
+          [
+            2498,
+            727
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "製",
+        "isTextline": "true",
+        "confidence": 0.325
+      },
+      {
+        "boundingBox": [
+          [
+            2365,
+            676
+          ],
+          [
+            2365,
+            720
+          ],
+          [
+            2402,
+            676
+          ],
+          [
+            2402,
+            720
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.357
+      },
+      {
+        "boundingBox": [
+          [
+            2205,
+            1441
+          ],
+          [
+            2205,
+            1798
+          ],
+          [
+            2335,
+            1441
+          ],
+          [
+            2335,
+            1798
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "□□□□□□□□□",
+        "isTextline": "true",
+        "confidence": 0.346
+      },
+      {
+        "boundingBox": [
+          [
+            1674,
+            1048
+          ],
+          [
+            1674,
+            2134
+          ],
+          [
+            1753,
+            1048
+          ],
+          [
+            1753,
+            2134
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "第二章平鍋燒麺餅類製法",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            1530,
+            722
+          ],
+          [
+            1530,
+            2580
+          ],
+          [
+            1602,
+            722
+          ],
+          [
+            1602,
+            2580
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "茲に述ぶる麺餅類を焼くには第一に火鉢に堅炭火を充分起して貯け",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            1438,
+            742
+          ],
+          [
+            1438,
+            2560
+          ],
+          [
+            1512,
+            742
+          ],
+          [
+            1512,
+            2560
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "込み、薄く灰を上から被せ、次に火鉢椽に鉄棒を二本渡し、其棒上に銅の",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            1346,
+            725
+          ],
+          [
+            1346,
+            2578
+          ],
+          [
+            1421,
+            725
+          ],
+          [
+            1421,
+            2578
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "平鍋又は鐵の文字焼鍋を載せ、暫時焼熱して鍋面に胡麻油を木綿に浸",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            1254,
+            745
+          ],
+          [
+            1254,
+            2565
+          ],
+          [
+            1326,
+            745
+          ],
+          [
+            1326,
+            2565
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "して塗引き、而して各種の生種を焼鍋上に列べ載せ、下が焼け膨脹れた",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            1165,
+            717
+          ],
+          [
+            1165,
+            2575
+          ],
+          [
+            1230,
+            717
+          ],
+          [
+            1230,
+            2575
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "れば金箆で掬ひ取り裏返し、上なりし方を焼く等、順次に爲して製する",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            1114,
+            661
+          ],
+          [
+            1114,
+            711
+          ],
+          [
+            1154,
+            661
+          ],
+          [
+            1154,
+            711
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "類",
+        "isTextline": "true",
+        "confidence": 0.381
+      },
+      {
+        "boundingBox": [
+          [
+            1051,
+            660
+          ],
+          [
+            1051,
+            714
+          ],
+          [
+            1095,
+            660
+          ],
+          [
+            1095,
+            714
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "製{",
+        "isTextline": "true",
+        "confidence": 0.49
+      },
+      {
+        "boundingBox": [
+          [
+            1092,
+            766
+          ],
+          [
+            1092,
+            878
+          ],
+          [
+            1123,
+            766
+          ],
+          [
+            1123,
+            878
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "なり",
+        "isTextline": "true",
+        "confidence": 0.714
+      },
+      {
+        "boundingBox": [
+          [
+            983,
+            659
+          ],
+          [
+            983,
+            714
+          ],
+          [
+            1024,
+            659
+          ],
+          [
+            1024,
+            714
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "法",
+        "isTextline": "true",
+        "confidence": 0.488
+      },
+      {
+        "boundingBox": [
+          [
+            950,
+            1139
+          ],
+          [
+            950,
+            1371
+          ],
+          [
+            1021,
+            1139
+          ],
+          [
+            1021,
+            1371
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "香餅焼",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            804,
+            722
+          ],
+          [
+            804,
+            2583
+          ],
+          [
+            876,
+            722
+          ],
+          [
+            876,
+            2583
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一其原料調合分量一白砂糖百匁二清水三勺位三重炭酸粉壹匁一",
+        "isTextline": "true",
+        "confidence": 0.767
+      },
+      {
+        "boundingBox": [
+          [
+            711,
+            673
+          ],
+          [
+            711,
+            1808
+          ],
+          [
+            774,
+            673
+          ],
+          [
+            774,
+            1808
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "○四肉桂粉少々五米利堅麺粉百拾匁",
+        "isTextline": "true",
+        "confidence": 0.725
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_011.jpg",
+    "img_name": "page_011.jpg"
+  }
+}

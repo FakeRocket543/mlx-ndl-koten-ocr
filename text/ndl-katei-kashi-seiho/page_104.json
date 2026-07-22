@@ -1,0 +1,612 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3087,
+            666
+          ],
+          [
+            3087,
+            725
+          ],
+          [
+            3174,
+            666
+          ],
+          [
+            3174,
+            725
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(190)",
+        "isTextline": "true",
+        "confidence": 0.322
+      },
+      {
+        "boundingBox": [
+          [
+            3091,
+            719
+          ],
+          [
+            3091,
+            2555
+          ],
+          [
+            3179,
+            719
+          ],
+          [
+            3179,
+            2555
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "揚げ水を切り濡簀を敷し輪蒸籠内にあけ蒸し揚げ桶に移し其中に清",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            2997,
+            738
+          ],
+          [
+            2997,
+            2555
+          ],
+          [
+            3081,
+            738
+          ],
+          [
+            3081,
+            2555
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "水三合程加へ交ぜ蓋を被せ柔かく為し作るか又は飯焚釜に漬水膨し",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            2903,
+            750
+          ],
+          [
+            2903,
+            2544
+          ],
+          [
+            2984,
+            750
+          ],
+          [
+            2984,
+            2544
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "た糯を投じ其中に清水五合位注ぎ混ぜ蓋を被せて煮沸し普通の御飯",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            2815,
+            710
+          ],
+          [
+            2815,
+            2553
+          ],
+          [
+            2894,
+            710
+          ],
+          [
+            2894,
+            2553
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "を焚くと同様煮立ちて吹上りなば火を去り暫時むらす等為して作り",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            2744,
+            714
+          ],
+          [
+            2744,
+            1366
+          ],
+          [
+            2800,
+            714
+          ],
+          [
+            2800,
+            1366
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "能く冷して用ゆるなり",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            2655,
+            663
+          ],
+          [
+            2655,
+            715
+          ],
+          [
+            2701,
+            663
+          ],
+          [
+            2701,
+            715
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "菓子",
+        "isTextline": "true",
+        "confidence": 0.468
+      },
+      {
+        "boundingBox": [
+          [
+            2583,
+            1131
+          ],
+          [
+            2583,
+            1492
+          ],
+          [
+            2650,
+            1131
+          ],
+          [
+            2650,
+            1492
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "(其一)鶯お萩",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            2452,
+            725
+          ],
+          [
+            2452,
+            2535
+          ],
+          [
+            2521,
+            725
+          ],
+          [
+            2521,
+            2535
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一是は内部の湿気なき鉢内に青黄奈粉卅匁程と塊なき白砂糖を三十五",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            2362,
+            727
+          ],
+          [
+            2362,
+            2544
+          ],
+          [
+            2437,
+            727
+          ],
+          [
+            2437,
+            2544
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "匁を投じ掌て能く揉み砕し混ぜ合し置き次に前記の柔かき糯飯を濡",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            2269,
+            730
+          ],
+          [
+            2269,
+            2547
+          ],
+          [
+            2346,
+            730
+          ],
+          [
+            2346,
+            2547
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "手にて取出し雑と折返し交ぜ随意分量に摘み切り、固め小判形に転ば",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            2175,
+            733
+          ],
+          [
+            2175,
+            2550
+          ],
+          [
+            2255,
+            733
+          ],
+          [
+            2255,
+            2550
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "し濡布上に列べ土臺を作り後前の青黄奈粉糖内に入れ廻しつゝ周囲",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2089,
+            748
+          ],
+          [
+            2089,
+            2395
+          ],
+          [
+            2156,
+            748
+          ],
+          [
+            2156,
+            2395
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "に糖粉を糂し着け更に上面に厚く粉糖を振り掛けて用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            1672,
+            1122
+          ],
+          [
+            1672,
+            1569
+          ],
+          [
+            1737,
+            1122
+          ],
+          [
+            1737,
+            1569
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "(其二)胡麻お萩",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            1536,
+            728
+          ],
+          [
+            1536,
+            2554
+          ],
+          [
+            1609,
+            728
+          ],
+          [
+            1609,
+            2554
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "是は先づ白胡麻種黒胡麻種何れにても壹合程を清水中に投じ掻廻し",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            1441,
+            735
+          ],
+          [
+            1441,
+            2538
+          ],
+          [
+            1516,
+            735
+          ],
+          [
+            1516,
+            2538
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "浮身や塵芥を充分洗ひ流し毛篩中に注ぎあけ水分を搾り去りて焙烙",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            1348,
+            732
+          ],
+          [
+            1348,
+            2536
+          ],
+          [
+            1420,
+            732
+          ],
+          [
+            1420,
+            2536
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "内にあけ强火に當て杓子で交ぜつゝ熬り乾かして擂鉢中に投じ擂棒",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            1260,
+            731
+          ],
+          [
+            1260,
+            2529
+          ],
+          [
+            1331,
+            731
+          ],
+          [
+            1331,
+            2529
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "で能く擦潰し毛篩で漉出し糟を捨て其中に白砂糖廿匁程加へ充分平",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            1167,
+            716
+          ],
+          [
+            1167,
+            2526
+          ],
+          [
+            1237,
+            716
+          ],
+          [
+            1237,
+            2526
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "手で揉混ぜ合して砂糖粉を拵へ前者と同じく濡手で糯飯を摘み切分",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            1074,
+            714
+          ],
+          [
+            1074,
+            2522
+          ],
+          [
+            1141,
+            714
+          ],
+          [
+            1141,
+            2522
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "け囲め形状を整へて記述の胡麻糖粉中に投じ轉ばしつゝ周囲に能く",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            999,
+            732
+          ],
+          [
+            999,
+            1884
+          ],
+          [
+            1056,
+            732
+          ],
+          [
+            1056,
+            1884
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "滲し着けて尚上面に厚く辰卦けて用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.318
+      },
+      {
+        "boundingBox": [
+          [
+            983,
+            721
+          ],
+          [
+            983,
+            1894
+          ],
+          [
+            1043,
+            721
+          ],
+          [
+            1043,
+            1894
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "に移し着けて尚上面に厚く振掛けて用ゆべし",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            830,
+            1114
+          ],
+          [
+            830,
+            1723
+          ],
+          [
+            896,
+            1114
+          ],
+          [
+            896,
+            1723
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "赤豆餡衣お萩",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            704,
+            628
+          ],
+          [
+            704,
+            2554
+          ],
+          [
+            780,
+            628
+          ],
+          [
+            780,
+            2554
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "是は前と同じく糯飯を濡手で雜と折返し採交ぜて適宜の大小に摘み",
+        "isTextline": "true",
+        "confidence": 0.831
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_104.jpg",
+    "img_name": "page_104.jpg"
+  }
+}

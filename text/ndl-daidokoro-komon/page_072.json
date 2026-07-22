@@ -1,0 +1,637 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            762,
+            171
+          ],
+          [
+            762,
+            188
+          ],
+          [
+            777,
+            171
+          ],
+          [
+            777,
+            188
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.328
+      },
+      {
+        "boundingBox": [
+          [
+            812,
+            173
+          ],
+          [
+            812,
+            188
+          ],
+          [
+            830,
+            173
+          ],
+          [
+            830,
+            188
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "134",
+        "isTextline": "true",
+        "confidence": 0.342
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            228
+          ],
+          [
+            821,
+            665
+          ],
+          [
+            841,
+            228
+          ],
+          [
+            841,
+            665
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "第四、小松菜やホウレン草のやうなお葉類をゆでます",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            786,
+            215
+          ],
+          [
+            786,
+            665
+          ],
+          [
+            807,
+            215
+          ],
+          [
+            807,
+            665
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "時には、湯の中へ極少しの塩を入れてゆでますと、色が",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            754,
+            216
+          ],
+          [
+            754,
+            477
+          ],
+          [
+            770,
+            216
+          ],
+          [
+            770,
+            477
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "青くつて、柔らかにゆだります。",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            720,
+            230
+          ],
+          [
+            720,
+            658
+          ],
+          [
+            738,
+            230
+          ],
+          [
+            738,
+            658
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "第五、次には豆類ですが、大豆を煮る時には、昆布を",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            219
+          ],
+          [
+            686,
+            662
+          ],
+          [
+            706,
+            219
+          ],
+          [
+            706,
+            662
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "入れて三時間程ゆでゝ、砂糖を入れて一時間煮て、それ",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            218
+          ],
+          [
+            652,
+            658
+          ],
+          [
+            674,
+            218
+          ],
+          [
+            674,
+            658
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "から醤油で味をつけて少し煮て火から卸します。一體此",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            608,
+            171
+          ],
+          [
+            608,
+            188
+          ],
+          [
+            619,
+            171
+          ],
+          [
+            619,
+            188
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.414
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            212
+          ],
+          [
+            618,
+            660
+          ],
+          [
+            639,
+            212
+          ],
+          [
+            639,
+            660
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "種のものに醤油を早く入れてしまつては、柔らかに煮る",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            586,
+            221
+          ],
+          [
+            586,
+            370
+          ],
+          [
+            602,
+            221
+          ],
+          [
+            602,
+            370
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ことが出來ません。",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            554,
+            -14
+          ],
+          [
+            554,
+            658
+          ],
+          [
+            578,
+            -14
+          ],
+          [
+            578,
+            658
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、、〇〇",
+        "isTextline": "true",
+        "confidence": 0.313
+      },
+      {
+        "boundingBox": [
+          [
+            551,
+            233
+          ],
+          [
+            551,
+            657
+          ],
+          [
+            570,
+            233
+          ],
+          [
+            570,
+            657
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "小豆は竹の皮を入れて長くゆでると柔らかになります",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            444,
+            253
+          ],
+          [
+            444,
+            377
+          ],
+          [
+            452,
+            253
+          ],
+          [
+            452,
+            377
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "いんげんまめあをえんだう",
+        "isTextline": "true",
+        "confidence": 0.321
+      },
+      {
+        "boundingBox": [
+          [
+            426,
+            217
+          ],
+          [
+            426,
+            659
+          ],
+          [
+            447,
+            217
+          ],
+          [
+            447,
+            659
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "し、隱元豆や青豌豆は、極少しの炭酸曹達を入れてゆで",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            370,
+            168
+          ],
+          [
+            370,
+            184
+          ],
+          [
+            384,
+            168
+          ],
+          [
+            384,
+            184
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "斑",
+        "isTextline": "true",
+        "confidence": 0.314
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            285
+          ],
+          [
+            409,
+            324
+          ],
+          [
+            417,
+            285
+          ],
+          [
+            417,
+            324
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ひじやう",
+        "isTextline": "true",
+        "confidence": 0.341
+      },
+      {
+        "boundingBox": [
+          [
+            392,
+            214
+          ],
+          [
+            392,
+            545
+          ],
+          [
+            411,
+            214
+          ],
+          [
+            411,
+            545
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ますと、非常によく煮ることが出來ます。",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            358,
+            225
+          ],
+          [
+            358,
+            658
+          ],
+          [
+            379,
+            225
+          ],
+          [
+            379,
+            658
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "乾した蠶豆の皮を剥きますのは、先づ湯の中へ炭酸曹",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            324,
+            209
+          ],
+          [
+            324,
+            659
+          ],
+          [
+            346,
+            209
+          ],
+          [
+            346,
+            659
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "達を入れて沸立たせて、そこへ蠶豆を入れて雜とゆでゝ",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            209
+          ],
+          [
+            290,
+            658
+          ],
+          [
+            313,
+            209
+          ],
+          [
+            313,
+            658
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一皮が柔らかになつた塩に火から卸して擂鉢へ入れ、それ",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            258,
+            211
+          ],
+          [
+            258,
+            659
+          ],
+          [
+            280,
+            211
+          ],
+          [
+            280,
+            659
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "を棒で掻き廻すなり、手で掻き廻すなりしますと、皮が",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            224,
+            210
+          ],
+          [
+            224,
+            659
+          ],
+          [
+            247,
+            210
+          ],
+          [
+            247,
+            659
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "楽に取れます。併し長くゆで過ぎますと、中の身が崩れ",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            190,
+            215
+          ],
+          [
+            190,
+            658
+          ],
+          [
+            212,
+            215
+          ],
+          [
+            212,
+            658
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ますから、皮だけ柔らかになつた頃に卸さなければなり",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            157,
+            216
+          ],
+          [
+            157,
+            657
+          ],
+          [
+            177,
+            216
+          ],
+          [
+            177,
+            657
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ません。それから今度は中味だけを砂糖と鹽で煮てもよ",
+        "isTextline": "true",
+        "confidence": 0.817
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_072.jpg",
+    "img_name": "page_072.jpg"
+  }
+}

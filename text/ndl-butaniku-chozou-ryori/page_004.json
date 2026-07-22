@@ -1,0 +1,112 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            715,
+            267
+          ],
+          [
+            715,
+            373
+          ],
+          [
+            732,
+            267
+          ],
+          [
+            732,
+            373
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "上皮湯剥きの圖",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            363,
+            211
+          ],
+          [
+            363,
+            274
+          ],
+          [
+            378,
+            211
+          ],
+          [
+            378,
+            274
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "肉切り方",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            211
+          ],
+          [
+            345,
+            276
+          ],
+          [
+            359,
+            211
+          ],
+          [
+            359,
+            276
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "準備の図",
+        "isTextline": "true",
+        "confidence": 0.709
+      },
+      {
+        "boundingBox": [
+          [
+            216,
+            342
+          ],
+          [
+            216,
+            538
+          ],
+          [
+            231,
+            342
+          ],
+          [
+            231,
+            538
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一同二十一",
+        "isTextline": "true",
+        "confidence": 0.37
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 798,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/butaniku-chozou-ryori/page_004.jpg",
+    "img_name": "page_004.jpg"
+  }
+}

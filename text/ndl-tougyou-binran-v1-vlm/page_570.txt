@@ -1,0 +1,43 @@
+1060 第十七編 参 考 表
+d cos⁻¹ u = - du / √(1-u²)
+d sec⁻¹ u = du / (u√(u²-1))
+d tan⁻¹ u = du / (1+u²)
+d cot⁻¹ u = -du / (1+u²)
+d log sin u = cot u du
+d log tan u = 2 du / sin 2u
+d log cos u = -2 du / sin 2u
+d log cos u = -tan u du
+d log (uⁿ) = n log u du
+(F) 積分一般公式
+∫(a+β)dx = ∫adx + ∫βdx
+∫u dv = uv - ∫v du
+∫f(x,y)dx = ∫(F'(y)F''(y)dy, x-F(y))
+∫dy / (x²+y²)dx = ∫dx / (x²+y²)dy
+∫x dx = xⁿ⁺¹ / (n+1) + c; when n ≠ -1
+∫dx / x = log x + c - log cx
+∫e dx = e + c
+∫sin²x dx = -cot x + c
+∫dx / cos²x = tan x + c
+∫dx / √(1-x²) = sin⁻¹x + c = -cos⁻¹x + c
+∫dx / (1+x²) = tan⁻¹x + c = -cot⁻¹x + c
+
+1061 第十七編 参 考 表
+∫dx / (a+bx) = (1/b) log(a+bx) + c = (1/b) log e(a+bx)
+∫dx / x² = -1/x + c
+∫dx / (a+bx)² = -b / (a+bx) + c
+∫dx / (1-x)² = 1 / (1-x) + c = tan h⁻¹x + c, when x < 1
+∫dx / (x-1)² = 1 / (x-1) + c = cot h⁻¹x + c, when x > 1
+∫dx / (a+bx)² = -1 / (ab) tan⁻¹(√(b/a)x) + c
+∫dx / (a-bx²) = 2 / (√ab) log(√(ab+bx) / √(ab-bx)) + c, when a > 0, b > 0
+∫dx / (a-bx²) = -1 / (√ab) tanh⁻¹(√(b/a)x) + c
+∫√(a+bx) dx = (2/3b)(a+bx)^(3/2) + c
+∫dx / √(a+bx) = (2/b)√(a+bx) + c
+∫(a+β)dx = (2/3b)(a+bx)^(3/2) + c
+∫dx / √(a+bx) = (2/3b)(a+bx)^(3/2) + c
+∫dx / √(a²+x²) = log(x+√(a²+x²)) + c = sin h⁻¹(x/a) + c
+∫dx / √(x²-a²) = log(x+√(x²-a²)) + c = cos h⁻¹(x/a) + c
+∫√(a²+x²) dx = (x/2)√(a²+x²) + (a²/2) log(x+√(a²+x²)) + c
+∫√(a²-x²) dx = (x/2)√(a²-x²) + (a²/2) sin⁻¹(x/a) + c
+∫√(x²-a²) dx = (x/2)√(x²-a²) - (a²/2) log(x+√(x²-a²)) + c
+∫√(x²-a²) dx = (x/2)√(x²-a²) - (a²/2) cosh⁻¹(x/a) + c
+∫dx / log a = x / log a + c

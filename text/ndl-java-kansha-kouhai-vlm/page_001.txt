@@ -1,0 +1,19 @@
+Kodak Color Control Patches
+Blue
+Cyan
+Green
+Yellow
+Red
+Magenta
+White
+3 Color
+Black
+Kodak Gray Scale
+A 1 2 3 4 5 6 M 8 9 10 11 12 13 14 15 B 17 18 19
+C
+Y
+M
+蘭領東印度
+爪哇於カル
+甘蔗交配事業概要
+台湾總督府中央研究所編

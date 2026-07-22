@@ -1,0 +1,687 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            780,
+            147
+          ],
+          [
+            780,
+            165
+          ],
+          [
+            795,
+            147
+          ],
+          [
+            795,
+            165
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "雑",
+        "isTextline": "true",
+        "confidence": 0.335
+      },
+      {
+        "boundingBox": [
+          [
+            729,
+            149
+          ],
+          [
+            729,
+            164
+          ],
+          [
+            743,
+            149
+          ],
+          [
+            743,
+            164
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.343
+      },
+      {
+        "boundingBox": [
+          [
+            676,
+            149
+          ],
+          [
+            676,
+            166
+          ],
+          [
+            690,
+            149
+          ],
+          [
+            690,
+            166
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "願",
+        "isTextline": "true",
+        "confidence": 0.345
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            151
+          ],
+          [
+            625,
+            166
+          ],
+          [
+            638,
+            151
+          ],
+          [
+            638,
+            166
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "同",
+        "isTextline": "true",
+        "confidence": 0.435
+      },
+      {
+        "boundingBox": [
+          [
+            839,
+            190
+          ],
+          [
+            839,
+            637
+          ],
+          [
+            865,
+            190
+          ],
+          [
+            865,
+            637
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "分に光線のさし込まないやうな所なれば、横窓を切ると",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            829,
+            526
+          ],
+          [
+            829,
+            573
+          ],
+          [
+            838,
+            526
+          ],
+          [
+            838,
+            573
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "だいところ",
+        "isTextline": "true",
+        "confidence": 0.332
+      },
+      {
+        "boundingBox": [
+          [
+            822,
+            231
+          ],
+          [
+            822,
+            296
+          ],
+          [
+            832,
+            231
+          ],
+          [
+            832,
+            296
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ひきまとあ",
+        "isTextline": "true",
+        "confidence": 0.365
+      },
+      {
+        "boundingBox": [
+          [
+            804,
+            193
+          ],
+          [
+            804,
+            639
+          ],
+          [
+            831,
+            193
+          ],
+          [
+            831,
+            639
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "か、引窓を明けるとかして、是非共明るい臺所にしなけ",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            197
+          ],
+          [
+            771,
+            541
+          ],
+          [
+            794,
+            197
+          ],
+          [
+            794,
+            541
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "れば、恐るべき病気になることがあります。",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            738,
+            203
+          ],
+          [
+            738,
+            637
+          ],
+          [
+            762,
+            203
+          ],
+          [
+            762,
+            637
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "第四には働き好き好き臺所と、働き惡い臺所と云ふことで",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            705,
+            203
+          ],
+          [
+            705,
+            634
+          ],
+          [
+            730,
+            203
+          ],
+          [
+            730,
+            634
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "す。斯う云ふことを申しますと、臺所全體を根本的に改",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            199
+          ],
+          [
+            670,
+            634
+          ],
+          [
+            696,
+            199
+          ],
+          [
+            696,
+            634
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "造しなければ働き好い臺所は出來ないかのやうに思はれ",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            636,
+            194
+          ],
+          [
+            636,
+            641
+          ],
+          [
+            663,
+            194
+          ],
+          [
+            663,
+            641
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ますが、これはさう云ふ意味でなく、極めて些細なる注",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            602,
+            197
+          ],
+          [
+            602,
+            473
+          ],
+          [
+            624,
+            197
+          ],
+          [
+            624,
+            473
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "意から、何れにでもなることです。",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            569,
+            210
+          ],
+          [
+            569,
+            640
+          ],
+          [
+            594,
+            210
+          ],
+          [
+            594,
+            640
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一主婦が、毎日自分の家の臺所で働いて居ながら、働き",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            370,
+            153
+          ],
+          [
+            370,
+            171
+          ],
+          [
+            383,
+            153
+          ],
+          [
+            383,
+            171
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.32
+      },
+      {
+        "boundingBox": [
+          [
+            319,
+            156
+          ],
+          [
+            319,
+            171
+          ],
+          [
+            332,
+            156
+          ],
+          [
+            332,
+            171
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.343
+      },
+      {
+        "boundingBox": [
+          [
+            424,
+            197
+          ],
+          [
+            424,
+            647
+          ],
+          [
+            453,
+            197
+          ],
+          [
+            453,
+            647
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "好い臺所であるか否やのことが分らないことがありまし",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            391,
+            196
+          ],
+          [
+            391,
+            646
+          ],
+          [
+            419,
+            196
+          ],
+          [
+            419,
+            646
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "ても、方々轉々して、いろ〳〵な臺所で働いて來た女中",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            358,
+            197
+          ],
+          [
+            358,
+            646
+          ],
+          [
+            385,
+            197
+          ],
+          [
+            385,
+            646
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "などは、鳥渡一と目見ただけで、この臺所は働き好いと",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            324,
+            204
+          ],
+          [
+            324,
+            605
+          ],
+          [
+            351,
+            204
+          ],
+          [
+            351,
+            605
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "か、或は働き悪いと云ふことが直ぐ分るさうです。",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            290,
+            212
+          ],
+          [
+            290,
+            648
+          ],
+          [
+            318,
+            212
+          ],
+          [
+            318,
+            648
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一例今ば一方で流し元をしながらでも、竈の火も焚ける",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            257,
+            208
+          ],
+          [
+            257,
+            648
+          ],
+          [
+            284,
+            208
+          ],
+          [
+            284,
+            648
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "とか、或ひは布巾掛けの場所一つに依つてゞも、便不便",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            248,
+            510
+          ],
+          [
+            248,
+            612
+          ],
+          [
+            260,
+            510
+          ],
+          [
+            260,
+            612
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "だなおきばしよ",
+        "isTextline": "true",
+        "confidence": 0.306
+      },
+      {
+        "boundingBox": [
+          [
+            222,
+            203
+          ],
+          [
+            222,
+            648
+          ],
+          [
+            251,
+            203
+          ],
+          [
+            251,
+            648
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "の違ひが出來るのです。それですから戸棚の器場所から",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            187,
+            205
+          ],
+          [
+            187,
+            648
+          ],
+          [
+            217,
+            205
+          ],
+          [
+            217,
+            648
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "諸器物の整頓方に至るまで、総てを少し気を配りさへす",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            156,
+            207
+          ],
+          [
+            156,
+            641
+          ],
+          [
+            182,
+            207
+          ],
+          [
+            182,
+            641
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "れば、どんな臺所でも働き好い臺所となるのですから、",
+        "isTextline": "true",
+        "confidence": 0.831
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_012.jpg",
+    "img_name": "page_012.jpg"
+  }
+}

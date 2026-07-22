@@ -1,0 +1,712 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            803,
+            155
+          ],
+          [
+            803,
+            170
+          ],
+          [
+            817,
+            155
+          ],
+          [
+            817,
+            170
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.323
+      },
+      {
+        "boundingBox": [
+          [
+            752,
+            156
+          ],
+          [
+            752,
+            173
+          ],
+          [
+            766,
+            156
+          ],
+          [
+            766,
+            173
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "産",
+        "isTextline": "true",
+        "confidence": 0.435
+      },
+      {
+        "boundingBox": [
+          [
+            700,
+            158
+          ],
+          [
+            700,
+            173
+          ],
+          [
+            713,
+            158
+          ],
+          [
+            713,
+            173
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.453
+      },
+      {
+        "boundingBox": [
+          [
+            649,
+            157
+          ],
+          [
+            649,
+            173
+          ],
+          [
+            663,
+            157
+          ],
+          [
+            663,
+            173
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "顧",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            595,
+            157
+          ],
+          [
+            595,
+            173
+          ],
+          [
+            608,
+            157
+          ],
+          [
+            608,
+            173
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "間",
+        "isTextline": "true",
+        "confidence": 0.386
+      },
+      {
+        "boundingBox": [
+          [
+            809,
+            200
+          ],
+          [
+            809,
+            654
+          ],
+          [
+            832,
+            200
+          ],
+          [
+            832,
+            654
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ふことを見なければならないのです。何故なれば、粒の",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            201
+          ],
+          [
+            775,
+            653
+          ],
+          [
+            798,
+            201
+          ],
+          [
+            798,
+            653
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "揃つて居ないお米は、御飯に炊きました時に、小さい粒",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            742,
+            207
+          ],
+          [
+            742,
+            649
+          ],
+          [
+            765,
+            207
+          ],
+          [
+            765,
+            649
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "は煮え過ぎて、大きい粒は柔らかにならないと云ふ譯で、",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            709,
+            203
+          ],
+          [
+            709,
+            605
+          ],
+          [
+            730,
+            203
+          ],
+          [
+            730,
+            605
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "どうしても美味い御飯は出來ないものであります。",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            218
+          ],
+          [
+            673,
+            652
+          ],
+          [
+            697,
+            218
+          ],
+          [
+            697,
+            652
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一口に上等米と申しましても、粒が揃つて居なければ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            641,
+            210
+          ],
+          [
+            641,
+            650
+          ],
+          [
+            664,
+            210
+          ],
+          [
+            664,
+            650
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "決して美味い御飯を炊くことは出來ないのですから、粒",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            606,
+            205
+          ],
+          [
+            606,
+            648
+          ],
+          [
+            629,
+            205
+          ],
+          [
+            629,
+            648
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "の揃はない上等米よりも、寧ろ粒の揃つた中等米の方が、",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            571,
+            202
+          ],
+          [
+            571,
+            575
+          ],
+          [
+            593,
+            202
+          ],
+          [
+            593,
+            575
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "御飯に炊いて遙かに美味しく出來るものです。",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            558,
+            414
+          ],
+          [
+            558,
+            631
+          ],
+          [
+            569,
+            414
+          ],
+          [
+            569,
+            631
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "おくさますしまいつぶおほ",
+        "isTextline": "true",
+        "confidence": 0.423
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            215
+          ],
+          [
+            537,
+            651
+          ],
+          [
+            560,
+            215
+          ],
+          [
+            560,
+            651
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "よく米屋などが、『これは奥様鮨米で粒も大きう御座い",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            485,
+            113
+          ],
+          [
+            485,
+            695
+          ],
+          [
+            498,
+            113
+          ],
+          [
+            498,
+            695
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "したものでないでない。それられていることを考えていることである。それである。それである。それである。それである。そのものである。",
+        "isTextline": "true",
+        "confidence": 0.31
+      },
+      {
+        "boundingBox": [
+          [
+            378,
+            156
+          ],
+          [
+            378,
+            172
+          ],
+          [
+            393,
+            156
+          ],
+          [
+            393,
+            172
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "塩",
+        "isTextline": "true",
+        "confidence": 0.394
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            157
+          ],
+          [
+            326,
+            173
+          ],
+          [
+            340,
+            157
+          ],
+          [
+            340,
+            173
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "所",
+        "isTextline": "true",
+        "confidence": 0.357
+      },
+      {
+        "boundingBox": [
+          [
+            272,
+            155
+          ],
+          [
+            272,
+            173
+          ],
+          [
+            288,
+            155
+          ],
+          [
+            288,
+            173
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "額",
+        "isTextline": "true",
+        "confidence": 0.425
+      },
+      {
+        "boundingBox": [
+          [
+            427,
+            202
+          ],
+          [
+            427,
+            651
+          ],
+          [
+            447,
+            202
+          ],
+          [
+            447,
+            651
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ますよ』などゝ云つて、その米の上等であると云ふこと",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            393,
+            202
+          ],
+          [
+            393,
+            651
+          ],
+          [
+            415,
+            202
+          ],
+          [
+            415,
+            651
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "を自慢がましく云ふことがありますが、縮米を最上等の",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            360,
+            201
+          ],
+          [
+            360,
+            650
+          ],
+          [
+            381,
+            201
+          ],
+          [
+            381,
+            650
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "お米のやうに心得て居るのは、甚だ間違つた考へであり",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            199
+          ],
+          [
+            326,
+            652
+          ],
+          [
+            348,
+            199
+          ],
+          [
+            348,
+            652
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ます。お鮨にする時は粒が大きくつて、脂氣の少ないサ",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            292,
+            204
+          ],
+          [
+            292,
+            648
+          ],
+          [
+            312,
+            204
+          ],
+          [
+            312,
+            648
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ラリとしたお米が、見たところも綺麗で、食べましても",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            257,
+            197
+          ],
+          [
+            257,
+            650
+          ],
+          [
+            278,
+            197
+          ],
+          [
+            278,
+            650
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "美味しいのでありますが、御飯に炊きますのは粒が小さ",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            223,
+            199
+          ],
+          [
+            223,
+            650
+          ],
+          [
+            244,
+            199
+          ],
+          [
+            244,
+            650
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "くつて、脂気の多いのに限ります。ですから昔から肥後",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            190,
+            202
+          ],
+          [
+            190,
+            649
+          ],
+          [
+            211,
+            202
+          ],
+          [
+            211,
+            649
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "の大粒米は鮨米に上等だと云ひ、伊勢の小粒米は御飯に",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            157,
+            203
+          ],
+          [
+            157,
+            644
+          ],
+          [
+            178,
+            203
+          ],
+          [
+            178,
+            644
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "上等だと申し伝へて居ります。決して大粒のお米が善い",
+        "isTextline": "true",
+        "confidence": 0.807
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 768,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/daidokoro-komon/page_052.jpg",
+    "img_name": "page_052.jpg"
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            885,
+            546
+          ],
+          [
+            885,
+            575
+          ],
+          [
+            897,
+            546
+          ],
+          [
+            897,
+            575
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一四四",
+        "isTextline": "true",
+        "confidence": 0.495
+      },
+      {
+        "boundingBox": [
+          [
+            858,
+            250
+          ],
+          [
+            858,
+            333
+          ],
+          [
+            872,
+            250
+          ],
+          [
+            872,
+            333
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "其二、木炭",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            833,
+            156
+          ],
+          [
+            833,
+            676
+          ],
+          [
+            849,
+            156
+          ],
+          [
+            849,
+            676
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "木炭ハ原料タル木材ト用途トノ異ナルニ由リテ要求貼ヲ異ニスレトモ概シテ煙ヲ揚ケス",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            807,
+            152
+          ],
+          [
+            807,
+            646
+          ],
+          [
+            824,
+            152
+          ],
+          [
+            824,
+            646
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "又飛散スルコトナク良ク熱紅シ且ツ可成強キ熱ヲ可成長ク持続スルモノヲ良トス",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            167
+          ],
+          [
+            781,
+            669
+          ],
+          [
+            797,
+            167
+          ],
+          [
+            797,
+            669
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "1堅サ、堅実ニシテ破壊スルコト容易ナラサルモノヲ良トス堅キ木炭ハ之ヲ打ツト",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            756,
+            186
+          ],
+          [
+            756,
+            343
+          ],
+          [
+            769,
+            186
+          ],
+          [
+            769,
+            343
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "きは金屬に類する昔を發す",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            731,
+            166
+          ],
+          [
+            731,
+            519
+          ],
+          [
+            746,
+            166
+          ],
+          [
+            746,
+            519
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "乾燥及重量、乾燥充分ニシテ重量ノ多キモノヲ良トス",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            706,
+            178
+          ],
+          [
+            706,
+            671
+          ],
+          [
+            723,
+            178
+          ],
+          [
+            723,
+            671
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "堅緻ナル木材ヨリ得タル木炭ハ軟質ナル木材ヨリ得タルモノニ比シ重量多ク且ツ堅",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            683,
+            182
+          ],
+          [
+            683,
+            251
+          ],
+          [
+            694,
+            182
+          ],
+          [
+            694,
+            251
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "實ナリトス",
+        "isTextline": "true",
+        "confidence": 0.761
+      },
+      {
+        "boundingBox": [
+          [
+            656,
+            174
+          ],
+          [
+            656,
+            671
+          ],
+          [
+            672,
+            174
+          ],
+          [
+            672,
+            671
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "a其他色ハ眞黒ニシテ横斷面ハ木理明瞭且ツ光澤アリテ燒キノ充分ニ屈ケルモノヲ",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            633,
+            187
+          ],
+          [
+            633,
+            224
+          ],
+          [
+            644,
+            187
+          ],
+          [
+            644,
+            224
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "良トス",
+        "isTextline": "true",
+        "confidence": 0.703
+      },
+      {
+        "boundingBox": [
+          [
+            607,
+            250
+          ],
+          [
+            607,
+            332
+          ],
+          [
+            620,
+            250
+          ],
+          [
+            620,
+            332
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "其三、石炭",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            578,
+            156
+          ],
+          [
+            578,
+            680
+          ],
+          [
+            596,
+            156
+          ],
+          [
+            596,
+            680
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "石炭ハ其用途ニ依リ塊炭、紛炭、切込ノ三種ニ區分セラル熱レモ其良否ハ左記諸點ニ就",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            555,
+            161
+          ],
+          [
+            555,
+            226
+          ],
+          [
+            568,
+            161
+          ],
+          [
+            568,
+            226
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "キ檢スヘシ",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            472,
+            164
+          ],
+          [
+            472,
+            589
+          ],
+          [
+            489,
+            164
+          ],
+          [
+            489,
+            589
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "1燃ス方、燃ヤシ見ルニ能ク燃エテ煤煙少ク且ツ其灰ノ少キヲ良トス",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            447,
+            165
+          ],
+          [
+            447,
+            551
+          ],
+          [
+            464,
+            165
+          ],
+          [
+            464,
+            551
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "色澤、黒色ニシテ光澤アルヲ良トス褐色ナルモノハ不可ナリ",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            420,
+            168
+          ],
+          [
+            420,
+            673
+          ],
+          [
+            438,
+            168
+          ],
+          [
+            438,
+            673
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "3堅サ、脆弱ニシテ打ツトキハ碎ケ易キモノヲ良トス石塊ノ如ク堅硬ナルモノハ不可",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            402,
+            176
+          ],
+          [
+            402,
+            202
+          ],
+          [
+            412,
+            176
+          ],
+          [
+            412,
+            202
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ナリ",
+        "isTextline": "true",
+        "confidence": 0.636
+      },
+      {
+        "boundingBox": [
+          [
+            369,
+            164
+          ],
+          [
+            369,
+            675
+          ],
+          [
+            389,
+            164
+          ],
+          [
+            389,
+            675
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "4夾雑物、破砕シテ内部ヲ檢スルニ他ノ鉄物ソ夾有セサルヲ良トス特ニ其光輝アルモ",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            166
+          ],
+          [
+            345,
+            680
+          ],
+          [
+            363,
+            166
+          ],
+          [
+            363,
+            680
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ノヲ夾有スルハ硫化鐵鉄ヲ含メル徴ニシテ此等ハ永キ貯藏ノ間自然ニ崩解シテ發火ス",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            176
+          ],
+          [
+            325,
+            266
+          ],
+          [
+            339,
+            176
+          ],
+          [
+            339,
+            266
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "る危險ありとす",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            174,
+            168
+          ],
+          [
+            174,
+            342
+          ],
+          [
+            193,
+            168
+          ],
+          [
+            193,
+            342
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "軍隊料理法終",
+        "isTextline": "true",
+        "confidence": 0.702
+      },
+      {
+        "boundingBox": [
+          [
+            147,
+            543
+          ],
+          [
+            147,
+            572
+          ],
+          [
+            157,
+            543
+          ],
+          [
+            157,
+            572
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "一四五",
+        "isTextline": "true",
+        "confidence": 0.464
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 1024,
+    "img_height": 787,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/guntai-ryoriho/page_083.jpg",
+    "img_name": "page_083.jpg"
+  }
+}

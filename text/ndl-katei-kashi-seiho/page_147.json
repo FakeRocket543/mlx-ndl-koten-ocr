@@ -1,0 +1,787 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3124,
+            653
+          ],
+          [
+            3124,
+            713
+          ],
+          [
+            3215,
+            653
+          ],
+          [
+            3215,
+            713
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "(276)",
+        "isTextline": "true",
+        "confidence": 0.411
+      },
+      {
+        "boundingBox": [
+          [
+            3136,
+            725
+          ],
+          [
+            3136,
+            2539
+          ],
+          [
+            3212,
+            725
+          ],
+          [
+            3212,
+            2539
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "廿分時内外注意して徐々と蒸焼き程良き焼色を着けて引出し板上",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            3044,
+            730
+          ],
+          [
+            3044,
+            2559
+          ],
+          [
+            3119,
+            730
+          ],
+          [
+            3119,
+            2559
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "に移しあけ周囲の紙を剥き離して暫時冷し置きて柔やかに戻して後",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            2952,
+            747
+          ],
+          [
+            2952,
+            2538
+          ],
+          [
+            3028,
+            747
+          ],
+          [
+            3028,
+            2538
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "濕庖刀で其横腹より二個に引切り離して其中間に前記の香蜜漬栗の",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            2861,
+            731
+          ],
+          [
+            2861,
+            2535
+          ],
+          [
+            2935,
+            731
+          ],
+          [
+            2935,
+            2535
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "砕肉を塗布き以前之如くに重ね附合し更に上面より適宜に切離して",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            2782,
+            751
+          ],
+          [
+            2782,
+            1174
+          ],
+          [
+            2836,
+            751
+          ],
+          [
+            2836,
+            1174
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "食用せらるべし",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            2763,
+            714
+          ],
+          [
+            2763,
+            2544
+          ],
+          [
+            2825,
+            714
+          ],
+          [
+            2825,
+            2544
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "食用せらるべし",
+        "isTextline": "true",
+        "confidence": 0.369
+      },
+      {
+        "boundingBox": [
+          [
+            2676,
+            751
+          ],
+          [
+            2676,
+            2557
+          ],
+          [
+            2747,
+            751
+          ],
+          [
+            2747,
+            2557
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "に但し香蜜漬栗の碎肉を拵へるには鍋に入れ鳥渡火に掛けて暖めて",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            2585,
+            775
+          ],
+          [
+            2585,
+            2529
+          ],
+          [
+            2656,
+            775
+          ],
+          [
+            2656,
+            2529
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "から擂鉢にても入れ能く擦碎してから裏漉毛篩に揚げて漉出すべ",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            2507,
+            806
+          ],
+          [
+            2507,
+            1299
+          ],
+          [
+            2556,
+            806
+          ],
+          [
+            2556,
+            1299
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "心理系学校監修学",
+        "isTextline": "true",
+        "confidence": 0.361
+      },
+      {
+        "boundingBox": [
+          [
+            2501,
+            768
+          ],
+          [
+            2501,
+            1976
+          ],
+          [
+            2550,
+            768
+          ],
+          [
+            2550,
+            1976
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一九九年九月十日以上記録書記録書付書紙書付",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            2357,
+            1114
+          ],
+          [
+            2357,
+            1671
+          ],
+          [
+            2429,
+            1114
+          ],
+          [
+            2429,
+            1671
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "英式飾海綿菓子",
+        "isTextline": "true",
+        "confidence": 0.725
+      },
+      {
+        "boundingBox": [
+          [
+            2211,
+            751
+          ],
+          [
+            2211,
+            2540
+          ],
+          [
+            2285,
+            751
+          ],
+          [
+            2285,
+            2540
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一其原料調合分量一鶏卵五拾匁二白砂糖四拾匁三米利堅麺粉",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            2128,
+            741
+          ],
+          [
+            2128,
+            1885
+          ],
+          [
+            2186,
+            741
+          ],
+          [
+            2186,
+            1885
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "卅六匁四片栗粉四匁外に柔化練蜜用意",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            1728,
+            764
+          ],
+          [
+            1728,
+            2559
+          ],
+          [
+            1803,
+            764
+          ],
+          [
+            1803,
+            2559
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "是も深鍋内に前記分量の玉子を割落し其中に塊なき白砂糖を加へて",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            1280,
+            687
+          ],
+          [
+            1280,
+            740
+          ],
+          [
+            1330,
+            687
+          ],
+          [
+            1330,
+            740
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "薬{",
+        "isTextline": "true",
+        "confidence": 0.381
+      },
+      {
+        "boundingBox": [
+          [
+            1633,
+            767
+          ],
+          [
+            1633,
+            2561
+          ],
+          [
+            1714,
+            767
+          ],
+          [
+            1714,
+            2561
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "最も弱火上に鍋底を載せ直に泡殖器を以て徐々と攪立て稍暖めて火",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            1538,
+            761
+          ],
+          [
+            1538,
+            2567
+          ],
+          [
+            1621,
+            761
+          ],
+          [
+            1621,
+            2567
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "を去り尚廿分時間程間程間断なく揺廻して泡沫を多く立殖やして濃き液",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            1445,
+            757
+          ],
+          [
+            1445,
+            2566
+          ],
+          [
+            1528,
+            757
+          ],
+          [
+            1528,
+            2566
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "と為し其中に麺粉を毛篩て漉入れ手早く金網杓子で静に徐々と泡沫",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            1355,
+            758
+          ],
+          [
+            1355,
+            2569
+          ],
+          [
+            1433,
+            758
+          ],
+          [
+            1433,
+            2569
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "の消へ失せぬ様に注意して混ぜ合し其種液を鉄箱内に但し鐵箱内の",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            1262,
+            761
+          ],
+          [
+            1262,
+            2577
+          ],
+          [
+            1346,
+            761
+          ],
+          [
+            1346,
+            2577
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "椽には乳酔汁を塗り底には洋紙を敷込み）掬ひ入れ上面を板片て平に",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            1200,
+            686
+          ],
+          [
+            1200,
+            736
+          ],
+          [
+            1248,
+            686
+          ],
+          [
+            1248,
+            736
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "子",
+        "isTextline": "true",
+        "confidence": 0.336
+      },
+      {
+        "boundingBox": [
+          [
+            1119,
+            689
+          ],
+          [
+            1119,
+            746
+          ],
+          [
+            1171,
+            689
+          ],
+          [
+            1171,
+            746
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "類{",
+        "isTextline": "true",
+        "confidence": 0.416
+      },
+      {
+        "boundingBox": [
+          [
+            964,
+            688
+          ],
+          [
+            964,
+            745
+          ],
+          [
+            1016,
+            688
+          ],
+          [
+            1016,
+            745
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "法{",
+        "isTextline": "true",
+        "confidence": 0.399
+      },
+      {
+        "boundingBox": [
+          [
+            1042,
+            689
+          ],
+          [
+            1042,
+            749
+          ],
+          [
+            1093,
+            689
+          ],
+          [
+            1093,
+            749
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "製{",
+        "isTextline": "true",
+        "confidence": 0.403
+      },
+      {
+        "boundingBox": [
+          [
+            1172,
+            769
+          ],
+          [
+            1172,
+            2563
+          ],
+          [
+            1253,
+            769
+          ],
+          [
+            1253,
+            2563
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "掻き均してから前記の菓子と同火加減位の鉄焼爐内に鐵箱を差込み",
+        "isTextline": "true",
+        "confidence": 0.897
+      },
+      {
+        "boundingBox": [
+          [
+            1077,
+            766
+          ],
+          [
+            1077,
+            2581
+          ],
+          [
+            1165,
+            766
+          ],
+          [
+            1165,
+            2581
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "上下の火熱で徐々と蒸焼き凡そ廿分時内外焼き上面に薄焼色を附け",
+        "isTextline": "true",
+        "confidence": 0.896
+      },
+      {
+        "boundingBox": [
+          [
+            987,
+            776
+          ],
+          [
+            987,
+            2573
+          ],
+          [
+            1072,
+            776
+          ],
+          [
+            1072,
+            2573
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "て引出し其焼面之中央に小揚子を突差し引抜き見計り粘液物が附着",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            893,
+            752
+          ],
+          [
+            893,
+            2585
+          ],
+          [
+            981,
+            752
+          ],
+          [
+            981,
+            2585
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "せぬ様なるを良き加減と為して紙上に剱箱を裏返して抜出し直ちに",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            805,
+            779
+          ],
+          [
+            805,
+            2572
+          ],
+          [
+            887,
+            779
+          ],
+          [
+            887,
+            2572
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "底紙を剥き離して其まゝ一日間冷し置き柔やかに戻して後其横腹之",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            708,
+            744
+          ],
+          [
+            708,
+            2585
+          ],
+          [
+            800,
+            744
+          ],
+          [
+            800,
+            2585
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "中央部より庖刀を濡して横に持ちて引切り二ツ割に為し其中間に等",
+        "isTextline": "true",
+        "confidence": 0.837
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 4034,
+    "img_height": 3088,
+    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/katei-kashi-seiho/page_147.jpg",
+    "img_name": "page_147.jpg"
+  }
+}
