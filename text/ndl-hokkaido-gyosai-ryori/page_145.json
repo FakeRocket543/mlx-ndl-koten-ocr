@@ -1,112 +1,38 @@
-{
-  "contents": [
-    [
-      {
-        "boundingBox": [
-          [
-            498,
-            108
-          ],
-          [
-            498,
-            296
-          ],
-          [
-            506,
-            108
-          ],
-          [
-            506,
-            296
-          ]
-        ],
-        "id": 0,
-        "isVertical": "true",
-        "text": "一一一一一一一一一一一一一、一一一一、一一一一一、一一一一、一一、一一、一一、一九一一、一九、一九一、一九一、一一、一一、、、一、、一九一、一一、一、一一、一二、一九一、一一、一一、一一、一",
-        "isTextline": "true",
-        "confidence": 0.311
-      },
-      {
-        "boundingBox": [
-          [
-            498,
-            130
-          ],
-          [
-            498,
-            318
-          ],
-          [
-            508,
-            130
-          ],
-          [
-            508,
-            318
-          ]
-        ],
-        "id": 1,
-        "isVertical": "true",
-        "text": "一一一一一一一一一、一一、一九一、一九一、一九七一、一九一一",
-        "isTextline": "true",
-        "confidence": 0.362
-      },
-      {
-        "boundingBox": [
-          [
-            493,
-            316
-          ],
-          [
-            493,
-            365
-          ],
-          [
-            500,
-            316
-          ],
-          [
-            500,
-            365
-          ]
-        ],
-        "id": 2,
-        "isVertical": "true",
-        "text": "七月廿一日",
-        "isTextline": "true",
-        "confidence": 0.338
-      },
-      {
-        "boundingBox": [
-          [
-            486,
-            398
-          ],
-          [
-            486,
-            701
-          ],
-          [
-            496,
-            398
-          ],
-          [
-            496,
-            701
-          ]
-        ],
-        "id": 3,
-        "isVertical": "true",
-        "text": "一一一、一一、一一、一九、一九、一一、一一、一一、一一、一九、一九、一一、一九一",
-        "isTextline": "true",
-        "confidence": 0.404
-      }
-    ]
-  ],
-  "imginfo": {
-    "img_width": 1024,
-    "img_height": 795,
-    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_145.jpg",
-    "img_name": "page_145.jpg"
+[
+  {
+    "box": [
+      498,
+      130,
+      508,
+      318
+    ],
+    "text": "一"
+  },
+  {
+    "box": [
+      498,
+      108,
+      506,
+      296
+    ],
+    "text": "一"
+  },
+  {
+    "box": [
+      493,
+      316,
+      500,
+      365
+    ],
+    "text": "七る"
+  },
+  {
+    "box": [
+      486,
+      398,
+      496,
+      701
+    ],
+    "text": "一"
   }
-}
+]

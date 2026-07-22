@@ -1,62 +1,20 @@
-{
-  "contents": [
-    [
-      {
-        "boundingBox": [
-          [
-            167,
-            97
-          ],
-          [
-            167,
-            175
-          ],
-          [
-            177,
-            97
-          ],
-          [
-            177,
-            175
-          ]
-        ],
-        "id": 0,
-        "isVertical": "true",
-        "text": "一同一一一一一一一一一",
-        "isTextline": "true",
-        "confidence": 0.313
-      },
-      {
-        "boundingBox": [
-          [
-            117,
-            94
-          ],
-          [
-            117,
-            177
-          ],
-          [
-            128,
-            94
-          ],
-          [
-            128,
-            177
-          ]
-        ],
-        "id": 1,
-        "isVertical": "true",
-        "text": "同断同",
-        "isTextline": "true",
-        "confidence": 0.425
-      }
-    ]
-  ],
-  "imginfo": {
-    "img_width": 1024,
-    "img_height": 795,
-    "img_path": "/Users/fl/projets/alimeniverse-ocr/pages/hokkaido-gyosai-ryori/page_146.jpg",
-    "img_name": "page_146.jpg"
+[
+  {
+    "box": [
+      167,
+      97,
+      177,
+      175
+    ],
+    "text": "一"
+  },
+  {
+    "box": [
+      117,
+      94,
+      128,
+      177
+    ],
+    "text": "同賀"
   }
-}
+]

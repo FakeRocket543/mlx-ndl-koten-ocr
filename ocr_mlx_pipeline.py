@@ -101,6 +101,68 @@ class MLXPARSeqRecognizer:
         return results
 
 
+def _nms(boxes, scores, iou_threshold=0.3):
+    """Non-Maximum Suppression to remove overlapping detections."""
+    if len(boxes) == 0:
+        return []
+    
+    x1 = boxes[:, 0].astype(float)
+    y1 = boxes[:, 1].astype(float)
+    x2 = boxes[:, 2].astype(float)
+    y2 = boxes[:, 3].astype(float)
+    
+    areas = (x2 - x1) * (y2 - y1)
+    order = scores.argsort()[::-1]
+    
+    keep = []
+    while order.size > 0:
+        i = order[0]
+        keep.append(i)
+        
+        xx1 = np.maximum(x1[i], x1[order[1:]])
+        yy1 = np.maximum(y1[i], y1[order[1:]])
+        xx2 = np.minimum(x2[i], x2[order[1:]])
+        yy2 = np.minimum(y2[i], y2[order[1:]])
+        
+        w = np.maximum(0, xx2 - xx1)
+        h = np.maximum(0, yy2 - yy1)
+        inter = w * h
+        
+        iou = inter / (areas[i] + areas[order[1:]] - inter)
+        inds = np.where(iou <= iou_threshold)[0]
+        order = order[inds + 1]
+    
+    return keep
+
+
+def _dedup_lines(results, iou_threshold=0.5):
+    """Remove duplicate text lines with high box overlap."""
+    if len(results) <= 1:
+        return results
+    
+    keep = []
+    for i, r in enumerate(results):
+        is_dup = False
+        box_i = r['box']
+        for j in range(len(keep)):
+            box_j = keep[j]['box']
+            # Compute IoU
+            x1 = max(box_i[0], box_j[0])
+            y1 = max(box_i[1], box_j[1])
+            x2 = min(box_i[2], box_j[2])
+            y2 = min(box_i[3], box_j[3])
+            inter = max(0, x2 - x1) * max(0, y2 - y1)
+            area_i = (box_i[2] - box_i[0]) * (box_i[3] - box_i[1])
+            area_j = (box_j[2] - box_j[0]) * (box_j[3] - box_j[1])
+            iou = inter / (area_i + area_j - inter + 1e-6)
+            if iou > iou_threshold:
+                is_dup = True
+                break
+        if not is_dup:
+            keep.append(r)
+    return keep
+
+
 def process_page(detector: RTMDet, recognizer: MLXPARSeqRecognizer, 
                  image_path: str) -> Tuple[str, List[dict]]:
     """Process a single page: detect text regions, recognize text."""
@@ -114,6 +176,12 @@ def process_page(detector: RTMDet, recognizer: MLXPARSeqRecognizer,
     
     if not detections:
         return "", []
+    
+    # Apply NMS to remove overlapping boxes
+    boxes_arr = np.array([d['box'] for d in detections])
+    scores_arr = np.array([d['confidence'] for d in detections])
+    keep_indices = _nms(boxes_arr, scores_arr, iou_threshold=0.3)
+    detections = [detections[i] for i in keep_indices]
     
     # Crop text regions and preprocess
     crops = []
@@ -151,6 +219,9 @@ def process_page(detector: RTMDet, recognizer: MLXPARSeqRecognizer,
     
     # Simple reading order: sort by x descending (right to left) for vertical text
     results.sort(key=lambda r: -r['box'][0])
+    
+    # Remove duplicate lines (overlapping boxes with same/similar text)
+    results = _dedup_lines(results, iou_threshold=0.5)
     
     full_text = '\n'.join(r['text'] for r in results)
     return full_text, results
