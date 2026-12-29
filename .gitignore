@@ -31,3 +31,14 @@ debug_*.npz
 
 # Crawl scripts (not core)
 search_ndl_playwright.py
+
+# Scanned OCR results / corpus outputs / logs (data, not engine code)
+text/
+careme_ocr/
+970458-full/
+970458-full.log
+.omk/logs/
+*.log
+ndl_all_food_pids.json
+.venv-ndlocr2/
+970458-full-v2/

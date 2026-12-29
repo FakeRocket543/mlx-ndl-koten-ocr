@@ -26,3 +26,17 @@ $PY collate_970458.py --dir out/970458-full --pages 2024
 
 ## License
 CC BY 4.0 — derived from NDL Classical Book OCR by the National Diet Library (NDL Lab). See `LICENSE` and `NOTICE.md` for attribution and modification notes.
+
+## NDL OCR-Lite v2 MLX support
+`convert_v2_onnx_to_npz.py` converts the three v2 PARSeq ONNX recognizers
+(24x256-30 / 24x384-50 / 24x768-100) into MLX NPZ weights; `ocr_mlx_v2.py`
+implements AR decoding matching v2 ONNX; `ocr_v2_mlx.py` runs the upstream
+`ndlocr-lite` v2 CLI (DEIM detector, reading order, 3-tier cascade) with MLX
+recognizers in place of ONNX PARSeq.
+
+```bash
+PY2=.venv-ndlocr2/bin/python
+$PY2 ocr_v2_mlx.py --sourcepdf /path/to/970458.pdf --output out/970458-v2
+```
+
+Verified on 5 sample pages: 2/5 byte-identical to v2 ONNX, 3/5 differ by 1–2 characters.
