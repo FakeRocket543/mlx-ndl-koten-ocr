@@ -1,9 +1,0 @@
-<OCRDATASET>
-<PAGE IMAGENAME="page_001.jpg" WIDTH="1024" HEIGHT="791">
-  <LINE TYPE="本文" X="497" Y="45" WIDTH="25" HEIGHT="669" CONF="0.382" ORDER="0" STRING="一〇〇、〇、、、、、、、、、、、、、、、、、、、、、、、〇" />
-  <LINE TYPE="本文" X="411" Y="83" WIDTH="9" HEIGHT="62" CONF="0.337" ORDER="1" STRING="第一章一冊" />
-<LINE TYPE="本文" X="121" Y="62" WIDTH="48" HEIGHT="388" CONF="0.588" ORDER="3" STRING="一律生食物調理法" />
-  <LINE TYPE="本文" X="82" Y="46" WIDTH="23" HEIGHT="620" CONF="0.626" ORDER="4" STRING="}" />
-  </PAGE>
-
-</OCRDATASET>
